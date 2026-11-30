@@ -26,5 +26,3 @@ to the extent the repository owner has the rights to license them.
 
 The original videos and dialogue remain the property of their
 respective rights holders.
-
-See [RIGHTS.md](RIGHTS.md) for details.
