@@ -71,6 +71,7 @@ af https://youtube.com/watch?v=S7gmxHpgorc 25-04-01
 70 https://youtube.com/watch?v=-YbaBZhU_wc 25-07-15
 71 https://youtube.com/watch?v=wVSL8yx79W0 25-07-21
 72 https://youtube.com/watch?v=jjaTovMVNJQ 25-07-25
+73 https://youtube.com/watch?v=7LVh-sfm3wo 25-07-28
 74 https://youtube.com/watch?v=cehjU27bzqY 25-07-30
 75 https://youtube.com/watch?v=X0nLzESO6OY 25-08-02
 76 https://youtube.com/watch?v=eulqmDSF6Yo 25-08-08
