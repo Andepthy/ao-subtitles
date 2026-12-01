@@ -19755,3877 +19755,3873 @@ Oh, maybe up here.
 What?
 
 4940
-04:05:55,590 --> 04:05:55,590
-What?
-
-4941
 04:05:58,270 --> 04:05:58,710
 Oh!
 
-4942
+4941
 04:05:59,550 --> 04:06:01,370
 It's... I understand.
 
-4943
+4942
 04:06:03,130 --> 04:06:04,690
 I did the same mistake last time.
 
-4944
+4943
 04:06:05,270 --> 04:06:05,550
 Yeah.
 
-4945
+4944
 04:06:06,010 --> 04:06:06,230
 Okay.
 
-4946
+4945
 04:06:06,470 --> 04:06:06,670
 Fuck.
 
-4947
+4946
 04:06:09,210 --> 04:06:09,790
 Okay, wait.
 
-4948
+4947
 04:06:09,850 --> 04:06:10,770
 I still don't know how to do this then.
 
-4949
+4948
 04:06:13,590 --> 04:06:14,030
 Huh.
 
-4950
+4949
 04:06:15,650 --> 04:06:16,090
 Interesting.
 
-4951
+4950
 04:06:18,850 --> 04:06:21,810
 Can you have a floating piece of rail?
 
-4952
+4951
 04:06:21,990 --> 04:06:22,650
 Probably not, right?
 
-4953
+4952
 04:06:25,150 --> 04:06:25,690
 Oh, God.
 
-4954
+4953
 04:06:25,950 --> 04:06:26,210
 Yeah.
 
-4955
+4954
 04:06:29,270 --> 04:06:31,750
 I mean, what you could do is have a sticky piston on each side.
 
-4956
+4955
 04:06:33,210 --> 04:06:37,270
 You subtract the rail that direction while you... Oh, so... Oh, yeah, yeah, yeah, yeah.
 
-4957
+4956
 04:06:38,510 --> 04:06:39,530
 Dude, I know how to do it.
 
-4958
+4957
 04:06:39,650 --> 04:06:40,250
 I know how to do it.
 
-4959
+4958
 04:06:42,550 --> 04:06:43,910
 I know how to do it now.
 
-4960
+4959
 04:06:44,790 --> 04:06:45,550
 Easy mode.
 
-4961
+4960
 04:06:50,420 --> 04:06:51,220
 Let's see here.
 
-4962
+4961
 04:06:52,160 --> 04:06:55,500
 In fact, let's do this a little differently.
 
-4963
+4962
 04:06:58,730 --> 04:07:00,310
 Let's find a nice spot for this.
 
-4964
+4963
 04:07:03,620 --> 04:07:04,640
 I don't even know.
 
-4965
+4964
 04:07:04,940 --> 04:07:05,480
 Maybe up here.
 
-4966
+4965
 04:07:09,280 --> 04:07:09,800
 Okay.
 
-4967
+4966
 04:07:09,800 --> 04:07:12,580
 We're gonna have this here.
 
-4968
+4967
 04:07:13,300 --> 04:07:15,820
 That's gonna...
 
-4969
+4968
 04:07:16,320 --> 04:07:17,240
 Oh, but... No, no, no.
 
-4970
+4969
 04:07:18,540 --> 04:07:20,320
 It actually needs to be like this.
 
-4971
+4970
 04:07:27,220 --> 04:07:28,540
 Wait, can I grab it?
 
-4972
+4971
 04:07:32,710 --> 04:07:33,590
 Oh, cool!
 
-4973
+4972
 04:07:35,970 --> 04:07:36,410
 Obviously.
 
-4974
+4973
 04:07:42,500 --> 04:07:43,380
 So now...
 
-4975
+4974
 04:07:46,830 --> 04:07:47,690
 Right?
 
-4976
+4975
 04:07:49,430 --> 04:07:50,310
 And then...
 
-4977
+4976
 04:07:50,310 --> 04:07:51,490
 Where's my dirt at?
 
-4978
+4977
 04:08:04,210 --> 04:08:05,130
 Okay, so watch this.
 
-4979
+4978
 04:08:07,610 --> 04:08:08,870
 And I can do it from memory, too.
 
-4980
+4979
 04:08:08,870 --> 04:08:10,730
 I don't need no fucking stinking help.
 
-4981
+4980
 04:08:11,930 --> 04:08:13,570
 Using the book of redstone.
 
-4982
+4981
 04:08:14,030 --> 04:08:14,530
 I got it.
 
-4983
+4982
 04:08:14,590 --> 04:08:14,970
 Look at this.
 
-4984
+4983
 04:08:28,380 --> 04:08:28,860
 Wait a minute.
 
-4985
+4984
 04:08:28,980 --> 04:08:29,220
 Wait a minute.
 
-4986
+4985
 04:08:29,340 --> 04:08:29,740
 Something's wrong.
 
-4987
+4986
 04:08:37,990 --> 04:08:38,390
 Hold on.
 
-4988
+4987
 04:08:38,490 --> 04:08:38,910
 It needs...
 
-4989
+4988
 04:08:41,350 --> 04:08:42,010
 No, no, no.
 
-4990
+4989
 04:08:42,090 --> 04:08:42,390
 It's fine.
 
-4991
+4990
 04:08:42,470 --> 04:08:42,630
 It's fine.
 
-4992
+4991
 04:08:42,770 --> 04:08:42,890
 It's fine.
 
-4993
+4992
 04:08:43,110 --> 04:08:43,530
 It's fine.
 
-4994
+4993
 04:08:44,230 --> 04:08:45,010
 I need the torch.
 
-4995
+4994
 04:08:45,490 --> 04:08:46,350
 No, I need the switch.
 
-4996
+4995
 04:08:48,550 --> 04:08:50,310
 Give me the switch.
 
-4997
+4996
 04:08:54,760 --> 04:08:55,600
 Make it there.
 
-4998
+4997
 04:08:57,840 --> 04:08:58,960
 And then...
 
-4999
+4998
 04:08:59,520 --> 04:09:00,440
 Wait, how was it?
 
-5000
+4999
 04:09:00,560 --> 04:09:00,820
 How was it?
 
-5001
+5000
 04:09:02,640 --> 04:09:03,200
 Uh...
 
-5002
+5001
 04:09:03,200 --> 04:09:03,620
 Hold on.
 
-5003
+5002
 04:09:05,640 --> 04:09:06,520
 Oh, no!
 
-5004
+5003
 04:09:06,520 --> 04:09:06,960
 My farm!
 
-5005
+5004
 04:09:09,420 --> 04:09:10,520
 This is a hazard!
 
-5006
+5005
 04:09:13,580 --> 04:09:14,680
 This is actually bad.
 
-5007
+5006
 04:09:16,380 --> 04:09:16,820
 Uh...
 
-5008
+5007
 04:09:16,820 --> 04:09:16,980
 Okay.
 
-5009
+5008
 04:09:17,240 --> 04:09:17,540
 Focus.
 
-5010
+5009
 04:09:17,700 --> 04:09:17,920
 Focus.
 
-5011
+5010
 04:09:18,120 --> 04:09:18,620
 We got this.
 
-5012
+5011
 04:09:19,160 --> 04:09:20,680
 I may need to look at the booger redstone.
 
-5013
+5012
 04:09:20,900 --> 04:09:21,440
 I forgot.
 
-5014
+5013
 04:09:22,000 --> 04:09:22,240
 Fuck!
 
-5015
+5014
 04:09:23,900 --> 04:09:24,620
 Get boar.
 
-5016
+5015
 04:09:25,980 --> 04:09:26,700
 Give me the book.
 
-5017
+5016
 04:09:27,920 --> 04:09:28,680
 Is that the one?
 
-5018
+5017
 04:09:31,750 --> 04:09:32,370
 It is.
 
-5019
+5018
 04:09:34,430 --> 04:09:35,630
 Murder is made like this.
 
-5020
+5019
 04:09:39,250 --> 04:09:39,650
 Oh!
 
-5021
+5020
 04:09:39,890 --> 04:09:40,830
 So it was right.
 
-5022
+5021
 04:09:40,830 --> 04:09:41,870
 The thing I had in mind.
 
-5023
+5022
 04:09:42,150 --> 04:09:42,550
 It's fine.
 
-5024
+5023
 04:09:42,550 --> 04:09:43,370
 I got it.
 
-5025
+5024
 04:09:43,850 --> 04:09:44,670
 I had it.
 
-5026
+5025
 04:09:51,820 --> 04:09:52,300
 Look.
 
-5027
+5026
 04:09:54,260 --> 04:09:54,740
 Works.
 
-5028
+5027
 04:09:55,040 --> 04:09:55,600
 And now?
 
-5029
+5028
 04:10:04,510 --> 04:10:04,990
 Oh!
 
-5030
+5029
 04:10:05,470 --> 04:10:05,950
 Uh...
 
-5031
+5030
 04:10:05,950 --> 04:10:07,770
 We're gonna need a repeater, baby!
 
-5032
+5031
 04:10:10,190 --> 04:10:11,470
 Repeat after me.
 
-5033
+5032
 04:10:12,530 --> 04:10:12,910
 Gimme!
 
-5034
+5033
 04:10:14,330 --> 04:10:15,090
 Gimme, Jimmy!
 
-5035
+5034
 04:10:16,470 --> 04:10:17,310
 That's all I need.
 
-5036
+5035
 04:10:17,390 --> 04:10:18,050
 I need a Jimmy.
 
-5037
+5036
 04:10:21,230 --> 04:10:22,390
 This one needs to be delayed.
 
-5038
+5037
 04:10:24,930 --> 04:10:26,230
 Bop-ba-da-bop-ba-da-bop-ba-da-bop.
 
-5039
+5038
 04:10:32,320 --> 04:10:32,760
 Wait.
 
-5040
+5039
 04:10:33,020 --> 04:10:33,840
 Oh, no, wait.
 
-5041
+5040
 04:10:33,940 --> 04:10:34,820
 I'm in this position again.
 
-5042
+5041
 04:10:40,330 --> 04:10:40,790
 No!
 
-5043
+5042
 04:10:42,650 --> 04:10:43,110
 Fuck!
 
-5044
+5043
 04:10:43,270 --> 04:10:44,270
 I'm in the same problem.
 
-5045
+5044
 04:10:47,050 --> 04:10:47,670
 Hold on.
 
-5046
+5045
 04:10:50,530 --> 04:10:51,590
 It sucks it in.
 
-5047
+5046
 04:10:52,030 --> 04:10:52,810
 It pushes.
 
-5048
+5047
 04:11:01,600 --> 04:11:02,220
 Wait a minute.
 
-5049
+5048
 04:11:02,260 --> 04:11:03,340
 What's the difference here between...
 
-5050
+5049
 04:11:07,050 --> 04:11:07,490
 Huh.
 
-5051
+5050
 04:11:09,790 --> 04:11:10,310
 Hold on.
 
-5052
+5051
 04:11:10,390 --> 04:11:12,050
 I'm totally overthinking this problem, though.
 
-5053
+5052
 04:11:19,910 --> 04:11:20,530
 Wait a minute.
 
-5054
+5053
 04:11:20,650 --> 04:11:20,870
 Wait a minute.
 
-5055
+5054
 04:11:23,550 --> 04:11:24,930
 Oh, it worked for a second!
 
-5056
+5055
 04:11:25,770 --> 04:11:26,590
 You saw that?
 
-5057
+5056
 04:11:30,550 --> 04:11:30,990
 It...
 
-5058
+5057
 04:11:31,450 --> 04:11:32,210
 It worked.
 
-5059
+5058
 04:11:45,390 --> 04:11:46,610
 Maybe I come from above.
 
-5060
+5059
 04:11:47,810 --> 04:11:49,210
 No, that's not gonna change anything.
 
-5061
+5060
 04:11:50,070 --> 04:11:51,510
 So, the left one gets moved.
 
-5062
+5061
 04:11:51,690 --> 04:11:51,810
 Bop!
 
-5063
+5062
 04:11:52,670 --> 04:11:53,470
 It's out of the way.
 
-5064
+5063
 04:11:53,710 --> 04:11:54,970
 Then the right one has to move.
 
-5065
+5064
 04:11:57,910 --> 04:11:59,370
 Wait, why does this not work?
 
-5066
+5065
 04:12:00,330 --> 04:12:00,730
 Actually.
 
-5067
+5066
 04:12:02,070 --> 04:12:02,630
 Hold on.
 
-5068
+5067
 04:12:04,210 --> 04:12:04,950
 Okay, so that...
 
-5069
+5068
 04:12:04,950 --> 04:12:06,450
 It clearly works, right?
 
-5070
+5069
 04:12:14,140 --> 04:12:14,820
 So, wait.
 
-5071
+5070
 04:12:14,880 --> 04:12:15,420
 Let me think about this.
 
-5072
+5071
 04:12:16,740 --> 04:12:18,560
 Let me make it...
 
-5073
+5072
 04:12:21,240 --> 04:12:22,220
 Okay.
 
-5074
+5073
 04:12:23,040 --> 04:12:25,480
 Maybe we simply add another repeater?
 
-5075
+5074
 04:12:25,580 --> 04:12:26,640
 Is it that simple?
 
-5076
+5075
 04:12:31,400 --> 04:12:32,600
 We got the stone now.
 
-5077
+5076
 04:12:39,270 --> 04:12:39,790
 Repeater.
 
-5078
+5077
 04:12:42,890 --> 04:12:43,970
 That's more than enough.
 
-5079
+5078
 04:12:47,720 --> 04:12:48,240
 Repeater!
 
-5080
+5079
 04:12:50,160 --> 04:12:51,500
 In fact, make a lot.
 
-5081
+5080
 04:12:52,140 --> 04:12:52,560
 Yeah.
 
-5082
+5081
 04:12:53,540 --> 04:12:54,700
 We need a lot of these.
 
-5083
+5082
 04:13:01,770 --> 04:13:04,170
 It's gonna be a problem I'm gonna be stuck on for a while, I think.
 
-5084
+5083
 04:13:07,890 --> 04:13:08,330
 So...
 
-5085
+5084
 04:13:08,330 --> 04:13:09,570
 That sucks it back.
 
-5086
+5085
 04:13:17,740 --> 04:13:19,100
 I'm totally brute-forging now.
 
-5087
+5086
 04:13:19,200 --> 04:13:20,240
 I'm not doing anything systematic.
 
-5088
+5087
 04:13:20,400 --> 04:13:20,620
 I know.
 
-5089
+5088
 04:13:21,660 --> 04:13:22,100
 Fuck!
 
-5090
+5089
 04:13:26,660 --> 04:13:27,100
 Okay.
 
-5091
+5090
 04:13:27,840 --> 04:13:28,280
 Mmm.
 
-5092
+5091
 04:13:30,120 --> 04:13:30,560
 Yeah.
 
-5093
+5092
 04:13:30,740 --> 04:13:31,940
 I'm not gonna learn anything like that.
 
-5094
+5093
 04:13:32,620 --> 04:13:33,400
 Let's see here.
 
-5095
+5094
 04:13:33,760 --> 04:13:34,200
 So...
 
-5096
+5095
 04:13:34,200 --> 04:13:36,380
 The problem is...
 
-5097
+5096
 04:13:36,940 --> 04:13:38,160
 Oh, it worked just then!
 
-5098
+5097
 04:13:38,820 --> 04:13:40,040
 Please work all the time.
 
-5099
+5098
 04:13:47,480 --> 04:13:47,820
 So...
 
-5100
+5099
 04:13:47,820 --> 04:13:48,000
 Okay.
 
-5101
+5100
 04:13:48,120 --> 04:13:49,380
 So why is it happening like this?
 
-5102
+5101
 04:13:49,920 --> 04:13:52,100
 So it's on now, so that means it's extended.
 
-5103
+5102
 04:13:53,000 --> 04:13:54,820
 It's holding on to the rail.
 
-5104
+5103
 04:13:55,680 --> 04:13:58,680
 When I click this, this is gonna be activated.
 
-5105
+5104
 04:13:58,980 --> 04:14:00,640
 This is gonna be deactivated.
 
-5106
+5105
 04:14:01,420 --> 04:14:03,020
 With a delay over here.
 
-5107
+5106
 04:14:03,980 --> 04:14:06,800
 Which means that this one will act first.
 
-5108
+5107
 04:14:08,000 --> 04:14:16,160
 And because this one acts first, it wants to push because it gets turned on, but it can't because there's something in the way.
 
-5109
+5108
 04:14:16,960 --> 04:14:18,380
 So this one does not move.
 
-5110
+5109
 04:14:19,260 --> 04:14:24,600
 A little time goes by, and then this one gets turned off, and this receives the signal to retract.
 
-5111
+5110
 04:14:25,760 --> 04:14:26,620
 And it does.
 
-5112
+5111
 04:14:27,580 --> 04:14:29,400
 So this one will not be pushing in.
 
-5113
+5112
 04:14:29,540 --> 04:14:31,000
 I completely understand.
 
-5114
+5113
 04:14:31,800 --> 04:14:33,200
 Now to find the solution.
 
-5115
+5114
 04:14:34,300 --> 04:14:37,020
 We need to alternate the delay, essentially.
 
-5116
+5115
 04:14:37,840 --> 04:14:39,820
 So right now, it's doing what I just said.
 
-5117
+5116
 04:14:40,420 --> 04:14:50,480
 What we need to have happen is that when we're in this position, the signal needs to be sent to the left one first, to tell it to retract, and then extend that.
 
-5118
+5117
 04:14:51,180 --> 04:14:51,680
 Okay?
 
-5119
+5118
 04:14:52,060 --> 04:14:54,320
 So let's say we simulate that.
 
-5120
+5119
 04:14:56,300 --> 04:14:57,860
 We simulate that right now.
 
-5121
+5120
 04:14:59,020 --> 04:14:59,820
 Like this.
 
-5122
+5121
 04:15:01,160 --> 04:15:01,980
 It works.
 
-5123
+5122
 04:15:02,340 --> 04:15:03,840
 So now we're in this position.
 
-5124
+5123
 04:15:04,100 --> 04:15:09,920
 What needs to happen now is we need to send the signal to this guy first, but he's being delayed right now.
 
-5125
+5124
 04:15:11,420 --> 04:15:14,520
 So we have to find a way to alternate delay.
 
-5126
+5125
 04:15:14,520 --> 04:15:17,380
 How the fuck are we gonna do that?
 
-5127
+5126
 04:15:19,740 --> 04:15:24,380
 So whenever I press this switch, the delay should be switched.
 
-5128
+5127
 04:15:26,080 --> 04:15:26,860
 Somehow.
 
-5129
+5128
 04:15:30,520 --> 04:15:34,940
 How can I achieve that with what I've got?
 
-5130
+5129
 04:15:36,460 --> 04:15:40,600
 Maybe it is a comparator situation.
 
-5131
+5130
 04:15:43,760 --> 04:15:48,860
 I wonder if the comparator also compares timings.
 
-5132
+5131
 04:15:50,000 --> 04:15:52,960
 Or if it's simply strength of a signal.
 
-5133
+5132
 04:15:53,940 --> 04:15:55,000
 Oh, here's the thing though.
 
-5134
+5133
 04:15:55,620 --> 04:15:59,860
 When this one is on, when there's a repeater, the strength is actually stronger.
 
-5135
+5134
 04:16:01,500 --> 04:16:03,980
 This resets the strength to 15, I believe.
 
-5136
+5135
 04:16:06,260 --> 04:16:11,580
 So that means this will always be the stronger signal, the side that has the repeater.
 
-5137
+5136
 04:16:13,700 --> 04:16:14,380
 Right?
 
-5138
+5137
 04:16:15,100 --> 04:16:20,380
 So if we somehow utilize a comparator, how can we do that?
 
-5139
+5138
 04:16:21,600 --> 04:16:23,400
 So we slap down a comparator.
 
-5140
+5139
 04:16:24,020 --> 04:16:24,540
 Bam.
 
-5141
+5140
 04:16:25,100 --> 04:16:25,560
 Okay.
 
-5142
+5141
 04:16:26,220 --> 04:16:30,800
 Let's say this goes, instead of straight into here, it goes in here first.
 
-5143
+5142
 04:16:31,220 --> 04:16:36,300
 And from this side, we're gonna have this signal over here.
 
-5144
+5143
 04:16:38,740 --> 04:16:39,260
 Hmm.
 
-5145
+5144
 04:16:40,540 --> 04:16:42,420
 But that's not really gonna help.
 
-5146
+5145
 04:16:42,560 --> 04:16:43,500
 Oh, what I really...
 
-5147
+5146
 04:16:43,500 --> 04:16:44,120
 Oh, okay, okay.
 
-5148
+5147
 04:16:45,180 --> 04:16:48,460
 I think I understand a way to do this.
 
-5149
+5148
 04:16:49,260 --> 04:16:50,660
 We need alternate paths.
 
-5150
+5149
 04:16:52,000 --> 04:16:53,000
 There's two...
 
-5151
+5150
 04:16:53,000 --> 04:16:53,200
 Okay.
 
-5152
+5151
 04:16:53,780 --> 04:16:57,180
 In simplest terms, it needs to take either this path or this path.
 
-5153
+5152
 04:16:58,080 --> 04:17:01,060
 So we need a way to sort of flip a switch here between the two.
 
-5154
+5153
 04:17:03,860 --> 04:17:04,600
 Same here.
 
-5155
+5154
 04:17:05,420 --> 04:17:05,940
 Wait.
 
-5156
+5155
 04:17:06,740 --> 04:17:10,760
 We're gonna make a very simple dumb case that in theory should work.
 
-5157
+5156
 04:17:18,190 --> 04:17:19,330
 I need more redstone.
 
-5158
+5157
 04:17:24,920 --> 04:17:27,280
 So in theory here, we need some kind of...
 
-5159
+5158
 04:17:27,280 --> 04:17:30,200
 You know how on a rail track, you can switch between two rails.
 
-5160
+5159
 04:17:30,500 --> 04:17:32,080
 The train can either go left or right.
 
-5161
+5160
 04:17:33,340 --> 04:17:34,240
 This is what we need.
 
-5162
+5161
 04:17:34,320 --> 04:17:36,380
 We need a kind of junction, in a way.
 
-5163
+5162
 04:17:37,680 --> 04:17:39,880
 This one is gonna have a repeater here as well.
 
-5164
+5163
 04:17:43,300 --> 04:17:45,560
 Essentially, it needs to alternate between these two.
 
-5165
+5164
 04:17:50,260 --> 04:17:51,660
 So we need something to know...
 
-5166
+5165
 04:17:53,200 --> 04:17:54,860
 We need this sort of to be smart.
 
-5167
+5166
 04:17:56,440 --> 04:17:58,600
 To know that the switch has been flipped.
 
-5168
+5167
 04:17:59,980 --> 04:18:03,600
 And when I flip this switch, something needs to change here.
 
-5169
+5168
 04:18:03,720 --> 04:18:06,480
 Do we have anything that can change the direction?
 
-5170
+5169
 04:18:07,360 --> 04:18:08,440
 Oh, of course we do!
 
-5171
+5170
 04:18:08,740 --> 04:18:11,540
 Wait, can we use sticky pistons on redstone dust?
 
-5172
+5171
 04:18:12,620 --> 04:18:14,080
 That is essentially what I need.
 
-5173
+5172
 04:18:14,240 --> 04:18:14,700
 Wait, wait, wait.
 
-5174
+5173
 04:18:16,920 --> 04:18:17,600
 Quick test.
 
-5175
+5174
 04:18:18,860 --> 04:18:20,380
 Uh, no.
 
-5176
+5175
 04:18:20,640 --> 04:18:21,060
 Put it here.
 
-5177
+5176
 04:18:22,580 --> 04:18:23,200
 Right?
 
-5178
+5177
 04:18:24,640 --> 04:18:25,940
 We're gonna have a torch.
 
-5179
+5178
 04:18:27,440 --> 04:18:28,680
 I don't have a torch.
 
-5180
+5179
 04:18:28,920 --> 04:18:30,080
 Let's grab a switch instead.
 
-5181
+5180
 04:18:35,750 --> 04:18:37,530
 It doesn't grab the dust.
 
-5182
+5181
 04:18:37,650 --> 04:18:37,870
 Okay.
 
-5183
+5182
 04:18:38,390 --> 04:18:42,370
 But what we could do is grab a block of redstone.
 
-5184
+5183
 04:18:43,770 --> 04:18:45,230
 But that's gonna be always on.
 
-5185
+5184
 04:18:45,350 --> 04:18:46,110
 That's an issue.
 
-5186
+5185
 04:18:47,270 --> 04:18:47,810
 Wait a minute.
 
-5187
+5186
 04:18:47,990 --> 04:18:49,090
 Are we just inverting again?
 
-5188
+5187
 04:18:50,750 --> 04:18:52,030
 Bro, it's just another inverter!
 
-5189
+5188
 04:18:55,840 --> 04:18:56,560
 Wait, no, no, no.
 
-5190
+5189
 04:18:56,720 --> 04:18:58,640
 Because that's a static inverter.
 
-5191
+5190
 04:18:58,820 --> 04:19:00,920
 It's gonna always invert the same way.
 
-5192
+5191
 04:19:01,040 --> 04:19:02,280
 We need the inverter to be inverted.
 
-5193
+5192
 04:19:03,300 --> 04:19:03,660
 Fuck.
 
-5194
+5193
 04:19:03,920 --> 04:19:04,040
 Wait.
 
-5195
+5194
 04:19:07,160 --> 04:19:12,160
 We need a way to do this.
 
-5196
+5195
 04:19:15,230 --> 04:19:15,750
 Hold on.
 
-5197
+5196
 04:19:15,810 --> 04:19:16,250
 Let me see this.
 
-5198
+5197
 04:19:20,140 --> 04:19:20,700
 Wait, what?
 
-5199
+5198
 04:19:21,320 --> 04:19:21,860
 What's happening?
 
-5200
+5199
 04:19:26,100 --> 04:19:26,660
 Oh, wait.
 
-5201
+5200
 04:19:26,720 --> 04:19:27,600
 It's almost working!
 
-5202
+5201
 04:19:27,600 --> 04:19:28,040
 What's happening?
 
-5203
+5202
 04:19:39,900 --> 04:19:40,300
 No!
 
-5204
+5203
 04:19:41,060 --> 04:19:41,460
 Huh?
 
-5205
+5204
 04:19:51,200 --> 04:19:52,640
 Oh, I think I understand what's happening.
 
-5206
+5205
 04:19:56,020 --> 04:19:56,560
 You see?
 
-5207
+5206
 04:19:56,660 --> 04:19:57,720
 This one gets activated first.
 
-5208
+5207
 04:19:57,840 --> 04:19:59,980
 And then this one comes a little shortly after.
 
-5209
+5208
 04:20:00,040 --> 04:20:00,680
 Because of the delay.
 
-5210
+5209
 04:20:00,860 --> 04:20:02,260
 So that's why it's doing that.
 
-5211
+5210
 04:20:05,760 --> 04:20:08,860
 But it's kind of working for a little while.
 
-5212
+5211
 04:20:11,840 --> 04:20:12,380
 Hold on.
 
-5213
+5212
 04:20:12,720 --> 04:20:14,240
 I don't know what this is gonna do now.
 
-5214
+5213
 04:20:14,360 --> 04:20:15,800
 But I'm just gonna try and switch it up here.
 
-5215
+5214
 04:20:19,040 --> 04:20:19,480
 No!
 
-5216
+5215
 04:20:27,260 --> 04:20:28,360
 Oh, this is the same.
 
-5217
+5216
 04:20:28,880 --> 04:20:29,520
 Let me do that.
 
-5218
+5217
 04:20:37,860 --> 04:20:38,260
 Okay.
 
-5219
+5218
 04:20:42,060 --> 04:20:43,420
 It's essentially working.
 
-5220
+5219
 04:20:44,620 --> 04:20:48,240
 However, I need to stop one of the sides from signaling.
 
-5221
+5220
 04:20:48,500 --> 04:20:50,020
 I can't have it do both.
 
-5222
+5221
 04:20:50,800 --> 04:20:52,140
 It works for a little bit.
 
-5223
+5222
 04:20:52,260 --> 04:20:52,980
 But then it doesn't.
 
-5224
+5223
 04:20:53,080 --> 04:20:54,900
 Because the signal will eventually get shot off.
 
-5225
+5224
 04:20:55,060 --> 04:20:55,180
 You know?
 
-5226
+5225
 04:20:56,440 --> 04:20:57,180
 That's the issue.
 
-5227
+5226
 04:20:57,300 --> 04:20:58,120
 So I'm still back.
 
-5228
+5227
 04:20:58,140 --> 04:20:58,720
 I need a junction.
 
-5229
+5228
 04:20:59,460 --> 04:21:00,340
 I need a switch.
 
-5230
+5229
 04:21:01,920 --> 04:21:02,960
 I need something.
 
-5231
+5230
 04:21:03,920 --> 04:21:08,560
 When something here receives a signal, it either goes that way or that way.
 
-5232
+5231
 04:21:10,400 --> 04:21:12,500
 How do I achieve that?
 
-5233
+5232
 04:21:13,120 --> 04:21:15,080
 I think I know how to achieve it.
 
-5234
+5233
 04:21:16,000 --> 04:21:18,640
 It's simply about completing a connection.
 
-5235
+5234
 04:21:19,080 --> 04:21:20,860
 Right now, the connection is broken.
 
-5236
+5235
 04:21:23,580 --> 04:21:23,940
 Right?
 
-5237
+5236
 04:21:24,120 --> 04:21:28,220
 So if we can somehow establish the connection.
 
-5238
+5237
 04:21:29,180 --> 04:21:29,540
 Oh!
 
-5239
+5238
 04:21:30,380 --> 04:21:31,560
 Wait, wait, wait, wait, wait, wait, wait.
 
-5240
+5239
 04:21:34,860 --> 04:21:35,600
 I have an idea.
 
-5241
+5240
 04:21:37,040 --> 04:21:38,740
 What if we do something simple like that?
 
-5242
+5241
 04:21:41,410 --> 04:21:44,730
 This is essentially completing the connection.
 
-5243
+5242
 04:21:47,430 --> 04:21:47,990
 Shit!
 
-5244
+5243
 04:21:48,110 --> 04:21:48,710
 It breaks it!
 
-5245
+5244
 04:21:49,790 --> 04:21:50,590
 No!
 
-5246
+5245
 04:21:56,640 --> 04:21:57,420
 Okay.
 
-5247
+5246
 04:21:57,920 --> 04:21:58,320
 Wait.
 
-5248
+5247
 04:21:58,760 --> 04:21:59,660
 Put it here then.
 
-5249
+5248
 04:22:00,640 --> 04:22:01,980
 Let me try that again.
 
-5250
+5249
 04:22:11,430 --> 04:22:12,110
 Right.
 
-5251
+5250
 04:22:13,390 --> 04:22:14,130
 Right.
 
-5252
+5251
 04:22:15,030 --> 04:22:16,390
 No, it breaks it.
 
-5253
+5252
 04:22:16,530 --> 04:22:16,690
 Okay.
 
-5254
+5253
 04:22:17,390 --> 04:22:18,450
 So that doesn't work.
 
-5255
+5254
 04:22:20,230 --> 04:22:21,730
 How do we complete the connect?
 
-5256
+5255
 04:22:21,890 --> 04:22:22,570
 Can we...
 
-5257
+5256
 04:22:22,570 --> 04:22:24,110
 I'm trying different things here.
 
-5258
+5257
 04:22:24,230 --> 04:22:24,390
 Oh!
 
-5259
+5258
 04:22:24,510 --> 04:22:25,230
 It actually does connect.
 
-5260
+5259
 04:22:28,160 --> 04:22:29,460
 It's not grabbing it, though.
 
-5261
+5260
 04:22:30,040 --> 04:22:30,860
 Interestingly enough.
 
-5262
+5261
 04:22:33,780 --> 04:22:36,960
 I mean, I am thinking a redstone block.
 
-5263
+5262
 04:22:38,820 --> 04:22:40,540
 But the thing is, it's always on.
 
-5264
+5263
 04:22:40,620 --> 04:22:41,580
 But maybe that's not a bad idea.
 
-5265
+5264
 04:22:49,950 --> 04:22:50,390
 Yeah.
 
-5266
+5265
 04:22:50,450 --> 04:22:51,670
 This one is always on.
 
-5267
+5266
 04:22:52,450 --> 04:22:53,910
 That is not good.
 
-5268
+5267
 04:22:54,450 --> 04:22:55,830
 It's not what I'm looking for.
 
-5269
+5268
 04:23:02,880 --> 04:23:03,600
 Stupid question.
 
-5270
+5269
 04:23:03,760 --> 04:23:05,720
 But what if I just invert again?
 
-5271
+5270
 04:23:09,670 --> 04:23:10,910
 I just want to keep inverting.
 
-5272
+5271
 04:23:16,940 --> 04:23:17,300
 Shit.
 
-5273
+5272
 04:23:17,580 --> 04:23:19,120
 We're going to need to...
 
-5274
+5273
 04:23:20,320 --> 04:23:21,500
 change this a little bit.
 
-5275
+5274
 04:23:29,180 --> 04:23:30,020
 Same as over here.
 
-5276
+5275
 04:23:40,040 --> 04:23:41,100
 I don't have any torches.
 
-5277
+5276
 04:24:01,940 --> 04:24:03,200
 Let me see if I understand this.
 
-5278
+5277
 04:24:04,440 --> 04:24:07,720
 The right side is not reacting at all, which means this is receiving the signal first.
 
-5279
+5278
 04:24:13,270 --> 04:24:13,630
 No.
 
-5280
+5279
 04:24:13,630 --> 04:24:15,370
 This one is receiving the signal first.
 
-5281
+5280
 04:24:17,270 --> 04:24:18,650
 So now we're in this position.
 
-5282
+5281
 04:24:20,890 --> 04:24:22,350
 Where everything is on here.
 
-5283
+5282
 04:24:29,290 --> 04:24:29,730
 Oh!
 
-5284
+5283
 04:24:29,770 --> 04:24:30,510
 It's on!
 
-5285
+5284
 04:24:31,270 --> 04:24:33,490
 It wants to be extended right now, but it can't.
 
-5286
+5285
 04:24:37,160 --> 04:24:38,860
 Essentially, I have undone the inversion.
 
-5287
+5286
 04:24:39,100 --> 04:24:39,680
 Of course.
 
-5288
+5287
 04:24:39,700 --> 04:24:40,720
 I inverted the inverter.
 
-5289
+5288
 04:24:41,300 --> 04:24:42,280
 No surprise there.
 
-5290
+5289
 04:24:42,460 --> 04:24:43,140
 For fuck's sake.
 
-5291
+5290
 04:24:44,520 --> 04:24:45,960
 I mean, I don't know what I was expecting.
 
-5292
+5291
 04:24:59,800 --> 04:25:00,360
 Ah, man.
 
-5293
+5292
 04:25:00,520 --> 04:25:02,720
 I mean, obviously this is not something I would ever make.
 
-5294
+5293
 04:25:02,720 --> 04:25:04,300
 It's just for learning purposes.
 
-5295
+5294
 04:25:04,300 --> 04:25:06,020
 This made-up problem that I have here.
 
-5296
+5295
 04:25:07,040 --> 04:25:16,440
 The more I learn about how blocks like this interact, I think I'll get a better understanding and be able to better build things later on.
 
-5297
+5296
 04:25:19,550 --> 04:25:21,750
 I think I'm on the right track here with the...
 
-5298
+5297
 04:25:21,750 --> 04:25:23,730
 This is definitely the right start.
 
-5299
+5298
 04:25:27,860 --> 04:25:29,000
 This is the way to do it.
 
-5300
+5299
 04:25:30,320 --> 04:25:31,460
 Like, it's working in theory.
 
-5301
+5300
 04:25:31,600 --> 04:25:31,700
 Look.
 
-5302
+5301
 04:25:32,940 --> 04:25:33,760
 Just very briefly.
 
-5303
+5302
 04:25:33,940 --> 04:25:36,500
 The thing is, I need to prevent this one from sending the second signal.
 
-5304
+5303
 04:25:37,680 --> 04:25:38,440
 That's the issue.
 
-5305
+5304
 04:25:40,860 --> 04:25:41,020
 Hmm.
 
-5306
+5305
 04:25:41,520 --> 04:25:42,140
 The signal...
 
-5307
+5306
 04:25:42,140 --> 04:25:43,760
 So, when this one gets activated...
 
-5308
+5307
 04:25:45,280 --> 04:25:46,000
 You know what?
 
-5309
+5308
 04:25:47,780 --> 04:25:49,320
 Maybe it is a comparator here.
 
-5310
+5309
 04:25:49,880 --> 04:25:50,720
 Because look at this.
 
-5311
+5310
 04:25:51,640 --> 04:25:52,420
 You do that.
 
-5312
+5311
 04:25:52,800 --> 04:25:54,240
 And then from here...
 
-5313
+5312
 04:25:54,240 --> 04:25:54,500
 Oh, wait.
 
-5314
+5313
 04:25:54,560 --> 04:25:55,160
 Does that even work?
 
-5315
+5314
 04:26:00,690 --> 04:26:01,230
 Wait, wait.
 
-5316
+5315
 04:26:01,230 --> 04:26:02,030
 Where does this power come from?
 
-5317
+5316
 04:26:04,950 --> 04:26:05,990
 Where is this power?
 
-5318
+5317
 04:26:06,890 --> 04:26:07,250
 What?
 
-5319
+5318
 04:26:13,140 --> 04:26:14,280
 Oh, it's from this...
 
-5320
+5319
 04:26:14,280 --> 04:26:14,820
 Oh!
 
-5321
+5320
 04:26:26,060 --> 04:26:26,860
 Oh, no.
 
-5322
+5321
 04:26:26,940 --> 04:26:27,480
 I thought I had it.
 
-5323
+5322
 04:26:29,960 --> 04:26:30,620
 So, hold on.
 
-5324
+5323
 04:26:31,220 --> 04:26:32,500
 What happens now...
 
-5325
+5324
 04:26:33,840 --> 04:26:34,600
 Is that...
 
-5326
+5325
 04:26:34,600 --> 04:26:35,440
 Let me try and understand here.
 
-5327
+5326
 04:26:37,120 --> 04:26:40,400
 Because this one is not activating at all, it simply means...
 
-5328
+5327
 04:26:41,760 --> 04:26:42,140
 That...
 
-5329
+5328
 04:26:42,140 --> 04:26:43,460
 So, right now, it is powered.
 
-5330
+5329
 04:26:44,500 --> 04:26:45,220
 Which is weird.
 
-5331
+5330
 04:26:45,280 --> 04:26:46,700
 Why isn't this extended right now?
 
-5332
+5331
 04:26:55,500 --> 04:26:55,880
 Okay.
 
-5333
+5332
 04:26:59,220 --> 04:27:01,100
 So, if you have something in the way...
 
-5334
+5333
 04:27:01,980 --> 04:27:02,440
 Like that.
 
-5335
+5334
 04:27:03,940 --> 04:27:05,160
 And you power it.
 
-5336
+5335
 04:27:05,980 --> 04:27:06,960
 And it couldn't move.
 
-5337
+5336
 04:27:07,100 --> 04:27:08,500
 It's actually in a stasis.
 
-5338
+5337
 04:27:09,440 --> 04:27:10,400
 In a weird way.
 
-5339
+5338
 04:27:11,940 --> 04:27:13,340
 It only checks...
 
-5340
+5339
 04:27:13,340 --> 04:27:14,180
 Once, I guess.
 
-5341
+5340
 04:27:14,260 --> 04:27:16,240
 It's not continuously checked when the power is on.
 
-5342
+5341
 04:27:16,700 --> 04:27:19,160
 It's only initially when the power gets turned on.
 
-5343
+5342
 04:27:19,760 --> 04:27:21,400
 That this thing is trying to move.
 
-5344
+5343
 04:27:21,500 --> 04:27:23,560
 And if it couldn't, it just stays where it is.
 
-5345
+5344
 04:27:23,800 --> 04:27:25,320
 No matter that the power is on.
 
-5346
+5345
 04:27:27,020 --> 04:27:27,460
 Okay.
 
-5347
+5346
 04:27:27,640 --> 04:27:28,980
 That's a nice discovery there.
 
-5348
+5347
 04:27:30,980 --> 04:27:33,560
 So, it's not going to do anything now.
 
-5349
+5348
 04:27:33,880 --> 04:27:35,220
 It's just going to stay put.
 
-5350
+5349
 04:27:35,760 --> 04:27:37,760
 Until it receives another on signal.
 
-5351
+5350
 04:27:38,580 --> 04:27:39,380
 So, watch.
 
-5352
+5351
 04:27:40,280 --> 04:27:40,840
 There.
 
-5353
+5352
 04:27:41,120 --> 04:27:41,520
 You see?
 
-5354
+5353
 04:27:43,700 --> 04:27:47,480
 So, if we can somehow give it a secondary on signal.
 
-5355
+5354
 04:27:48,240 --> 04:27:49,420
 From this spot.
 
-5356
+5355
 04:27:50,700 --> 04:27:51,740
 No, from...
 
-5357
+5356
 04:27:51,740 --> 04:27:51,980
 Yeah.
 
-5358
+5357
 04:27:53,600 --> 04:27:57,700
 So, essentially, we need to delay a second signal.
 
-5359
+5358
 04:27:58,740 --> 04:27:59,360
 No, wait.
 
-5360
+5359
 04:27:59,420 --> 04:28:00,620
 We just need to delay.
 
-5361
+5360
 04:28:02,680 --> 04:28:04,600
 I don't think this one is doing anything, honestly.
 
-5362
+5361
 04:28:06,020 --> 04:28:06,500
 Wait.
 
-5363
+5362
 04:28:06,540 --> 04:28:06,800
 Is it?
 
-5364
+5363
 04:28:06,900 --> 04:28:07,720
 Is it doing anything?
 
-5365
+5364
 04:28:12,010 --> 04:28:12,550
 Wait a minute.
 
-5366
+5365
 04:28:13,010 --> 04:28:14,550
 I'm not entirely sure.
 
-5367
+5366
 04:28:16,010 --> 04:28:16,450
 No, no.
 
-5368
+5367
 04:28:16,570 --> 04:28:17,030
 Wait, wait, wait, wait.
 
-5369
+5368
 04:28:18,010 --> 04:28:18,370
 So...
 
-5370
+5369
 04:28:19,590 --> 04:28:20,430
 It does like that.
 
-5371
+5370
 04:28:20,530 --> 04:28:21,230
 It's on.
 
-5372
+5371
 04:28:21,490 --> 04:28:23,130
 But now that it's on...
 
-5373
+5372
 04:28:23,590 --> 04:28:27,230
 It needs to have a little delay and send another signal.
 
-5374
+5373
 04:28:30,060 --> 04:28:30,420
 Wait.
 
-5375
+5374
 04:28:30,440 --> 04:28:31,640
 Why didn't that one grab the...
 
-5376
+5375
 04:28:32,860 --> 04:28:33,220
 Eh?
 
-5377
+5376
 04:28:35,500 --> 04:28:36,160
 Oh, there we go.
 
-5378
+5377
 04:28:36,280 --> 04:28:36,440
 Okay.
 
-5379
+5378
 04:28:37,900 --> 04:28:38,260
 Okay.
 
-5380
+5379
 04:28:38,680 --> 04:28:41,480
 So, now that it's in this position, we need to send another signal.
 
-5381
+5380
 04:28:42,660 --> 04:28:45,120
 It's exactly when this one is being activated.
 
-5382
+5381
 04:28:47,480 --> 04:28:48,640
 How do we do that?
 
-5383
+5382
 04:28:51,720 --> 04:28:52,300
 Uh...
 
-5384
+5383
 04:28:52,300 --> 04:28:54,280
 A delay, I guess.
 
-5385
+5384
 04:28:56,300 --> 04:28:58,420
 But a delay on which signal?
 
-5386
+5385
 04:28:58,520 --> 04:28:59,980
 So, this is the original signal.
 
-5387
+5386
 04:29:00,900 --> 04:29:04,240
 We need a secondary power source activated by this switch.
 
-5388
+5387
 04:29:07,380 --> 04:29:08,400
 Can I do that?
 
-5389
+5388
 04:29:09,260 --> 04:29:11,060
 Can I actually...
 
-5390
+5389
 04:29:11,900 --> 04:29:12,380
 Wait.
 
-5391
+5390
 04:29:12,740 --> 04:29:13,500
 Quick test here.
 
-5392
+5391
 04:29:14,220 --> 04:29:15,760
 If I have two switches...
 
-5393
+5392
 04:29:18,000 --> 04:29:19,060
 No, one switch.
 
-5394
+5393
 04:29:20,280 --> 04:29:22,400
 Because if I can't do this, then my plan is kaput.
 
-5395
+5394
 04:29:25,100 --> 04:29:25,840
 Switch there.
 
-5396
+5395
 04:29:28,590 --> 04:29:29,250
 Okay.
 
-5397
+5396
 04:29:29,990 --> 04:29:31,050
 It works.
 
-5398
+5397
 04:29:34,050 --> 04:29:34,710
 But...
 
-5399
+5398
 04:29:34,710 --> 04:29:37,350
 Does it also work if I put it on top of something?
 
-5400
+5399
 04:29:39,970 --> 04:29:40,930
 It does!
 
-5401
+5400
 04:29:41,570 --> 04:29:43,710
 So, why didn't it work just now?
 
-5402
+5401
 04:29:45,390 --> 04:29:47,690
 Is it because I'm lacking some dirt?
 
-5403
+5402
 04:30:14,420 --> 04:30:16,180
 This counts as on right now.
 
-5404
+5403
 04:30:22,340 --> 04:30:23,220
 Wait a second.
 
-5405
+5404
 04:30:29,400 --> 04:30:30,520
 Let me get a look here.
 
-5406
+5405
 04:30:36,700 --> 04:30:37,060
 This...
 
-5407
+5406
 04:30:37,060 --> 04:30:40,160
 So, when this gets turned off, I need an inverter here.
 
-5408
+5407
 04:30:40,500 --> 04:30:41,660
 Oh my god, it's happening.
 
-5409
+5408
 04:30:42,200 --> 04:30:43,440
 I think I see the big picture.
 
-5410
+5409
 04:30:43,860 --> 04:30:45,860
 We just need to find a way to route that all the way around.
 
-5411
+5410
 04:30:46,940 --> 04:30:47,300
 Uh...
 
-5412
+5411
 04:30:47,300 --> 04:30:47,900
 Get rid of this for now.
 
-5413
+5412
 04:30:49,620 --> 04:30:49,980
 Shit.
 
-5414
+5413
 04:30:50,200 --> 04:30:51,080
 I'm running out of space.
 
-5415
+5414
 04:30:53,740 --> 04:30:54,520
 That's okay.
 
-5416
+5415
 04:30:55,360 --> 04:30:56,580
 I know how to do this.
 
-5417
+5416
 04:30:59,450 --> 04:31:00,970
 I think I figured it out.
 
-5418
+5417
 04:31:03,410 --> 04:31:03,970
 Wait.
 
-5419
+5418
 04:31:12,640 --> 04:31:13,200
 Okay.
 
-5420
+5419
 04:31:14,880 --> 04:31:15,440
 There.
 
-5421
+5420
 04:31:17,560 --> 04:31:18,740
 Gonna need a torch.
 
-5422
+5421
 04:31:23,360 --> 04:31:24,300
 Oh, shit.
 
-5423
+5422
 04:31:25,120 --> 04:31:26,920
 Gonna have to sabotage a little bit for now.
 
-5424
+5423
 04:31:28,600 --> 04:31:30,200
 Oh no, we need more redstone.
 
-5425
+5424
 04:31:31,060 --> 04:31:32,300
 Guys, this is gonna work.
 
-5426
+5425
 04:31:45,360 --> 04:31:46,320
 It's proof of concept.
 
-5427
+5426
 04:31:53,440 --> 04:31:53,800
 Wait.
 
-5428
+5427
 04:31:54,300 --> 04:31:56,340
 Why did that just get affected, like, here?
 
-5429
+5428
 04:31:58,000 --> 04:32:00,500
 Like, when I got to here, it...
 
-5430
+5429
 04:32:04,500 --> 04:32:05,020
 Wait a minute.
 
-5431
+5430
 04:32:05,460 --> 04:32:10,360
 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14...
 
-5432
+5431
 04:32:10,360 --> 04:32:10,660
 Ooh.
 
-5433
+5432
 04:32:11,240 --> 04:32:11,460
 Wait.
 
-5434
+5433
 04:32:11,580 --> 04:32:12,440
 This should be fine, though.
 
-5435
+5434
 04:32:24,860 --> 04:32:25,520
 It's on.
 
-5436
+5435
 04:32:30,740 --> 04:32:31,560
 Oh, we need a delay.
 
-5437
+5436
 04:32:32,060 --> 04:32:33,060
 We need a delay, of course.
 
-5438
+5437
 04:32:35,760 --> 04:32:36,520
 Let's make it big.
 
-5439
+5438
 04:32:41,430 --> 04:32:41,950
 Wait, fuck.
 
-5440
+5439
 04:32:43,170 --> 04:32:44,730
 Oh, we have the same issue over here now.
 
-5441
+5440
 04:32:51,030 --> 04:32:51,350
 Wait.
 
-5442
+5441
 04:32:51,550 --> 04:32:52,290
 Wait, wait, wait, wait, wait, wait.
 
-5443
+5442
 04:32:59,240 --> 04:33:00,100
 Let me see this.
 
-5444
+5443
 04:33:06,320 --> 04:33:07,440
 We don't really need this.
 
-5445
+5444
 04:33:07,520 --> 04:33:08,940
 This is just complicating things right now.
 
-5446
+5445
 04:33:25,020 --> 04:33:25,280
 So, wait.
 
-5447
+5446
 04:33:26,200 --> 04:33:26,480
 We're here.
 
-5448
+5447
 04:33:26,980 --> 04:33:27,140
 One.
 
-5449
+5448
 04:33:27,400 --> 04:33:27,900
 Turns on.
 
-5450
+5449
 04:33:28,000 --> 04:33:28,920
 Turns on a little bit after.
 
-5451
+5450
 04:33:28,960 --> 04:33:30,020
 That's exactly what I need.
 
-5452
+5451
 04:33:34,570 --> 04:33:35,610
 Oh, but then...
 
-5453
+5452
 04:33:35,610 --> 04:33:36,930
 Oh, yeah, yeah, yeah, yeah.
 
-5454
+5453
 04:33:40,500 --> 04:33:42,820
 We are actually gonna need to do another.
 
-5455
+5454
 04:33:44,420 --> 04:33:46,800
 We're gonna need to do another one coming out of here.
 
-5456
+5455
 04:33:47,000 --> 04:33:48,080
 I know it sounds crazy.
 
-5457
+5456
 04:33:49,640 --> 04:33:50,900
 We gotta run it down below.
 
-5458
+5457
 04:33:54,200 --> 04:33:54,960
 Wait, wait, wait.
 
-5459
+5458
 04:33:55,520 --> 04:33:56,340
 It's gonna work.
 
-5460
+5459
 04:33:56,960 --> 04:33:57,560
 Just wait.
 
-5461
+5460
 04:33:59,860 --> 04:34:00,420
 It's...
 
-5462
+5461
 04:34:00,420 --> 04:34:00,560
 It's...
 
-5463
+5462
 04:34:00,560 --> 04:34:02,600
 It's total spaghetti cold.
 
-5464
+5463
 04:34:03,640 --> 04:34:04,380
 Ha ha!
 
-5465
+5464
 04:34:05,020 --> 04:34:06,780
 Oh, for fuck's sake.
 
-5466
+5465
 04:34:07,340 --> 04:34:09,120
 Okay, so it goes like that, right?
 
-5467
+5466
 04:34:09,700 --> 04:34:12,240
 But what we need is another inverter now.
 
-5468
+5467
 04:34:14,080 --> 04:34:14,640
 Wait.
 
-5469
+5468
 04:34:16,180 --> 04:34:16,980
 Down here.
 
-5470
+5469
 04:34:17,200 --> 04:34:17,860
 We could make...
 
-5471
+5470
 04:34:17,860 --> 04:34:18,400
 No, no.
 
-5472
+5471
 04:34:19,740 --> 04:34:21,100
 Uh, what is a good spot?
 
-5473
+5472
 04:34:21,260 --> 04:34:21,760
 Probably here.
 
-5474
+5473
 04:34:24,600 --> 04:34:25,320
 Right there.
 
-5475
+5474
 04:34:27,500 --> 04:34:27,980
 Okay.
 
-5476
+5475
 04:34:31,340 --> 04:34:32,220
 Need a torch.
 
-5477
+5476
 04:34:42,100 --> 04:34:42,580
 Okay.
 
-5478
+5477
 04:34:43,120 --> 04:34:44,860
 Then we also need a delay on that.
 
-5479
+5478
 04:34:45,620 --> 04:34:47,320
 That delay happens down here.
 
-5480
+5479
 04:34:55,980 --> 04:34:57,220
 Let's make it easy to see.
 
-5481
+5480
 04:34:59,580 --> 04:35:00,860
 Okay, let me think about this.
 
-5482
+5481
 04:35:03,160 --> 04:35:04,840
 We don't really need that, I don't think.
 
-5483
+5482
 04:35:08,980 --> 04:35:09,420
 Okay.
 
-5484
+5483
 04:35:11,180 --> 04:35:13,980
 The only difference here is that the inverter came after the delay.
 
-5485
+5484
 04:35:14,120 --> 04:35:14,820
 I guess it doesn't matter.
 
-5486
+5485
 04:35:17,720 --> 04:35:18,360
 Oh, but wait.
 
-5487
+5486
 04:35:18,480 --> 04:35:18,760
 We need to...
 
-5488
+5487
 04:35:18,760 --> 04:35:19,200
 Of course.
 
-5489
+5488
 04:35:19,300 --> 04:35:19,540
 Of course.
 
-5490
+5489
 04:35:24,080 --> 04:35:24,960
 Oh, no.
 
-5491
+5490
 04:35:25,160 --> 04:35:25,700
 Nothing's working.
 
-5492
+5491
 04:35:29,120 --> 04:35:30,720
 Oh, the signal doesn't travel.
 
-5493
+5492
 04:35:30,940 --> 04:35:31,100
 Okay.
 
-5494
+5493
 04:35:32,040 --> 04:35:33,140
 Oh, I see.
 
-5495
+5494
 04:35:33,280 --> 04:35:33,560
 I see.
 
-5496
+5495
 04:35:34,440 --> 04:35:35,660
 Houston, we've got a problem.
 
-5497
+5496
 04:35:37,060 --> 04:35:38,380
 We can't route it that way.
 
-5498
+5497
 04:35:40,320 --> 04:35:41,060
 Oh, no.
 
-5499
+5498
 04:35:41,420 --> 04:35:43,000
 Unless we move this one over.
 
-5500
+5499
 04:35:44,140 --> 04:35:46,160
 Ugh, we're gonna be out of space, though.
 
-5501
+5500
 04:35:48,380 --> 04:35:49,420
 Shit, cake.
 
-5502
+5501
 04:35:50,140 --> 04:35:50,580
 Wait.
 
-5503
+5502
 04:35:51,020 --> 04:35:52,120
 Can I use glass?
 
-5504
+5503
 04:35:53,180 --> 04:35:54,400
 Glass allowed, right?
 
-5505
+5504
 04:35:54,760 --> 04:35:56,660
 And maybe, uh, rails can be on glass?
 
-5506
+5505
 04:35:56,800 --> 04:35:58,080
 Can I put rails on glass?
 
-5507
+5506
 04:35:58,740 --> 04:35:59,440
 Rails on glass?
 
-5508
+5507
 04:36:00,160 --> 04:36:00,840
 I was on glass.
 
-5509
+5508
 04:36:01,580 --> 04:36:01,860
 Barrel.
 
-5510
+5509
 04:36:04,820 --> 04:36:05,600
 Green, N.
 
-5511
+5510
 04:36:05,720 --> 04:36:07,080
 Let me just sort my shit here.
 
-5512
+5511
 04:36:09,380 --> 04:36:09,820
 Barrels.
 
-5513
+5512
 04:36:09,940 --> 04:36:10,680
 We don't really need those.
 
-5514
+5513
 04:36:10,820 --> 04:36:12,200
 I have inventory problems here.
 
-5515
+5514
 04:36:13,180 --> 04:36:13,600
 Carrots.
 
-5516
+5515
 04:36:13,720 --> 04:36:14,200
 Who cares?
 
-5517
+5516
 04:36:14,880 --> 04:36:15,660
 Ha ha, get it?
 
-5518
+5517
 04:36:16,040 --> 04:36:16,460
 Shit.
 
-5519
+5518
 04:36:16,680 --> 04:36:17,220
 That was terrible.
 
-5520
+5519
 04:36:17,460 --> 04:36:17,960
 I apologize.
 
-5521
+5520
 04:36:18,860 --> 04:36:19,300
 Weedseeds.
 
-5522
+5521
 04:36:20,480 --> 04:36:20,920
 Noteblocks.
 
-5523
+5522
 04:36:21,100 --> 04:36:22,080
 Not needed right now.
 
-5524
+5523
 04:36:23,140 --> 04:36:23,580
 N.
 
-5525
+5524
 04:36:23,920 --> 04:36:24,560
 Pistons, N.
 
-5526
+5525
 04:36:25,040 --> 04:36:25,660
 Sticky, N.
 
-5527
+5526
 04:36:25,660 --> 04:36:26,320
 No, keep him.
 
-5528
+5527
 04:36:27,200 --> 04:36:27,840
 Uh, Bo?
 
-5529
+5528
 04:36:28,320 --> 04:36:29,080
 Stay on me.
 
-5530
+5529
 04:36:30,080 --> 04:36:31,720
 These guys are gonna show up anytime now.
 
-5531
+5530
 04:36:32,640 --> 04:36:33,700
 I-I tell you.
 
-5532
+5531
 04:36:34,400 --> 04:36:36,020
 I've been redstoning for a bit here.
 
-5533
+5532
 04:36:37,260 --> 04:36:38,240
 They're gonna come.
 
-5534
+5533
 04:36:38,420 --> 04:36:39,200
 Flying bitches.
 
-5535
+5534
 04:36:40,040 --> 04:36:40,860
 They're inbound.
 
-5536
+5535
 04:36:42,200 --> 04:36:43,280
 I forgot the glass.
 
-5537
+5536
 04:36:43,440 --> 04:36:44,520
 The one thing I went back for.
 
-5538
+5537
 04:36:46,120 --> 04:36:46,780
 Actually unreal.
 
-5539
+5538
 04:36:49,260 --> 04:36:50,100
 Glass me up.
 
-5540
+5539
 04:36:50,960 --> 04:36:51,360
 Yoink.
 
-5541
+5540
 04:36:55,330 --> 04:36:56,690
 Bup, bup, bum.
 
-5542
+5541
 04:36:59,750 --> 04:37:00,190
 Watch.
 
-5543
+5542
 04:37:00,790 --> 04:37:01,230
 Yoink.
 
-5544
+5543
 04:37:03,930 --> 04:37:04,370
 Wait.
 
-5545
+5544
 04:37:08,270 --> 04:37:10,030
 What the hell is that doing there?
 
-5546
+5545
 04:37:11,810 --> 04:37:12,630
 Oh, wait a minute.
 
-5547
+5546
 04:37:15,270 --> 04:37:15,870
 There we go.
 
-5548
+5547
 04:37:16,010 --> 04:37:16,210
 There we go.
 
-5549
+5548
 04:37:22,440 --> 04:37:22,900
 Okay.
 
-5550
+5549
 04:37:31,250 --> 04:37:31,710
 Beautiful.
 
-5551
+5550
 04:37:36,360 --> 04:37:37,020
 Wait, wait.
 
-5552
+5551
 04:37:39,060 --> 04:37:39,880
 It's too slow.
 
-5553
+5552
 04:37:40,060 --> 04:37:40,480
 It's too slow.
 
-5554
+5553
 04:37:41,260 --> 04:37:42,220
 No, it's too fast.
 
-5555
+5554
 04:37:42,680 --> 04:37:43,020
 It's to be slower.
 
-5556
+5555
 04:37:44,800 --> 04:37:45,660
 Wait, I can't.
 
-5557
+5556
 04:37:45,880 --> 04:37:46,460
 There we go.
 
-5558
+5557
 04:37:48,960 --> 04:37:50,580
 This one needs to be a little faster.
 
-5559
+5558
 04:37:51,420 --> 04:37:51,740
 Oh
 
-5560
+5559
 04:37:57,070 --> 04:37:57,510
 my god!
 
-5561
+5560
 04:37:57,730 --> 04:38:00,010
 I'm a goddamned Jesus of redstone!
 
-5562
+5561
 04:38:08,170 --> 04:38:09,390
 First principles, baby!
 
-5563
+5562
 04:38:10,830 --> 04:38:12,670
 Obviously, this is a spaghetti mess.
 
-5564
+5563
 04:38:14,430 --> 04:38:16,730
 But this is like the first step of understanding.
 
-5565
+5564
 04:38:16,930 --> 04:38:18,630
 We can make this better over time, for sure.
 
-5566
+5565
 04:38:26,300 --> 04:38:27,100
 Sorry, Ron.
 
-5567
+5566
 04:38:27,480 --> 04:38:28,000
 I...
 
-5568
+5567
 04:38:29,540 --> 04:38:30,340
 He's just...
 
-5569
+5568
 04:38:30,340 --> 04:38:31,520
 He's going in a hole now.
 
-5570
+5569
 04:38:32,700 --> 04:38:33,740
 Oh shit!
 
-5571
+5570
 04:38:34,140 --> 04:38:34,620
 Okay.
 
-5572
+5571
 04:38:35,900 --> 04:38:37,400
 You know what I'm happy about here?
 
-5573
+5572
 04:38:38,100 --> 04:38:45,260
 I'm happy that I actually used my brain here and thought what made sense and didn't just brute force.
 
-5574
+5573
 04:38:45,580 --> 04:38:47,040
 Let me explain why this works.
 
-5575
+5574
 04:38:47,460 --> 04:38:47,580
 Okay?
 
-5576
+5575
 04:38:48,280 --> 04:38:48,980
 You ready?
 
-5577
+5576
 04:38:49,320 --> 04:38:50,140
 Wait, you're not Ron.
 
-5578
+5577
 04:38:50,580 --> 04:38:51,540
 Who are you?
 
-5579
+5578
 04:38:51,940 --> 04:38:52,960
 You imposter.
 
-5580
+5579
 04:38:53,900 --> 04:38:54,600
 Get out of here.
 
-5581
+5580
 04:38:55,620 --> 04:38:55,900
 Eh.
 
-5582
+5581
 04:38:56,300 --> 04:38:57,460
 I'm going to name tag you later.
 
-5583
+5582
 04:38:58,220 --> 04:38:58,360
 Alright.
 
-5584
+5583
 04:38:58,480 --> 04:38:58,920
 Check this out.
 
-5585
+5584
 04:39:01,420 --> 04:39:03,160
 I wish there was a way to show my...
 
-5586
+5585
 04:39:03,160 --> 04:39:04,360
 Oh, I could just...
 
-5587
+5586
 04:39:04,360 --> 04:39:05,680
 I was like, can I show my cursor?
 
-5588
+5587
 04:39:05,820 --> 04:39:06,260
 Of course I can.
 
-5589
+5588
 04:39:06,300 --> 04:39:06,720
 I can just point.
 
-5590
+5589
 04:39:08,260 --> 04:39:10,280
 So, the way I have it set up, that's a sticky piston.
 
-5591
+5590
 04:39:10,300 --> 04:39:12,480
 It's going to grab that rail and push it back, right?
 
-5592
+5591
 04:39:13,260 --> 04:39:14,060
 Here's the issue.
 
-5593
+5592
 04:39:14,520 --> 04:39:21,920
 When this is on, it's going to send a signal here first, which is going to activate this as the first thing, okay?
 
-5594
+5593
 04:39:22,300 --> 04:39:23,580
 But it won't actually...
 
-5595
+5594
 04:39:23,580 --> 04:39:23,880
 Hold on.
 
-5596
+5595
 04:39:23,940 --> 04:39:25,000
 It's going to be in this position first.
 
-5597
+5596
 04:39:25,260 --> 04:39:31,680
 The signal comes here, activates this thing, but it won't actually be able to push this forward.
 
-5598
+5597
 04:39:32,740 --> 04:39:33,200
 Why?
 
-5599
+5598
 04:39:33,780 --> 04:39:35,100
 Because this one is in the way.
 
-5600
+5599
 04:39:37,320 --> 04:39:41,440
 In fact, yeah, also they get the signal at the same time here, so...
 
-5601
+5600
 04:39:41,930 --> 04:39:42,160
 Yeah.
 
-5602
+5601
 04:39:42,480 --> 04:39:44,240
 I guess it doesn't work because of that.
 
-5603
+5602
 04:39:44,400 --> 04:39:44,560
 But!
 
-5604
+5603
 04:39:46,580 --> 04:39:51,780
 This guy is able to move it back, because this gets turned off when I flip the switch.
 
-5605
+5604
 04:39:51,900 --> 04:39:52,100
 Remember?
 
-5606
+5605
 04:39:52,220 --> 04:39:52,880
 These sides switch.
 
-5607
+5606
 04:39:53,580 --> 04:39:55,980
 So, this guy will move it back, okay?
 
-5608
+5607
 04:39:56,320 --> 04:40:00,980
 And then there's a small delay for the same signal when I turn the switch that gets sent over here.
 
-5609
+5608
 04:40:01,440 --> 04:40:08,360
 And that delay goes la-la-la-la-la, and then it's like telling this, okay, now a bit of time has gone by, now you can move it.
 
-5610
+5609
 04:40:08,500 --> 04:40:09,680
 And it does, okay?
 
-5611
+5610
 04:40:10,780 --> 04:40:14,420
 Then, remember, when I flip the switch, I sent four signals.
 
-5612
+5611
 04:40:14,620 --> 04:40:17,840
 Here, here, here, and here, right?
 
-5613
+5612
 04:40:18,140 --> 04:40:21,240
 The last signal that's going to arrive is this one.
 
-5614
+5613
 04:40:21,660 --> 04:40:26,300
 Because this repeater down here is set to maximum delay, right?
 
-5615
+5614
 04:40:26,840 --> 04:40:30,180
 So, what happens is, this guy has moved over here.
 
-5616
+5615
 04:40:31,440 --> 04:40:36,500
 This guy cannot push it in when I flip the switch again, because this guy is in the way.
 
-5617
+5616
 04:40:37,240 --> 04:40:37,600
 Right?
 
-5618
+5617
 04:40:37,860 --> 04:40:46,420
 But when I activate this thing, a signal is going to be sent to here, to here, to here, and this one will be turned off.
 
-5619
+5618
 04:40:46,800 --> 04:40:47,280
 Right?
 
-5620
+5619
 04:40:47,280 --> 04:40:53,340
 But the signal that's being activated here will get inverted over here, so this will become an off signal.
 
-5621
+5620
 04:40:53,940 --> 04:40:54,600
 All right?
 
-5622
+5621
 04:40:55,600 --> 04:40:57,780
 Essentially, it's working by the delays.
 
-5623
+5622
 04:40:58,140 --> 04:40:59,640
 The delay is the key here.
 
-5624
+5623
 04:41:00,240 --> 04:41:05,760
 So, it's basically, the first try doesn't work, because there's something obstructing.
 
-5625
+5624
 04:41:06,060 --> 04:41:07,240
 Then we add a delay.
 
-5626
+5625
 04:41:07,520 --> 04:41:08,980
 The second try will work.
 
-5627
+5626
 04:41:09,300 --> 04:41:12,360
 So, it's like a little bit of a spaghetti code type deal.
 
-5628
+5627
 04:41:12,360 --> 04:41:16,280
 It's like error, catching an error, and then continuing on that error, or something.
 
-5629
+5628
 04:41:16,380 --> 04:41:16,700
 I don't know.
 
-5630
+5629
 04:41:18,760 --> 04:41:20,020
 It freaking works, baby.
 
-5631
+5630
 04:41:20,400 --> 04:41:21,920
 We can make the delay a little faster.
 
-5632
+5631
 04:41:23,760 --> 04:41:24,120
 Maybe.
 
-5633
+5632
 04:41:26,240 --> 04:41:26,900
 One, two.
 
-5634
+5633
 04:41:27,300 --> 04:41:28,800
 Let's see if that makes it a little bit smoother.
 
-5635
+5634
 04:41:33,220 --> 04:41:34,280
 Oh yeah, much smoother.
 
-5636
+5635
 04:41:34,720 --> 04:41:35,900
 Can we make it even more smooth?
 
-5637
+5636
 04:41:40,040 --> 04:41:40,960
 This is not going to work.
 
-5638
+5637
 04:41:42,540 --> 04:41:42,900
 Yep.
 
-5639
+5638
 04:41:43,200 --> 04:41:43,960
 This one is too slow.
 
-5640
+5639
 04:41:43,960 --> 04:41:48,660
 So, see, the reason this didn't work is that this delay is not delayed enough.
 
-5641
+5640
 04:41:49,380 --> 04:41:55,020
 So, by the time the second signal here arrives at this guy, this guy still hasn't moved out of the way.
 
-5642
+5641
 04:41:57,460 --> 04:42:01,740
 What I really need is to set this here, and to set this one to the second position.
 
-5643
+5642
 04:42:04,300 --> 04:42:04,700
 There.
 
-5644
+5643
 04:42:10,240 --> 04:42:11,340
 Smooth as butter, baby.
 
-5645
+5644
 04:42:13,960 --> 04:42:15,720
 You may be wondering, why am I even doing this?
 
-5646
+5645
 04:42:17,240 --> 04:42:22,020
 Because it's a principle where you can block a minecart, right?
 
-5647
+5646
 04:42:24,360 --> 04:42:26,080
 Minecart comes here, gets blocked.
 
-5648
+5647
 04:42:26,240 --> 04:42:26,960
 You can't move any further.
 
-5649
+5648
 04:42:27,660 --> 04:42:29,480
 Now we activate the path again.
 
-5650
+5649
 04:42:30,440 --> 04:42:31,880
 And the minecart gets to go.
 
-5651
+5650
 04:42:34,240 --> 04:42:34,760
 Beautiful.
 
-5652
+5651
 04:42:36,160 --> 04:42:37,180
 Absolutely beautiful.
 
-5653
+5652
 04:42:38,360 --> 04:42:40,960
 What a note to end on, because I am ending now.
 
-5654
+5653
 04:42:44,270 --> 04:42:45,270
 Look at that shit.
 
-5655
+5654
 04:42:45,510 --> 04:42:46,070
 I made it.
 
-5656
+5655
 04:42:47,770 --> 04:42:48,890
 I made that shit.
 
-5657
+5656
 04:42:49,910 --> 04:42:51,550
 Let me go up here on my balcony.
 
-5658
+5657
 04:42:52,850 --> 04:42:54,170
 And look on my peasants.
 
-5659
+5658
 04:42:54,310 --> 04:42:54,870
 I mean friends.
 
-5660
+5659
 04:42:55,150 --> 04:42:55,950
 Uh, comrades.
 
-5661
+5660
 04:42:56,270 --> 04:42:57,430
 In this hamlet.
 
-5662
+5661
 04:42:58,930 --> 04:42:59,430
 Ah.
 
-5663
+5662
 04:42:59,910 --> 04:43:00,890
 What a nice town.
 
-5664
+5663
 04:43:06,010 --> 04:43:06,870
 Oh yeah, baby!
 
-5665
+5664
 04:43:17,920 --> 04:43:18,840
 Get some music.
 
-5666
+5665
 04:43:22,860 --> 04:43:24,500
 What did you think of that machine, huh?
 
-5667
+5666
 04:43:26,200 --> 04:43:27,000
 Let's hear it!
 
-5668
+5667
 04:43:32,870 --> 04:43:33,670
 Spaghetti Mastery.
 
-5669
+5668
 04:43:36,990 --> 04:43:38,150
 Jesus of Redstone.
 
-5670
+5669
 04:43:39,530 --> 04:43:41,150
 Sorry, that just slipped out of my mouth.
 
-5671
+5670
 04:43:42,870 --> 04:43:44,870
 I don't mean it literally, it's just a joke.
 
-5672
+5671
 04:43:51,340 --> 04:43:53,860
 You asked earlier how to pick a single item out of a stack.
 
-5673
+5672
 04:43:53,960 --> 04:43:54,180
 Yes!
 
-5674
+5673
 04:43:54,700 --> 04:43:55,780
 You can tell me that.
 
-5675
+5674
 04:43:55,880 --> 04:43:59,160
 Is there a way to pick a single item out of a stack?
 
-5676
+5675
 04:43:59,620 --> 04:44:00,220
 You're allowed.
 
-5677
+5676
 04:44:00,660 --> 04:44:01,560
 Please, I need to know.
 
-5678
+5677
 04:44:01,740 --> 04:44:02,660
 I'm losing my mind.
 
-5679
+5678
 04:44:09,840 --> 04:44:10,760
 How do I do it?
 
-5680
+5679
 04:44:14,140 --> 04:44:16,960
 Pick up stack, then right-click an inventory slot.
 
-5681
+5680
 04:44:17,720 --> 04:44:18,160
 Really?
 
-5682
+5681
 04:44:20,680 --> 04:44:21,120
 Okay.
 
-5683
+5682
 04:44:22,740 --> 04:44:24,400
 Wait, I think I know that, actually.
 
-5684
+5683
 04:44:25,380 --> 04:44:26,760
 I think I've done that before.
 
-5685
+5684
 04:44:36,200 --> 04:44:39,140
 I'm definitely gonna make it backstake outhouse at some point.
 
-5686
+5685
 04:44:41,160 --> 04:44:41,860
 Thanks, guys.
 
-5687
+5686
 04:44:42,480 --> 04:44:45,440
 You use it all the time on craft- Oh my god, you're right!
 
-5688
+5687
 04:44:46,800 --> 04:44:47,560
 You're right!
 
-5689
+5688
 04:44:47,860 --> 04:44:57,480
 Oh my god, when I'm crafting a crafting table, I literally pick up wood, and I place them one by one by holding right-click.
 
-5690
+5689
 04:45:02,040 --> 04:45:03,840
 What the fuck is wrong with me?
 
-5691
+5690
 04:45:05,980 --> 04:45:07,240
 How is that possible?
 
-5692
+5691
 04:45:10,500 --> 04:45:11,340
 Like, what?
 
-5693
+5692
 04:45:18,860 --> 04:45:20,180
 It's okay, we love you, man.
 
-5694
+5693
 04:45:20,300 --> 04:45:21,100
 I love you, too.
 
-5695
+5694
 04:45:22,520 --> 04:45:24,160
 Are you guys having a great Tuesday?
 
-5696
+5695
 04:45:28,270 --> 04:45:29,450
 Tell me about your Tuesday.
 
-5697
+5696
 04:45:30,470 --> 04:45:31,510
 I had to work while watching.
 
-5698
+5697
 04:45:31,790 --> 04:45:32,890
 Thanks for making it less boring.
 
-5699
+5698
 04:45:33,370 --> 04:45:35,030
 You're welcome, Minty Pepper Minty.
 
-5700
+5699
 04:45:35,210 --> 04:45:36,170
 I like your name.
 
-5701
+5700
 04:45:36,710 --> 04:45:39,030
 For some reason, it fills me with Christmas happiness.
 
-5702
+5701
 04:45:44,660 --> 04:45:45,840
 Haven't been able to gamble.
 
-5703
+5702
 04:45:47,540 --> 04:45:48,960
 Did you come in too late, Hive?
 
-5704
+5703
 04:45:50,440 --> 04:45:51,600
 You missed the opportunity?
 
-5705
+5704
 04:45:51,940 --> 04:45:52,900
 Oh, that reminds me.
 
-5706
+5705
 04:45:52,940 --> 04:45:54,760
 I need to dole out potatoes for people here.
 
-5707
+5706
 04:45:56,180 --> 04:45:57,500
 I did, in fact, not die.
 
-5708
+5707
 04:45:57,640 --> 04:45:58,920
 Oh, it was kind of close.
 
-5709
+5708
 04:45:59,120 --> 04:46:00,020
 Most people said true.
 
-5710
+5709
 04:46:01,140 --> 04:46:02,260
 It was, in fact, true.
 
-5711
+5710
 04:46:04,260 --> 04:46:05,120
 There you go, buddies.
 
-5712
+5711
 04:46:13,300 --> 04:46:14,980
 You haven't died in, like, seven streams.
 
-5713
+5712
 04:46:14,980 --> 04:46:15,540
 I know!
 
-5714
+5713
 04:46:15,980 --> 04:46:17,140
 Okay, let's be honest.
 
-5715
+5714
 04:46:17,140 --> 04:46:20,560
 I spent a lot of that time building things and redstoning.
 
-5716
+5715
 04:46:21,280 --> 04:46:24,640
 I didn't really get myself into any dangerous situations.
 
-5717
+5716
 04:46:25,680 --> 04:46:26,960
 Except I do sometimes.
 
-5718
+5717
 04:46:27,360 --> 04:46:29,480
 I feel like I did a little bit of dangerous stuff today.
 
-5719
+5718
 04:46:29,760 --> 04:46:30,540
 The trials.
 
-5720
+5719
 04:46:30,920 --> 04:46:31,940
 And the nether.
 
-5721
+5720
 04:46:32,600 --> 04:46:33,560
 Although, short.
 
-5722
+5721
 04:46:33,760 --> 04:46:34,300
 But still.
 
-5723
+5722
 04:46:36,240 --> 04:46:37,720
 You're gonna die soon?
 
-5724
+5723
 04:46:37,860 --> 04:46:38,940
 No, I'm not.
 
-5725
+5724
 04:46:39,960 --> 04:46:41,860
 I will never die again.
 
-5726
+5725
 04:46:42,380 --> 04:46:44,520
 I think I've done all of my dying.
 
-5727
+5726
 04:46:44,800 --> 04:46:45,780
 In this world.
 
-5728
+5727
 04:46:47,540 --> 04:46:48,620
 Not even to the dragon.
 
-5729
+5728
 04:46:50,460 --> 04:46:51,920
 Watch out for the redstone birds.
 
-5730
+5729
 04:46:52,120 --> 04:46:52,280
 Yeah!
 
-5731
+5730
 04:46:52,660 --> 04:46:54,320
 I mean, they're not really that dangerous anymore.
 
-5732
+5731
 04:46:54,320 --> 04:46:55,640
 I just shoot them down with my bow.
 
-5733
+5732
 04:46:55,980 --> 04:46:56,520
 Easy peasy.
 
-5734
+5733
 04:46:56,780 --> 04:46:57,440
 No problem.
 
-5735
+5734
 04:47:00,930 --> 04:47:03,430
 How hard do you think it will be to get all the achievements?
 
-5736
+5735
 04:47:03,570 --> 04:47:05,690
 I think it's gonna be insanely hard.
 
-5737
+5736
 04:47:07,370 --> 04:47:10,550
 Because there's still some achievements that I have no idea how to do.
 
-5738
+5737
 04:47:11,050 --> 04:47:12,250
 I don't even have a clue.
 
-5739
+5738
 04:47:13,910 --> 04:47:16,530
 And apparently, there's also hidden achievements, right?
 
-5740
+5739
 04:47:16,530 --> 04:47:18,530
 And I don't know all of those.
 
-5741
+5740
 04:47:19,090 --> 04:47:21,410
 Although, I did watch a video with you guys once.
 
-5742
+5741
 04:47:21,730 --> 04:47:23,930
 In one of the after-hours stream...
 
-5743
+5742
 04:47:23,930 --> 04:47:24,930
 No, not after-hours.
 
-5744
+5743
 04:47:25,110 --> 04:47:26,230
 In the wrap-up streams.
 
-5745
+5744
 04:47:27,170 --> 04:47:28,650
 Of some achievements in the game.
 
-5746
+5745
 04:47:28,990 --> 04:47:29,430
 And...
 
-5747
+5746
 04:47:29,430 --> 04:47:31,190
 I don't remember any of them.
 
-5748
+5747
 04:47:32,230 --> 04:47:34,850
 So, I'm assuming it's gonna be incredibly hard.
 
-5749
+5748
 04:47:36,110 --> 04:47:37,050
 But here's the thing.
 
-5750
+5749
 04:47:37,490 --> 04:47:39,870
 While my goal is to get all the achievements...
 
-5751
+5750
 04:47:39,870 --> 04:47:42,670
 Realistically, I'm okay with not getting all of them.
 
-5752
+5751
 04:47:43,030 --> 04:47:45,190
 I'm just trying to get as many as I can.
 
-5753
+5752
 04:47:46,350 --> 04:47:46,990
 That's it.
 
-5754
+5753
 04:47:51,220 --> 04:47:53,940
 Even knowing all the achievements is still really hard.
 
-5755
+5754
 04:47:54,220 --> 04:47:54,560
 Oh.
 
-5756
+5755
 04:47:54,820 --> 04:47:56,720
 Well, in that case...
 
-5757
+5756
 04:47:57,300 --> 04:47:58,520
 Sounds very difficult.
 
-5758
+5757
 04:48:00,800 --> 04:48:02,860
 Hidden achievements are hidden for a reason.
 
-5759
+5758
 04:48:03,600 --> 04:48:04,120
 Yeah.
 
-5760
+5759
 04:48:04,720 --> 04:48:05,680
 I would imagine.
 
-5761
+5760
 04:48:07,100 --> 04:48:09,340
 Guys, I feel like I did so much today, man.
 
-5762
+5761
 04:48:12,150 --> 04:48:13,190
 I really...
 
-5763
+5762
 04:48:13,190 --> 04:48:15,350
 You know, I set some goals last time in my...
 
-5764
+5763
 04:48:15,350 --> 04:48:15,950
 Bog.
 
-5765
+5764
 04:48:16,470 --> 04:48:17,390
 Book of goals.
 
-5766
+5765
 04:48:17,710 --> 04:48:19,130
 And I freaking did it.
 
-5767
+5766
 04:48:19,590 --> 04:48:20,410
 I mean...
 
-5768
+5767
 04:48:20,410 --> 04:48:22,770
 To be fair, my farm is a little smallish.
 
-5769
+5768
 04:48:24,490 --> 04:48:25,010
 And...
 
-5770
+5769
 04:48:25,010 --> 04:48:26,270
 You know, Jimmy is alone.
 
-5771
+5770
 04:48:27,190 --> 04:48:27,930
 But still.
 
-5772
+5771
 04:48:28,290 --> 04:48:29,510
 I got some stuff done.
 
-5773
+5772
 04:48:31,010 --> 04:48:33,450
 And I'm slowly learning more and more redstone.
 
-5774
+5773
 04:48:33,650 --> 04:48:35,450
 I'm building up the knowledge...
 
-5775
+5774
 04:48:35,450 --> 04:48:37,250
 To do the frippin'...
 
-5776
+5775
 04:48:37,250 --> 04:48:38,710
 Flippin' rotating bookcase.
 
-5777
+5776
 04:48:38,990 --> 04:48:40,450
 I think I know how to do it.
 
-5778
+5777
 04:48:41,390 --> 04:48:43,870
 It's gonna involve a lot of sticky pistons, guys.
 
-5779
+5778
 04:48:45,590 --> 04:48:46,870
 And some...
 
-5780
+5779
 04:48:46,870 --> 04:48:48,730
 Very clever...
 
-5781
+5780
 04:48:48,730 --> 04:48:49,910
 Hiding of...
 
-5782
+5781
 04:48:49,910 --> 04:48:50,590
 Wires.
 
-5783
+5782
 04:48:51,450 --> 04:48:53,130
 Is it spelled Jimmy or Jimmy?
 
-5784
+5783
 04:48:53,530 --> 04:48:53,990
 Yes.
 
-5785
+5784
 04:48:54,970 --> 04:48:56,010
 Whatever you want.
 
-5786
+5785
 04:48:56,270 --> 04:48:57,090
 Both are correct.
 
-5787
+5786
 04:48:59,510 --> 04:49:01,890
 If you're just talking about Jimmy, it's Jimmy.
 
-5788
+5787
 04:49:02,570 --> 04:49:04,510
 But if you're talking to Jimmy...
 
-5789
+5788
 04:49:04,510 --> 04:49:05,170
 You go, Jimmy.
 
-5790
+5789
 04:49:08,450 --> 04:49:08,930
 Gimme.
 
-5791
+5790
 04:49:12,380 --> 04:49:13,740
 We'll wait for the name tag.
 
-5792
+5791
 04:49:15,040 --> 04:49:15,920
 Oh, yeah, right.
 
-5793
+5792
 04:49:16,340 --> 04:49:17,480
 We gotta name him, of course.
 
-5794
+5793
 04:49:20,820 --> 04:49:21,880
 What about Jimothy?
 
-5795
+5794
 04:49:22,400 --> 04:49:23,520
 I like that name.
 
-5796
+5795
 04:49:24,060 --> 04:49:26,880
 In fact, it's the name of a British...
 
-5797
+5796
 04:49:27,740 --> 04:49:28,220
 Guy...
 
-5798
+5797
 04:49:28,220 --> 04:49:30,320
 That does rap music, and it's really good.
 
-5799
+5798
 04:49:31,380 --> 04:49:33,040
 It's a bit of a meme, but it's really...
 
-5800
+5799
 04:49:33,040 --> 04:49:34,340
 I really like his beats.
 
-5801
+5800
 04:49:36,000 --> 04:49:37,180
 Jimmythy is his name.
 
-5802
+5801
 04:49:37,360 --> 04:49:38,660
 If you Google him on YouTube...
 
-5803
+5802
 04:49:38,660 --> 04:49:39,600
 Search for him on YouTube.
 
-5804
+5803
 04:49:41,500 --> 04:49:43,800
 I recommend Subway System.
 
-5805
+5804
 04:49:45,300 --> 04:49:47,900
 And if you can, find the video for that.
 
-5806
+5805
 04:49:48,420 --> 04:49:49,640
 As well, the music video.
 
-5807
+5806
 04:49:52,470 --> 04:49:54,610
 What was that saying about selling skin to bear?
 
-5808
+5807
 04:49:57,030 --> 04:49:59,230
 Don't sell the skin until the bear is shot.
 
-5809
+5808
 04:50:00,130 --> 04:50:03,230
 It's a saying we have in Denmark, and I guess other countries, too.
 
-5810
+5809
 04:50:03,930 --> 04:50:06,970
 It's like saying, don't celebrate until the fat lady sings.
 
-5811
+5810
 04:50:07,670 --> 04:50:08,250
 You know?
 
-5812
+5811
 04:50:09,090 --> 04:50:10,850
 I still don't understand that one, though.
 
-5813
+5812
 04:50:11,590 --> 04:50:12,950
 Like, what does that even mean?
 
-5814
+5813
 04:50:14,330 --> 04:50:16,470
 I prefer to YouTube if I'm on Google, thanks.
 
-5815
+5814
 04:50:16,890 --> 04:50:18,010
 I mean, you can do that.
 
-5816
+5815
 04:50:18,450 --> 04:50:20,570
 Google and YouTube are one of the same nowadays.
 
-5817
+5816
 04:50:23,430 --> 04:50:24,650
 The world is your oyster.
 
-5818
+5817
 04:50:25,010 --> 04:50:26,090
 You can do it.
 
-5819
+5818
 04:50:27,710 --> 04:50:30,210
 God, this music is putting me in the vibe, man.
 
-5820
+5819
 04:50:30,310 --> 04:50:31,570
 I hope they're gonna make a tunic, too.
 
-5821
+5820
 04:50:32,850 --> 04:50:34,310
 That game is still on my mind.
 
-5822
+5821
 04:50:35,090 --> 04:50:36,050
 Such a good game.
 
-5823
+5822
 04:50:37,170 --> 04:50:38,510
 Will you stream more WoW?
 
-5824
+5823
 04:50:39,470 --> 04:50:40,110
 Probably, yeah.
 
-5825
+5824
 04:50:40,470 --> 04:50:42,750
 Although, I have been going a little hard lately.
 
-5826
+5825
 04:50:43,250 --> 04:50:45,430
 Not streaming it, just because I've been playing it so much.
 
-5827
+5826
 04:50:45,590 --> 04:50:52,950
 And, you know, sometimes when you stream or play WoW, you play for a little bit, you go to the kitchen, you know, you prepare some snacks, you come back.
 
-5828
+5827
 04:50:53,450 --> 04:50:56,810
 Maybe you do some chores while you're flying on a flight path.
 
-5829
+5828
 04:50:56,910 --> 04:50:57,690
 You know, stuff like that.
 
-5830
+5829
 04:50:58,350 --> 04:51:01,050
 Maybe not always the most entertaining things to watch on a stream.
 
-5831
+5830
 04:51:01,490 --> 04:51:02,850
 But, yeah, I'll do more WoW streams.
 
-5832
+5831
 04:51:03,750 --> 04:51:04,590
 I'm still leveling.
 
-5833
+5832
 04:51:04,750 --> 04:51:05,770
 I'm currently level 30.
 
-5834
+5833
 04:51:06,370 --> 04:51:07,490
 31 on my priest.
 
-5835
+5834
 04:51:08,130 --> 04:51:09,630
 I've been busy, busy.
 
-5836
+5835
 04:51:16,040 --> 04:51:17,660
 What game are you playing on the controller?
 
-5837
+5836
 04:51:17,820 --> 04:51:18,340
 Can you guess?
 
-5838
+5837
 04:51:19,340 --> 04:51:20,760
 Can you guess what game it is?
 
-5839
+5838
 04:51:22,520 --> 04:51:25,180
 Because I did actually play a game in that recording.
 
-5840
+5839
 04:51:31,220 --> 04:51:33,200
 You can actually play WoW on controller.
 
-5841
+5840
 04:51:33,500 --> 04:51:34,580
 There's an add-on for that.
 
-5842
+5841
 04:51:36,640 --> 04:51:37,520
 It's Silent Hill.
 
-5843
+5842
 04:51:38,760 --> 04:51:41,700
 I'm playing Silent Hill in that clip.
 
-5844
+5843
 04:51:41,700 --> 04:51:41,800
 But
 
-5845
+5844
 04:51:46,500 --> 04:51:50,280
 I'll never tell you which episode that was, though.
 
-5846
+5845
 04:51:50,600 --> 04:51:51,580
 Where I recorded that.
 
-5847
+5846
 04:51:56,120 --> 04:51:57,560
 Hands are not shaking enough.
 
-5848
+5847
 04:51:58,440 --> 04:52:01,040
 This was during one of the more quiet parts.
 
-5849
+5848
 04:52:01,240 --> 04:52:02,580
 I only recorded for a little bit.
 
-5850
+5849
 04:52:05,060 --> 04:52:06,360
 You can't see the screams.
 
-5851
+5850
 04:52:06,600 --> 04:52:07,380
 You can't hear them either.
 
-5852
+5851
 04:52:07,480 --> 04:52:07,800
 Trust me.
 
-5853
+5852
 04:52:11,840 --> 04:52:13,260
 You're 32 on your rogue.
 
-5854
+5853
 04:52:13,460 --> 04:52:14,100
 That's nice.
 
-5855
+5854
 04:52:14,680 --> 04:52:16,520
 Rogues, I feel like, are a little difficult to level.
 
-5856
+5855
 04:52:16,740 --> 04:52:16,980
 No?
 
-5857
+5856
 04:52:18,260 --> 04:52:20,280
 I've been playing almost non-stop since Friday.
 
-5858
+5857
 04:52:20,580 --> 04:52:20,860
 Oh, man.
 
-5859
+5858
 04:52:21,220 --> 04:52:22,560
 It's so addicting, isn't it?
 
-5860
+5859
 04:52:22,940 --> 04:52:23,380
 Stavinator.
 
-5861
+5860
 04:52:24,220 --> 04:52:24,960
 Are you on...
 
-5862
+5861
 04:52:27,000 --> 04:52:29,000
 Are you on the US or EU server?
 
-5863
+5862
 04:52:31,930 --> 04:52:34,350
 I can see your screen in the reflection of the X key.
 
-5864
+5863
 04:52:36,030 --> 04:52:37,230
 No, you can't.
 
-5865
+5864
 04:52:38,190 --> 04:52:38,910
 You liar.
 
-5866
+5865
 04:52:44,240 --> 04:52:45,240
 PvP EU server.
 
-5867
+5866
 04:52:45,380 --> 04:52:45,900
 Also Danish.
 
-5868
+5867
 04:52:46,200 --> 04:52:46,440
 Oh?
 
-5869
+5868
 04:52:46,720 --> 04:52:47,660
 Which guild are you in?
 
-5870
+5869
 04:53:03,310 --> 04:53:03,670
 Konghuse.
 
-5871
+5870
 04:53:03,890 --> 04:53:04,570
 Oh, okay.
 
-5872
+5871
 04:53:05,010 --> 04:53:06,010
 Oh, I'm on Horde side.
 
-5873
+5872
 04:53:06,290 --> 04:53:07,170
 I'm in Norlys.
 
-5874
+5873
 04:53:08,650 --> 04:53:10,070
 Don't really know anything about the guild.
 
-5875
+5874
 04:53:10,190 --> 04:53:11,610
 I just joined because they were like, Hey, we're Danish.
 
-5876
+5875
 04:53:11,670 --> 04:53:11,990
 Want to join?
 
-5877
+5876
 04:53:12,070 --> 04:53:12,490
 I'm like, sure.
 
-5878
+5877
 04:53:17,200 --> 04:53:18,720
 Guys, this was a fucking blast.
 
-5879
+5878
 04:53:18,720 --> 04:53:21,800
 I feel like my enjoyment in Minecraft is only going up.
 
-5880
+5879
 04:53:21,900 --> 04:53:22,340
 Is that weird?
 
-5881
+5880
 04:53:22,680 --> 04:53:27,540
 Ever since I had that epiphany with Redstone, something just clicked in my brain, man.
 
-5882
+5881
 04:53:27,660 --> 04:53:29,220
 It's a different kind of enjoyment now.
 
-5883
+5882
 04:53:29,300 --> 04:53:30,960
 It's all coming together in a weird way.
 
-5884
+5883
 04:53:31,880 --> 04:53:32,780
 And I love it.
 
-5885
+5884
 04:53:34,960 --> 04:53:35,920
 This is normal.
 
-5886
+5885
 04:53:37,980 --> 04:53:38,980
 It's so good, though.
 
-5887
+5886
 04:53:39,680 --> 04:53:41,260
 Thank you so much for watching, everybody.
 
-5888
+5887
 04:53:41,720 --> 04:53:42,940
 And thank you for subscribing.
 
-5889
+5888
 04:53:43,140 --> 04:53:44,360
 I see you've been subscribing.
 
-5890
+5889
 04:53:44,780 --> 04:53:45,880
 Frank Jiraki.
 
-5891
+5890
 04:53:46,480 --> 04:53:47,320
 Sub ran out.
 
-5892
+5891
 04:53:47,400 --> 04:53:48,080
 Got an immediately.
 
-5893
+5892
 04:53:48,760 --> 04:53:49,440
 Subbing again?
 
-5894
+5893
 04:53:49,600 --> 04:53:50,160
 Thank you, man.
 
-5895
+5894
 04:53:50,960 --> 04:53:55,140
 Also, MrBeat, IvoryBeat, Neubin, Vukol, and CoffeeBooksRain.
 
-5896
+5895
 04:53:55,600 --> 04:53:56,640
 Thank you, everybody.
 
-5897
+5896
 04:53:57,040 --> 04:53:58,580
 I really, really appreciate it.
 
-5898
+5897
 04:53:58,640 --> 04:54:01,400
 It's making a huge difference now that I'm a full-time streamer.
 
-5899
+5898
 04:54:01,620 --> 04:54:02,440
 So thank you.
 
-5900
+5899
 04:54:03,080 --> 04:54:04,620
 And everyone else watching.
 
-5901
+5900
 04:54:04,820 --> 04:54:05,540
 Have a good night!
 
-5902
+5901
 04:54:05,540 --> 04:54:05,580
 I'm a big fan of the show.
 
-5903
+5902
 04:54:05,580 --> 04:54:05,620
 I'm a big fan of the show.
 
-5904
+5903
 04:54:05,620 --> 04:54:05,680
 I'm a big fan of the show.
 
-5905
+5904
 04:54:05,700 --> 04:54:05,840
 I'm a big fan of the show.
 
-5906
+5905
 04:54:05,840 --> 04:54:06,000
 I'm a big fan of the show.
 
-5907
+5906
 04:54:06,000 --> 04:54:06,020
 I'm a big fan of the show.
 
-5908
+5907
 04:54:06,120 --> 04:54:06,500
 I'm a big fan of the show.

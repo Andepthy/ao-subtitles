@@ -10723,6689 +10723,6497 @@ Torch.
 Torch.
 
 2682
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2683
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2684
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2685
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2686
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2687
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2688
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2689
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2690
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2691
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2692
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2693
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2694
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2695
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2696
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2697
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2698
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2699
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2700
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2701
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2702
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2703
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2704
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2705
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2706
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2707
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2708
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2709
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2710
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2711
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2712
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2713
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2714
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2715
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2716
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2717
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2718
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2719
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2720
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2721
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2722
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2723
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2724
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2725
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2726
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2727
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2728
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2729
-03:55:11,320 --> 03:55:11,320
-Torch.
-
-2730
 03:55:11,320 --> 03:55:11,560
 Torch
 
-2731
+2683
 03:55:25,860 --> 03:55:26,940
 And connected.
 
-2732
+2684
 03:55:40,400 --> 03:55:41,420
 That's all the blue.
 
-2733
+2685
 03:55:43,080 --> 03:55:47,260
 Time to get some more lapis lazuli and turn them into dye.
 
-2734
+2686
 03:56:06,950 --> 03:56:07,390
 Here?
 
-2735
+2687
 03:56:07,390 --> 03:56:09,230
 Dang, annoying that I don't have the blue.
 
-2736
+2688
 03:56:09,850 --> 03:56:14,850
 So here we're gonna go... Wait, do we have an issue?
 
-2737
+2689
 03:56:28,190 --> 03:56:28,510
 Frick.
 
-2738
+2690
 03:56:29,830 --> 03:56:33,650
 We may need to use the hoppers here at the... at the junction.
 
-2739
+2691
 03:56:35,250 --> 03:56:37,610
 So water comes... Oh, actually, no, no, no, wait, wait, we're fine.
 
-2740
+2692
 03:56:37,990 --> 03:56:38,750
 We're fine, actually.
 
-2741
+2693
 03:56:38,890 --> 03:56:39,470
 Yeah, yeah, we're fine.
 
-2742
+2694
 03:56:40,350 --> 03:56:41,110
 Yeah, never mind.
 
-2743
+2695
 03:56:41,590 --> 03:56:42,030
 We're okay.
 
-2744
+2696
 03:56:45,570 --> 03:56:47,250
 Just gotta see it when I get all the colors.
 
-2745
+2697
 03:56:50,190 --> 03:56:51,190
 Let me have a look here.
 
-2746
+2698
 03:56:55,470 --> 03:56:59,550
 Which one was the hopper that I just got that had all the crazy stuff in it?
 
-2747
+2699
 03:56:59,650 --> 03:56:59,870
 This one.
 
-2748
+2700
 03:57:01,330 --> 03:57:02,990
 No, that was just stone.
 
-2749
+2701
 03:57:05,450 --> 03:57:06,370
 Must have been this one then.
 
-2750
+2702
 03:57:09,090 --> 03:57:10,630
 Yeah, got some glass in there.
 
-2751
+2703
 03:57:15,930 --> 03:57:18,630
 So we need blue, pink, and yellow.
 
-2752
+2704
 03:57:19,510 --> 03:57:21,150
 Let's grab some lapis lazuli.
 
-2753
+2705
 03:57:22,550 --> 03:57:34,470
 By the way, I'm realizing that if I fill this up completely now, it's obviously going to be a nightmare later to implement the flow and all the blue ice and trapdoors and whatnot, right?
 
-2754
+2706
 03:57:35,730 --> 03:57:40,630
 But with a silk touch pickaxe, it's not actually such a big deal.
 
-2755
+2707
 03:57:41,030 --> 03:57:41,850
 I think it's fine.
 
-2756
+2708
 03:57:55,040 --> 03:57:55,600
 Okay.
 
-2757
+2709
 03:57:59,420 --> 03:58:00,460
 Let's take a look.
 
-2758
+2710
 03:58:03,100 --> 03:58:04,520
 What was I looking at?
 
-2759
+2711
 03:58:04,520 --> 03:58:04,700
 Oh yeah.
 
-2760
+2712
 03:58:05,960 --> 03:58:06,520
 Pluralis.
 
-2761
+2713
 03:58:21,880 --> 03:58:23,240
 That's probably more than enough.
 
-2762
+2714
 03:58:27,010 --> 03:58:30,090
 Oh wait, didn't I already make a bunch of that die and it's sitting in that box?
 
-2763
+2715
 03:58:30,310 --> 03:58:30,890
 Fuck, did I?
 
-2764
+2716
 03:58:32,830 --> 03:58:33,870
 Whatever, we can use more.
 
-2765
+2717
 03:58:39,090 --> 03:58:40,330
 Always good to have a bunch of dies.
 
-2766
+2718
 03:58:41,070 --> 03:58:42,870
 Especially if we're gonna sort them later, right?
 
-2767
+2719
 03:58:42,990 --> 03:58:43,930
 May as well have a lot of them.
 
-2768
+2720
 03:58:45,510 --> 03:58:47,170
 I like this little maintenance axis here.
 
-2769
+2721
 03:58:48,250 --> 03:58:49,530
 Oh my god, I gotta blow my nose.
 
-2770
+2722
 03:59:26,590 --> 03:59:28,250
 I think I want to relocate this as well.
 
-2771
+2723
 03:59:29,450 --> 03:59:31,210
 Somewhere next to the pyramid so we can start.
 
-2772
+2724
 03:59:32,330 --> 03:59:37,390
 I think when I start to implement the flow everywhere, we're going to use like, I don't know, 15 buckets, you know?
 
-2773
+2725
 03:59:37,470 --> 03:59:38,710
 I'm just going to have water everywhere.
 
-2774
+2726
 03:59:43,130 --> 03:59:43,990
 Maximum efficiency.
 
-2775
+2727
 03:59:45,690 --> 03:59:47,450
 Yeah, what was I doing?
 
-2776
+2728
 03:59:48,090 --> 03:59:49,050
 Oh yeah, dice.
 
-2777
+2729
 03:59:51,150 --> 03:59:55,210
 I had so much blue die already, what am I doing?
 
-2778
+2730
 03:59:56,530 --> 03:59:56,890
 Whoops.
 
-2779
+2731
 03:59:58,590 --> 03:59:59,270
 Copper ore.
 
-2780
+2732
 04:00:02,530 --> 04:00:03,710
 Turn it into that.
 
-2781
+2733
 04:00:07,550 --> 04:00:09,170
 And you know what, let's cook that.
 
-2782
+2734
 04:00:14,540 --> 04:00:15,820
 I'm not seeing that bar move.
 
-2783
+2735
 04:00:19,120 --> 04:00:20,080
 What else can I cook?
 
-2784
+2736
 04:00:22,200 --> 04:00:22,620
 Iron!
 
-2785
+2737
 04:00:24,700 --> 04:00:25,760
 That's gonna be experience.
 
-2786
+2738
 04:00:29,180 --> 04:00:30,300
 Guess I'm gonna throw away.
 
-2787
+2739
 04:00:44,130 --> 04:00:45,390
 Gonna make more of that later.
 
-2788
+2740
 04:00:51,030 --> 04:00:52,230
 Oh, right, keybind.
 
-2789
+2741
 04:00:55,170 --> 04:00:58,970
 Dirt... Now we need to make blue glass.
 
-2790
+2742
 04:01:09,650 --> 04:01:10,130
 Nice!
 
-2791
+2743
 04:01:13,540 --> 04:01:15,860
 So let's take a look down here, see if we have a problem or not.
 
-2792
+2744
 04:01:16,140 --> 04:01:17,520
 I couldn't quite see it without the glass.
 
-2793
+2745
 04:01:23,360 --> 04:01:27,000
 First off, we connect this guy... here.
 
-2794
+2746
 04:01:28,720 --> 04:01:31,380
 Blue's gonna be there, pink is down here.
 
-2795
+2747
 04:01:39,000 --> 04:01:39,860
 Wait, we have an issue.
 
-2796
+2748
 04:01:41,900 --> 04:01:42,640
 There is an issue.
 
-2797
+2749
 04:01:44,900 --> 04:01:45,800
 Oh, no, no, wait, wait.
 
-2798
+2750
 04:01:46,200 --> 04:01:46,800
 No, no, no.
 
-2799
+2751
 04:01:48,060 --> 04:01:48,900
 Yeah, we have an issue.
 
-2800
+2752
 04:01:55,020 --> 04:01:58,880
 What we need is to have another hopper attached here.
 
-2801
+2753
 04:02:03,350 --> 04:02:04,670
 Wait, how did I make it work there, though?
 
-2802
+2754
 04:02:07,190 --> 04:02:10,490
 Ah, because I was able to go twice that way, but I can't do that here.
 
-2803
+2755
 04:02:11,670 --> 04:02:17,730
 And the reason I could do it with the hoppers so snuggly was because the hoppers are not quite the same as the water.
 
-2804
+2756
 04:02:20,410 --> 04:02:25,510
 So here we are going to do... there.
 
-2805
+2757
 04:02:27,190 --> 04:02:28,190
 And that's it.
 
-2806
+2758
 04:02:29,890 --> 04:02:30,950
 That should be it.
 
-2807
+2759
 04:02:31,830 --> 04:02:32,290
 Boom.
 
-2808
+2760
 04:02:35,630 --> 04:02:37,030
 And... pink.
 
-2809
+2761
 04:02:38,950 --> 04:02:39,970
 And yellow.
 
-2810
+2762
 04:02:40,850 --> 04:02:41,490
 Right?
 
-2811
+2763
 04:02:41,670 --> 04:02:41,970
 That's it?
 
-2812
+2764
 04:02:42,410 --> 04:02:42,930
 Let me see.
 
-2813
+2765
 04:02:46,570 --> 04:02:49,550
 So when the water comes here, we have glass up here.
 
-2814
+2766
 04:02:49,670 --> 04:02:50,330
 Oh, jeez!
 
-2815
+2767
 04:02:50,650 --> 04:02:52,770
 I... Christ.
 
-2816
+2768
 04:02:53,150 --> 04:02:53,930
 Yeah, that should work.
 
-2817
+2769
 04:02:57,990 --> 04:02:58,830
 That should work.
 
-2818
+2770
 04:03:04,910 --> 04:03:06,330
 And let's start with blue.
 
-2819
+2771
 04:03:16,160 --> 04:03:18,180
 There you are, you bastard scaring me.
 
-2820
+2772
 04:03:26,500 --> 04:03:29,360
 I love that some of these are also acting as walls for some of the others.
 
-2821
+2773
 04:03:29,760 --> 04:03:30,200
 So efficient.
 
-2822
+2774
 04:03:34,560 --> 04:03:35,720
 Uh, torches.
 
-2823
+2775
 04:03:37,320 --> 04:03:38,460
 Let's have one up here.
 
-2824
+2776
 04:03:53,430 --> 04:03:58,950
 We may also have to be a little athletic, so to speak, with the hoppers down here.
 
-2825
+2777
 04:04:00,650 --> 04:04:01,650
 To make it work.
 
-2826
+2778
 04:04:02,650 --> 04:04:03,830
 For example, here.
 
-2827
+2779
 04:04:04,730 --> 04:04:06,570
 Can we do it without extra hoppers here?
 
-2828
+2780
 04:04:06,630 --> 04:04:06,910
 Let's see.
 
-2829
+2781
 04:04:08,430 --> 04:04:09,590
 That comes in there.
 
-2830
+2782
 04:04:11,950 --> 04:04:12,470
 Here.
 
-2831
+2783
 04:04:14,310 --> 04:04:14,830
 Pink.
 
-2832
+2784
 04:04:15,190 --> 04:04:15,710
 There.
 
-2833
+2785
 04:04:16,230 --> 04:04:16,730
 Here.
 
-2834
+2786
 04:04:18,690 --> 04:04:20,070
 That seems good so far.
 
-2835
+2787
 04:04:20,450 --> 04:04:21,690
 And yeah, that works.
 
-2836
+2788
 04:04:23,190 --> 04:04:23,670
 Beautiful.
 
-2837
+2789
 04:04:24,250 --> 04:04:24,870
 Ah, wait, wait, wait.
 
-2838
+2790
 04:04:26,890 --> 04:04:27,370
 Here.
 
-2839
+2791
 04:04:28,510 --> 04:04:29,670
 Oh, whoa, whoa, whoa.
 
-2840
+2792
 04:04:30,030 --> 04:04:30,630
 We have an issue.
 
-2841
+2793
 04:04:31,070 --> 04:04:31,570
 Issue, issue.
 
-2842
+2794
 04:04:33,330 --> 04:04:35,270
 This one needs to go to the right as well.
 
-2843
+2795
 04:04:35,990 --> 04:04:36,750
 There we go.
 
-2844
+2796
 04:04:37,190 --> 04:04:37,830
 There it is.
 
-2845
+2797
 04:04:38,170 --> 04:04:39,530
 So the water goes here.
 
-2846
+2798
 04:04:40,750 --> 04:04:41,950
 Water goes here.
 
-2847
+2799
 04:04:43,730 --> 04:04:45,310
 Obviously, these need to go as well.
 
-2848
+2800
 04:04:46,210 --> 04:04:46,750
 Go away.
 
-2849
+2801
 04:04:48,050 --> 04:04:49,530
 We have access to it.
 
-2850
+2802
 04:04:57,510 --> 04:04:58,610
 That seems fine.
 
-2851
+2803
 04:04:58,970 --> 04:05:00,410
 I don't spot an issue here.
 
-2852
+2804
 04:05:09,490 --> 04:05:11,910
 The Enderman is really enjoying the construction here.
 
-2853
+2805
 04:05:12,630 --> 04:05:13,670
 He loves this.
 
-2854
+2806
 04:05:15,450 --> 04:05:16,390
 Let's do pink.
 
-2855
+2807
 04:05:24,340 --> 04:05:25,260
 Ran out of pink.
 
-2856
+2808
 04:05:26,020 --> 04:05:26,900
 We make more.
 
-2857
+2809
 04:05:28,060 --> 04:05:32,560
 Pink may be the... one we have the most trouble making, I think.
 
-2858
+2810
 04:05:36,260 --> 04:05:36,920
 Never mind.
 
-2859
+2811
 04:05:37,400 --> 04:05:38,940
 We don't have any troubles at all.
 
-2860
+2812
 04:05:42,420 --> 04:05:44,280
 In fact, we are rolling.
 
-2861
+2813
 04:05:47,950 --> 04:05:49,430
 You know, I don't need the redstone right now.
 
-2862
+2814
 04:05:49,490 --> 04:05:50,570
 I don't know why I'm carrying this around.
 
-2863
+2815
 04:05:52,390 --> 04:05:53,630
 It's not happening just yet.
 
-2864
+2816
 04:06:02,490 --> 04:06:03,310
 We may need more.
 
-2865
+2817
 04:06:04,910 --> 04:06:05,710
 Let's do one more.
 
-2866
+2818
 04:06:09,520 --> 04:06:09,920
 There.
 
-2867
+2819
 04:06:11,840 --> 04:06:15,620
 Blue is looking... I know it would probably need a little bit more.
 
-2868
+2820
 04:06:17,460 --> 04:06:18,580
 And more blue as well.
 
-2869
+2821
 04:06:24,360 --> 04:06:25,060
 And yellow.
 
-2870
+2822
 04:06:36,300 --> 04:06:36,700
 Nice.
 
-2871
+2823
 04:06:42,250 --> 04:06:43,110
 There we go.
 
-2872
+2824
 04:06:46,890 --> 04:06:47,770
 Glass for days!
 
-2873
+2825
 04:07:05,560 --> 04:07:06,740
 Maybe that light... You know what?
 
-2874
+2826
 04:07:06,800 --> 04:07:08,100
 We could have lights in here for sure.
 
-2875
+2827
 04:07:08,680 --> 04:07:10,080
 That actually works pretty nicely.
 
-2876
+2828
 04:07:11,540 --> 04:07:14,080
 Maybe later we... Should we do that now, actually?
 
-2877
+2829
 04:07:15,960 --> 04:07:17,640
 Maybe we put them in right now.
 
-2878
+2830
 04:07:19,440 --> 04:07:21,700
 I kind of want to put beautiful lights in there.
 
-2879
+2831
 04:07:24,020 --> 04:07:24,880
 But who knows.
 
-2880
+2832
 04:07:25,880 --> 04:07:27,480
 God, this looks kind of beautiful, doesn't it, guys?
 
-2881
+2833
 04:07:27,640 --> 04:07:28,060
 Look at that!
 
-2882
+2834
 04:07:32,510 --> 04:07:33,290
 Nice looking.
 
-2883
+2835
 04:07:34,970 --> 04:07:35,830
 I like it.
 
-2884
+2836
 04:07:37,070 --> 04:07:38,310
 Let's think about the lights later.
 
-2885
+2837
 04:07:41,200 --> 04:07:41,980
 Blue time.
 
-2886
+2838
 04:07:42,740 --> 04:07:43,780
 Blue comes like this.
 
-2887
+2839
 04:07:44,100 --> 04:07:45,440
 Let's start with pink, actually.
 
-2888
+2840
 04:07:46,460 --> 04:07:49,220
 The pink needs to rotate that way and come like that.
 
-2889
+2841
 04:07:49,640 --> 04:07:52,300
 Then the blue needs to do this and come like that.
 
-2890
+2842
 04:07:52,580 --> 04:07:54,100
 And then the last one is easy.
 
-2891
+2843
 04:07:54,460 --> 04:07:55,680
 That is just the yellow.
 
-2892
+2844
 04:07:56,080 --> 04:07:57,960
 It is like this.
 
-2893
+2845
 04:07:58,740 --> 04:08:00,380
 Left, and then like that.
 
-2894
+2846
 04:08:00,640 --> 04:08:00,880
 Boom.
 
-2895
+2847
 04:08:02,780 --> 04:08:03,300
 Fixed.
 
-2896
+2848
 04:08:13,820 --> 04:08:14,300
 Wait.
 
-2897
+2849
 04:08:15,820 --> 04:08:16,300
 Fuck.
 
-2898
+2850
 04:08:18,540 --> 04:08:19,880
 That is not a line, guys.
 
-2899
+2851
 04:08:24,700 --> 04:08:25,180
 Wait.
 
-2900
+2852
 04:08:25,400 --> 04:08:26,680
 Oh, I see what the problem is.
 
-2901
+2853
 04:08:26,960 --> 04:08:27,180
 Whoops.
 
-2902
+2854
 04:08:29,220 --> 04:08:29,700
 Yikes.
 
-2903
+2855
 04:08:32,520 --> 04:08:37,160
 I should really just check the alignment before I go all the way down the hallway, you know?
 
-2904
+2856
 04:08:37,780 --> 04:08:38,720
 Lesson learned there.
 
-2905
+2857
 04:08:58,540 --> 04:09:00,700
 To really make it work, we just start from here instead.
 
-2906
+2858
 04:09:02,720 --> 04:09:04,500
 And then we have to align it at the other end.
 
-2907
+2859
 04:09:09,940 --> 04:09:11,440
 It's like a weird warp effect.
 
-2908
+2860
 04:09:11,980 --> 04:09:13,720
 I'm not going to explain what I just experienced.
 
-2909
+2861
 04:09:13,900 --> 04:09:14,560
 It's going to be too painful.
 
-2910
+2862
 04:09:15,400 --> 04:09:16,080
 Too much work.
 
-2911
+2863
 04:09:17,080 --> 04:09:18,300
 I just had a weird experience.
 
-2912
+2864
 04:09:19,980 --> 04:09:21,500
 This is going to be a little funny, though.
 
-2913
+2865
 04:09:21,640 --> 04:09:23,300
 We're going to have to do something like this, then.
 
-2914
+2866
 04:09:25,700 --> 04:09:27,620
 And the blue one needs to come like here.
 
-2915
+2867
 04:09:29,080 --> 04:09:30,900
 And the yellow needs to go like this.
 
-2916
+2868
 04:09:31,500 --> 04:09:34,740
 It's a little bit funky, but, you know, it works.
 
-2917
+2869
 04:09:36,600 --> 04:09:37,240
 I think.
 
-2918
+2870
 04:09:39,860 --> 04:09:42,120
 Wait, let me just double check that in my mind here.
 
-2919
+2871
 04:09:44,180 --> 04:09:45,640
 So water comes here.
 
-2920
+2872
 04:09:46,280 --> 04:09:46,420
 Oops.
 
-2921
+2873
 04:09:46,700 --> 04:09:47,300
 God damn it.
 
-2922
+2874
 04:09:52,100 --> 04:09:53,740
 Water comes here along the blue.
 
-2923
+2875
 04:09:54,220 --> 04:09:56,120
 We can definitely have walls on each side there.
 
-2924
+2876
 04:09:56,220 --> 04:09:56,820
 Yeah, yeah, definitely.
 
-2925
+2877
 04:09:57,680 --> 04:09:58,500
 Water comes in here.
 
-2926
+2878
 04:09:58,660 --> 04:09:59,460
 Right on there.
 
-2927
+2879
 04:09:59,580 --> 04:10:01,400
 This should not spill down there because this one is in the way.
 
-2928
+2880
 04:10:02,120 --> 04:10:02,920
 This goes in there.
 
-2929
+2881
 04:10:04,540 --> 04:10:04,980
 Yellow.
 
-2930
+2882
 04:10:05,220 --> 04:10:05,280
 Yeah.
 
-2931
+2883
 04:10:06,240 --> 04:10:07,600
 That seems good to me.
 
-2932
+2884
 04:10:31,940 --> 04:10:33,120
 How beautiful is that?
 
-2933
+2885
 04:10:34,000 --> 04:10:35,500
 Now we need the pink one again.
 
-2934
+2886
 04:10:37,920 --> 04:10:41,420
 The pink one needs to go... Let's see here.
 
-2935
+2887
 04:10:42,320 --> 04:10:42,740
 Here.
 
-2936
+2888
 04:10:44,020 --> 04:10:44,440
 There.
 
-2937
+2889
 04:10:45,700 --> 04:10:46,120
 There.
 
-2938
+2890
 04:10:46,260 --> 04:10:46,740
 And here.
 
-2939
+2891
 04:10:47,580 --> 04:10:48,700
 It's a little bit funky.
 
-2940
+2892
 04:10:49,640 --> 04:10:51,660
 Hopefully the item's not going to have an issue.
 
-2941
+2893
 04:10:52,160 --> 04:10:56,120
 I guess we need to make sure there's a flow starting right here so it's smooth flow all the way through.
 
-2942
+2894
 04:11:10,120 --> 04:11:12,540
 This guy is gonna go here.
 
-2943
+2895
 04:11:16,880 --> 04:11:18,420
 Yeah, that's it.
 
-2944
+2896
 04:11:39,220 --> 04:11:40,260
 Eh!
 
-2945
+2897
 04:11:40,940 --> 04:11:41,620
 Oops.
 
-2946
+2898
 04:11:48,400 --> 04:11:50,100
 And yellow.
 
-2947
+2899
 04:12:00,100 --> 04:12:01,000
 Boom, dude.
 
-2948
+2900
 04:12:02,160 --> 04:12:03,340
 All connected up.
 
-2949
+2901
 04:12:04,780 --> 04:12:05,740
 Fucking look at that.
 
-2950
+2902
 04:12:07,620 --> 04:12:10,240
 Now, one thing that bothers me is that this wall is a little bit wider.
 
-2951
+2903
 04:12:10,380 --> 04:12:12,940
 We gotta sort of shrink that or expand this one over here.
 
-2952
+2904
 04:12:13,040 --> 04:12:15,420
 Probably expand that because it's easier to break things than make.
 
-2953
+2905
 04:12:16,280 --> 04:12:18,640
 That also gives a little bit more access on the sides, you know?
 
-2954
+2906
 04:12:19,120 --> 04:12:20,040
 I think I like that.
 
-2955
+2907
 04:12:20,920 --> 04:12:22,360
 Let's just break the shit out of this.
 
-2956
+2908
 04:12:28,410 --> 04:12:31,110
 More room for utilities on the sides here.
 
-2957
+2909
 04:12:32,650 --> 04:12:36,050
 Potential room to maneuver when we need to make fixes and all that, right?
 
-2958
+2910
 04:12:38,110 --> 04:12:39,870
 Now, there's one, two, three here.
 
-2959
+2911
 04:12:39,970 --> 04:12:41,030
 How many do we have on the other side?
 
-2960
+2912
 04:12:44,230 --> 04:12:45,250
 One, two, three, four.
 
-2961
+2913
 04:12:45,370 --> 04:12:45,490
 Okay.
 
-2962
+2914
 04:13:04,960 --> 04:13:07,140
 Maybe it's easier to just start by doing this.
 
-2963
+2915
 04:13:09,660 --> 04:13:11,700
 Same procedure as every year.
 
-2964
+2916
 04:13:26,120 --> 04:13:27,580
 Orphan Crusher on the left.
 
-2965
+2917
 04:13:38,620 --> 04:13:39,640
 For now, that's good enough.
 
-2966
+2918
 04:13:43,840 --> 04:13:45,160
 It's not good enough, actually.
 
-2967
+2919
 04:14:13,160 --> 04:14:14,240
 Please don't enter, guys.
 
-2968
+2920
 04:14:15,940 --> 04:14:16,620
 Damn villagers.
 
-2969
+2921
 04:14:19,540 --> 04:14:20,960
 Am I out of range of the buff?
 
-2970
+2922
 04:14:22,000 --> 04:14:22,920
 Holy shit, I am.
 
-2971
+2923
 04:14:27,120 --> 04:14:28,120
 There we go, got it.
 
-2972
+2924
 04:14:29,460 --> 04:14:31,460
 Quickly head back, it's gonna last 15 seconds.
 
-2973
+2925
 04:14:32,420 --> 04:14:33,380
 Let's give it all we got.
 
-2974
+2926
 04:15:03,920 --> 04:15:04,780
 Sweet!
 
-2975
+2927
 04:15:05,320 --> 04:15:06,260
 Look at that.
 
-2976
+2928
 04:15:09,600 --> 04:15:10,460
 Beautiful.
 
-2977
+2929
 04:15:18,600 --> 04:15:20,360
 This needs to be fixed.
 
-2978
+2930
 04:15:29,140 --> 04:15:30,720
 This is Orphan Crusher territory.
 
-2979
+2931
 04:15:32,780 --> 04:15:34,120
 I'll have to fix that later.
 
-2980
+2932
 04:15:35,620 --> 04:15:36,660
 So far, so good.
 
-2981
+2933
 04:15:41,530 --> 04:15:41,970
 Alright.
 
-2982
+2934
 04:15:44,530 --> 04:15:47,550
 In fact, we could patch the Orphan Crusher straight into one of these veins.
 
-2983
+2935
 04:15:48,290 --> 04:15:49,010
 Holy shit.
 
-2984
+2936
 04:15:51,230 --> 04:15:52,430
 It's almost too good to be true.
 
-2985
+2937
 04:15:52,510 --> 04:15:53,130
 It's right here.
 
-2986
+2938
 04:15:55,310 --> 04:16:00,810
 We could totally bring it into... Well, one of the left ones, I guess, would be the easiest.
 
-2987
+2939
 04:16:01,790 --> 04:16:03,150
 Just patch that shit in.
 
-2988
+2940
 04:16:07,530 --> 04:16:09,690
 And I guess it could all... Actually, yeah!
 
-2989
+2941
 04:16:09,970 --> 04:16:11,930
 It could all go into a drops chest.
 
-2990
+2942
 04:16:12,970 --> 04:16:13,330
 You know?
 
-2991
+2943
 04:16:13,730 --> 04:16:14,630
 Enemy drops.
 
-2992
+2944
 04:16:17,130 --> 04:16:18,410
 Because that's all it is.
 
-2993
+2945
 04:16:18,930 --> 04:16:21,590
 That's going to come out of the Orphan Crusher.
 
-2994
+2946
 04:16:23,110 --> 04:16:25,170
 Alright, we freaking did it.
 
-2995
+2947
 04:16:27,190 --> 04:16:28,070
 Look at that.
 
-2996
+2948
 04:16:28,490 --> 04:16:29,650
 Oh my goodness.
 
-2997
+2949
 04:16:30,310 --> 04:16:32,670
 I can't believe I fucking dug all this today.
 
-2998
+2950
 04:16:32,990 --> 04:16:34,050
 That is crazy.
 
-2999
+2951
 04:16:37,580 --> 04:16:39,920
 Now, this is going to be a pain when I finally put water in.
 
-3000
+2952
 04:16:41,440 --> 04:16:42,880
 But it is what it is.
 
-3001
+2953
 04:16:44,540 --> 04:16:50,400
 Let's start... Let's fill out some more of these over here.
 
-3002
+2954
 04:16:52,580 --> 04:16:54,520
 Time to grab some stuff.
 
-3003
+2955
 04:17:01,080 --> 04:17:03,000
 The glass we can keep a little of.
 
-3004
+2956
 04:17:03,160 --> 04:17:03,720
 Not too much.
 
-3005
+2957
 04:17:05,300 --> 04:17:06,080
 For now.
 
-3006
+2958
 04:17:06,700 --> 04:17:11,520
 Just sort of... Two stacks each.
 
-3007
+2959
 04:17:12,160 --> 04:17:13,240
 That's more than enough.
 
-3008
+2960
 04:17:18,420 --> 04:17:19,020
 Rails.
 
-3009
+2961
 04:17:19,580 --> 04:17:20,360
 Oh, yeah, right.
 
-3010
+2962
 04:17:22,500 --> 04:17:24,020
 I'm gonna need this.
 
-3011
+2963
 04:17:24,680 --> 04:17:26,640
 Do I need... Yeah, I need this.
 
-3012
+2964
 04:17:28,300 --> 04:17:29,340
 And this.
 
-3013
+2965
 04:17:29,720 --> 04:17:30,500
 Three stacks of this.
 
-3014
+2966
 04:17:30,920 --> 04:17:31,320
 Droppers.
 
-3015
+2967
 04:17:31,860 --> 04:17:34,200
 We're gonna need a lot of comparators.
 
-3016
+2968
 04:17:35,020 --> 04:17:35,620
 Repeaters.
 
-3017
+2969
 04:17:36,120 --> 04:17:36,720
 Torches.
 
-3018
+2970
 04:17:38,060 --> 04:17:39,440
 And hoppers, of course.
 
-3019
+2971
 04:17:40,480 --> 04:17:41,740
 Let's grab two stacks of those.
 
-3020
+2972
 04:17:43,080 --> 04:17:44,200
 What else do we need?
 
-3021
+2973
 04:17:46,100 --> 04:17:47,200
 That's pretty much it, I think.
 
-3022
+2974
 04:17:48,680 --> 04:17:49,100
 Observers.
 
-3023
+2975
 04:17:52,160 --> 04:17:52,820
 And stone.
 
-3024
+2976
 04:17:56,520 --> 04:17:58,000
 Probably the most important one, actually.
 
-3025
+2977
 04:17:58,840 --> 04:17:59,500
 There we go.
 
-3026
+2978
 04:18:00,900 --> 04:18:03,200
 So we all align them now.
 
-3027
+2979
 04:18:03,340 --> 04:18:04,060
 So here...
 
-3028
+2980
 04:18:11,230 --> 04:18:14,690
 I guess the easiest thing to do would be to make one and then one.
 
-3029
+2981
 04:18:16,470 --> 04:18:19,490
 And we have to do three on top of that.
 
-3030
+2982
 04:18:24,350 --> 04:18:25,690
 That's the initial setup.
 
-3031
+2983
 04:18:27,730 --> 04:18:28,250
 Here.
 
-3032
+2984
 04:18:29,010 --> 04:18:29,570
 There, there.
 
-3033
+2985
 04:18:32,690 --> 04:18:33,210
 Boom.
 
-3034
+2986
 04:18:36,580 --> 04:18:40,880
 I may also just use silk touch here so I don't create a bunch of cobblestone that I don't want.
 
-3035
+2987
 04:18:49,100 --> 04:18:49,740
 Like that.
 
-3036
+2988
 04:18:52,650 --> 04:18:59,630
 But then we're only going to take it to here, so we have access later for the... Oh, is this going to be a pain over here?
 
-3037
+2989
 04:19:02,190 --> 04:19:06,150
 Actually, we're also going to do this because this needs to be removed later anyway.
 
-3038
+2990
 04:19:06,890 --> 04:19:08,370
 We need to put the observers, right?
 
-3039
+2991
 04:19:11,310 --> 04:19:17,130
 Maybe I start by placing all of these next to each other and then keeping that on top up here.
 
-3040
+2992
 04:19:20,030 --> 04:19:21,010
 I actually like that.
 
-3041
+2993
 04:19:22,710 --> 04:19:24,730
 Meaning it's gonna end up looking like this.
 
-3042
+2994
 04:19:29,610 --> 04:19:31,310
 It's like 3D printing, you know?
 
-3043
+2995
 04:19:31,550 --> 04:19:34,610
 When you 3D print something, you have all these support stilts.
 
-3044
+2996
 04:19:35,090 --> 04:19:37,670
 Or supports inside the print that are to be removed later.
 
-3045
+2997
 04:19:37,750 --> 04:19:38,510
 This is what that is.
 
-3046
+2998
 04:19:39,590 --> 04:19:40,330
 You know what I'm saying?
 
-3047
+2999
 04:19:41,990 --> 04:19:44,290
 This is gonna make it so easy to put all these back later.
 
-3048
+3000
 04:19:59,760 --> 04:20:00,360
 Nice.
 
-3049
+3001
 04:20:02,620 --> 04:20:03,620
 Running out of stakes.
 
-3050
+3002
 04:20:06,080 --> 04:20:13,980
 It only took around 30 stakes of energy and nutrients to... and hard labor to get rid of all of this around me.
 
-3051
+3003
 04:20:14,660 --> 04:20:15,860
 Pretty impressive, right?
 
-3052
+3004
 04:20:18,100 --> 04:20:18,960
 Pretty neat.
 
-3053
+3005
 04:20:23,330 --> 04:20:24,090
 So here's the setup.
 
-3054
+3006
 04:20:25,290 --> 04:20:25,570
 There.
 
-3055
+3007
 04:20:27,730 --> 04:20:28,690
 And then one, two, three, four.
 
-3056
+3008
 04:20:28,870 --> 04:20:29,530
 One, two, three, four.
 
-3057
+3009
 04:20:29,610 --> 04:20:29,710
 Yeah.
 
-3058
+3010
 04:20:30,730 --> 04:20:32,150
 One, two, three, four.
 
-3059
+3011
 04:20:34,590 --> 04:20:35,070
 Ah, wait.
 
-3060
+3012
 04:20:35,190 --> 04:20:37,150
 This one goes and becomes a dropper.
 
-3061
+3013
 04:20:38,270 --> 04:20:38,850
 Like this.
 
-3062
+3014
 04:20:39,610 --> 04:20:43,530
 And then we do... one at the... here.
 
-3063
+3015
 04:20:43,750 --> 04:20:46,010
 One, two... No, whoa, whoa, whoa, whoa.
 
-3064
+3016
 04:20:46,110 --> 04:20:46,510
 What am I doing?
 
-3065
+3017
 04:20:46,630 --> 04:20:46,910
 What am I doing?
 
-3066
+3018
 04:20:47,070 --> 04:20:47,330
 What am I doing?
 
-3067
+3019
 04:20:47,870 --> 04:20:49,090
 Wait, did I just fuck this up over here?
 
-3068
+3020
 04:20:49,110 --> 04:20:49,390
 Hold on.
 
-3069
+3021
 04:20:50,610 --> 04:20:51,310
 No, I didn't.
 
-3070
+3022
 04:20:51,390 --> 04:20:51,610
 I didn't.
 
-3071
+3023
 04:20:51,750 --> 04:20:51,870
 Okay.
 
-3072
+3024
 04:20:53,790 --> 04:20:57,970
 It was supposed to be not on top of that, but here.
 
-3073
+3025
 04:20:59,050 --> 04:21:01,050
 This is the support still situation.
 
-3074
+3026
 04:21:01,550 --> 04:21:02,170
 Like that.
 
-3075
+3027
 04:21:05,370 --> 04:21:06,070
 There we go.
 
-3076
+3028
 04:21:06,390 --> 04:21:14,230
 And now... Let me see here.
 
-3077
+3029
 04:21:14,670 --> 04:21:15,090
 Whoops.
 
-3078
+3030
 04:21:22,000 --> 04:21:24,680
 How did I do it exactly, the outline?
 
-3079
+3031
 04:21:26,040 --> 04:21:28,440
 It's like a dog, but lying down on the side.
 
-3080
+3032
 04:21:28,580 --> 04:21:30,760
 Rotated 90 degrees anti-clockwise.
 
-3081
+3033
 04:21:34,380 --> 04:21:35,060
 Let me see.
 
-3082
+3034
 04:21:35,900 --> 04:21:36,300
 Right.
 
-3083
+3035
 04:21:41,940 --> 04:21:43,060
 Wait, let me see it again.
 
-3084
+3036
 04:21:44,400 --> 04:21:45,080
 One, two, three.
 
-3085
+3037
 04:21:54,950 --> 04:21:55,490
 Wait a minute.
 
-3086
+3038
 04:21:55,610 --> 04:21:56,830
 So here comes observer one.
 
-3087
+3039
 04:21:57,850 --> 04:21:58,630
 Observer two.
 
-3088
+3040
 04:22:00,770 --> 04:22:02,050
 This needs to be there.
 
-3089
+3041
 04:22:03,650 --> 04:22:09,010
 And I guess in here... these don't really need to be there.
 
-3090
+3042
 04:22:09,690 --> 04:22:10,990
 Did I fuck this up over here?
 
-3091
+3043
 04:22:12,870 --> 04:22:14,190
 Ah, I see why I did that.
 
-3092
+3044
 04:22:14,290 --> 04:22:15,930
 Because the bottom one doesn't need a support here.
 
-3093
+3045
 04:22:16,050 --> 04:22:18,110
 Because this one is going to point straight into the dropper.
 
-3094
+3046
 04:22:18,750 --> 04:22:19,970
 That's why I did it like that.
 
-3095
+3047
 04:22:22,270 --> 04:22:23,110
 Makes sense.
 
-3096
+3048
 04:22:29,170 --> 04:22:30,470
 I really hope I'm doing this right.
 
-3097
+3049
 04:22:30,530 --> 04:22:31,690
 I'm not gonna have to redo this later.
 
-3098
+3050
 04:22:33,170 --> 04:22:35,550
 I think my calculations here are on point.
 
-3099
+3051
 04:22:47,190 --> 04:22:47,890
 Good enough.
 
-3100
+3052
 04:22:50,770 --> 04:22:51,650
 Let's keep going.
 
-3101
+3053
 04:22:53,470 --> 04:22:53,950
 Next.
 
-3102
+3054
 04:22:54,230 --> 04:22:55,350
 Let's see how fast we can do it now.
 
-3103
+3055
 04:22:55,650 --> 04:22:55,770
 Here.
 
-3104
+3056
 04:22:56,870 --> 04:22:59,030
 On top of that, we're going to have one dropper.
 
-3105
+3057
 04:23:00,030 --> 04:23:02,270
 And behind this, I already forgot it, of course.
 
-3106
+3058
 04:23:03,130 --> 04:23:03,490
 There.
 
-3107
+3059
 04:23:06,370 --> 04:23:08,110
 One, two, three.
 
-3108
+3060
 04:23:11,350 --> 04:23:11,830
 There.
 
-3109
+3061
 04:23:13,210 --> 04:23:14,330
 Get rid of that one.
 
-3110
+3062
 04:23:25,240 --> 04:23:25,560
 Oops.
 
-3111
+3063
 04:23:26,660 --> 04:23:30,440
 That's definitely... Wait a minute.
 
-3112
+3064
 04:23:30,480 --> 04:23:31,660
 Am I fucking this up?
 
-3113
+3065
 04:23:31,700 --> 04:23:31,940
 No, no, no.
 
-3114
+3066
 04:23:32,000 --> 04:23:32,160
 I'm not.
 
-3115
+3067
 04:23:32,260 --> 04:23:32,620
 That's fine.
 
-3116
+3068
 04:23:33,480 --> 04:23:34,620
 This one stays up there.
 
-3117
+3069
 04:23:36,820 --> 04:23:38,280
 Why is this so hard to remember now?
 
-3118
+3070
 04:23:50,010 --> 04:23:50,590
 Look at that.
 
-3119
+3071
 04:23:50,830 --> 04:23:51,670
 Oh, wait, wait, something's wrong.
 
-3120
+3072
 04:23:51,730 --> 04:23:52,230
 No, no, it's fine.
 
-3121
+3073
 04:23:52,550 --> 04:23:55,190
 There should be two gaps here because there's going to be an extra block there.
 
-3122
+3074
 04:23:58,530 --> 04:24:08,850
 I guess we didn't really need to do that, but it's nice to have for, you know, if we need to change something later or get access in between these lines for whatever reason.
 
-3123
+3075
 04:24:09,410 --> 04:24:10,390
 Physical access, I mean.
 
-3124
+3076
 04:24:13,890 --> 04:24:14,630
 Okay, next one.
 
-3125
+3077
 04:24:17,290 --> 04:24:21,310
 So here, there, like this, let's not forget.
 
-3126
+3078
 04:24:23,810 --> 04:24:24,410
 Dropper.
 
-3127
+3079
 04:24:28,170 --> 04:24:30,190
 One, two, three.
 
-3128
+3080
 04:24:32,550 --> 04:24:33,750
 And down.
 
-3129
+3081
 04:24:35,230 --> 04:24:36,770
 And from the back here.
 
-3130
+3082
 04:24:52,540 --> 04:24:55,020
 Why do I always forget the way I just did this?
 
-3131
+3083
 04:24:58,400 --> 04:25:00,560
 Oh, this one is not supposed to be there yet.
 
-3132
+3084
 04:25:04,380 --> 04:25:05,320
 Are you kidding me?
 
-3133
+3085
 04:25:07,280 --> 04:25:08,500
 Head, legs.
 
-3134
+3086
 04:25:11,020 --> 04:25:11,460
 Right.
 
-3135
+3087
 04:25:11,780 --> 04:25:13,700
 I keep the top one there because it's a support.
 
-3136
+3088
 04:25:14,060 --> 04:25:14,600
 Of course.
 
-3137
+3089
 04:25:25,620 --> 04:25:27,820
 This one is like, I'm terrible with patterns, apparently.
 
-3138
+3090
 04:25:31,460 --> 04:25:33,760
 It's like the fourth time I'm trying to create the same dog.
 
-3139
+3091
 04:25:38,880 --> 04:25:39,700
 But it works.
 
-3140
+3092
 04:25:47,380 --> 04:25:48,060
 That's beautiful.
 
-3141
+3093
 04:25:49,340 --> 04:25:50,340
 And one last.
 
-3142
+3094
 04:25:50,620 --> 04:25:51,460
 But wait, no, two last.
 
-3143
+3095
 04:25:51,580 --> 04:25:52,120
 Two more, two more.
 
-3144
+3096
 04:26:00,000 --> 04:26:01,000
 Oh, you bastard.
 
-3145
+3097
 04:26:01,520 --> 04:26:03,460
 How about we go, uh, sleep?
 
-3146
+3098
 04:26:20,980 --> 04:26:23,680
 Look at how much cleaner this looks than the other setup we had.
 
-3147
+3099
 04:26:24,620 --> 04:26:29,480
 Where there were pairs of two and then one singular, and then pairs of two and one singular.
 
-3148
+3100
 04:26:29,960 --> 04:26:32,840
 It's also easier to remember how to build and shit, you know?
 
-3149
+3101
 04:26:33,400 --> 04:26:34,380
 I'm happy with this.
 
-3150
+3102
 04:26:36,340 --> 04:26:37,060
 Mucho happy.
 
-3151
+3103
 04:26:40,680 --> 04:26:41,120
 Here.
 
-3152
+3104
 04:26:41,860 --> 04:26:42,040
 One.
 
-3153
+3105
 04:26:42,600 --> 04:26:43,040
 Two.
 
-3154
+3106
 04:26:43,380 --> 04:26:43,700
 Three.
 
-3155
+3107
 04:26:46,410 --> 04:26:47,190
 Like that.
 
-3156
+3108
 04:26:47,970 --> 04:26:50,490
 We don't need this, we don't need that, we don't need that.
 
-3157
+3109
 04:26:52,530 --> 04:26:54,510
 Here, here, here, here.
 
-3158
+3110
 04:26:56,450 --> 04:26:59,210
 Here, here, here, here.
 
-3159
+3111
 04:26:59,810 --> 04:27:00,310
 Whoops.
 
-3160
+3112
 04:27:03,550 --> 04:27:05,510
 This one is not needed, of course.
 
-3161
+3113
 04:27:08,210 --> 04:27:08,730
 There.
 
-3162
+3114
 04:27:09,510 --> 04:27:11,050
 That's the dog I'm looking for.
 
-3163
+3115
 04:27:12,450 --> 04:27:13,890
 That's the dog I got in me.
 
-3164
+3116
 04:27:23,960 --> 04:27:25,020
 You've seen the dog, right?
 
-3165
+3117
 04:27:25,160 --> 04:27:27,160
 Look at the head and two legs here.
 
-3166
+3118
 04:27:27,500 --> 04:27:28,780
 But rotated 90 degrees.
 
-3167
+3119
 04:27:32,560 --> 04:27:34,200
 That's sort of the shape I'm going for here.
 
-3168
+3120
 04:27:36,200 --> 04:27:37,340
 I ran out of stone.
 
-3169
+3121
 04:27:43,000 --> 04:27:43,740
 Grabbing all that.
 
-3170
+3122
 04:27:51,680 --> 04:27:54,280
 Let's check on these, see if we can't repair the pickaxe a little bit.
 
-3171
+3123
 04:27:59,020 --> 04:28:00,340
 Come on, move that bar.
 
-3172
+3124
 04:28:01,180 --> 04:28:01,620
 Bastard!
 
-3173
+3125
 04:28:01,900 --> 04:28:02,700
 It's not moving.
 
-3174
+3126
 04:28:04,820 --> 04:28:05,720
 Ah, whatever.
 
-3175
+3127
 04:28:06,380 --> 04:28:08,400
 Oh, we also have... oh, iron.
 
-3176
+3128
 04:28:09,580 --> 04:28:10,020
 In.
 
-3177
+3129
 04:28:11,740 --> 04:28:12,040
 Okay.
 
-3178
+3130
 04:28:13,500 --> 04:28:15,120
 Now we gotta grab some more stone.
 
-3179
+3131
 04:28:22,020 --> 04:28:24,860
 This is quite the setup, huh?
 
-3180
+3132
 04:28:26,180 --> 04:28:34,520
 I'm also just noticing we could definitely use this space more efficiently if we were to not align all these perfectly.
 
-3181
+3133
 04:28:34,520 --> 04:28:36,460
 You see how there's room in between here?
 
-3182
+3134
 04:28:36,640 --> 04:28:39,240
 We could sort of indent them a little bit as we go along.
 
-3183
+3135
 04:28:39,640 --> 04:28:42,000
 That wouldn't look too bad either, honestly.
 
-3184
+3136
 04:28:42,820 --> 04:28:43,400
 You know?
 
-3185
+3137
 04:28:43,940 --> 04:28:45,100
 That could look pretty good.
 
-3186
+3138
 04:28:45,660 --> 04:28:48,460
 As long as we keep indenting the same amount, that would look super cool.
 
-3187
+3139
 04:28:49,480 --> 04:28:51,120
 Because this is a lot of empty space we have here.
 
-3188
+3140
 04:28:51,560 --> 04:28:54,040
 We can easily just fill that out with a couple extra, you know?
 
-3189
+3141
 04:28:56,780 --> 04:28:57,880
 Okay, let's do this one over here.
 
-3190
+3142
 04:29:06,140 --> 04:29:06,680
 Three.
 
-3191
+3143
 04:29:08,200 --> 04:29:08,740
 There.
 
-3192
+3144
 04:29:09,240 --> 04:29:09,700
 Boom boom.
 
-3193
+3145
 04:29:10,580 --> 04:29:11,400
 Don't eat this.
 
-3194
+3146
 04:29:11,500 --> 04:29:11,960
 Don't eat this.
 
-3195
+3147
 04:29:12,120 --> 04:29:12,720
 Don't eat this.
 
-3196
+3148
 04:29:13,200 --> 04:29:14,200
 Don't eat this.
 
-3197
+3149
 04:29:14,700 --> 04:29:15,460
 Don't eat it.
 
-3198
+3150
 04:29:16,360 --> 04:29:17,400
 Do not eat that.
 
-3199
+3151
 04:29:18,840 --> 04:29:19,660
 Bad for you.
 
-3200
+3152
 04:29:23,080 --> 04:29:24,320
 Look at that clean dog.
 
-3201
+3153
 04:29:26,320 --> 04:29:28,620
 That dog got made so fast.
 
-3202
+3154
 04:29:48,830 --> 04:29:49,310
 Yeah.
 
-3203
+3155
 04:29:49,310 --> 04:29:49,790
 Beautiful.
 
-3204
+3156
 04:30:02,490 --> 04:30:04,250
 Align all these, just a little bit.
 
-3205
+3157
 04:30:09,320 --> 04:30:09,720
 Okay.
 
-3206
+3158
 04:30:09,720 --> 04:30:10,780
 That was one side.
 
-3207
+3159
 04:30:12,320 --> 04:30:13,520
 Now we do the other side.
 
-3208
+3160
 04:30:15,680 --> 04:30:18,160
 Let's try to make it align the same way.
 
-3209
+3161
 04:30:18,300 --> 04:30:19,400
 So over here I start where?
 
-3210
+3162
 04:30:20,120 --> 04:30:23,380
 On the second from the top.
 
-3211
+3163
 04:30:24,440 --> 04:30:25,880
 And I go three on bottom.
 
-3212
+3164
 04:30:26,380 --> 04:30:27,300
 Ah, but wait, we have to be careful.
 
-3213
+3165
 04:30:27,520 --> 04:30:32,100
 One, two, three, and... Oh, shit, I can't.
 
-3214
+3166
 04:30:32,180 --> 04:30:33,060
 I gotta count this.
 
-3215
+3167
 04:30:34,140 --> 04:30:35,620
 So I'm from the outermost.
 
-3216
+3168
 04:30:35,950 --> 04:30:37,650
 One, two, three, four.
 
-3217
+3169
 04:30:38,890 --> 04:30:40,710
 One, two, three, four, five.
 
-3218
+3170
 04:30:43,050 --> 04:30:45,110
 One, two, three, four, five, here.
 
-3219
+3171
 04:30:52,690 --> 04:30:54,030
 One, two, three.
 
-3220
+3172
 04:31:11,730 --> 04:31:13,270
 Wait, I fucked that up.
 
-3221
+3173
 04:31:19,290 --> 04:31:20,330
 Where's the head of the dog?
 
-3222
+3174
 04:31:22,850 --> 04:31:24,190
 Already I fucked up the head.
 
-3223
+3175
 04:31:24,450 --> 04:31:25,630
 Wait, what the frick?
 
-3224
+3176
 04:31:28,350 --> 04:31:29,610
 Oh, this one stays, of course.
 
-3225
+3177
 04:31:29,790 --> 04:31:31,790
 I keep removing the top one for some reason.
 
-3226
+3178
 04:31:33,230 --> 04:31:34,230
 Why can't I place it?
 
-3227
+3179
 04:31:35,210 --> 04:31:35,590
 What?
 
-3228
+3180
 04:31:38,030 --> 04:31:38,450
 There.
 
-3229
+3181
 04:31:51,410 --> 04:31:52,090
 Dog.
 
-3230
+3182
 04:31:52,090 --> 04:31:52,770
 Leg.
 
-3231
+3183
 04:31:55,910 --> 04:31:57,170
 This is difficult.
 
-3232
+3184
 04:31:58,370 --> 04:31:59,710
 The fucking leg.
 
-3233
+3185
 04:32:01,510 --> 04:32:02,630
 Bro, I can't.
 
-3234
+3186
 04:32:04,290 --> 04:32:05,350
 What did I do?
 
-3235
+3187
 04:32:06,870 --> 04:32:08,570
 Oh, the dog started over here.
 
-3236
+3188
 04:32:08,690 --> 04:32:08,970
 That's right.
 
-3237
+3189
 04:32:09,750 --> 04:32:12,090
 Fucking two down, three across.
 
-3238
+3190
 04:32:15,790 --> 04:32:16,810
 Two down.
 
-3239
+3191
 04:32:20,190 --> 04:32:21,990
 And the three across is part of it, right.
 
-3240
+3192
 04:32:23,030 --> 04:32:23,810
 Jesus Christ.
 
-3241
+3193
 04:32:28,010 --> 04:32:29,370
 That doesn't look like a dog to me.
 
-3242
+3194
 04:32:29,830 --> 04:32:30,910
 Oh, because that one's gone.
 
-3243
+3195
 04:32:31,070 --> 04:32:31,450
 That's right.
 
-3244
+3196
 04:32:32,370 --> 04:32:33,090
 There it is.
 
-3245
+3197
 04:32:33,750 --> 04:32:34,090
 Phew!
 
-3246
+3198
 04:32:34,390 --> 04:32:35,090
 That was hard, man.
 
-3247
+3199
 04:32:37,050 --> 04:32:42,190
 The reverse dog is a... is a boss to be feared.
 
-3248
+3200
 04:32:42,850 --> 04:32:44,270
 This guy kicked my ass just now.
 
-3249
+3201
 04:32:58,440 --> 04:33:01,360
 Feels a little weird... dogging this way.
 
-3250
+3202
 04:33:03,560 --> 04:33:05,200
 I'm doing it with raw stone, too.
 
-3251
+3203
 04:33:06,620 --> 04:33:07,800
 Just raw dogging it.
 
-3252
+3204
 04:33:09,680 --> 04:33:12,440
 Okay, next one... Oh, wait, wait, something's wrong here.
 
-3253
+3205
 04:33:14,660 --> 04:33:16,480
 If I unlock... Wait a sec.
 
-3254
+3206
 04:33:16,620 --> 04:33:18,120
 If I unlock... Can that be true?
 
-3255
+3207
 04:33:22,780 --> 04:33:27,780
 If this is all aligned here... One, two, three, four, five.
 
-3256
+3208
 04:33:28,560 --> 04:33:29,520
 No, wait, what am I doing?
 
-3257
+3209
 04:33:30,060 --> 04:33:30,880
 This is part of it.
 
-3258
+3210
 04:33:31,040 --> 04:33:34,100
 One, two, three, four, five.
 
-3259
+3211
 04:33:36,140 --> 04:33:37,480
 That's the outermost one.
 
-3260
+3212
 04:33:37,820 --> 04:33:38,600
 It's this one.
 
-3261
+3213
 04:33:38,740 --> 04:33:40,460
 One, two, three, four, five.
 
-3262
+3214
 04:33:40,620 --> 04:33:41,420
 What the frick?
 
-3263
+3215
 04:33:42,200 --> 04:33:43,740
 How is this not getting aligned?
 
-3264
+3216
 04:33:44,540 --> 04:33:49,860
 Is it because one of my bottom ones are... messed up somehow?
 
-3265
+3217
 04:33:52,480 --> 04:33:56,260
 Ah, but I guess I'm starting off with something a little closer.
 
-3266
+3218
 04:33:56,980 --> 04:33:59,120
 I mean, not that it matters, honestly.
 
-3267
+3219
 04:33:59,280 --> 04:34:00,760
 Fuck it, we're gonna be indenting anyway.
 
-3268
+3220
 04:34:02,520 --> 04:34:03,700
 Yeah, whatever.
 
-3269
+3221
 04:34:04,780 --> 04:34:05,440
 Who cares?
 
-3270
+3222
 04:34:07,580 --> 04:34:08,220
 It's fine.
 
-3271
+3223
 04:34:12,940 --> 04:34:14,860
 See if we can do the inverse dock here.
 
-3272
+3224
 04:34:22,430 --> 04:34:23,990
 We keep the top one now.
 
-3273
+3225
 04:34:24,490 --> 04:34:25,370
 God damn it.
 
-3274
+3226
 04:34:26,770 --> 04:34:28,370
 Two down, three across.
 
-3275
+3227
 04:34:29,690 --> 04:34:32,430
 And then... There.
 
-3276
+3228
 04:34:33,430 --> 04:34:34,830
 That's the dog we're looking for.
 
-3277
+3229
 04:34:35,730 --> 04:34:37,070
 And what a dog it is.
 
-3278
+3230
 04:34:41,170 --> 04:34:43,390
 In fact, this is done in memory of Erika.
 
-3279
+3231
 04:34:45,270 --> 04:34:47,630
 A very brave dog that died down in the mines.
 
-3280
+3232
 04:34:49,210 --> 04:34:50,550
 It was quite the tragedy.
 
-3281
+3233
 04:34:50,830 --> 04:34:51,610
 Got blown to pieces.
 
-3282
+3234
 04:34:51,830 --> 04:34:52,610
 Yeah, guts everywhere.
 
-3283
+3235
 04:34:53,510 --> 04:34:54,890
 Erika's eyes and liver.
 
-3284
+3236
 04:34:55,810 --> 04:34:59,470
 You know, a bit of the brain matter just on the walls.
 
-3285
+3237
 04:34:59,610 --> 04:35:07,530
 It was honestly kind of nightmare-inducing in the moment, but... Yeah, rest in peace.
 
-3286
+3238
 04:35:12,210 --> 04:35:12,890
 Look at that.
 
-3287
+3239
 04:35:13,730 --> 04:35:17,450
 I should really be dogging these as well over here, because I haven't been dogging those.
 
-3288
+3240
 04:35:18,330 --> 04:35:19,130
 Let's dog them.
 
-3289
+3241
 04:35:27,290 --> 04:35:28,210
 Let me see here.
 
-3290
+3242
 04:35:51,190 --> 04:35:55,670
 Wait a minute, where's the... Wait, something's wrong here.
 
-3291
+3243
 04:35:58,790 --> 04:36:00,130
 What the fuck?
 
-3292
+3244
 04:36:02,410 --> 04:36:03,770
 Why are these like this?
 
-3293
+3245
 04:36:09,590 --> 04:36:10,990
 Did I calculate that right?
 
-3294
+3246
 04:36:11,250 --> 04:36:11,890
 Wait a sec.
 
-3295
+3247
 04:36:14,790 --> 04:36:15,310
 Here?
 
-3296
+3248
 04:36:17,630 --> 04:36:18,970
 Let me double check this.
 
-3297
+3249
 04:36:24,150 --> 04:36:24,790
 Is that right?
 
-3298
+3250
 04:36:25,030 --> 04:36:25,790
 Oh yeah, it is right.
 
-3299
+3251
 04:36:26,030 --> 04:36:26,170
 Okay.
 
-3300
+3252
 04:36:27,050 --> 04:36:27,710
 Looked funky.
 
-3301
+3253
 04:36:35,330 --> 04:36:36,670
 Just want to dog these, you know?
 
-3302
+3254
 04:36:46,050 --> 04:36:47,010
 That's almost a dog.
 
-3303
+3255
 04:36:51,570 --> 04:36:53,070
 Is that... a dog?
 
-3304
+3256
 04:36:55,690 --> 04:36:56,830
 Kind... almost a dog.
 
-3305
+3257
 04:36:58,370 --> 04:37:01,550
 It's hard to make a dog when you already have a... something else.
 
-3306
+3258
 04:37:02,090 --> 04:37:03,470
 The puking man, you know?
 
-3307
+3259
 04:37:04,410 --> 04:37:05,630
 Sort of suddenly became a dog.
 
-3308
+3260
 04:37:06,050 --> 04:37:08,730
 It's... It's weird stuff, man.
 
-3309
+3261
 04:37:11,710 --> 04:37:17,830
 Not to mention that dog only has... Oh, wait.
 
-3310
+3262
 04:37:18,090 --> 04:37:19,250
 It did need the central one.
 
-3311
+3263
 04:37:19,410 --> 04:37:19,690
 Fuck.
 
-3312
+3264
 04:37:31,210 --> 04:37:32,410
 Why am I so bad at this?
 
-3313
+3265
 04:37:35,890 --> 04:37:37,810
 You know what I'm really bad at?
 
-3314
+3266
 04:37:38,990 --> 04:37:39,790
 Copying a pattern.
 
-3315
+3267
 04:37:41,030 --> 04:37:43,710
 I see something over there, I try to recreate it, I can't do it.
 
-3316
+3268
 04:37:44,930 --> 04:37:46,730
 It's impossible for me.
 
-3317
+3269
 04:37:48,530 --> 04:37:49,390
 Just can't do it.
 
-3318
+3270
 04:37:52,300 --> 04:37:55,200
 I mean, I can, but it takes me a god-awful long time.
 
-3319
+3271
 04:37:56,780 --> 04:37:57,920
 The dark has been created.
 
-3320
+3272
 04:37:58,020 --> 04:37:58,360
 Look at that.
 
-3321
+3273
 04:38:00,320 --> 04:38:01,540
 It's a delicious sight.
 
-3322
+3274
 04:38:06,160 --> 04:38:08,560
 And now we do... this.
 
-3323
+3275
 04:38:10,840 --> 04:38:11,660
 Get me up there.
 
-3324
+3276
 04:38:12,920 --> 04:38:14,080
 It's getting a little dark here.
 
-3325
+3277
 04:38:14,100 --> 04:38:15,680
 Let's put some lights somewhere.
 
-3326
+3278
 04:38:20,780 --> 04:38:21,420
 Good.
 
-3327
+3279
 04:38:21,420 --> 04:38:23,500
 Now, let me adjust this to become a dog.
 
-3328
+3280
 04:38:27,720 --> 04:38:30,300
 That should also work properly.
 
-3329
+3281
 04:38:36,100 --> 04:38:39,140
 Oh, this one is kind of... funky.
 
-3330
+3282
 04:38:48,760 --> 04:38:50,040
 Look at my army of dogs.
 
-3331
+3283
 04:38:51,080 --> 04:38:52,260
 This one is missing its head.
 
-3332
+3284
 04:38:52,740 --> 04:38:53,400
 That's fine, though.
 
-3333
+3285
 04:38:55,260 --> 04:38:56,220
 We're gonna add it now.
 
-3334
+3286
 04:39:07,220 --> 04:39:08,740
 Should I put lights up here?
 
-3335
+3287
 04:39:15,440 --> 04:39:16,060
 That's fine.
 
-3336
+3288
 04:39:29,050 --> 04:39:29,910
 Not observer.
 
-3337
+3289
 04:39:30,170 --> 04:39:32,970
 I need... dropper.
 
-3338
+3290
 04:39:34,630 --> 04:39:36,170
 One, two, three.
 
-3339
+3291
 04:39:40,330 --> 04:39:41,170
 Like that.
 
-3340
+3292
 04:39:42,770 --> 04:39:44,030
 This guy goes away.
 
-3341
+3293
 04:39:44,210 --> 04:39:44,690
 This stays.
 
-3342
+3294
 04:39:45,930 --> 04:39:47,110
 Now remember the other... Oops.
 
-3343
+3295
 04:39:47,530 --> 04:39:48,350
 The other way here.
 
-3344
+3296
 04:39:48,630 --> 04:39:49,250
 See how fast I can.
 
-3345
+3297
 04:39:49,750 --> 04:39:50,450
 Do this!
 
-3346
+3298
 04:39:57,100 --> 04:39:59,320
 That's something... that's a fat dog.
 
-3347
+3299
 04:40:04,320 --> 04:40:06,180
 Wait, that's a long-legged dog.
 
-3348
+3300
 04:40:06,340 --> 04:40:07,400
 What the fuck, dude?
 
-3349
+3301
 04:40:13,000 --> 04:40:13,900
 There we go.
 
-3350
+3302
 04:40:14,920 --> 04:40:16,300
 Oh my god.
 
-3351
+3303
 04:40:18,640 --> 04:40:20,720
 I just can't do it.
 
-3352
+3304
 04:40:24,220 --> 04:40:26,020
 Oh my god.
 
-3353
+3305
 04:40:27,280 --> 04:40:29,700
 Oh, that's embarrassing, man.
 
-3354
+3306
 04:40:31,480 --> 04:40:35,800
 The worst part is the pattern I made myself, and I can't replicate it.
 
-3355
+3307
 04:40:36,380 --> 04:40:37,660
 The hell's going on here?
 
-3356
+3308
 04:40:38,480 --> 04:40:41,600
 I'm gonna cook some more stuff to make me feel better.
 
-3357
+3309
 04:40:42,200 --> 04:40:43,640
 Three of these gets cooked now.
 
-3358
+3310
 04:40:44,680 --> 04:40:45,080
 Boom.
 
-3359
+3311
 04:40:45,600 --> 04:40:46,100
 Boom.
 
-3360
+3312
 04:40:46,520 --> 04:40:47,700
 Come on, end, end, end.
 
-3361
+3313
 04:40:48,960 --> 04:40:49,360
 Whew!
 
-3362
+3314
 04:40:50,140 --> 04:40:50,540
 Man.
 
-3363
+3315
 04:40:53,860 --> 04:40:55,160
 Not easy being a gangster.
 
-3364
+3316
 04:41:04,590 --> 04:41:05,070
 Dropper.
 
-3365
+3317
 04:41:05,310 --> 04:41:05,790
 Boom.
 
-3366
+3318
 04:41:06,510 --> 04:41:06,990
 Here.
 
-3367
+3319
 04:41:10,070 --> 04:41:11,810
 One, two, three.
 
-3368
+3320
 04:41:12,710 --> 04:41:13,770
 Remove this shit.
 
-3369
+3321
 04:41:14,050 --> 04:41:14,710
 Nobody wants it.
 
-3370
+3322
 04:41:16,770 --> 04:41:17,250
 Hopper.
 
-3371
+3323
 04:41:18,610 --> 04:41:19,730
 And then this stays.
 
-3372
+3324
 04:41:20,110 --> 04:41:20,710
 Let's see, come on.
 
-3373
+3325
 04:41:20,950 --> 04:41:21,410
 We do it fast.
 
-3374
+3326
 04:41:22,330 --> 04:41:22,710
 One, two.
 
-3375
+3327
 04:41:23,210 --> 04:41:23,850
 One, two, one, two, three.
 
-3376
+3328
 04:41:24,150 --> 04:41:24,390
 Boom.
 
-3377
+3329
 04:41:24,770 --> 04:41:25,230
 Boom.
 
-3378
+3330
 04:41:26,230 --> 04:41:26,710
 Boom.
 
-3379
+3331
 04:41:27,210 --> 04:41:27,530
 Boom.
 
-3380
+3332
 04:41:27,650 --> 04:41:29,410
 Oh my god, I fucking nailed that.
 
-3381
+3333
 04:41:29,510 --> 04:41:31,010
 But I also really focused, actually.
 
-3382
+3334
 04:41:33,200 --> 04:41:34,180
 That was crazy.
 
-3383
+3335
 04:41:36,500 --> 04:41:38,020
 Maybe I'll make a cat in a second.
 
-3384
+3336
 04:41:39,380 --> 04:41:40,660
 Would you like to see a cat?
 
-3385
+3337
 04:41:42,280 --> 04:41:43,860
 I hope we get to see a cat today.
 
-3386
+3338
 04:41:45,300 --> 04:41:48,480
 I should probably go to bed as well.
 
-3387
+3339
 04:41:49,880 --> 04:41:50,700
 It's dark out.
 
-3388
+3340
 04:41:55,010 --> 04:41:55,790
 Wait, why?
 
-3389
+3341
 04:41:56,030 --> 04:41:57,450
 Why didn't I finish this?
 
-3390
+3342
 04:41:59,810 --> 04:42:00,410
 Whoops.
 
-3391
+3343
 04:42:02,010 --> 04:42:03,390
 This dog was incomplete.
 
-3392
+3344
 04:42:03,790 --> 04:42:04,910
 He didn't have any friends.
 
-3393
+3345
 04:42:18,190 --> 04:42:18,790
 Here?
 
-3394
+3346
 04:42:25,970 --> 04:42:28,290
 It's like I'm not even seeing blocks anymore.
 
-3395
+3347
 04:42:28,450 --> 04:42:38,470
 I'm just seeing, you know, white dress, red dress, ladies here, girls over there.
 
-3396
+3348
 04:42:40,350 --> 04:42:42,410
 I'm honestly not even seeing the Minecraft.
 
-3397
+3349
 04:42:42,590 --> 04:42:44,810
 I see the code behind the Minecraft right now.
 
-3398
+3350
 04:42:45,470 --> 04:42:46,430
 It's crazy.
 
-3399
+3351
 04:42:52,140 --> 04:42:53,060
 Put that over there.
 
-3400
+3352
 04:42:53,960 --> 04:42:54,980
 Wait, did I leave?
 
-3401
+3353
 04:42:55,200 --> 04:42:55,860
 What the frick?
 
-3402
+3354
 04:42:56,020 --> 04:42:56,740
 Oh, I forgot the yellow!
 
-3403
+3355
 04:42:56,940 --> 04:42:57,600
 Ooh, I see.
 
-3404
+3356
 04:43:01,880 --> 04:43:03,100
 So, one, two across here.
 
-3405
+3357
 04:43:07,720 --> 04:43:08,400
 One, two.
 
-3406
+3358
 04:43:09,320 --> 04:43:10,100
 One, two.
 
-3407
+3359
 04:43:10,640 --> 04:43:11,220
 And then one more.
 
-3408
+3360
 04:43:11,700 --> 04:43:12,240
 One, two.
 
-3409
+3361
 04:43:12,360 --> 04:43:12,940
 There we go.
 
-3410
+3362
 04:43:13,460 --> 04:43:13,740
 Boom!
 
-3411
+3363
 04:43:15,820 --> 04:43:19,980
 Boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom,
 
-3412
+3364
 04:43:19,980 --> 04:43:23,500
 boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom, And then,
 
-3413
+3365
 04:43:24,260 --> 04:43:27,300
 it's dropper time.
 
-3414
+3366
 04:43:28,340 --> 04:43:29,980
 I love it.
 
-3415
+3367
 04:43:31,500 --> 04:43:32,920
 One, two, three.
 
-3416
+3368
 04:43:33,340 --> 04:43:34,320
 Oh yeah, nice.
 
-3417
+3369
 04:43:38,510 --> 04:43:40,750
 Get rid of that, that, that, that, that.
 
-3418
+3370
 04:43:41,770 --> 04:43:42,510
 That's all we need!
 
-3419
+3371
 04:43:42,890 --> 04:43:43,510
 That's the head!
 
-3420
+3372
 04:43:44,610 --> 04:43:45,790
 It's that easy, actually.
 
-3421
+3373
 04:43:48,430 --> 04:43:49,310
 Look at the dog!
 
-3422
+3374
 04:43:50,150 --> 04:43:51,530
 Why didn't I do it like that before?
 
-3423
+3375
 04:43:52,810 --> 04:43:56,650
 I found the ultimate way to do it right when I'm nearing the end here.
 
-3424
+3376
 04:43:56,770 --> 04:43:57,210
 Very smart.
 
-3425
+3377
 04:43:59,350 --> 04:44:00,790
 That should have come a little earlier.
 
-3426
+3378
 04:44:03,310 --> 04:44:04,290
 I have no more stone.
 
-3427
+3379
 04:44:04,490 --> 04:44:04,850
 Shit.
 
-3428
+3380
 04:44:05,350 --> 04:44:06,370
 I think I have a bunch at home.
 
-3429
+3381
 04:44:08,800 --> 04:44:09,240
 Sleep!
 
-3430
+3382
 04:44:23,320 --> 04:44:24,040
 Uh-huh.
 
-3431
+3383
 04:44:24,920 --> 04:44:26,040
 Oh, no, I left it open!
 
-3432
+3384
 04:44:26,620 --> 04:44:27,340
 No, I didn't.
 
-3433
+3385
 04:44:27,720 --> 04:44:28,100
 Never mind.
 
-3434
+3386
 04:44:30,080 --> 04:44:30,820
 Does it matter?
 
-3435
+3387
 04:44:31,500 --> 04:44:32,600
 They can't get in anyway.
 
-3436
+3388
 04:44:36,550 --> 04:44:39,750
 Now I need... I need... What did I come back for?
 
-3437
+3389
 04:44:41,210 --> 04:44:42,050
 Oh yeah, stone.
 
-3438
+3390
 04:44:44,830 --> 04:44:46,230
 Oh nice, I got good stone.
 
-3439
+3391
 04:44:48,330 --> 04:44:48,750
 Wonderful.
 
-3440
+3392
 04:44:52,610 --> 04:44:53,730
 Leave one arrow here.
 
-3441
+3393
 04:45:01,320 --> 04:45:02,400
 That's fine right now.
 
-3442
+3394
 04:45:04,780 --> 04:45:05,220
 Right.
 
-3443
+3395
 04:45:12,700 --> 04:45:13,800
 Can I bring even more?
 
-3444
+3396
 04:45:18,980 --> 04:45:19,680
 I'll take it.
 
-3445
+3397
 04:45:22,290 --> 04:45:23,430
 Stuart, is that you?
 
-3446
+3398
 04:45:24,890 --> 04:45:27,590
 Let me see, what wares have you got?
 
-3447
+3399
 04:45:30,370 --> 04:45:31,750
 You've got new wares.
 
-3448
+3400
 04:45:35,510 --> 04:45:37,150
 Wait, fire coral?
 
-3449
+3401
 04:45:40,450 --> 04:45:41,430
 What is that?
 
-3450
+3402
 04:45:47,690 --> 04:45:48,890
 See you later, Stuart.
 
-3451
+3403
 04:45:49,270 --> 04:45:50,490
 I don't know what that is.
 
-3452
+3404
 04:45:51,450 --> 04:45:53,910
 You may keep that fire coral for yourself.
 
-3453
+3405
 04:45:54,270 --> 04:45:55,090
 To yourself.
 
-3454
+3406
 04:45:58,370 --> 04:46:00,370
 Oh, such a nice access path here now.
 
-3455
+3407
 04:46:00,590 --> 04:46:01,710
 Oh, beautiful.
 
-3456
+3408
 04:46:02,470 --> 04:46:03,230
 Feels amazing.
 
-3457
+3409
 04:46:09,310 --> 04:46:12,510
 Oh wait, I can just... Let's make a little thingy here.
 
-3458
+3410
 04:46:13,450 --> 04:46:14,730
 We can always get up again.
 
-3459
+3411
 04:46:15,310 --> 04:46:17,150
 What the... Oh no, you're not.
 
-3460
+3412
 04:46:18,150 --> 04:46:18,930
 Absolutely not.
 
-3461
+3413
 04:46:21,070 --> 04:46:23,010
 Not in this place, I can tell you that.
 
-3462
+3414
 04:46:34,050 --> 04:46:35,250
 Let's continue the dogs.
 
-3463
+3415
 04:46:37,710 --> 04:46:38,850
 Alright guys, are you ready?
 
-3464
+3416
 04:46:39,810 --> 04:46:40,630
 Oh wait, no.
 
-3465
+3417
 04:46:40,850 --> 04:46:44,390
 I have three more chances to beat my record.
 
-3466
+3418
 04:46:44,550 --> 04:46:45,350
 Dog any percent.
 
-3467
+3419
 04:46:49,250 --> 04:46:49,770
 Glitchless.
 
-3468
+3420
 04:46:58,550 --> 04:46:59,950
 Oops, I went a little too far.
 
-3469
+3421
 04:47:00,870 --> 04:47:03,310
 I take it a little too far with the dog sometimes here.
 
-3470
+3422
 04:47:03,710 --> 04:47:04,630
 I don't know why.
 
-3471
+3423
 04:47:06,490 --> 04:47:07,350
 Okay, here it comes.
 
-3472
+3424
 04:47:09,270 --> 04:47:10,790
 First, we start with the basics.
 
-3473
+3425
 04:47:12,390 --> 04:47:12,870
 Dropper.
 
-3474
+3426
 04:47:14,130 --> 04:47:15,990
 One, two, three.
 
-3475
+3427
 04:47:18,270 --> 04:47:19,490
 Here, there, there.
 
-3476
+3428
 04:47:20,010 --> 04:47:22,130
 Remove, remove, remove, remove.
 
-3477
+3429
 04:47:22,950 --> 04:47:23,430
 Go.
 
-3478
+3430
 04:47:24,510 --> 04:47:24,990
 Shit.
 
-3479
+3431
 04:47:26,070 --> 04:47:27,070
 Wait.
 
-3480
+3432
 04:47:28,010 --> 04:47:29,110
 Boom!
 
-3481
+3433
 04:47:29,450 --> 04:47:30,010
 Done.
 
-3482
+3434
 04:47:30,550 --> 04:47:31,370
 Hands off keyboard.
 
-3483
+3435
 04:47:32,250 --> 04:47:32,750
 Boom.
 
-3484
+3436
 04:47:33,350 --> 04:47:33,910
 Easy.
 
-3485
+3437
 04:48:00,540 --> 04:48:01,340
 Not bad.
 
-3486
+3438
 04:48:03,000 --> 04:48:05,180
 Man, we've been using a lot of stone for this.
 
-3487
+3439
 04:48:05,380 --> 04:48:06,080
 Holy shit.
 
-3488
+3440
 04:48:07,720 --> 04:48:12,460
 Also, can you believe that my calculations on all of these were actually spot on?
 
-3489
+3441
 04:48:14,580 --> 04:48:15,360
 Holy fuck.
 
-3490
+3442
 04:48:16,300 --> 04:48:17,460
 From the get-go, man.
 
-3491
+3443
 04:48:18,100 --> 04:48:19,180
 That almost never happens.
 
-3492
+3444
 04:48:22,020 --> 04:48:23,300
 I'm so happy about that.
 
-3493
+3445
 04:48:27,120 --> 04:48:29,580
 The measurements I made from the very start, incredible.
 
-3494
+3446
 04:48:30,800 --> 04:48:31,500
 Spot on.
 
-3495
+3447
 04:48:38,060 --> 04:48:39,460
 One, two, three.
 
-3496
+3448
 04:48:49,400 --> 04:48:50,340
 Boom, did it.
 
-3497
+3449
 04:48:51,840 --> 04:48:52,880
 Getting pretty good at it.
 
-3498
+3450
 04:49:03,570 --> 04:49:06,390
 I'm praying that I didn't make some kind of oversight in my design of the dog.
 
-3499
+3451
 04:49:09,750 --> 04:49:12,770
 So that I will have to remove a bunch of these later and then... Ugh.
 
-3500
+3452
 04:49:20,830 --> 04:49:22,870
 I guess reaching this up here is going to be a bit of a pain.
 
-3501
+3453
 04:49:23,150 --> 04:49:24,330
 I didn't think about that, actually.
 
-3502
+3454
 04:49:27,270 --> 04:49:27,790
 But whatever.
 
-3503
+3455
 04:49:29,970 --> 04:49:31,490
 The yellow needs to be ascended a little bit.
 
-3504
+3456
 04:49:49,150 --> 04:49:50,990
 You see how much space I'm wasting on the sides?
 
-3505
+3457
 04:49:51,970 --> 04:49:52,910
 I will change that.
 
-3506
+3458
 04:49:54,150 --> 04:49:56,010
 I just want to get this done fast here first.
 
-3507
+3459
 04:49:57,110 --> 04:49:57,890
 One, two, three.
 
-3508
+3460
 04:50:07,630 --> 04:50:08,810
 Why do I keep placing that?
 
-3509
+3461
 04:50:09,950 --> 04:50:11,530
 I haven't made a flawless dog yet.
 
-3510
+3462
 04:50:11,730 --> 04:50:13,330
 I have one more shot of a flawless dog.
 
-3511
+3463
 04:50:14,190 --> 04:50:15,030
 The last one.
 
-3512
+3464
 04:50:20,040 --> 04:50:23,960
 You know how you get ratings like A, S, D, and B in games and shit?
 
-3513
+3465
 04:50:24,480 --> 04:50:25,780
 So far I've got an A.
 
-3514
+3466
 04:50:25,880 --> 04:50:26,640
 It's the max.
 
-3515
+3467
 04:50:26,720 --> 04:50:27,580
 I haven't got an S yet.
 
-3516
+3468
 04:50:30,220 --> 04:50:31,600
 I have one more shot at that.
 
-3517
+3469
 04:50:33,920 --> 04:50:34,560
 I believe.
 
-3518
+3470
 04:50:45,520 --> 04:50:46,500
 Okay, here we go, here we go.
 
-3519
+3471
 04:50:59,220 --> 04:51:00,360
 Now we start here.
 
-3520
+3472
 04:51:05,040 --> 04:51:06,900
 Okay, the flawless dog coming in now.
 
-3521
+3473
 04:51:11,040 --> 04:51:12,240
 One, two, three.
 
-3522
+3474
 04:51:15,040 --> 04:51:16,860
 Boom, boom, boom, boom.
 
-3523
+3475
 04:51:20,820 --> 04:51:22,280
 Oh, he nailed it.
 
-3524
+3476
 04:51:22,400 --> 04:51:23,080
 He nailed it.
 
-3525
+3477
 04:51:23,200 --> 04:51:24,440
 Clutch, the last one.
 
-3526
+3478
 04:51:24,580 --> 04:51:25,720
 I fucking got it.
 
-3527
+3479
 04:51:25,860 --> 04:51:26,480
 Oh my god.
 
-3528
+3480
 04:51:26,660 --> 04:51:27,320
 Holy shit.
 
-3529
+3481
 04:51:27,500 --> 04:51:28,000
 I'm the best.
 
-3530
+3482
 04:51:28,240 --> 04:51:28,700
 Oh, wow.
 
-3531
+3483
 04:51:28,960 --> 04:51:29,280
 Gamer.
 
-3532
+3484
 04:51:30,560 --> 04:51:31,040
 Extraordinaire.
 
-3533
+3485
 04:51:32,120 --> 04:51:33,960
 The dog has been conquered.
 
-3534
+3486
 04:51:35,680 --> 04:51:36,580
 My goodness.
 
-3535
+3487
 04:51:38,540 --> 04:51:39,580
 That is incredible.
 
-3536
+3488
 04:51:40,380 --> 04:51:41,060
 Can he be stopped?
 
-3537
+3489
 04:51:41,240 --> 04:51:41,980
 I don't think so.
 
-3538
+3490
 04:51:51,370 --> 04:51:52,130
 We did it.
 
-3539
+3491
 04:51:53,350 --> 04:51:54,490
 The basic setup.
 
-3540
+3492
 04:51:55,510 --> 04:51:56,270
 Look at it.
 
-3541
+3493
 04:51:57,710 --> 04:51:58,570
 Look at it.
 
-3542
+3494
 04:52:00,610 --> 04:52:02,890
 I think it's time to remove that... What the frick?
 
-3543
+3495
 04:52:04,690 --> 04:52:05,830
 No, no, no, no, no, no, no.
 
-3544
+3496
 04:52:06,530 --> 04:52:09,330
 We're definitely gonna need some lights up here on the ceiling, I can tell you that.
 
-3545
+3497
 04:52:10,330 --> 04:52:11,790
 Look at this bullshit.
 
-3546
+3498
 04:52:13,770 --> 04:52:17,290
 Question is... I guess lanterns are the only way to hang lights from a ceiling.
 
-3547
+3499
 04:52:17,490 --> 04:52:18,090
 That's not true.
 
-3548
+3500
 04:52:18,540 --> 04:52:21,380
 We can use those blocks we did in the redstone lab.
 
-3549
+3501
 04:52:25,220 --> 04:52:26,260
 Let's think about that.
 
-3550
+3502
 04:52:26,880 --> 04:52:28,360
 How hard is it to make a lantern?
 
-3551
+3503
 04:52:28,540 --> 04:52:29,060
 Let's figure out.
 
-3552
+3504
 04:52:34,220 --> 04:52:35,380
 Shouldn't be that hard, right?
 
-3553
+3505
 04:52:37,180 --> 04:52:39,060
 It's a torch combined with something else.
 
-3554
+3506
 04:52:41,900 --> 04:52:43,080
 Let's also feed the cows.
 
-3555
+3507
 04:52:43,220 --> 04:52:43,680
 It's been a while.
 
-3556
+3508
 04:52:43,880 --> 04:52:44,800
 They need some good food.
 
-3557
+3509
 04:52:49,020 --> 04:52:49,420
 Wait.
 
-3558
+3510
 04:52:49,420 --> 04:52:49,820
 Okay.
 
-3559
+3511
 04:52:51,120 --> 04:52:51,520
 Eat.
 
-3560
+3512
 04:52:51,760 --> 04:52:52,820
 Eat, my cows.
 
-3561
+3513
 04:52:54,020 --> 04:52:54,660
 There you go.
 
-3562
+3514
 04:52:54,720 --> 04:52:55,240
 You can have some too.
 
-3563
+3515
 04:52:55,980 --> 04:52:57,240
 Go mate with someone out there.
 
-3564
+3516
 04:52:58,140 --> 04:52:58,800
 Have fun.
 
-3565
+3517
 04:53:05,320 --> 04:53:06,160
 Okay, let's see.
 
-3566
+3518
 04:53:10,580 --> 04:53:11,760
 What is the next step here?
 
-3567
+3519
 04:53:11,900 --> 04:53:12,780
 What did I want to do?
 
-3568
+3520
 04:53:12,880 --> 04:53:13,600
 Why did I come back here?
 
-3569
+3521
 04:53:14,520 --> 04:53:15,780
 I was done with that.
 
-3570
+3522
 04:53:16,380 --> 04:53:18,820
 Then I needed to... What did I fucking come back for?
 
-3571
+3523
 04:53:19,880 --> 04:53:21,280
 Oh, I got distracted by the cows.
 
-3572
+3524
 04:53:21,640 --> 04:53:22,080
 Shit.
 
-3573
+3525
 04:53:23,460 --> 04:53:25,560
 So I just finished the dogs.
 
-3574
+3526
 04:53:26,660 --> 04:53:28,480
 And I thought... Oh yeah, lanterns.
 
-3575
+3527
 04:53:28,780 --> 04:53:29,220
 Right.
 
-3576
+3528
 04:53:31,660 --> 04:53:32,100
 Lanterns.
 
-3577
+3529
 04:53:34,980 --> 04:53:35,780
 Iron Nuggets.
 
-3578
+3530
 04:53:35,980 --> 04:53:36,920
 I can totally do that.
 
-3579
+3531
 04:53:44,450 --> 04:53:44,890
 Boom.
 
-3580
+3532
 04:53:44,890 --> 04:53:47,010
 And was it just a torch?
 
-3581
+3533
 04:53:47,350 --> 04:53:47,990
 It is, okay.
 
-3582
+3534
 04:53:49,590 --> 04:53:53,230
 I have a bunch of torches in that room we were just in.
 
-3583
+3535
 04:53:56,150 --> 04:53:57,030
 23 lanterns.
 
-3584
+3536
 04:53:57,090 --> 04:53:58,570
 That should maybe be enough, actually.
 
-3585
+3537
 04:54:00,950 --> 04:54:04,610
 I need that, and then I need the scaffolding permits.
 
-3586
+3538
 04:54:05,810 --> 04:54:06,770
 Gotta go grab them.
 
-3587
+3539
 04:54:11,190 --> 04:54:13,710
 Now, this is definitely not going to be aligned properly up here.
 
-3588
+3540
 04:54:13,810 --> 04:54:16,250
 It's going to be... Actually, we can use these to align them.
 
-3589
+3541
 04:54:17,350 --> 04:54:18,050
 As a guide.
 
-3590
+3542
 04:54:18,190 --> 04:54:18,910
 We use these as a guide.
 
-3591
+3543
 04:54:19,710 --> 04:54:20,350
 That's genius.
 
-3592
+3544
 04:54:21,590 --> 04:54:22,350
 That's so smart.
 
-3593
+3545
 04:54:24,830 --> 04:54:25,550
 Check this out.
 
-3594
+3546
 04:54:25,810 --> 04:54:28,890
 We're going to go... Wait.
 
-3595
+3547
 04:54:33,890 --> 04:54:34,910
 No, not like that.
 
-3596
+3548
 04:54:35,450 --> 04:54:37,970
 We start here... like that.
 
-3597
+3549
 04:54:46,960 --> 04:54:47,680
 That's the first.
 
-3598
+3550
 04:54:52,980 --> 04:54:54,740
 I also have one here, I guess.
 
-3599
+3551
 04:54:56,160 --> 04:54:57,620
 I'm just gonna align these dogs.
 
-3600
+3552
 04:54:59,780 --> 04:55:01,980
 Make sure they have as much dog in them as the rest.
 
-3601
+3553
 04:55:03,800 --> 04:55:05,460
 This one is a little bit too much dog.
 
-3602
+3554
 04:55:05,660 --> 04:55:06,880
 We gotta keep him in check.
 
-3603
+3555
 04:55:09,100 --> 04:55:10,180
 Is that a spider right here?
 
-3604
+3556
 04:55:11,020 --> 04:55:12,500
 A drunk spider or something.
 
-3605
+3557
 04:55:13,220 --> 04:55:14,300
 Not sure what's going on there.
 
-3606
+3558
 04:55:19,210 --> 04:55:20,350
 The rest are lined.
 
-3607
+3559
 04:55:20,650 --> 04:55:21,090
 Beautiful.
 
-3608
+3560
 04:55:22,570 --> 04:55:23,710
 These are done cooking, too.
 
-3609
+3561
 04:55:31,530 --> 04:55:32,610
 Let me see the bar move.
 
-3610
+3562
 04:55:36,210 --> 04:55:39,230
 I'm not seeing... what the... Okay, maybe that doesn't work, then.
 
-3611
+3563
 04:55:42,110 --> 04:55:44,370
 I think it does work, I just don't see it for some reason.
 
-3612
+3564
 04:55:46,970 --> 04:55:47,630
 One at the end?
 
-3613
+3565
 04:55:47,710 --> 04:55:48,510
 Do we do one in the center?
 
-3614
+3566
 04:55:48,630 --> 04:55:49,630
 No, this should be enough, I think.
 
-3615
+3567
 04:55:50,030 --> 04:55:51,690
 We're gonna have more at the very end over there.
 
-3616
+3568
 04:56:02,350 --> 04:56:02,630
 Fuck.
 
-3617
+3569
 04:56:04,330 --> 04:56:05,090
 I had one job.
 
-3618
+3570
 04:56:11,490 --> 04:56:12,290
 Next.
 
-3619
+3571
 04:56:25,090 --> 04:56:26,110
 One lower.
 
-3620
+3572
 04:56:32,010 --> 04:56:32,330
 Fuck!
 
-3621
+3573
 04:56:32,690 --> 04:56:33,810
 Why is that so hard to do?
 
-3622
+3574
 04:56:33,950 --> 04:56:34,250
 Are you kidding?
 
-3623
+3575
 04:56:34,950 --> 04:56:35,410
 Straight up.
 
-3624
+3576
 04:56:36,090 --> 04:56:36,370
 Okay.
 
-3625
+3577
 04:56:36,870 --> 04:56:37,670
 Sit on the thing.
 
-3626
+3578
 04:56:38,130 --> 04:56:38,670
 Straight up.
 
-3627
+3579
 04:56:40,010 --> 04:56:40,490
 Nailed it.
 
-3628
+3580
 04:56:43,130 --> 04:56:45,370
 I probably should have put it here so I can jump between the two of them.
 
-3629
+3581
 04:56:47,390 --> 04:56:52,110
 Now I kind of messed it up, so... I'm gonna do one more here.
 
-3630
+3582
 04:56:57,300 --> 04:56:58,620
 God fucking dammit.
 
-3631
+3583
 04:57:03,000 --> 04:57:03,940
 Up, up, up, up, up.
 
-3632
+3584
 04:57:05,980 --> 04:57:06,580
 There we go.
 
-3633
+3585
 04:57:08,620 --> 04:57:09,120
 Straight up.
 
-3634
+3586
 04:57:09,260 --> 04:57:09,800
 Is that aligned?
 
-3635
+3587
 04:57:16,000 --> 04:57:17,160
 Oh, now we do the next one.
 
-3636
+3588
 04:57:22,560 --> 04:57:23,540
 Probably should go to bed here.
 
-3637
+3589
 04:57:31,320 --> 04:57:32,820
 Emergency escape.
 
-3638
+3590
 04:57:40,420 --> 04:57:41,940
 Straight up.
 
-3639
+3591
 04:57:43,720 --> 04:57:45,200
 Straight up.
 
-3640
+3592
 04:57:45,960 --> 04:57:46,580
 Nice.
 
-3641
+3593
 04:57:47,980 --> 04:57:48,820
 Yeah!
 
-3642
+3594
 04:57:54,980 --> 04:57:56,500
 Wait a minute, is this gonna interfere with the flow?
 
-3643
+3595
 04:57:56,760 --> 04:57:57,560
 The infinity flow?
 
-3644
+3596
 04:57:58,440 --> 04:57:59,520
 Let's see the clearance here.
 
-3645
+3597
 04:58:00,640 --> 04:58:01,780
 Water on top of that.
 
-3646
+3598
 04:58:01,980 --> 04:58:02,680
 No, we should be fine.
 
-3647
+3599
 04:58:04,080 --> 04:58:05,800
 Maybe a little bit annoying, but, you know, whatever.
 
-3648
+3600
 04:58:08,760 --> 04:58:10,400
 Uh, guys, will you please stop?
 
-3649
+3601
 04:58:10,700 --> 04:58:11,480
 Come on now.
 
-3650
+3602
 04:58:13,320 --> 04:58:14,560
 You're being really annoying.
 
-3651
+3603
 04:58:15,540 --> 04:58:16,660
 Okay, I'm gonna kill all of you.
 
-3652
+3604
 04:58:18,540 --> 04:58:19,060
 That's it.
 
-3653
+3605
 04:58:19,380 --> 04:58:20,000
 I've had enough.
 
-3654
+3606
 04:58:22,390 --> 04:58:23,150
 Kill him and then go to bed.
 
-3655
+3607
 04:58:49,460 --> 04:58:51,140
 Back into it we go.
 
-3656
+3608
 04:58:53,240 --> 04:58:55,620
 Just gonna make sure that these enemies don't spawn, you know?
 
-3657
+3609
 04:58:55,760 --> 04:58:56,720
 It's so annoying when they do.
 
-3658
+3610
 04:59:05,160 --> 04:59:06,180
 Wait, I can't tell.
 
-3659
+3611
 04:59:06,860 --> 04:59:07,300
 There.
 
-3660
+3612
 04:59:14,260 --> 04:59:15,720
 Oh, wait, there's no roof.
 
-3661
+3613
 04:59:24,530 --> 04:59:25,610
 There's no roof here.
 
-3662
+3614
 04:59:31,590 --> 04:59:32,510
 Get out of here.
 
-3663
+3615
 04:59:38,250 --> 04:59:38,770
 Okay.
 
-3664
+3616
 04:59:39,270 --> 04:59:40,070
 Other side.
 
-3665
+3617
 04:59:53,940 --> 04:59:54,860
 Beautiful.
 
-3666
+3618
 05:00:02,500 --> 05:00:04,900
 Let's do one here.
 
-3667
+3619
 05:00:33,120 --> 05:00:34,680
 Look at how pretty this is.
 
-3668
+3620
 05:00:35,120 --> 05:00:35,880
 Holy shit.
 
-3669
+3621
 05:00:36,020 --> 05:00:37,860
 Wait, what the... Oh!
 
-3670
+3622
 05:00:38,380 --> 05:00:40,180
 I didn't even align the dogs here.
 
-3671
+3623
 05:00:41,240 --> 05:00:41,900
 Hell crap.
 
-3672
+3624
 05:00:44,100 --> 05:00:45,600
 Probably should have counted the other side.
 
-3673
+3625
 05:00:47,920 --> 05:00:48,720
 Let's just do that.
 
-3674
+3626
 05:00:53,040 --> 05:00:57,780
 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
 
-3675
+3627
 05:01:01,360 --> 05:01:02,420
 One stake left.
 
-3676
+3628
 05:01:04,480 --> 05:01:04,880
 Okay.
 
-3677
+3629
 05:01:09,620 --> 05:01:12,020
 One, two, three... This time comes from the other side.
 
-3678
+3630
 05:01:12,740 --> 05:01:17,240
 One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve.
 
-3679
+3631
 05:01:22,460 --> 05:01:24,100
 This is the one we are going to align everything to.
 
-3680
+3632
 05:01:42,760 --> 05:01:43,740
 Build it over here.
 
-3681
+3633
 05:01:44,620 --> 05:01:45,900
 So it's there.
 
-3682
+3634
 05:01:48,080 --> 05:01:48,580
 Here.
 
-3683
+3635
 05:01:51,660 --> 05:01:53,040
 We can align that for sure.
 
-3684
+3636
 05:02:11,770 --> 05:02:13,130
 Running low on lanterns, though.
 
-3685
+3637
 05:02:17,630 --> 05:02:18,050
 There.
 
-3686
+3638
 05:02:29,930 --> 05:02:31,310
 Dammit, I almost had enough.
 
-3687
+3639
 05:02:33,170 --> 05:02:36,130
 But I do have some torches, and I also have some iron here, I believe.
 
-3688
+3640
 05:02:38,690 --> 05:02:39,630
 I do indeed.
 
-3689
+3641
 05:02:46,520 --> 05:02:47,160
 Fifteen.
 
-3690
+3642
 05:02:53,660 --> 05:02:56,560
 So the last two I should be able to do in between here.
 
-3691
+3643
 05:03:07,520 --> 05:03:08,160
 Here.
 
-3692
+3644
 05:03:10,380 --> 05:03:11,020
 Nice.
 
-3693
+3645
 05:03:19,550 --> 05:03:20,830
 Wait, did I line that even?
 
-3694
+3646
 05:03:22,830 --> 05:03:23,670
 I didn't.
 
-3695
+3647
 05:03:25,530 --> 05:03:26,630
 Good thing I just checked.
 
-3696
+3648
 05:03:28,990 --> 05:03:30,730
 Ooh, almost fucked this one up too.
 
-3697
+3649
 05:03:33,390 --> 05:03:35,530
 Alright then, alright then, alright then.
 
-3698
+3650
 05:03:37,010 --> 05:03:39,170
 Not bad, this looks pretty fucking sick, guys.
 
-3699
+3651
 05:03:40,850 --> 05:03:41,730
 Look at this.
 
-3700
+3652
 05:03:42,010 --> 05:03:43,490
 Ooh, shit, that's nice.
 
-3701
+3653
 05:03:44,350 --> 05:03:45,430
 That's real nice.
 
-3702
+3654
 05:03:46,780 --> 05:03:52,620
 Now I'm trying to think, what would look good on the edges here of the glass?
 
-3703
+3655
 05:03:59,720 --> 05:04:01,740
 Quartz, perhaps, on the edges?
 
-3704
+3656
 05:04:03,620 --> 05:04:07,740
 Oh man, I need to sort of make a small scale model of my situation.
 
-3705
+3657
 05:04:16,220 --> 05:04:17,320
 Also, I need more food.
 
-3706
+3658
 05:04:20,040 --> 05:04:20,800
 Cheers, everybody.
 
-3707
+3659
 05:04:20,940 --> 05:04:22,740
 Happy Thursday.
 
-3708
+3660
 05:04:23,000 --> 05:04:25,500
 Actually, it's Friday in 14 minutes for me.
 
-3709
+3661
 05:04:43,820 --> 05:04:44,840
 What was I doing back?
 
-3710
+3662
 05:04:44,920 --> 05:04:47,200
 Why do I always forget what I did when I come back?
 
-3711
+3663
 05:04:47,500 --> 05:04:48,180
 It's crazy.
 
-3712
+3664
 05:04:50,160 --> 05:04:53,080
 I went to get food, among other things.
 
-3713
+3665
 05:04:55,760 --> 05:04:57,700
 I don't have any good food, unfortunately.
 
-3714
+3666
 05:04:59,760 --> 05:05:01,660
 I really need to feed those cows more.
 
-3715
+3667
 05:05:03,000 --> 05:05:04,400
 I need to have more babies.
 
-3716
+3668
 05:05:05,600 --> 05:05:07,080
 This can't stand.
 
-3717
+3669
 05:05:08,180 --> 05:05:08,740
 Come on.
 
-3718
+3670
 05:05:09,700 --> 05:05:10,500
 Have sex.
 
-3719
+3671
 05:05:12,980 --> 05:05:13,780
 Go at it.
 
-3720
+3672
 05:05:15,300 --> 05:05:16,620
 You need to have babies.
 
-3721
+3673
 05:05:22,280 --> 05:05:23,500
 What are you doing in my house?
 
-3722
+3674
 05:05:25,100 --> 05:05:26,240
 You think you're a butcher?
 
-3723
+3675
 05:05:26,420 --> 05:05:28,160
 You're wrong, you're supposed to be a bookman.
 
-3724
+3676
 05:05:29,440 --> 05:05:30,180
 You asshole.
 
-3725
+3677
 05:05:39,340 --> 05:05:40,460
 That looks good.
 
-3726
+3678
 05:05:42,220 --> 05:05:44,100
 Nuggets... go in here.
 
-3727
+3679
 05:05:47,470 --> 05:05:49,650
 Honestly, my inventory has been immaculate today.
 
-3728
+3680
 05:05:49,890 --> 05:05:51,150
 We can all agree on that, I think.
 
-3729
+3681
 05:05:51,390 --> 05:05:53,770
 That is fucking phenomenal, what I've been doing here.
 
-3730
+3682
 05:05:55,930 --> 05:05:56,370
 Alright.
 
-3731
+3683
 05:05:57,130 --> 05:06:01,470
 Next up, we need to make small-scale models, that's right.
 
-3732
+3684
 05:06:01,970 --> 05:06:03,110
 Quartz, quartz, quartz.
 
-3733
+3685
 05:06:04,050 --> 05:06:05,930
 Now, do I have a shulker nearby?
 
-3734
+3686
 05:06:07,550 --> 05:06:08,790
 Or that sort of thing?
 
-3735
+3687
 05:06:09,930 --> 05:06:11,190
 Because I may need it.
 
-3736
+3688
 05:06:15,510 --> 05:06:16,590
 I need to grab one of them.
 
-3737
+3689
 05:06:27,950 --> 05:06:28,690
 Let's see here.
 
-3738
+3690
 05:06:30,910 --> 05:06:31,970
 I'm also trying to think.
 
-3739
+3691
 05:06:34,370 --> 05:06:36,350
 Ah, we gotta go with normal glass as the glass.
 
-3740
+3692
 05:06:36,810 --> 05:06:37,510
 There's no other way.
 
-3741
+3693
 05:06:37,630 --> 05:06:39,210
 We gotta be able to see through it, clearly.
 
-3742
+3694
 05:06:42,770 --> 05:06:43,890
 This doesn't belong here.
 
-3743
+3695
 05:06:51,730 --> 05:06:52,170
 Sure.
 
-3744
+3696
 05:06:54,410 --> 05:06:57,010
 We could also do wood on the sides.
 
-3745
+3697
 05:06:57,130 --> 05:07:02,690
 Is that... That's why we're testing this.
 
-3746
+3698
 05:07:03,330 --> 05:07:04,430
 That's why we're testing this.
 
-3747
+3699
 05:07:08,760 --> 05:07:10,000
 Don't need all that stone, though.
 
-3748
+3700
 05:07:10,800 --> 05:07:12,920
 And this glass is definitely not needed right now.
 
-3749
+3701
 05:07:14,740 --> 05:07:15,520
 There's this.
 
-3750
+3702
 05:07:16,360 --> 05:07:17,640
 Oh, that goes in here.
 
-3751
+3703
 05:07:18,460 --> 05:07:19,780
 Let's not forget these torches.
 
-3752
+3704
 05:07:20,600 --> 05:07:21,020
 Fill it up.
 
-3753
+3705
 05:07:27,040 --> 05:07:28,320
 So we... oh, yeah.
 
-3754
+3706
 05:07:29,160 --> 05:07:31,280
 Redstone stuff in here for now.
 
-3755
+3707
 05:07:35,000 --> 05:07:35,820
 Lanterns here.
 
-3756
+3708
 05:07:39,830 --> 05:07:42,250
 Stone, logs... We don't need that many, I think.
 
-3757
+3709
 05:07:42,750 --> 05:07:43,370
 Ah, maybe we do.
 
-3758
+3710
 05:07:44,470 --> 05:07:45,930
 Let's have two stacks of this.
 
-3759
+3711
 05:07:48,370 --> 05:07:54,350
 And now... Nether quartz... and glass.
 
-3760
+3712
 05:07:55,390 --> 05:07:57,650
 Let's all... Now, it's gonna be glass.
 
-3761
+3713
 05:07:58,510 --> 05:07:59,890
 There's no other way around it.
 
-3762
+3714
 05:08:00,730 --> 05:08:05,710
 Unless we do the top tinted... sides... normal.
 
-3763
+3715
 05:08:06,670 --> 05:08:08,010
 Ooh, that could look kinda cool.
 
-3764
+3716
 05:08:09,630 --> 05:08:13,470
 Let's go grab the glass from the lost chest we found in the brewing house.
 
-3765
+3717
 05:08:18,260 --> 05:08:24,220
 Can't believe that one's been lost for so long and I finally found it after 10,000 years.
 
-3766
+3718
 05:08:25,340 --> 05:08:27,120
 It was Monica all along.
 
-3767
+3719
 05:08:28,580 --> 05:08:31,760
 It was actually not me all along this time around.
 
-3768
+3720
 05:08:33,100 --> 05:08:37,880
 Show Wilbert the second who was previously fake Erica.
 
-3769
+3721
 05:08:38,020 --> 05:08:38,340
 You're free.
 
-3770
+3722
 05:08:38,520 --> 05:08:38,660
 Go.
 
-3771
+3723
 05:08:41,850 --> 05:08:43,310
 Oh my god, look at that tinted glass.
 
-3772
+3724
 05:08:44,970 --> 05:08:45,370
 Sick.
 
-3773
+3725
 05:08:47,210 --> 05:08:47,970
 And sand!
 
-3774
+3726
 05:08:48,490 --> 05:08:49,230
 Let's cook that.
 
-3775
+3727
 05:08:55,150 --> 05:08:56,650
 Yeah, cook that shit.
 
-3776
+3728
 05:08:57,790 --> 05:08:59,750
 God, am I glad I got all this to the glass back.
 
-3777
+3729
 05:09:01,290 --> 05:09:02,930
 Okay, guys, I need you to help me now.
 
-3778
+3730
 05:09:05,410 --> 05:09:06,710
 Actually, you're not gonna help me at all.
 
-3779
+3731
 05:09:07,810 --> 05:09:08,950
 I meant that rhetorically.
 
-3780
+3732
 05:09:10,070 --> 05:09:11,190
 Even though it wasn't a question.
 
-3781
+3733
 05:09:11,390 --> 05:09:12,770
 Actually, what I'm saying right now makes no sense.
 
-3782
+3734
 05:09:14,750 --> 05:09:15,370
 Check this out.
 
-3783
+3735
 05:09:16,270 --> 05:09:19,030
 I'm gonna make a decision now between three options.
 
-3784
+3736
 05:09:19,970 --> 05:09:20,490
 You ready?
 
-3785
+3737
 05:09:21,470 --> 05:09:22,150
 This is the first.
 
-3786
+3738
 05:09:26,180 --> 05:09:29,440
 Now, it's gonna look a little funky because it's like small scale, but you know.
 
-3787
+3739
 05:09:37,700 --> 05:09:38,060
 No.
 
-3788
+3740
 05:09:39,100 --> 05:09:39,460
 Yes.
 
-3789
+3741
 05:10:00,360 --> 05:10:01,400
 That's the first option.
 
-3790
+3742
 05:10:04,480 --> 05:10:04,900
 Okay.
 
-3791
+3743
 05:10:06,260 --> 05:10:07,140
 Here comes the second.
 
-3792
+3744
 05:10:16,380 --> 05:10:17,780
 Ah, we don't need to do this, actually.
 
-3793
+3745
 05:10:41,010 --> 05:10:41,870
 Wilbert, get away.
 
-3794
+3746
 05:10:42,830 --> 05:10:45,050
 You're not the real Wilbert anyway, get away from me!
 
-3795
+3747
 05:10:45,370 --> 05:10:46,470
 God damn it, Wilbert.
 
-3796
+3748
 05:10:47,210 --> 05:10:47,790
 Stay there.
 
-3797
+3749
 05:10:53,210 --> 05:10:55,270
 Maybe that's too much normal glass.
 
-3798
+3750
 05:11:10,460 --> 05:11:13,640
 Or maybe... a third option.
 
-3799
+3751
 05:11:14,880 --> 05:11:16,540
 Ooh, wait a sec, I have an idea.
 
-3800
+3752
 05:11:28,680 --> 05:11:30,700
 Maybe even... Ooh, dude, maybe Payne's here.
 
-3801
+3753
 05:11:31,300 --> 05:11:32,080
 On the edge.
 
-3802
+3754
 05:11:38,390 --> 05:11:39,270
 Oh, I forgot the roof.
 
-3803
+3755
 05:11:58,020 --> 05:11:59,540
 It's hard to see from here, you know?
 
-3804
+3756
 05:12:00,560 --> 05:12:01,420
 Also, I need food.
 
-3805
+3757
 05:12:01,620 --> 05:12:02,140
 Come on, guys.
 
-3806
+3758
 05:12:02,780 --> 05:12:03,140
 Reproduce.
 
-3807
+3759
 05:12:03,340 --> 05:12:04,460
 Make more babies, please.
 
-3808
+3760
 05:12:05,980 --> 05:12:07,300
 Daddy needs to eat.
 
-3809
+3761
 05:12:12,420 --> 05:12:13,980
 Once again, Stuart is hitting the bottle.
 
-3810
+3762
 05:12:15,340 --> 05:12:16,160
 What else is new?
 
-3811
+3763
 05:12:22,300 --> 05:12:23,420
 You can't have my fish.
 
-3812
+3764
 05:12:24,020 --> 05:12:24,800
 It's my fish.
 
-3813
+3765
 05:12:27,950 --> 05:12:28,810
 You heard me.
 
-3814
+3766
 05:12:30,870 --> 05:12:32,070
 Don't touch that salmon.
 
-3815
+3767
 05:12:35,090 --> 05:12:37,190
 I need taters... tater tots.
 
-3816
+3768
 05:12:39,330 --> 05:12:41,850
 Let's go to sleep and check out how this looks during the day.
 
-3817
+3769
 05:12:44,730 --> 05:12:45,450
 Where's my bed?
 
-3818
+3770
 05:12:50,810 --> 05:12:51,770
 I'm gonna sleep here.
 
-3819
+3771
 05:13:01,050 --> 05:13:01,990
 Let's have a look now, guys.
 
-3820
+3772
 05:13:17,250 --> 05:13:17,870
 I like that.
 
-3821
+3773
 05:13:20,840 --> 05:13:21,980
 I think I like that more.
 
-3822
+3774
 05:13:24,340 --> 05:13:30,780
 It's like a sunroof, you know, protects against the sun from above, but we still get the view through the window.
 
-3823
+3775
 05:13:31,160 --> 05:13:36,420
 And maybe with panes, obviously it's going to be cheaper, and maybe it'll even look better, too.
 
-3824
+3776
 05:13:38,240 --> 05:13:40,560
 Then again, actually, I'm not quite sure about that from a distance.
 
-3825
+3777
 05:13:49,180 --> 05:13:49,980
 Excuse me?
 
-3826
+3778
 05:13:53,400 --> 05:13:54,820
 Wait, he had a weird face.
 
-3827
+3779
 05:13:58,100 --> 05:13:59,960
 You know Will Smith, right?
 
-3828
+3780
 05:14:02,360 --> 05:14:04,200
 I bet you've also heard of Wal Smoth.
 
-3829
+3781
 05:14:05,120 --> 05:14:07,740
 That looked like Wal Smoth, but in a zombie form.
 
-3830
+3782
 05:14:09,220 --> 05:14:11,320
 I shit you not, it looked exactly like him.
 
-3831
+3783
 05:14:11,380 --> 05:14:12,500
 The face was all shrunk.
 
-3832
+3784
 05:14:13,020 --> 05:14:16,060
 His mouth was small, his nose was small, his eyes were small.
 
-3833
+3785
 05:14:17,300 --> 05:14:18,460
 Wait, who the fuck is that?
 
-3834
+3786
 05:14:22,140 --> 05:14:23,200
 There's a cat here?
 
-3835
+3787
 05:14:27,560 --> 05:14:29,880
 I just cooked my fucking fish.
 
-3836
+3788
 05:14:30,360 --> 05:14:32,380
 The last fish I had are now cooked.
 
-3837
+3789
 05:14:32,960 --> 05:14:35,240
 What the fuck are the chances, man?
 
-3838
+3790
 05:14:38,980 --> 05:14:39,540
 Whatever.
 
-3839
+3791
 05:14:42,660 --> 05:14:43,860
 I'll tame it later.
 
-3840
+3792
 05:14:46,700 --> 05:14:48,820
 I need nether... I need this.
 
-3841
+3793
 05:14:49,700 --> 05:14:50,600
 A lot of it.
 
-3842
+3794
 05:14:51,560 --> 05:14:53,060
 I forgot to bring the shulker.
 
-3843
+3795
 05:14:55,040 --> 05:14:57,240
 Don't forget, there's tinted glass in here.
 
-3844
+3796
 05:15:03,820 --> 05:15:08,300
 I think for sure we may have... enough space for whatever we're gonna do in here.
 
-3845
+3797
 05:15:08,400 --> 05:15:11,500
 I think I can safely make... the room.
 
-3846
+3798
 05:15:12,780 --> 05:15:13,580
 The room.
 
-3847
+3799
 05:15:14,320 --> 05:15:15,280
 It's happening now.
 
-3848
+3800
 05:15:15,900 --> 05:15:16,540
 Right now.
 
-3849
+3801
 05:15:22,180 --> 05:15:23,800
 These trees kinda block the view.
 
-3850
+3802
 05:15:23,940 --> 05:15:25,040
 We gotta get rid of these trees.
 
-3851
+3803
 05:15:26,720 --> 05:15:27,980
 That does not work for me.
 
-3852
+3804
 05:15:33,000 --> 05:15:35,700
 Let's make it... let's see here.
 
-3853
+3805
 05:15:38,880 --> 05:15:39,880
 Here.
 
-3854
+3806
 05:15:40,860 --> 05:15:41,540
 Boom.
 
-3855
+3807
 05:15:42,400 --> 05:15:43,000
 No.
 
-3856
+3808
 05:15:44,020 --> 05:15:44,800
 There.
 
-3857
+3809
 05:15:45,560 --> 05:15:46,220
 Boom.
 
-3858
+3810
 05:15:48,020 --> 05:15:51,000
 I should have brought my flying kit.
 
-3859
+3811
 05:15:51,540 --> 05:15:51,980
 Damn it.
 
-3860
+3812
 05:15:52,680 --> 05:15:54,540
 I really, really need that right now.
 
-3861
+3813
 05:15:56,340 --> 05:16:00,020
 The flying is going to be absolutely essential here.
 
-3862
+3814
 05:16:13,100 --> 05:16:14,300
 Yeah.
 
-3863
+3815
 05:16:14,300 --> 05:16:15,500
 Taters.
 
-3864
+3816
 05:16:16,280 --> 05:16:17,620
 Goes in my belly.
 
-3865
+3817
 05:16:20,060 --> 05:16:21,520
 Flying kit.
 
-3866
+3818
 05:16:31,140 --> 05:16:33,300
 Two minutes till Friday.
 
-3867
+3819
 05:16:37,740 --> 05:16:38,740
 Flying kit.
 
-3868
+3820
 05:16:39,060 --> 05:16:39,880
 Get it.
 
-3869
+3821
 05:16:40,980 --> 05:16:42,420
 I got it.
 
-3870
+3822
 05:16:48,160 --> 05:16:49,340
 Look at that.
 
-3871
+3823
 05:16:55,660 --> 05:16:57,740
 Oh, it looks so weird from up here.
 
-3872
+3824
 05:16:58,780 --> 05:17:00,760
 Holy shit, guys.
 
-3873
+3825
 05:17:01,300 --> 05:17:02,940
 Wow, this looks insane.
 
-3874
+3826
 05:17:03,920 --> 05:17:06,700
 What the fuck have we done?
 
-3875
+3827
 05:17:09,480 --> 05:17:11,500
 This may be illegal in some countries.
 
-3876
+3828
 05:17:26,760 --> 05:17:27,540
 Wait.
 
-3877
+3829
 05:17:28,380 --> 05:17:34,080
 What was the maximum... What is the roof at?
 
-3878
+3830
 05:17:35,640 --> 05:17:36,420
 Here.
 
-3879
+3831
 05:17:36,820 --> 05:17:38,200
 So right on top of that.
 
-3880
+3832
 05:17:38,900 --> 05:17:42,600
 Which means... One more.
 
-3881
+3833
 05:17:42,860 --> 05:17:43,280
 There.
 
-3882
+3834
 05:17:44,260 --> 05:17:44,520
 Right.
 
-3883
+3835
 05:17:46,780 --> 05:17:52,400
 No, actually... I'm looking straight at the roof.
 
-3884
+3836
 05:17:53,900 --> 05:17:54,680
 Now.
 
-3885
+3837
 05:17:57,030 --> 05:17:57,430
 There.
 
-3886
+3838
 05:17:57,430 --> 05:17:59,310
 And then this way.
 
-3887
+3839
 05:18:06,210 --> 05:18:07,570
 This may or may not look good.
 
-3888
+3840
 05:18:07,790 --> 05:18:08,270
 We'll have to see.
 
-3889
+3841
 05:18:09,610 --> 05:18:11,190
 This is a huge experiment.
 
-3890
+3842
 05:18:11,190 --> 05:18:12,830
 I have no idea how this is gonna look.
 
-3891
+3843
 05:18:39,380 --> 05:18:40,680
 No, don't do that.
 
-3892
+3844
 05:18:57,440 --> 05:19:04,240
 Look at that landing, though.
 
-3893
+3845
 05:19:04,800 --> 05:19:05,560
 That was pretty smooth.
 
-3894
+3846
 05:19:13,170 --> 05:19:16,290
 No, what the... how did that even happen?
 
-3895
+3847
 05:19:20,530 --> 05:19:21,810
 Can I do this faster?
 
-3896
+3848
 05:20:09,900 --> 05:20:11,360
 Yeah, stay in the sun, idiots.
 
-3897
+3849
 05:20:11,960 --> 05:20:12,540
 Good job.
 
-3898
+3850
 05:20:18,880 --> 05:20:20,820
 Look at you dumbasses following me.
 
-3899
+3851
 05:21:01,770 --> 05:21:02,810
 Sweet Jesus.
 
-3900
+3852
 05:21:05,870 --> 05:21:07,830
 This edge over here is going to be nuts looking.
 
-3901
+3853
 05:21:09,690 --> 05:21:11,470
 This may even just be glass.
 
-3902
+3854
 05:21:11,690 --> 05:21:12,550
 I'm trying to think.
 
-3903
+3855
 05:21:14,910 --> 05:21:15,430
 Nah.
 
-3904
+3856
 05:21:16,070 --> 05:21:17,750
 Let's try with the outline first.
 
-3905
+3857
 05:21:18,930 --> 05:21:19,970
 See how that feels.
 
-3906
+3858
 05:21:29,330 --> 05:21:32,870
 I guess it would have to come from... Actually, this is okay.
 
-3907
+3859
 05:21:33,110 --> 05:21:34,470
 We can always cover that up later somehow.
 
-3908
+3860
 05:21:43,750 --> 05:21:44,910
 I hate when that happens.
 
-3909
+3861
 05:21:56,660 --> 05:22:00,120
 I really should have brought one of those... scissors.
 
-3910
+3862
 05:22:01,320 --> 05:22:02,600
 Fuck me, dude.
 
-3911
+3863
 05:22:07,320 --> 05:22:08,220
 Okay, now.
 
-3912
+3864
 05:22:08,600 --> 05:22:08,980
 Here?
 
-3913
+3865
 05:22:14,140 --> 05:22:14,960
 Good enough.
 
-3914
+3866
 05:22:15,760 --> 05:22:16,960
 Maybe even do this.
 
-3915
+3867
 05:22:29,890 --> 05:22:30,270
 Huh?
 
-3916
+3868
 05:22:30,270 --> 05:22:31,130
 Not bad, eh?
 
-3917
+3869
 05:22:31,850 --> 05:22:32,830
 Rest becomes glass.
 
-3918
+3870
 05:22:35,810 --> 05:22:37,310
 Oh, this is going to be so sick.
 
-3919
+3871
 05:22:38,890 --> 05:22:40,650
 I think it's going to look better with glass here.
 
-3920
+3872
 05:22:41,110 --> 05:22:43,270
 Oh, wait, I should have done this one further that way, actually.
 
-3921
+3873
 05:22:45,890 --> 05:22:46,270
 Dang.
 
-3922
+3874
 05:22:46,850 --> 05:22:48,490
 Yeah, let's do it one further that way.
 
-3923
+3875
 05:22:50,270 --> 05:22:52,010
 This I am unhappy about.
 
-3924
+3876
 05:22:52,750 --> 05:22:55,430
 I had my doubts already when I was up here, but...
 
-3925
+3877
 05:23:11,500 --> 05:23:13,700
 That should also be aligned with the other one on the other side, yeah.
 
-3926
+3878
 05:23:51,340 --> 05:23:52,100
 Beautiful.
 
-3927
+3879
 05:24:01,660 --> 05:24:03,760
 Laciness... knows no limits.
 
-3928
+3880
 05:24:10,840 --> 05:24:11,280
 Okay.
 
-3929
+3881
 05:24:11,280 --> 05:24:13,040
 Now it's time to put in the glass.
 
-3930
+3882
 05:24:15,460 --> 05:24:18,660
 Now, paints, of course, would be so much cheaper here.
 
-3931
+3883
 05:24:21,180 --> 05:24:22,340
 Is that gonna look better?
 
-3932
+3884
 05:24:22,420 --> 05:24:24,480
 I have a feeling that's gonna look worse.
 
-3933
+3885
 05:24:25,960 --> 05:24:29,560
 Actually... Wait a sec, let me think.
 
-3934
+3886
 05:24:31,920 --> 05:24:33,180
 Is that gonna look worse?
 
-3935
+3887
 05:24:35,520 --> 05:24:37,720
 I like having a bit of, um...
 
-3936
+3888
 05:24:38,350 --> 05:24:39,190
 What do you call it?
 
-3937
+3889
 05:24:40,610 --> 05:24:45,470
 Levels, horizontal levels, like an indentation in the build, if you will.
 
-3938
+3890
 05:24:47,090 --> 05:24:47,430
 Right?
 
-3939
+3891
 05:24:47,630 --> 05:24:48,090
 Do you know what I mean?
 
-3940
+3892
 05:24:53,790 --> 05:24:57,270
 I think that would be really... Oh, no, wait, am I... Oh, I got the wrong height.
 
-3941
+3893
 05:24:57,310 --> 05:24:57,750
 Look at that.
 
-3942
+3894
 05:24:58,730 --> 05:25:00,410
 Oh, no, this one needs to be one higher.
 
-3943
+3895
 05:25:00,610 --> 05:25:00,770
 Whoops.
 
-3944
+3896
 05:25:03,270 --> 05:25:03,610
 Dang.
 
-3945
+3897
 05:25:06,840 --> 05:25:07,520
 Look at that.
 
-3946
+3898
 05:25:08,780 --> 05:25:09,820
 I fucked it up.
 
-3947
+3899
 05:25:12,520 --> 05:25:15,480
 I never do that sort of... Oh, did I collect all the... I didn't.
 
-3948
+3900
 05:25:16,320 --> 05:25:17,760
 You have to hurry to get that in a sec.
 
-3949
+3901
 05:25:35,240 --> 05:25:35,640
 There.
 
-3950
+3902
 05:25:40,080 --> 05:25:41,020
 Ah, shit.
 
-3951
+3903
 05:25:43,080 --> 05:25:43,740
 Not ideal.
 
-3952
+3904
 05:25:46,260 --> 05:25:51,040
 Why am I doing this when I can simply go down here and do it from here?
 
-3953
+3905
 05:26:13,000 --> 05:26:13,440
 There.
 
-3954
+3906
 05:26:13,440 --> 05:26:15,120
 Let's quickly grab these before they disappear.
 
-3955
+3907
 05:26:23,440 --> 05:26:23,880
 Nice.
 
-3956
+3908
 05:26:24,720 --> 05:26:27,660
 Look at all this extra room we have here if we have to expand these later.
 
-3957
+3909
 05:26:28,480 --> 05:26:28,920
 Beautiful.
 
-3958
+3910
 05:26:29,840 --> 05:26:31,440
 Or even other things in here, who knows.
 
-3959
+3911
 05:26:37,900 --> 05:26:42,060
 Just gonna have some lights for now, in case things go a little haywire.
 
-3960
+3912
 05:26:47,120 --> 05:26:48,440
 Let's test with some panes.
 
-3961
+3913
 05:26:57,480 --> 05:26:58,520
 I wanna see how this looks.
 
-3962
+3914
 05:27:01,380 --> 05:27:04,800
 I think we're gonna have to have multiple sort of columns along here.
 
-3963
+3915
 05:27:05,740 --> 05:27:06,260
 Perhaps.
 
-3964
+3916
 05:27:19,480 --> 05:27:24,960
 Oh man, clicking this in the exact spot all the way down is gonna be painful.
 
-3965
+3917
 05:27:26,660 --> 05:27:27,300
 Get it?
 
-3966
+3918
 05:27:31,430 --> 05:27:33,690
 Oh no, see, this is gonna be the worst.
 
-3967
+3919
 05:27:34,010 --> 05:27:36,330
 I guess if I walk in a straight line like this, that could be better.
 
-3968
+3920
 05:27:37,450 --> 05:27:37,990
 Let's see.
 
-3969
+3921
 05:27:38,770 --> 05:27:39,770
 Guys, I don't hate that.
 
-3970
+3922
 05:27:41,690 --> 05:27:42,550
 That's pretty good.
 
-3971
+3923
 05:27:44,730 --> 05:27:48,250
 But at a distance, it may look more clean to have the other option.
 
-3972
+3924
 05:27:54,490 --> 05:28:01,390
 I think having the smoothness of a full block is just gonna be way easier to deal with, too.
 
-3973
+3925
 05:28:02,690 --> 05:28:06,890
 And it's gonna fit with the roof more, because as far as I'm aware, you can't do horizontal panes, right?
 
-3974
+3926
 05:28:07,530 --> 05:28:08,450
 Like, lying down.
 
-3975
+3927
 05:28:09,130 --> 05:28:09,610
 Can you?
 
-3976
+3928
 05:28:11,270 --> 05:28:11,630
 No.
 
-3977
+3929
 05:28:12,530 --> 05:28:13,550
 No, no, you can't do that.
 
-3978
+3930
 05:28:15,270 --> 05:28:17,050
 Now, I'm gonna go with normal blocks.
 
-3979
+3931
 05:28:17,130 --> 05:28:20,610
 I don't wanna fuckin' sit here and click-spot my way through the entire wall.
 
-3980
+3932
 05:28:22,380 --> 05:28:23,520
 That's just not happening.
 
-3981
+3933
 05:28:25,540 --> 05:28:25,960
 Whoops.
 
-3982
+3934
 05:28:35,680 --> 05:28:36,240
 Damn it.
 
-3983
+3935
 05:28:39,060 --> 05:28:40,920
 Yeah, see, loose pains like that.
 
-3984
+3936
 05:28:42,340 --> 05:28:43,160
 What a pain.
 
-3985
+3937
 05:28:43,740 --> 05:28:45,960
 I'm not making that pun on purpose, I swear to god.
 
-3986
+3938
 05:28:46,080 --> 05:28:46,900
 It's just happening.
 
-3987
+3939
 05:28:50,100 --> 05:28:53,900
 So I think the best situation here is to just do half and then walk on the other half and do the rest.
 
-3988
+3940
 05:29:13,820 --> 05:29:15,260
 That's exactly what I need.
 
-3989
+3941
 05:29:16,460 --> 05:29:17,480
 How lovely is that?
 
-3990
+3942
 05:29:20,310 --> 05:29:22,630
 Oh, this needs to be... stone.
 
-3991
+3943
 05:29:51,100 --> 05:29:56,340
 Something I haven't thought about, though, is what to do over here when I'm sort of going over, you know?
 
-3992
+3944
 05:29:56,920 --> 05:29:58,740
 I guess I could terraform a little bit there.
 
-3993
+3945
 05:29:59,140 --> 05:30:00,440
 Change the landscape itself.
 
-3994
+3946
 05:30:01,960 --> 05:30:04,920
 Or... I can make some kind of stilts, you know?
 
-3995
+3947
 05:30:05,780 --> 05:30:07,060
 Both could look kind of cool.
 
-3996
+3948
 05:30:09,940 --> 05:30:12,800
 Maybe also make the roof a little bit less flat.
 
-3997
+3949
 05:30:12,960 --> 05:30:15,340
 Maybe I have some kind of structure to it with the glass on top.
 
-3998
+3950
 05:30:17,170 --> 05:30:19,750
 Make it look a little bit sci-fi-ish, in a way.
 
-3999
+3951
 05:30:20,110 --> 05:30:20,470
 You know what I mean?
 
-4000
+3952
 05:30:29,170 --> 05:30:29,770
 There we go.
 
-4001
+3953
 05:30:36,530 --> 05:30:40,930
 I mean, putting in that glass is gonna be... It's gonna take a while.
 
-4002
+3954
 05:30:45,990 --> 05:30:46,890
 You know what I'll do?
 
-4003
+3955
 05:30:47,050 --> 05:30:48,130
 I'll do one corner here.
 
-4004
+3956
 05:30:48,450 --> 05:30:49,990
 Because that's what I did in the little demo.
 
-4005
+3957
 05:30:57,950 --> 05:30:58,690
 Tinted glass.
 
-4006
+3958
 05:31:02,530 --> 05:31:02,970
 Hmm.
 
-4007
+3959
 05:31:09,290 --> 05:31:09,930
 Oh, wait.
 
-4008
+3960
 05:31:10,210 --> 05:31:11,170
 It's the silly song.
 
-4009
+3961
 05:31:20,220 --> 05:31:24,260
 I have to see the entirety of this thing on one corner before I can decide if I like it.
 
-4010
+3962
 05:31:31,160 --> 05:31:32,280
 Just one corner, though.
 
-4011
+3963
 05:32:02,930 --> 05:32:03,690
 There we go.
 
-4012
+3964
 05:32:04,810 --> 05:32:06,430
 You know what's fitting about these as well?
 
-4013
+3965
 05:32:07,470 --> 05:32:08,610
 Light's not gonna get in, right?
 
-4014
+3966
 05:32:08,750 --> 05:32:10,830
 So it makes sense to hang lanterns on them.
 
-4015
+3967
 05:32:10,930 --> 05:32:14,190
 I hope I can hang lanterns on glass like this.
 
-4016
+3968
 05:32:15,490 --> 05:32:16,710
 Maybe I can't, actually.
 
-4017
+3969
 05:32:16,930 --> 05:32:17,610
 I've never tried.
 
-4018
+3970
 05:32:19,650 --> 05:32:22,090
 Glass has weird ways of being weird, so I don't know.
 
-4019
+3971
 05:32:22,310 --> 05:32:23,150
 Maybe you can't.
 
-4020
+3972
 05:32:30,960 --> 05:32:31,460
 Okay.
 
-4021
+3973
 05:32:32,000 --> 05:32:32,960
 Let's have a look at this.
 
-4022
+3974
 05:32:33,320 --> 05:32:34,900
 I gotta remove a tree here, though.
 
-4023
+3975
 05:32:35,760 --> 05:32:38,780
 This tree is massive and frickin' annoying.
 
-4024
+3976
 05:32:38,900 --> 05:32:39,740
 I kinda wanna burn it.
 
-4025
+3977
 05:32:41,580 --> 05:32:42,080
 Yikes.
 
-4026
+3978
 05:32:42,740 --> 05:32:44,340
 That's disgusting to look at.
 
-4027
+3979
 05:32:46,080 --> 05:32:48,600
 Look at all these trees just floating like criminals.
 
-4028
+3980
 05:32:52,340 --> 05:32:53,140
 Not okay.
 
-4029
+3981
 05:33:08,710 --> 05:33:10,050
 Is this a shitty axe or something?
 
-4030
+3982
 05:33:10,190 --> 05:33:10,870
 Oh yeah, it is, okay.
 
-4031
+3983
 05:33:11,550 --> 05:33:12,650
 That explains the speed.
 
-4032
+3984
 05:33:23,370 --> 05:33:24,990
 Oh god, I hate this.
 
-4033
+3985
 05:33:25,110 --> 05:33:29,550
 This is my least favorite part of all of Minecraft, is getting rid of trees like this.
 
-4034
+3986
 05:33:29,630 --> 05:33:32,050
 It makes my blood fucking boil.
 
-4035
+3987
 05:33:37,070 --> 05:33:41,910
 I just want to laser point and just, with a million watts, and just fucking burn this shit to the ground.
 
-4036
+3988
 05:33:43,290 --> 05:33:44,130
 From a distance.
 
-4037
+3989
 05:33:44,370 --> 05:33:45,950
 So I don't have to get close to it and touch it.
 
-4038
+3990
 05:33:47,190 --> 05:33:48,310
 Because it's that disgusting.
 
-4039
+3991
 05:33:53,990 --> 05:33:57,130
 They're nice to look at, but other than that... Nope.
 
-4040
+3992
 05:33:59,230 --> 05:33:59,930
 It ain't it.
 
-4041
+3993
 05:34:03,380 --> 05:34:04,460
 I can't even see if there's more.
 
-4042
+3994
 05:34:04,560 --> 05:34:04,840
 Is there more?
 
-4043
+3995
 05:34:07,360 --> 05:34:10,280
 Look at that little piece of shit wood up there.
 
-4044
+3996
 05:34:10,340 --> 05:34:10,660
 You see that?
 
-4045
+3997
 05:34:13,200 --> 05:34:13,780
 What is that?
 
-4046
+3998
 05:34:17,580 --> 05:34:19,220
 Is that actually a piece of wood?
 
-4047
+3999
 05:34:20,300 --> 05:34:21,060
 It's dirt?
 
-4048
+4000
 05:34:23,360 --> 05:34:23,680
 Huh?
 
-4049
+4001
 05:34:26,000 --> 05:34:26,880
 How did that get there?
 
-4050
+4002
 05:34:30,140 --> 05:34:31,280
 That tree should disappear.
 
-4051
+4003
 05:34:32,780 --> 05:34:33,840
 This tree was made of dirt.
 
-4052
+4004
 05:34:36,480 --> 05:34:37,360
 A dirt tree.
 
-4053
+4005
 05:34:44,920 --> 05:34:45,240
 Yeah.
 
-4054
+4006
 05:34:48,480 --> 05:34:50,140
 Let's have a look at it from the outside now.
 
-4055
+4007
 05:34:50,480 --> 05:34:51,940
 Ah, wait, wait, we gotta do one corner here.
 
-4056
+4008
 05:35:09,080 --> 05:35:12,380
 Look at that creeper down there thinking he can go in here and destroy all my hard work.
 
-4057
+4009
 05:35:15,220 --> 05:35:17,160
 Did I just sound Australian without trying?
 
-4058
+4010
 05:35:33,700 --> 05:35:34,920
 That's a good enough for one corner.
 
-4059
+4011
 05:35:41,860 --> 05:35:42,660
 Let's go to sleep.
 
-4060
+4012
 05:35:50,400 --> 05:35:51,820
 I'm that lazy, I'm sorry.
 
-4061
+4013
 05:36:07,840 --> 05:36:08,940
 The creeper's still there.
 
-4062
+4014
 05:36:12,430 --> 05:36:13,990
 Oh shit, I have no arrows left.
 
-4063
+4015
 05:36:27,210 --> 05:36:30,430
 He's not able to see me through the... window?
 
-4064
+4016
 05:36:30,690 --> 05:36:31,030
 Huh.
 
-4065
+4017
 05:36:34,070 --> 05:36:34,710
 That's funny.
 
-4066
+4018
 05:36:40,680 --> 05:36:41,780
 You saw me now, though.
 
-4067
+4019
 05:36:42,020 --> 05:36:42,180
 Yeah.
 
-4068
+4020
 05:36:52,420 --> 05:36:52,900
 Nice.
 
-4069
+4021
 05:36:54,400 --> 05:36:55,140
 Good shit.
 
-4070
+4022
 05:37:19,500 --> 05:37:21,020
 Man, have I destroyed blocks today.
 
-4071
+4023
 05:37:21,160 --> 05:37:21,840
 Holy crap.
 
-4072
+4024
 05:37:31,840 --> 05:37:35,380
 While that tree is being demolished on its own, let's just go over here and continue there.
 
-4073
+4025
 05:37:42,980 --> 05:37:45,360
 As soon as this corner is done, we're going to take a look at it from a distance.
 
-4074
+4026
 05:38:05,940 --> 05:38:06,900
 Okay.
 
-4075
+4027
 05:38:07,160 --> 05:38:07,740
 Ready?
 
-4076
+4028
 05:38:13,460 --> 05:38:14,540
 Hmm.
 
-4077
+4029
 05:38:15,080 --> 05:38:15,540
 Hmm.
 
-4078
+4030
 05:38:18,960 --> 05:38:20,800
 Not bad, I guess.
 
-4079
+4031
 05:38:24,240 --> 05:38:25,120
 Looks decent.
 
-4080
+4032
 05:38:25,560 --> 05:38:36,780
 I think if I make the roof a little more nuanced by putting on, like, maybe adding some elevation differences across, you know, maybe something like a trapezoid, like this.
 
-4081
+4033
 05:38:38,200 --> 05:38:38,780
 You know?
 
-4082
+4034
 05:38:38,960 --> 05:38:44,020
 With the glass going up like that, and then a little bit more flat with beams across, and then down again over there.
 
-4083
+4035
 05:38:44,840 --> 05:38:46,280
 I think we could make something cool.
 
-4084
+4036
 05:38:46,380 --> 05:38:48,220
 Also more vertical beams down here.
 
-4085
+4037
 05:38:50,820 --> 05:38:51,260
 Yeah.
 
-4086
+4038
 05:38:51,590 --> 05:38:53,790
 Need some kind of structure on top.
 
-4087
+4039
 05:38:53,970 --> 05:39:01,690
 Maybe, actually, maybe because it comes out of the mountain this way, it bends down like this and then down like that towards this beam there.
 
-4088
+4040
 05:39:03,390 --> 05:39:04,390
 I can see that.
 
-4089
+4041
 05:39:06,730 --> 05:39:08,010
 And that would be pretty cool.
 
-4090
+4042
 05:39:09,490 --> 05:39:12,990
 And then over the... I think this corner over here is going to look mad cool.
 
-4091
+4043
 05:39:19,230 --> 05:39:20,350
 Like this corner here.
 
-4092
+4044
 05:39:22,250 --> 05:39:23,690
 That's gonna look so sick.
 
-4093
+4045
 05:39:29,130 --> 05:39:29,990
 And there it is.
 
-4094
+4046
 05:39:35,050 --> 05:39:42,650
 All of that today... Let me get to a high spot.
 
-4095
+4047
 05:40:02,840 --> 05:40:05,040
 Man, that looks fucking sick.
 
-4096
+4048
 05:40:07,080 --> 05:40:09,900
 It's not even done, and it kind of looks crazy already.
 
-4097
+4049
 05:40:20,560 --> 05:40:26,060
 All of that just for my little house with 18 boxes of loot.
 
-4098
+4050
 05:40:44,910 --> 05:40:46,210
 Not too shabby, eh?
 
-4099
+4051
 05:40:55,410 --> 05:41:00,690
 Man, the transformation from the beginning of this dream to now was crazy.
 
-4100
+4052
 05:41:05,030 --> 05:41:06,370
 Oh, another eat brick.
 
-4101
+4053
 05:41:06,870 --> 05:41:07,250
 Oh, yeah.
 
-4102
+4054
 05:41:07,830 --> 05:41:08,390
 Let's get rid of that.
 
-4103
+4055
 05:41:09,550 --> 05:41:10,070
 There.
 
-4104
+4056
 05:41:13,500 --> 05:41:15,180
 How long have we been live anyway?
 
-4105
+4057
 05:41:18,100 --> 05:41:18,860
 10 hours.
 
-4106
+4058
 05:41:22,660 --> 05:41:24,980
 You flew across the country while I was streaming?
 
-4107
+4059
 05:41:25,120 --> 05:41:26,080
 That's kind of cool, man.
 
-4108
+4060
 05:41:27,680 --> 05:41:28,340
 In the US?
 
-4109
+4061
 05:41:28,740 --> 05:41:31,600
 Where did you fly from and where did you fly to, if you don't mind me asking.
 
-4110
+4062
 05:41:35,040 --> 05:41:36,900
 Kind of a short stream.
 
-4111
+4063
 05:41:41,420 --> 05:41:43,780
 That was such low-hanging fruit and it still made me laugh.
 
-4112
+4064
 05:41:48,020 --> 05:41:48,920
 Second longest stream?
 
-4113
+4065
 05:41:49,080 --> 05:41:49,660
 I think so, yeah.
 
-4114
+4066
 05:41:50,300 --> 05:41:51,500
 Longest was Undertale.
 
-4115
+4067
 05:42:03,920 --> 05:42:14,600
 By the way, I'm intentionally speaking a little lower because it's quite late where I live and I have neighbors and I don't want to disturb them on a Thursday night.
 
-4116
+4068
 05:42:17,560 --> 05:42:18,680
 Also, I'm a little tired.
 
-4117
+4069
 05:42:34,810 --> 05:42:36,130
 That's a good fucking question.
 
-4118
+4070
 05:42:36,590 --> 05:42:37,770
 The Rockets for Elytra?
 
-4119
+4071
 05:42:39,750 --> 05:42:44,430
 I'm trying to think in which scenario I would ever... No, I don't think I would have figured that out.
 
-4120
+4072
 05:42:44,530 --> 05:42:45,470
 At least not yet.
 
-4121
+4073
 05:42:46,590 --> 05:42:53,630
 Because how the... Why would you... I don't see when... Why would ever... Yeah, I don't think I ever would have crafted the Rockets.
 
-4122
+4074
 05:42:55,620 --> 05:42:58,640
 Because I think I tried them once and they flew up and did some fireworks.
 
-4123
+4075
 05:42:58,840 --> 05:42:59,560
 And I was like, okay, cool.
 
-4124
+4076
 05:42:59,640 --> 05:43:00,980
 I would never touch that item again.
 
-4125
+4077
 05:43:01,460 --> 05:43:02,040
 I don't think.
 
-4126
+4078
 05:43:05,520 --> 05:43:08,520
 Maybe the flight time tooltip for rockets would give it away.
 
-4127
+4079
 05:43:09,840 --> 05:43:11,420
 Actually... Maybe you're right.
 
-4128
+4080
 05:43:11,640 --> 05:43:12,380
 I didn't think about that.
 
-4129
+4081
 05:43:14,460 --> 05:43:14,820
 True.
 
-4130
+4082
 05:43:15,460 --> 05:43:16,600
 Maybe that would have given it away.
 
-4131
+4083
 05:43:16,940 --> 05:43:17,700
 That's hard to tell.
 
-4132
+4084
 05:43:17,820 --> 05:43:18,700
 You can never tell, I guess.
 
-4133
+4085
 05:43:20,320 --> 05:43:23,920
 Regarding other things I've been spoiled on by the wrap-up stream, kind of a lot of things.
 
-4134
+4086
 05:43:24,060 --> 05:43:25,520
 But the thing is, I forgot most of it.
 
-4135
+4087
 05:43:25,680 --> 05:43:26,540
 I'm not even kidding.
 
-4136
+4088
 05:43:27,320 --> 05:43:28,140
 I was...
 
-4137
+4089
 05:43:29,020 --> 05:43:33,980
 People were taking me through so many things during the wrap-up stream, it went right in one ear, out the other.
 
-4138
+4090
 05:43:36,080 --> 05:43:39,440
 Not to mention it was a year later than I decided to do more Minecraft, so yeah.
 
-4139
+4091
 05:43:42,420 --> 05:43:46,420
 Oh, I also figured out how to do the pyramid from the wrap-up stream.
 
-4140
+4092
 05:43:48,220 --> 05:43:55,220
 Even though I think I was on the way to discover it at the end of Season 1, but the pyramid was definitely revealed in the wrap-up stream.
 
-4141
+4093
 05:44:02,510 --> 05:44:04,990
 Would you consider another server visit at this point?
 
-4142
+4094
 05:44:05,550 --> 05:44:06,070
 Probably.
 
-4143
+4095
 05:44:07,070 --> 05:44:12,430
 But I think it would be... I don't know.
 
-4144
+4096
 05:44:16,070 --> 05:44:17,650
 In the future, at some point.
 
-4145
+4097
 05:44:17,890 --> 05:44:18,470
 I think.
 
-4146
+4098
 05:44:24,550 --> 05:44:26,130
 What is the purpose of the flow?
 
-4147
+4099
 05:44:27,450 --> 05:44:27,970
 Everything.
 
-4148
+4100
 05:44:28,170 --> 05:44:29,250
 Life, universe, and everything.
 
-4149
+4101
 05:44:32,890 --> 05:44:33,670
 That's the answer.
 
-4150
+4102
 05:44:46,530 --> 05:44:48,410
 Moving on to watching the Out of Wilds playthrough.
 
-4151
+4103
 05:44:48,590 --> 05:44:49,190
 Have fun, man.
 
-4152
+4104
 05:44:49,570 --> 05:44:50,350
 That's a good one.
 
-4153
+4105
 05:44:55,670 --> 05:45:00,510
 Oh yeah, I remember those great times going to Egypt in the wrap-up streams, visiting the Pyramids and the Sphinx.
 
-4154
+4106
 05:45:00,670 --> 05:45:01,430
 Yeah, yeah, yeah, that's true.
 
-4155
+4107
 05:45:02,270 --> 05:45:03,390
 Those were the times, man.
 
-4156
+4108
 05:45:04,130 --> 05:45:04,750
 That I remember.
 
-4157
+4109
 05:45:12,750 --> 05:45:14,590
 I think I'm going to cut the VOD up in two pieces.
 
-4158
+4110
 05:45:15,390 --> 05:45:17,350
 Five hours each seems to make sense.
 
-4159
+4111
 05:45:19,470 --> 05:45:23,750
 Three is maybe... I could cut up in three pieces, but maybe that's pushing it a little bit.
 
-4160
+4112
 05:45:27,550 --> 05:45:32,230
 Five hours is still decent, I think, for one, but it's a lot, isn't it?
 
-4161
+4113
 05:45:34,470 --> 05:45:38,470
 And I expect most people skip through these long vaults anyway, because five hours is crazy, right?
 
-4162
+4114
 05:45:39,190 --> 05:45:45,630
 Unless you're literally just, I don't know, cleaning the house and you have it on the background or something, which is something I would do with another streamer, you know?
 
-4163
+4115
 05:45:57,210 --> 05:45:58,670
 Second monitor while playing a game?
 
-4164
+4116
 05:45:58,850 --> 05:45:59,010
 Yeah.
 
-4165
+4117
 05:45:59,570 --> 05:46:00,170
 That's the way.
 
-4166
+4118
 05:46:04,310 --> 05:46:05,630
 That's what you did, SavvyJava?
 
-4167
+4119
 05:46:05,730 --> 05:46:06,110
 Nice.
 
-4168
+4120
 05:46:06,950 --> 05:46:08,370
 I do that every time I clean.
 
-4169
+4121
 05:46:08,470 --> 05:46:09,170
 I put on something.
 
-4170
+4122
 05:46:09,510 --> 05:46:10,530
 Like a streamer or something.
 
-4171
+4123
 05:46:15,950 --> 05:46:16,350
 Nice.
 
-4172
+4124
 05:46:16,750 --> 05:46:18,210
 Good job, guys, being so productive.
 
-4173
+4125
 05:46:22,530 --> 05:46:23,490
 Always second screen.
 
-4174
+4126
 05:46:23,650 --> 05:46:23,770
 Yep.
 
-4175
+4127
 05:46:35,290 --> 05:46:36,610
 This was a great stream, guys.
 
-4176
+4128
 05:46:36,730 --> 05:46:37,790
 I had so much fun with this.
 
-4177
+4129
 05:46:38,510 --> 05:46:43,390
 I feel like I finally got most of it out of my system with this machine, even though it's not quite done yet, of course.
 
-4178
+4130
 05:46:43,530 --> 05:46:44,670
 We haven't seen it in action yet.
 
-4179
+4131
 05:46:46,710 --> 05:46:48,210
 But now we have a clear goal.
 
-4180
+4132
 05:46:48,310 --> 05:46:49,630
 It's easy to know what to do next.
 
-4181
+4133
 05:46:49,630 --> 05:46:51,510
 We just gotta put the meat on the bone, you know?
 
-4182
+4134
 05:46:52,090 --> 05:46:53,130
 Put the flow in.
 
-4183
+4135
 05:46:53,650 --> 05:46:55,750
 Put the rail guards in place for the water.
 
-4184
+4136
 05:46:56,750 --> 05:47:00,290
 Go through the painful process of adding all the...
 
-4185
+4137
 05:47:00,510 --> 05:47:03,790
 Ice, the trapdoors, and the flow to all the different pipes.
 
-4186
+4138
 05:47:03,790 --> 05:47:05,210
 That's gonna be a pain in the ass.
 
-4187
+4139
 05:47:06,130 --> 05:47:12,550
 But once we get that done, and everything starts flowing, and we have the infiniflow set up... Ah, man.
 
-4188
+4140
 05:47:13,290 --> 05:47:15,110
 I can't wait to see it in action.
 
-4189
+4141
 05:47:16,030 --> 05:47:19,350
 Oh my god, I said the exact same thing you did, Savijavo.
 
-4190
+4142
 05:47:19,590 --> 05:47:21,130
 I didn't even see your message.
 
-4191
+4143
 05:47:21,130 --> 05:47:23,330
 I said that right before reading it.
 
-4192
+4144
 05:47:26,310 --> 05:47:28,470
 It's gonna be a momentous occasion when we do it.
 
-4193
+4145
 05:47:32,160 --> 05:47:33,280
 In sync, yeah.
 
-4194
+4146
 05:47:34,720 --> 05:47:37,960
 Brainwaves were having constructive interference there.
 
-4195
+4147
 05:47:41,660 --> 05:47:43,340
 You finally made the perfect dog.
 
-4196
+4148
 05:47:43,520 --> 05:47:44,820
 The last dog was perfect.
 
-4197
+4149
 05:47:45,860 --> 05:47:46,980
 It was so good.
 
-4198
+4150
 05:47:48,900 --> 05:47:49,980
 Have you played Tunic?
 
-4199
+4151
 05:47:50,040 --> 05:47:51,020
 I have played Tunic.
 
-4200
+4152
 05:47:51,120 --> 05:47:51,840
 It's on my YouTube.
 
-4201
+4153
 05:47:52,180 --> 05:47:53,060
 On their live streams.
 
-4202
+4154
 05:47:54,120 --> 05:47:55,260
 I love Tunic.
 
-4203
+4155
 05:47:55,540 --> 05:47:56,880
 I had a great time with it.
 
-4204
+4156
 05:47:57,080 --> 05:47:57,620
 Yeah, yeah, yeah.
 
-4205
+4157
 05:48:03,130 --> 05:48:05,730
 I have no clue how Elis is able to keep up with these VODs.
 
-4206
+4158
 05:48:05,810 --> 05:48:07,650
 I imagine he's doing the same thing I'm doing.
 
-4207
+4159
 05:48:07,790 --> 05:48:08,550
 It's his job now.
 
-4208
+4160
 05:48:11,010 --> 05:48:13,610
 I mean, he has around the same amount of subscribers and stuff, right?
 
-4209
+4161
 05:48:13,670 --> 05:48:18,610
 And he gets a bunch of views, so that should maybe pay for rent, depending on where he lives.
 
-4210
+4162
 05:48:20,270 --> 05:48:23,050
 Given his name, Elis, I think he's from Finland, but I don't know.
 
-4211
+4163
 05:48:23,790 --> 05:48:25,490
 Sounds like a Finlandian name.
 
-4212
+4164
 05:48:29,650 --> 05:48:32,290
 I wonder if you ever scared your neighbors when you get jump scared in game.
 
-4213
+4165
 05:48:32,430 --> 05:48:32,650
 Probably.
 
-4214
+4166
 05:48:37,100 --> 05:48:39,000
 But at least they know not to call the cops anymore.
 
-4215
+4167
 05:48:40,380 --> 05:48:40,780
 Finnish?
 
-4216
+4168
 05:48:41,000 --> 05:48:41,920
 Nah, Finlandian.
 
-4217
+4169
 05:48:44,740 --> 05:48:46,400
 I want to live in Finlandia.
 
-4218
+4170
 05:48:49,060 --> 05:48:53,740
 I mean, to be honest though, I'm so happy not to live next to the loud music guy anymore.
 
-4219
+4171
 05:48:54,020 --> 05:48:54,760
 Holy shit.
 
-4220
+4172
 05:48:57,120 --> 05:48:58,540
 That was rough, man.
 
-4221
+4173
 05:49:04,660 --> 05:49:05,780
 Were they calling the cops?
 
-4222
+4174
 05:49:05,860 --> 05:49:06,440
 No, no, no, I'm kidding.
 
-4223
+4175
 05:49:06,760 --> 05:49:08,260
 They never did call the cops.
 
-4224
+4176
 05:49:11,320 --> 05:49:25,840
 Although, if you watch my Silent Hill playthrough, some of those scares legitimately... Like, upon watching, when I was doing the compilation of all the times I got scared, first off, I was just looking for peaks in the waveform, right, to see where the audio went loud,
 
-4225
+4177
 05:49:26,020 --> 05:49:30,520
 to find those moments, but some of those genuinely sound like I'm being murdered.
 
-4226
+4178
 05:49:32,120 --> 05:49:32,980
 In real life.
 
-4227
+4179
 05:49:34,060 --> 05:49:36,880
 If I was a neighbor, I would be like, wait, what's happening in there?
 
-4228
+4180
 05:49:37,460 --> 05:49:39,160
 Like, it's really fucking terrifying.
 
-4229
+4181
 05:49:39,240 --> 05:49:40,840
 That game is crazy.
 
-4230
+4182
 05:49:43,660 --> 05:49:45,240
 You can see the compilation on YouTube.
 
-4231
+4183
 05:49:45,860 --> 05:49:49,880
 It's just, every time I got scared in Silent Hill 2, I think the title is.
 
-4232
+4184
 05:49:50,820 --> 05:49:52,160
 You sound about ready to fall asleep.
 
-4233
+4185
 05:49:53,560 --> 05:49:56,140
 I'm definitely... I won't say I'm super sleepy.
 
-4234
+4186
 05:49:56,340 --> 05:49:58,000
 I am more like tired.
 
-4235
+4187
 05:49:58,420 --> 05:49:59,080
 Exhausted, I guess.
 
-4236
+4188
 05:50:01,520 --> 05:50:03,880
 I'm mentally exhausted from destroying blocks, guys.
 
-4237
+4189
 05:50:04,040 --> 05:50:05,200
 I've been doing it fucking all day.
 
-4238
+4190
 05:50:07,320 --> 05:50:10,140
 Like, making that whole cave was insane.
 
-4239
+4191
 05:50:12,700 --> 05:50:17,280
 Imagine next time I do a Minecraft stream, someone joins, and they haven't seen this episode.
 
-4240
+4192
 05:50:17,960 --> 05:50:24,920
 And as soon as I log in, I'm gonna have that view of the mountain, you know, with the cutout and the glass and all that.
 
-4241
+4193
 05:50:25,340 --> 05:50:26,480
 Oh my god.
 
-4242
+4194
 05:50:27,000 --> 05:50:28,740
 Like, what the fuck have you done?
 
-4243
+4195
 05:50:32,940 --> 05:50:34,120
 I am Denmarkian.
 
-4244
+4196
 05:50:38,100 --> 05:50:39,800
 Thank God for the beacon haste.
 
-4245
+4197
 05:50:39,900 --> 05:50:42,820
 I would not have been able to do this without the beacon haste.
 
-4246
+4198
 05:50:44,160 --> 05:50:45,140
 Holy shit.
 
-4247
+4199
 05:50:46,740 --> 05:50:51,560
 Perhaps with TNT, but the Orphan Crusher does not crank out TNT fast enough for that.
 
-4248
+4200
 05:50:53,800 --> 05:50:55,320
 It would have taken a long time.
 
-4249
+4201
 05:51:00,020 --> 05:51:01,460
 You joined half an hour ago?
 
-4250
+4202
 05:51:01,600 --> 05:51:02,640
 Damn, whoopsha.
 
-4251
+4203
 05:51:03,500 --> 05:51:04,580
 What was your first reaction?
 
-4252
+4204
 05:51:09,740 --> 05:51:20,040
 I gotta say, though, I really tried to really hurry up with it today because I myself was getting a little impatient with the progress I was making, so I just wanted to fucking get some work done today, you know?
 
-4253
+4205
 05:51:22,160 --> 05:51:25,260
 Also, that's the title of the stream, right?
 
-4254
+4206
 05:51:27,710 --> 05:51:29,070
 Massive progress today.
 
-4255
+4207
 05:51:37,890 --> 05:51:40,770
 You were gonna give up and make hoppers after you just made the small beacon?
 
-4256
+4208
 05:51:42,490 --> 05:51:43,390
 Not really, though.
 
-4257
+4209
 05:51:43,610 --> 05:51:45,650
 I mean, I was gonna make the big beacon no matter what.
 
-4258
+4210
 05:51:46,370 --> 05:51:49,870
 It's just that I didn't have the materials at the time, so I was gonna come back when I had them, right?
 
-4259
+4211
 05:51:52,230 --> 05:51:53,830
 I was just being lazy in that moment.
 
-4260
+4212
 05:51:53,990 --> 05:51:56,530
 I didn't wanna go out immediately again and find more iron.
 
-4261
+4213
 05:52:05,910 --> 05:52:08,350
 The thing is, oops, I could have done two things.
 
-4262
+4214
 05:52:08,510 --> 05:52:11,910
 I could have tried to hide the machine, or I can display its glory, you know?
 
-4263
+4215
 05:52:12,690 --> 05:52:18,070
 We had the unfortunate issue of mining through the mountain, coming out the other side, and everything is revealed.
 
-4264
+4216
 05:52:19,010 --> 05:52:21,150
 People can see everything, you know?
 
-4265
+4217
 05:52:21,410 --> 05:52:23,270
 It's like bearing yourself to the public.
 
-4266
+4218
 05:52:24,030 --> 05:52:26,610
 And instead of hiding it, I chose to display it with pride.
 
-4267
+4219
 05:52:27,550 --> 05:52:28,130
 That's right.
 
-4268
+4220
 05:52:28,350 --> 05:52:29,490
 Lots of colors inside.
 
-4269
+4221
 05:52:29,490 --> 05:52:30,470
 We're gonna have...
 
-4270
+4222
 05:52:30,440 --> 05:52:32,160
 Glass windows, everyone can peek inside.
 
-4271
+4223
 05:52:32,160 --> 05:52:37,900
 All the zombies, all the endermen and all those other weirdos out there.
 
-4272
+4224
 05:52:38,080 --> 05:52:41,980
 They're gonna look inside and be amazed at what's happening in there.
 
-4273
+4225
 05:52:42,800 --> 05:52:45,700
 Man, and they're gonna whisper to each other, you know?
 
-4274
+4226
 05:52:46,320 --> 05:52:47,800
 I think one guy did that.
 
-4275
+4227
 05:52:47,980 --> 05:52:48,420
 No way.
 
-4276
+4228
 05:52:49,220 --> 05:52:49,780
 That's right.
 
-4277
+4229
 05:52:50,060 --> 05:52:50,880
 I saw him.
 
-4278
+4230
 05:52:51,720 --> 05:52:52,540
 Ten hours.
 
-4279
+4231
 05:52:52,900 --> 05:52:54,320
 He was everywhere.
 
-4280
+4232
 05:52:54,680 --> 05:52:55,580
 He made that.
 
-4281
+4233
 05:52:56,120 --> 05:52:57,860
 You know, it's gonna be this myth.
 
-4282
+4234
 05:52:58,770 --> 05:52:59,990
 It then becomes legend.
 
-4283
+4235
 05:53:00,690 --> 05:53:05,270
 And the legend became... or will become... What?
 
-4284
+4236
 05:53:05,370 --> 05:53:06,850
 I forgot the quote from Lord of the Rings.
 
-4285
+4237
 05:53:07,010 --> 05:53:07,350
 Never mind.
 
-4286
+4238
 05:53:08,110 --> 05:53:09,050
 You know what I mean, though.
 
-4287
+4239
 05:53:09,630 --> 05:53:10,410
 Yo, bye-hi!
 
-4288
+4240
 05:53:10,710 --> 05:53:11,370
 Thank you, man.
 
-4289
+4241
 05:53:12,250 --> 05:53:13,570
 Gifting a bunch of subs to people.
 
-4290
+4242
 05:53:13,730 --> 05:53:14,170
 Thank you.
 
-4291
+4243
 05:53:14,830 --> 05:53:15,810
 Five tier one subs.
 
-4292
+4244
 05:53:17,550 --> 05:53:19,110
 I appreciate that, bye-bye.
 
-4293
+4245
 05:53:19,690 --> 05:53:20,910
 Also, I called you bye-hi.
 
-4294
+4246
 05:53:21,550 --> 05:53:22,510
 I mean bye-bye.
 
-4295
+4247
 05:53:23,230 --> 05:53:23,850
 Thank you.
 
-4296
+4248
 05:53:25,290 --> 05:53:26,170
 Very nice of you.
 
-4297
+4249
 05:53:31,520 --> 05:53:33,540
 I love that cat eating popcorn one.
 
-4298
+4250
 05:53:35,100 --> 05:53:37,240
 Reminds me a bit of the dude eating chips.
 
-4299
+4251
 05:53:37,400 --> 05:53:38,080
 Do you guys have that one?
 
-4300
+4252
 05:53:38,300 --> 05:53:39,280
 Can you make that right now?
 
-4301
+4253
 05:53:40,700 --> 05:53:44,000
 I don't think it's part of my channel, but maybe I have this 7TV thingy.
 
-4302
+4254
 05:53:46,460 --> 05:53:48,060
 You know the guy eating chips?
 
-4303
+4255
 05:53:48,360 --> 05:53:49,340
 Just looking at the camera?
 
-4304
+4256
 05:53:50,040 --> 05:53:50,940
 How do we add it?
 
-4305
+4257
 05:53:52,140 --> 05:53:53,680
 Is it not in the 7TV thing?
 
-4306
+4258
 05:53:55,320 --> 05:53:56,100
 Let me see here.
 
-4307
+4259
 05:53:58,080 --> 05:54:01,680
 Wait, are we using 7TV or better Twitch?
 
-4308
+4260
 05:54:02,460 --> 05:54:03,160
 I forgot.
 
-4309
+4261
 05:54:05,940 --> 05:54:08,280
 I'm such a terrible streamer right now.
 
-4310
+4262
 05:54:10,800 --> 05:54:11,260
 7TV?
 
-4311
+4263
 05:54:11,400 --> 05:54:11,600
 Okay.
 
-4312
+4264
 05:54:15,360 --> 05:54:16,820
 Let's see if I can add it right now.
 
-4313
+4265
 05:54:17,320 --> 05:54:18,360
 Do you guys know what it's called?
 
-4314
+4266
 05:54:19,580 --> 05:54:20,860
 I'm gonna search chips.
 
-4315
+4267
 05:54:23,160 --> 05:54:24,400
 What is that emote called?
 
-4316
+4268
 05:54:26,880 --> 05:54:28,140
 Oh, you did it already.
 
-4317
+4269
 05:54:28,640 --> 05:54:29,280
 Very based.
 
-4318
+4270
 05:54:30,940 --> 05:54:32,240
 Yeah, that's the one.
 
-4319
+4271
 05:54:37,620 --> 05:54:38,820
 That's even better than I remember.
 
-4320
+4272
 05:54:38,980 --> 05:54:39,720
 He's in a suit now.
 
-4321
+4273
 05:54:43,700 --> 05:54:44,720
 We're gonna put it on.
 
-4322
+4274
 05:54:45,840 --> 05:54:46,220
 Wait, wait.
 
-4323
+4275
 05:54:47,080 --> 05:54:48,280
 Wait, is it already in there?
 
-4324
+4276
 05:54:48,480 --> 05:54:49,400
 Why can't I add it?
 
-4325
+4277
 05:54:51,640 --> 05:54:52,060
 Confirm.
 
-4326
+4278
 05:54:55,780 --> 05:54:56,800
 Oh, we have it already.
 
-4327
+4279
 05:54:57,660 --> 05:54:58,840
 Holy shit, we have it already.
 
-4328
+4280
 05:54:58,960 --> 05:54:59,220
 Yeah, yeah.
 
-4329
+4281
 05:55:00,500 --> 05:55:02,280
 The thing is, I can't see it in my Twitch chat.
 
-4330
+4282
 05:55:02,400 --> 05:55:03,840
 I can only see it on the stream preview.
 
-4331
+4283
 05:55:04,940 --> 05:55:05,540
 Why is that?
 
-4332
+4284
 05:55:06,120 --> 05:55:07,540
 Do you guys see it in your Twitch chat?
 
-4333
+4285
 05:55:08,500 --> 05:55:10,200
 I do have 7 to be installed and everything.
 
-4334
+4286
 05:55:11,860 --> 05:55:12,400
 I think.
 
-4335
+4287
 05:55:12,820 --> 05:55:13,240
 Wait, do I?
 
-4336
+4288
 05:55:13,680 --> 05:55:14,320
 Maybe I don't.
 
-4337
+4289
 05:55:21,660 --> 05:55:23,000
 Oh, you don't see it in Twitch chat either?
 
-4338
+4290
 05:55:29,500 --> 05:55:30,140
 Web extension.
 
-4339
+4291
 05:55:30,720 --> 05:55:31,400
 Stable release.
 
-4340
+4292
 05:55:32,380 --> 05:55:34,820
 Wait, how do I even... Oh god, I don't know how that works.
 
-4341
+4293
 05:55:36,320 --> 05:55:37,580
 I'll try and figure it out next time.
 
-4342
+4294
 05:55:42,190 --> 05:55:42,630
 Okay.
 
-4343
+4295
 05:55:43,130 --> 05:55:44,950
 Well, guys, I'm a little tired.
 
-4344
+4296
 05:55:45,210 --> 05:55:49,030
 Thank you all for showing up today and watching this madness unfold.
 
-4345
+4297
 05:55:49,910 --> 05:55:52,270
 That was a lot of repetitiveness today.
 
-4346
+4298
 05:55:52,670 --> 05:55:53,490
 But you know what?
 
-4347
+4299
 05:55:53,610 --> 05:55:54,310
 Most of that is over.
 
-4348
+4300
 05:55:55,070 --> 05:55:58,190
 Just gotta put in some panes of glass now and enjoy the view.
 
-4349
+4301
 05:55:59,070 --> 05:55:59,810
 Thank you all.
 
-4350
+4302
 05:56:00,070 --> 05:56:01,110
 And enjoy the night.
 
-4351
+4303
 05:56:01,290 --> 05:56:03,590
 And it's Friday now, goddammit.
 
-4352
+4304
 05:56:03,890 --> 05:56:04,270
 Get ready.
 
-4353
+4305
 05:56:05,170 --> 05:56:05,690
 Good night.

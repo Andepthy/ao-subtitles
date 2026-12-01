@@ -12755,4633 +12755,4629 @@ What?
 What?
 
 3190
-03:28:50,800 --> 03:28:50,800
-What?
-
-3191
 03:28:51,420 --> 03:28:52,240
 Wait, where?
 
-3192
+3191
 03:28:52,400 --> 03:28:52,560
 How?
 
-3193
+3192
 03:28:56,280 --> 03:28:57,040
 What?
 
-3194
+3193
 03:28:57,260 --> 03:28:58,220
 This thing has RCS?
 
-3195
+3194
 03:29:02,400 --> 03:29:03,360
 What the shit?
 
-3196
+3195
 03:29:08,640 --> 03:29:09,700
 I had no idea.
 
-3197
+3196
 03:29:10,280 --> 03:29:11,200
 Well, that's kind of awesome.
 
-3198
+3197
 03:29:14,720 --> 03:29:15,560
 Get ready.
 
-3199
+3198
 03:29:19,000 --> 03:29:19,540
 And...
 
-3200
+3199
 03:29:27,500 --> 03:29:28,420
 Fucking good enough.
 
-3201
+3200
 03:29:31,200 --> 03:29:31,680
 124.
 
-3202
+3201
 03:29:32,160 --> 03:29:33,000
 We're taking that!
 
-3203
+3202
 03:29:33,160 --> 03:29:33,620
 We're taking it!
 
-3204
+3203
 03:29:36,720 --> 03:29:37,640
 Not bad!
 
-3205
+3204
 03:29:43,220 --> 03:29:47,440
 Now, when we get here... Oh, it's 400!
 
-3206
+3205
 03:29:48,120 --> 03:29:49,580
 Ah, guys!
 
-3207
+3206
 03:29:50,140 --> 03:29:51,480
 We're in trouble!
 
-3208
+3207
 03:29:53,340 --> 03:29:54,720
 Barney Rubble!
 
-3209
+3208
 03:29:57,040 --> 03:29:58,360
 Oh, frick.
 
-3210
+3209
 03:29:59,540 --> 03:30:00,620
 This is bad.
 
-3211
+3210
 03:30:01,700 --> 03:30:03,200
 This is really bad.
 
-3212
+3211
 03:30:15,890 --> 03:30:16,730
 Yeah, get it.
 
-3213
+3212
 03:30:17,410 --> 03:30:18,110
 Fast forward.
 
-3214
+3213
 03:30:20,030 --> 03:30:20,890
 300 days.
 
-3215
+3214
 03:30:21,130 --> 03:30:22,150
 Almost a year, dude.
 
-3216
+3215
 03:30:23,410 --> 03:30:23,830
 Damn.
 
-3217
+3216
 03:30:28,670 --> 03:30:29,870
 It's gonna take a while.
 
-3218
+3217
 03:30:56,630 --> 03:30:57,430
 Coming in hot.
 
-3219
+3218
 03:31:00,290 --> 03:31:02,170
 This is a really precise burn we made here.
 
-3220
+3219
 03:31:02,310 --> 03:31:05,330
 Like, we're gonna be at 123 kilometers above the surface.
 
-3221
+3220
 03:31:08,810 --> 03:31:10,250
 Let's try and see if we can find it here.
 
-3222
+3221
 03:31:13,190 --> 03:31:14,070
 As we approach.
 
-3223
+3222
 03:31:14,530 --> 03:31:16,550
 It should be over here somewhere-ish.
 
-3224
+3223
 03:31:18,110 --> 03:31:18,890
 Do you see it?
 
-3225
+3224
 03:31:28,480 --> 03:31:28,960
 Damn!
 
-3226
+3225
 03:31:29,200 --> 03:31:31,420
 Okay, that one just immediately warped us over here.
 
-3227
+3226
 03:31:32,960 --> 03:31:34,720
 We were moving so fast, I guess.
 
-3228
+3227
 03:31:36,020 --> 03:31:36,500
 Damn.
 
-3229
+3228
 03:31:37,340 --> 03:31:38,140
 Okay, okay.
 
-3230
+3229
 03:31:42,180 --> 03:31:44,620
 Wait, start burning minus three minutes?
 
-3231
+3230
 03:31:44,880 --> 03:31:45,760
 What are you talking about?
 
-3232
+3231
 03:31:50,240 --> 03:31:52,100
 Oh shit, there's no way we can turn in time.
 
-3233
+3232
 03:31:53,660 --> 03:31:54,360
 Oh no.
 
-3234
+3233
 03:31:54,720 --> 03:31:55,380
 Turn around, turn around.
 
-3235
+3234
 03:31:56,460 --> 03:31:57,000
 Turn around.
 
-3236
+3235
 03:31:57,180 --> 03:31:57,300
 Whoa.
 
-3237
+3236
 03:31:59,420 --> 03:32:00,880
 Dude, that looks fucking crazy.
 
-3238
+3237
 03:32:01,020 --> 03:32:01,340
 Look at that.
 
-3239
+3238
 03:32:04,200 --> 03:32:05,880
 Turn towards the blue, come on.
 
-3240
+3239
 03:32:07,120 --> 03:32:08,500
 Turn towards the blue.
 
-3241
+3240
 03:32:10,780 --> 03:32:12,120
 What is that over there?
 
-3242
+3241
 03:32:12,560 --> 03:32:13,100
 Look at that.
 
-3243
+3242
 03:32:15,180 --> 03:32:16,640
 Massive... spike?
 
-3244
+3243
 03:32:18,640 --> 03:32:19,600
 Or something.
 
-3245
+3244
 03:32:21,180 --> 03:32:21,800
 Whoa.
 
-3246
+3245
 03:32:22,880 --> 03:32:25,940
 You got some kind of crazy dust down there.
 
-3247
+3246
 03:32:27,920 --> 03:32:28,820
 Mad Max?
 
-3248
+3247
 03:32:35,240 --> 03:32:36,640
 Okay, there we go.
 
-3249
+3248
 03:32:36,940 --> 03:32:38,120
 Burn time, 10 minutes.
 
-3250
+3249
 03:32:38,380 --> 03:32:38,640
 What?
 
-3251
+3250
 03:32:39,700 --> 03:32:43,900
 Oh, wait, it's because... There we go.
 
-3252
+3251
 03:32:44,320 --> 03:32:44,940
 Oh, much better.
 
-3253
+3252
 03:32:46,080 --> 03:32:46,520
 Okay.
 
-3254
+3253
 03:32:47,780 --> 03:32:50,040
 We have 1200 delta V on this one, man.
 
-3255
+3254
 03:32:50,860 --> 03:32:52,200
 That's... It ain't great.
 
-3256
+3255
 03:32:58,250 --> 03:33:01,730
 You know, actually, just point it retro, it's gonna figure it out on its own, right?
 
-3257
+3256
 03:33:02,810 --> 03:33:03,870
 I can just chill now.
 
-3258
+3257
 03:33:05,330 --> 03:33:06,110
 Yo, look at that over there!
 
-3259
+3258
 03:33:06,230 --> 03:33:07,870
 What the hell is going on on this planet?
 
-3260
+3259
 03:33:09,290 --> 03:33:10,590
 Ha, polar ice caps?
 
-3261
+3260
 03:33:12,170 --> 03:33:12,570
 Sweet.
 
-3262
+3261
 03:33:16,710 --> 03:33:18,470
 Yo, man, the Duna looks awesome.
 
-3263
+3262
 03:33:19,250 --> 03:33:19,910
 Big fan.
 
-3264
+3263
 03:33:22,350 --> 03:33:23,970
 Okay, 20 seconds until burn.
 
-3265
+3264
 03:33:31,350 --> 03:33:32,950
 Slow the hell down, brother.
 
-3266
+3265
 03:33:35,050 --> 03:33:38,050
 We actually have Kerbals around Duna right now.
 
-3267
+3266
 03:33:41,690 --> 03:33:42,850
 How nuts is that?
 
-3268
+3267
 03:33:43,050 --> 03:33:44,650
 We are officially in orbit as well.
 
-3269
+3268
 03:34:00,120 --> 03:34:00,480
 Okay.
 
-3270
+3269
 03:34:00,480 --> 03:34:02,220
 Well, here's the plan.
 
-3271
+3270
 03:34:03,300 --> 03:34:05,260
 We're gonna go straight down on the surface right now.
 
-3272
+3271
 03:34:07,680 --> 03:34:12,660
 With this stage, we're gonna use this stage as much as we can all the way down, and then we're gonna get rid of it.
 
-3273
+3272
 03:34:14,440 --> 03:34:16,380
 We do not click this button to get rid of it.
 
-3274
+3273
 03:34:19,080 --> 03:34:20,560
 Because this one is not gonna stay in orbit.
 
-3275
+3274
 03:34:20,840 --> 03:34:21,540
 Let's be honest.
 
-3276
+3275
 03:34:23,160 --> 03:34:24,320
 Actually, is this a smart idea?
 
-3277
+3276
 03:34:25,780 --> 03:34:27,120
 There's people on board.
 
-3278
+3277
 03:34:29,460 --> 03:34:32,180
 Actually, we... hold on, we can't do that.
 
-3279
+3278
 03:34:33,240 --> 03:34:34,020
 That's bad.
 
-3280
+3279
 03:34:34,580 --> 03:34:37,660
 But what I can do... Nah, wait, that doesn't make sense.
 
-3281
+3280
 03:34:43,760 --> 03:34:45,840
 I want to detach... Oh, I have an idea.
 
-3282
+3281
 03:34:45,920 --> 03:34:46,180
 I have an idea.
 
-3283
+3282
 03:34:48,200 --> 03:34:48,900
 Watch this.
 
-3284
+3283
 03:34:51,200 --> 03:34:51,960
 Wait, hold on.
 
-3285
+3284
 03:34:52,080 --> 03:34:52,800
 I need to think this through.
 
-3286
+3285
 03:34:54,360 --> 03:35:04,440
 So we go... And then... This guy... Move... Yeah.
 
-3287
+3286
 03:35:04,840 --> 03:35:05,000
 Yep.
 
-3288
+3287
 03:35:05,540 --> 03:35:05,800
 Yep.
 
-3289
+3288
 03:35:06,060 --> 03:35:06,340
 You ready?
 
-3290
+3289
 03:35:06,740 --> 03:35:07,100
 Here we go.
 
-3291
+3290
 03:35:10,580 --> 03:35:11,660
 How do I... Undock.
 
-3292
+3291
 03:35:14,280 --> 03:35:15,180
 One duck.
 
-3293
+3292
 03:35:17,340 --> 03:35:18,540
 Stop turning!
 
-3294
+3293
 03:35:18,880 --> 03:35:19,700
 Why did you turn?
 
-3295
+3294
 03:35:20,100 --> 03:35:21,940
 You absolute buffoon!
 
-3296
+3295
 03:35:23,540 --> 03:35:25,580
 I was counting on you staying put.
 
-3297
+3296
 03:35:28,580 --> 03:35:29,500
 Turn back.
 
-3298
+3297
 03:35:33,360 --> 03:35:34,880
 No, don't duck!
 
-3299
+3298
 03:35:38,340 --> 03:35:40,360
 No, they're gonna duck again.
 
-3300
+3299
 03:35:44,590 --> 03:35:45,490
 Wait, what?
 
-3301
+3300
 03:35:45,810 --> 03:35:49,090
 Oh no, now this... Not this again.
 
-3302
+3301
 03:35:49,450 --> 03:35:51,830
 Why did you turn, you fucking idiot?
 
-3303
+3302
 03:35:57,390 --> 03:35:58,110
 Pain.
 
-3304
+3303
 03:36:00,050 --> 03:36:01,210
 Maybe it's okay.
 
-3305
+3304
 03:36:03,290 --> 03:36:03,970
 Undock.
 
-3306
+3305
 03:36:04,690 --> 03:36:05,550
 Bye-bye.
 
-3307
+3306
 03:36:12,380 --> 03:36:14,120
 Just let it get safely away.
 
-3308
+3307
 03:36:14,440 --> 03:36:15,440
 You are now orbiting?
 
-3309
+3308
 03:36:16,360 --> 03:36:17,140
 Good luck.
 
-3310
+3309
 03:36:17,440 --> 03:36:17,680
 Okay.
 
-3311
+3310
 03:36:18,220 --> 03:36:19,760
 We gotta talk with this again now.
 
-3312
+3311
 03:36:49,610 --> 03:36:51,070
 Yes, actually it's perfect.
 
-3313
+3312
 03:36:53,210 --> 03:36:54,590
 From one to the other.
 
-3314
+3313
 03:37:44,180 --> 03:37:45,620
 I will not have any mistakes.
 
-3315
+3314
 03:37:45,780 --> 03:37:46,260
 Not this time.
 
-3316
+3315
 03:37:47,760 --> 03:37:48,880
 Not this time.
 
-3317
+3316
 03:37:51,760 --> 03:37:53,040
 This is gonna be a first timer.
 
-3318
+3317
 03:38:43,930 --> 03:38:45,210
 Beautiful.
 
-3319
+3318
 03:38:45,570 --> 03:38:46,530
 Alright.
 
-3320
+3319
 03:38:47,470 --> 03:38:48,170
 Alright.
 
-3321
+3320
 03:38:49,090 --> 03:38:49,910
 Shut down engine.
 
-3322
+3321
 03:38:51,490 --> 03:38:53,330
 Shut down... Activate.
 
-3323
+3322
 03:38:57,540 --> 03:38:59,880
 Damn, that sounded like something just broke.
 
-3324
+3323
 03:39:00,200 --> 03:39:01,800
 I'm hoping that's not the case.
 
-3325
+3324
 03:39:03,300 --> 03:39:04,260
 We'll have to see.
 
-3326
+3325
 03:39:05,880 --> 03:39:09,680
 Now, you guys... Are we chilling here?
 
-3327
+3326
 03:39:10,320 --> 03:39:13,260
 Bob, Elodin, engineer, scientist.
 
-3328
+3327
 03:39:14,400 --> 03:39:18,200
 On the other one, we have Jebediah and Edrim, engineer and pilot.
 
-3329
+3328
 03:39:19,940 --> 03:39:21,360
 Yep, yep, yep.
 
-3330
+3329
 03:39:24,100 --> 03:39:27,960
 We're gonna take another lap around this planet before we land.
 
-3331
+3330
 03:39:28,280 --> 03:39:28,980
 Whoa, is that the shadow?
 
-3332
+3331
 03:39:29,060 --> 03:39:29,900
 Oh, look at that!
 
-3333
+3332
 03:39:30,560 --> 03:39:31,580
 That's what that was!
 
-3334
+3333
 03:39:31,700 --> 03:39:32,820
 It was a shadow from Ike?
 
-3335
+3334
 03:39:34,140 --> 03:39:34,580
 Damn!
 
-3336
+3335
 03:39:36,540 --> 03:39:37,320
 That's cool.
 
-3337
+3336
 03:39:41,940 --> 03:39:43,340
 Let's get all the way around here.
 
-3338
+3337
 03:39:45,800 --> 03:39:47,960
 We also have a relay there, which is awesome.
 
-3339
+3338
 03:39:48,760 --> 03:39:51,760
 This is where the rover is on the dark side.
 
-3340
+3339
 03:39:56,720 --> 03:40:01,540
 Ideally, I think I want to come in... not super steep.
 
-3341
+3340
 03:40:02,680 --> 03:40:06,660
 I want to slow down in the atmosphere, but not to the extent where I'm burning up, you know?
 
-3342
+3341
 03:40:08,660 --> 03:40:09,940
 So here's what we're going to do.
 
-3343
+3342
 03:40:11,800 --> 03:40:13,040
 We're going to face Retro.
 
-3344
+3343
 03:40:15,560 --> 03:40:16,860
 Wait, wait, stop, stop, stop, stop.
 
-3345
+3344
 03:40:18,360 --> 03:40:19,120
 Is that correct?
 
-3346
+3345
 03:40:19,380 --> 03:40:20,600
 Are we doing...
 
-3347
+3346
 03:40:30,370 --> 03:40:32,310
 Maybe I have to say inverse then?
 
-3348
+3347
 03:40:36,580 --> 03:40:37,900
 Yes, yes, yes.
 
-3349
+3348
 03:40:38,900 --> 03:40:39,300
 Retrograde?
 
-3350
+3349
 03:40:40,080 --> 03:40:41,240
 Yeah, that looks more correct.
 
-3351
+3350
 03:40:41,340 --> 03:40:42,000
 It's pointing that way now.
 
-3352
+3351
 03:40:44,200 --> 03:40:45,000
 Oh my god.
 
-3353
+3352
 03:40:46,260 --> 03:40:47,600
 Guys, are you ready for this?
 
-3354
+3353
 03:40:48,400 --> 03:40:49,400
 It's about to happen.
 
-3355
+3354
 03:40:51,300 --> 03:40:53,880
 Yo, look at that valley down there.
 
-3356
+3355
 03:40:53,980 --> 03:40:54,920
 Valles Marineris.
 
-3357
+3356
 03:40:56,480 --> 03:40:57,300
 Looks really cool.
 
-3358
+3357
 03:41:06,420 --> 03:41:07,780
 It's a thin atmosphere.
 
-3359
+3358
 03:41:11,000 --> 03:41:12,700
 We can probably get away with a lot.
 
-3360
+3359
 03:41:17,280 --> 03:41:18,240
 There we go.
 
-3361
+3360
 03:41:31,720 --> 03:41:32,360
 Okay.
 
-3362
+3361
 03:41:32,840 --> 03:41:34,780
 I'm gonna burn... not yet.
 
-3363
+3362
 03:41:38,450 --> 03:41:39,770
 Or should I just go full out?
 
-3364
+3363
 03:41:41,610 --> 03:41:42,470
 Drop straight down.
 
-3365
+3364
 03:41:49,470 --> 03:41:50,270
 Wait a little bit.
 
-3366
+3365
 03:42:03,010 --> 03:42:05,310
 It's gonna take a while for this to reorient itself, that's annoying.
 
-3367
+3366
 03:42:09,330 --> 03:42:10,750
 Electric charge, we're charging.
 
-3368
+3367
 03:42:11,730 --> 03:42:14,010
 We do have solar panels on the side here, let's not forget.
 
-3369
+3368
 03:42:30,010 --> 03:42:31,290
 Yes, yes, yes, yes.
 
-3370
+3369
 03:42:34,100 --> 03:42:35,400
 Gonna burn more now.
 
-3371
+3370
 03:42:35,820 --> 03:42:36,940
 Align yourself, come on.
 
-3372
+3371
 03:42:38,980 --> 03:42:40,220
 Look at that over there!
 
-3373
+3372
 03:42:40,580 --> 03:42:42,900
 Looks like a freaking sandstorm front.
 
-3374
+3373
 03:42:44,460 --> 03:42:48,300
 Dude, I wanna make a buggy or something and drive through it like Mad Max.
 
-3375
+3374
 03:42:49,720 --> 03:42:50,700
 Witness me!
 
-3376
+3375
 03:42:53,600 --> 03:42:54,740
 That looks awesome.
 
-3377
+3376
 03:42:58,460 --> 03:43:00,920
 Kind of a steep angle here, but that's by design.
 
-3378
+3377
 03:43:03,300 --> 03:43:04,620
 I'm gonna wait a little here.
 
-3379
+3378
 03:43:10,340 --> 03:43:12,080
 And... burn the remaining 300.
 
-3380
+3379
 03:43:14,900 --> 03:43:16,100
 Slow the fuck down.
 
-3381
+3380
 03:43:22,700 --> 03:43:23,540
 Okay, goodbye.
 
-3382
+3381
 03:43:24,260 --> 03:43:25,220
 It was nice knowing you.
 
-3383
+3382
 03:43:27,660 --> 03:43:31,440
 Okay, with this guy now... Control point.
 
-3384
+3383
 03:43:31,740 --> 03:43:32,160
 Default.
 
-3385
+3384
 03:43:32,600 --> 03:43:33,240
 Turn around.
 
-3386
+3385
 03:43:38,000 --> 03:43:38,420
 Yep.
 
-3387
+3386
 03:43:39,120 --> 03:43:40,680
 Maybe we want to get out of the way a little bit here.
 
-3388
+3387
 03:43:42,740 --> 03:43:43,160
 Actually.
 
-3389
+3388
 03:43:46,020 --> 03:43:47,040
 Get out of the way slightly.
 
-3390
+3389
 03:43:48,840 --> 03:43:49,460
 Activate engine.
 
-3391
+3390
 03:43:53,190 --> 03:43:54,010
 There we go.
 
-3392
+3391
 03:43:54,130 --> 03:43:54,730
 There we go.
 
-3393
+3392
 03:43:55,190 --> 03:43:55,670
 Stay clear.
 
-3394
+3393
 03:43:57,630 --> 03:43:58,110
 Okay.
 
-3395
+3394
 03:43:58,850 --> 03:44:00,070
 Now, we do have chutes.
 
-3396
+3395
 03:44:02,370 --> 03:44:04,330
 I could actually deploy them now.
 
-3397
+3396
 03:44:05,850 --> 03:44:12,430
 I'm so scared of hitting this button right here... that I'm not going to click any space bars anymore from now on.
 
-3398
+3397
 03:44:22,740 --> 03:44:23,820
 Oh my god, stop that.
 
-3399
+3398
 03:44:26,520 --> 03:44:27,260
 Oh, Jesus.
 
-3400
+3399
 03:44:35,700 --> 03:44:36,840
 Uh... Are we gonna burn up?
 
-3401
+3400
 03:44:37,160 --> 03:44:38,240
 We're moving very slow, though.
 
-3402
+3401
 03:44:38,380 --> 03:44:39,160
 Like, this is fine, right?
 
-3403
+3402
 03:44:42,100 --> 03:44:43,920
 Maybe I use a little bit of fuel?
 
-3404
+3403
 03:44:46,040 --> 03:44:47,400
 You only have a thousand?
 
-3405
+3404
 03:44:48,160 --> 03:44:49,180
 That can't be right.
 
-3406
+3405
 03:44:49,600 --> 03:44:50,300
 Also, legs.
 
-3407
+3406
 03:44:50,540 --> 03:44:51,080
 Extend.
 
-3408
+3407
 03:44:53,560 --> 03:44:54,200
 Antenna.
 
-3409
+3408
 03:44:55,940 --> 03:44:56,580
 Extend.
 
-3410
+3409
 03:44:59,300 --> 03:45:00,140
 Coming down.
 
-3411
+3410
 03:45:03,240 --> 03:45:03,880
 Activate.
 
-3412
+3411
 03:45:04,640 --> 03:45:06,340
 Oh, there's a limit on it.
 
-3413
+3412
 03:45:10,220 --> 03:45:12,160
 I'm gonna slow down to like 400-ish.
 
-3414
+3413
 03:45:21,190 --> 03:45:22,250
 Okay, uh, shoot.
 
-3415
+3414
 03:45:24,650 --> 03:45:29,290
 Wait, nothing's... Oh, deploy mode when safe.
 
-3416
+3415
 03:45:30,270 --> 03:45:32,250
 Uh, when risky.
 
-3417
+3416
 03:45:33,990 --> 03:45:34,390
 Immediate.
 
-3418
+3417
 03:45:35,570 --> 03:45:36,850
 But it's not working.
 
-3419
+3418
 03:45:39,410 --> 03:45:40,710
 I don't know, I don't know, I don't know, I don't know!
 
-3420
+3419
 03:45:46,130 --> 03:45:47,650
 Antenna broken by... oh shit.
 
-3421
+3420
 03:45:49,390 --> 03:45:50,710
 Slow the fuck down.
 
-3422
+3421
 03:45:53,170 --> 03:45:53,750
 Oh!
 
-3423
+3422
 03:45:59,150 --> 03:46:00,130
 Parachutes, where are you?
 
-3424
+3423
 03:46:04,730 --> 03:46:05,510
 Oh god.
 
-3425
+3424
 03:46:05,790 --> 03:46:06,350
 Slow down!
 
-3426
+3425
 03:46:07,670 --> 03:46:08,510
 Oh shit.
 
-3427
+3426
 03:46:10,650 --> 03:46:12,590
 Parachutes, where the... frick?
 
-3428
+3427
 03:46:15,760 --> 03:46:17,580
 Slow, slow, slow, slow, slow, slow, slow, slow, slow, slow, slow.
 
-3429
+3428
 03:46:18,660 --> 03:46:19,340
 There we go, there we go.
 
-3430
+3429
 03:46:21,300 --> 03:46:21,880
 Slow me down.
 
-3431
+3430
 03:46:31,940 --> 03:46:33,880
 Oh, oh, yeah, yeah, yeah, yeah, yeah, yeah.
 
-3432
+3431
 03:46:36,120 --> 03:46:36,880
 Okay, okay, okay.
 
-3433
+3432
 03:46:39,120 --> 03:46:39,660
 We're descending.
 
-3434
+3433
 03:46:44,250 --> 03:46:45,650
 I'm giving it juice on the way down.
 
-3435
+3434
 03:46:46,770 --> 03:46:48,030
 I don't trust like that, you know?
 
-3436
+3435
 03:46:50,970 --> 03:46:53,510
 Dude, it says we have so much fuel, but... Oh.
 
-3437
+3436
 03:46:54,410 --> 03:46:54,770
 Oh!
 
-3438
+3437
 03:46:56,050 --> 03:46:57,830
 I had turned off access to it.
 
-3439
+3438
 03:47:01,270 --> 03:47:02,430
 Why are we wobbling so much?
 
-3440
+3439
 03:47:02,810 --> 03:47:03,570
 Stop wobbling!
 
-3441
+3440
 03:47:06,530 --> 03:47:07,870
 No, no, no, no, no, no, no, no!
 
-3442
+3441
 03:47:08,370 --> 03:47:09,010
 Don't fall over.
 
-3443
+3442
 03:47:09,550 --> 03:47:10,210
 Don't fall over.
 
-3444
+3443
 03:47:13,320 --> 03:47:13,840
 Oh shit.
 
-3445
+3444
 03:47:14,340 --> 03:47:15,480
 It really wants to fall over.
 
-3446
+3445
 03:47:17,840 --> 03:47:18,460
 I'm in trouble.
 
-3447
+3446
 03:47:19,920 --> 03:47:20,640
 Why are any rubble?
 
-3448
+3447
 03:47:23,140 --> 03:47:24,780
 We are not out of the woods yet.
 
-3449
+3448
 03:47:31,460 --> 03:47:31,820
 Fuck.
 
-3450
+3449
 03:47:37,800 --> 03:47:38,620
 Are you gonna stay put?
 
-3451
+3450
 03:47:46,530 --> 03:47:47,210
 Okay, okay.
 
-3452
+3451
 03:47:48,710 --> 03:47:51,750
 Uh... Oh, I don't like that we're actually coming out on this side.
 
-3453
+3452
 03:47:51,810 --> 03:47:52,830
 That's gonna add weight over there.
 
-3454
+3453
 03:47:54,870 --> 03:47:55,230
 Jebediah.
 
-3455
+3454
 03:47:57,070 --> 03:47:57,730
 We safe?
 
-3456
+3455
 03:48:00,110 --> 03:48:00,790
 We're not safe.
 
-3457
+3456
 03:48:00,790 --> 03:48:01,010
 Get in.
 
-3458
+3457
 03:48:01,530 --> 03:48:02,270
 It was tipping over.
 
-3459
+3458
 03:48:02,650 --> 03:48:03,990
 His weight was actually tipping it over.
 
-3460
+3459
 03:48:04,070 --> 03:48:04,430
 I'm not kidding.
 
-3461
+3460
 03:48:05,030 --> 03:48:05,910
 We're gonna have to turn it.
 
-3462
+3461
 03:48:06,590 --> 03:48:07,230
 If we can.
 
-3463
+3462
 03:48:09,070 --> 03:48:09,690
 Reaction wheels.
 
-3464
+3463
 03:48:15,100 --> 03:48:15,460
 Yeah.
 
-3465
+3464
 03:48:15,460 --> 03:48:17,400
 Dude, these reaction reels are crazy strong.
 
-3466
+3465
 03:48:17,860 --> 03:48:18,420
 What the fuck?
 
-3467
+3466
 03:48:19,900 --> 03:48:21,620
 Alright, I mean, alright, there we go, there we go.
 
-3468
+3467
 03:48:23,840 --> 03:48:25,780
 We gotta get the weight out on the other side here.
 
-3469
+3468
 03:48:29,800 --> 03:48:32,100
 And there we go.
 
-3470
+3469
 03:48:32,280 --> 03:48:32,360
 Okay.
 
-3471
+3470
 03:48:35,100 --> 03:48:35,460
 Jebediah?
 
-3472
+3471
 03:48:38,100 --> 03:48:38,740
 Are we good?
 
-3473
+3472
 03:48:39,720 --> 03:48:40,380
 Are we tipping?
 
-3474
+3473
 03:48:43,180 --> 03:48:44,340
 Can you fix parachutes?
 
-3475
+3474
 03:48:44,580 --> 03:48:44,980
 Repack.
 
-3476
+3475
 03:48:46,200 --> 03:48:48,140
 Crew member has insufficient engineer skill level.
 
-3477
+3476
 03:48:48,240 --> 03:48:49,700
 Oh shit, you need an engineer for that?
 
-3478
+3477
 03:48:50,760 --> 03:48:51,520
 I brought one.
 
-3479
+3478
 03:48:51,680 --> 03:48:52,520
 Fucking thank god.
 
-3480
+3479
 03:48:56,540 --> 03:48:57,660
 Oh, yes.
 
-3481
+3480
 03:48:58,700 --> 03:48:59,540
 Boom, baby.
 
-3482
+3481
 03:49:00,140 --> 03:49:00,800
 They're packed.
 
-3483
+3482
 03:49:01,880 --> 03:49:02,840
 Okay, that's good.
 
-3484
+3483
 03:49:03,700 --> 03:49:05,220
 Now, science.
 
-3485
+3484
 03:49:07,140 --> 03:49:08,000
 Science time.
 
-3486
+3485
 03:49:08,940 --> 03:49:12,040
 I'm so scared of this rocket tipping over the... Oh, no.
 
-3487
+3486
 03:49:15,180 --> 03:49:17,180
 Let me just do some science while I'm in here.
 
-3488
+3487
 03:49:18,040 --> 03:49:19,100
 Conduct material study.
 
-3489
+3488
 03:49:23,550 --> 03:49:25,570
 The samples appear to be permanently red.
 
-3490
+3489
 03:49:25,850 --> 03:49:29,650
 You consider sending missions in pink EVA suits to reduce cleaning costs.
 
-3491
+3490
 03:49:30,250 --> 03:49:30,870
 Say what?
 
-3492
+3491
 03:49:31,450 --> 03:49:32,630
 By the way, we're keeping it.
 
-3493
+3492
 03:49:32,990 --> 03:49:34,370
 Because we're coming home with this.
 
-3494
+3493
 03:49:35,790 --> 03:49:36,730
 We're coming home.
 
-3495
+3494
 03:49:37,050 --> 03:49:37,710
 Oh, yeah, baby.
 
-3496
+3495
 03:49:38,710 --> 03:49:40,370
 Oh, I forgot to use this on the way down.
 
-3497
+3496
 03:49:40,950 --> 03:49:41,550
 Oh, no.
 
-3498
+3497
 03:49:41,730 --> 03:49:42,330
 We can use it now.
 
-3499
+3498
 03:49:43,550 --> 03:49:43,990
 Sick.
 
-3500
+3499
 03:49:45,210 --> 03:49:46,250
 Give me all the data.
 
-3501
+3500
 03:49:47,010 --> 03:49:48,710
 There's air here, but not much of it.
 
-3502
+3501
 03:49:48,870 --> 03:49:48,970
 Yeah.
 
-3503
+3502
 03:49:49,930 --> 03:49:50,610
 Seismic data.
 
-3504
+3503
 03:49:50,810 --> 03:49:50,970
 Yep.
 
-3505
+3504
 03:49:52,520 --> 03:49:54,140
 Mystery goo, yup.
 
-3506
+3505
 03:49:55,120 --> 03:49:56,280
 Grab it all.
 
-3507
+3506
 03:49:56,940 --> 03:49:57,460
 Yup.
 
-3508
+3507
 03:49:58,220 --> 03:49:58,740
 And?
 
-3509
+3508
 03:49:59,140 --> 03:50:00,620
 Now we gotta exit.
 
-3510
+3509
 03:50:02,240 --> 03:50:03,840
 Uh, Edrim.
 
-3511
+3510
 03:50:05,060 --> 03:50:08,460
 You are gonna... grab something here.
 
-3512
+3511
 03:50:09,780 --> 03:50:11,020
 Let me see.
 
-3513
+3512
 03:50:14,900 --> 03:50:16,440
 How would I do that?
 
-3514
+3513
 03:50:17,120 --> 03:50:17,960
 Inventory.
 
-3515
+3514
 03:50:18,820 --> 03:50:20,160
 Experiment kit.
 
-3516
+3515
 03:50:23,500 --> 03:50:24,760
 You don't need a parachute right now.
 
-3517
+3516
 03:50:26,160 --> 03:50:28,480
 Question though, if I fall down here, can I get back up?
 
-3518
+3517
 03:50:30,960 --> 03:50:32,460
 It has very low G though, right?
 
-3519
+3518
 03:50:32,580 --> 03:50:33,400
 So it should be okay.
 
-3520
+3519
 03:50:35,500 --> 03:50:36,640
 I'm actually a little scared of that.
 
-3521
+3520
 03:50:39,280 --> 03:50:42,760
 Edrim, you will have to sacrifice your life in case you cannot get back up.
 
-3522
+3521
 03:50:42,840 --> 03:50:43,280
 I'm sorry.
 
-3523
+3522
 03:50:44,420 --> 03:50:45,520
 But it is what it is.
 
-3524
+3523
 03:50:45,680 --> 03:50:49,760
 I need you to boldly go where no Kerbal has gone before.
 
-3525
+3524
 03:50:55,460 --> 03:50:57,060
 Oh, it's not enough!
 
-3526
+3525
 03:50:57,380 --> 03:50:58,600
 He can't get back up!
 
-3527
+3526
 03:51:00,100 --> 03:51:01,100
 Oh, crap.
 
-3528
+3527
 03:51:02,860 --> 03:51:04,340
 He cannot... Wait, can he?
 
-3529
+3528
 03:51:04,420 --> 03:51:04,980
 Let me just double check.
 
-3530
+3529
 03:51:09,140 --> 03:51:16,660
 Actually, if I jump, maybe, the jump could be... We need ladders?
 
-3531
+3530
 03:51:17,860 --> 03:51:20,040
 Okay, maybe this is as far as we go.
 
-3532
+3531
 03:51:20,120 --> 03:51:20,380
 You know what?
 
-3533
+3532
 03:51:20,860 --> 03:51:22,280
 Get on top here, if you can.
 
-3534
+3533
 03:51:25,920 --> 03:51:26,740
 There we go.
 
-3535
+3534
 03:51:27,040 --> 03:51:28,580
 You mind playing golf right here?
 
-3536
+3535
 03:51:31,180 --> 03:51:31,880
 Come on.
 
-3537
+3536
 03:51:32,560 --> 03:51:34,040
 You better not knock over the rocket.
 
-3538
+3537
 03:51:34,980 --> 03:51:35,820
 You asshole.
 
-3539
+3538
 03:51:45,230 --> 03:51:45,590
 Sweet.
 
-3540
+3539
 03:51:45,590 --> 03:51:46,290
 We take it.
 
-3541
+3540
 03:51:47,810 --> 03:51:49,210
 And then we have EVA report.
 
-3542
+3541
 03:51:50,070 --> 03:51:51,030
 Wait, surface sample?
 
-3543
+3542
 03:51:51,090 --> 03:51:51,790
 Does that work from here?
 
-3544
+3543
 03:51:54,190 --> 03:51:54,950
 I'm taking that.
 
-3545
+3544
 03:51:55,030 --> 03:51:55,690
 I'm taking it all.
 
-3546
+3545
 03:51:58,250 --> 03:51:58,930
 EVA science?
 
-3547
+3546
 03:51:59,410 --> 03:52:00,130
 Oh, we did that already.
 
-3548
+3547
 03:52:00,230 --> 03:52:00,370
 Okay.
 
-3549
+3548
 03:52:01,550 --> 03:52:02,770
 That's a lot of science right there.
 
-3550
+3549
 03:52:03,210 --> 03:52:03,970
 Let's get back in.
 
-3551
+3550
 03:52:10,140 --> 03:52:11,700
 I almost didn't grab it in time.
 
-3552
+3551
 03:52:12,220 --> 03:52:13,420
 Ooh, that was scary.
 
-3553
+3552
 03:52:14,620 --> 03:52:17,660
 Hold on, we gotta bring these experiments up here, though.
 
-3554
+3553
 03:52:17,940 --> 03:52:18,260
 Uh-oh.
 
-3555
+3554
 03:52:21,300 --> 03:52:22,420
 Can I grab it from here?
 
-3556
+3555
 03:52:22,960 --> 03:52:23,880
 I can't.
 
-3557
+3556
 03:52:27,600 --> 03:52:28,340
 Oh, no.
 
-3558
+3557
 03:52:29,360 --> 03:52:30,180
 A little further down?
 
-3559
+3558
 03:52:31,660 --> 03:52:32,460
 Don't let go.
 
-3560
+3559
 03:52:34,460 --> 03:52:35,320
 No way!
 
-3561
+3560
 03:52:35,320 --> 03:52:36,920
 I can't... I can't grab it.
 
-3562
+3561
 03:52:40,240 --> 03:52:41,880
 Maybe I can do it from inside the vehicle.
 
-3563
+3562
 03:52:44,780 --> 03:52:45,560
 I can't.
 
-3564
+3563
 03:52:46,520 --> 03:52:51,280
 Hey, if I can get on this little hatch there, then we can do it.
 
-3565
+3564
 03:52:54,440 --> 03:52:55,200
 No.
 
-3566
+3565
 03:52:55,820 --> 03:52:56,700
 Oh, shit.
 
-3567
+3566
 03:52:59,100 --> 03:53:00,200
 Don't fall down.
 
-3568
+3567
 03:53:01,700 --> 03:53:02,860
 Stand on the hatch.
 
-3569
+3568
 03:53:04,040 --> 03:53:05,060
 Oh, God.
 
-3570
+3569
 03:53:07,700 --> 03:53:08,460
 Careful.
 
-3571
+3570
 03:53:09,080 --> 03:53:09,220
 Careful.
 
-3572
+3571
 03:53:09,880 --> 03:53:10,360
 Oh, no.
 
-3573
+3572
 03:53:11,380 --> 03:53:11,780
 Get in.
 
-3574
+3573
 03:53:14,960 --> 03:53:15,580
 Grab it.
 
-3575
+3574
 03:53:16,100 --> 03:53:16,540
 Collect.
 
-3576
+3575
 03:53:17,160 --> 03:53:18,180
 I'm tipping the rocket!
 
-3577
+3576
 03:53:20,060 --> 03:53:20,680
 Take data.
 
-3578
+3577
 03:53:22,260 --> 03:53:23,520
 I can't reach the other side.
 
-3579
+3578
 03:53:23,780 --> 03:53:24,220
 Shit.
 
-3580
+3579
 03:53:27,940 --> 03:53:28,380
 Yeah.
 
-3581
+3580
 03:53:29,400 --> 03:53:30,840
 Oh, sick, sick, sick, sick, sick, sick, sick.
 
-3582
+3581
 03:53:32,080 --> 03:53:32,520
 No.
 
-3583
+3582
 03:53:33,300 --> 03:53:33,680
 Oh, no.
 
-3584
+3583
 03:53:34,900 --> 03:53:35,340
 Eldrim!
 
-3585
+3584
 03:53:36,700 --> 03:53:37,820
 Okay, now the other side.
 
-3586
+3585
 03:53:45,350 --> 03:53:45,710
 Crap.
 
-3587
+3586
 03:53:45,710 --> 03:53:46,330
 Download data.
 
-3588
+3587
 03:53:47,550 --> 03:53:48,110
 Take data.
 
-3589
+3588
 03:53:50,290 --> 03:53:51,330
 I can't reach the ghoul.
 
-3590
+3589
 03:53:53,210 --> 03:53:54,070
 I can't reach the ghoul.
 
-3591
+3590
 03:53:57,650 --> 03:53:58,330
 Okay, back in.
 
-3592
+3591
 03:53:58,830 --> 03:53:59,690
 That's the best I can do.
 
-3593
+3592
 03:54:00,030 --> 03:54:00,630
 Actually, it's not.
 
-3594
+3593
 03:54:00,790 --> 03:54:01,250
 I can do better.
 
-3595
+3594
 03:54:02,270 --> 03:54:03,310
 There's this side over here, too.
 
-3596
+3595
 03:54:04,150 --> 03:54:06,150
 This rocket is about to tip over.
 
-3597
+3596
 03:54:07,850 --> 03:54:08,370
 Don't tip.
 
-3598
+3597
 03:54:09,690 --> 03:54:10,190
 Don't tip.
 
-3599
+3598
 03:54:13,200 --> 03:54:14,980
 I'm afraid if I stand on this, it's gonna tip.
 
-3600
+3599
 03:54:23,220 --> 03:54:26,760
 Ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh,
 
-3601
+3600
 03:54:26,760 --> 03:54:28,460
 ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh,
 
-3602
+3601
 03:54:29,480 --> 03:54:40,300
 ooh, ooh, ooh,
 
-3603
+3602
 03:54:43,830 --> 03:54:44,630
 Activate OCS!
 
-3604
+3603
 03:54:46,330 --> 03:54:46,950
 No!
 
-3605
+3604
 03:54:50,010 --> 03:54:51,510
 He has all the science!
 
-3606
+3605
 03:54:54,350 --> 03:54:54,970
 Fuck!
 
-3607
+3606
 03:54:56,270 --> 03:54:57,590
 I was too greedy.
 
-3608
+3607
 03:55:00,270 --> 03:55:00,890
 No!
 
-3609
+3608
 03:55:02,490 --> 03:55:04,190
 The camera's all messed up as well.
 
-3610
+3609
 03:55:04,230 --> 03:55:04,990
 Why is it doing that?
 
-3611
+3610
 03:55:08,280 --> 03:55:09,280
 Oh, wait, wait, wait, wait.
 
-3612
+3611
 03:55:10,980 --> 03:55:12,760
 Oh my god, we can make it back up.
 
-3613
+3612
 03:55:19,100 --> 03:55:19,500
 Wow.
 
-3614
+3613
 03:55:21,760 --> 03:55:22,480
 Okay, come on.
 
-3615
+3614
 03:55:26,300 --> 03:55:28,660
 Dream, you fucking dumbass.
 
-3616
+3615
 03:55:29,180 --> 03:55:30,000
 You're so dumb.
 
-3617
+3616
 03:55:33,120 --> 03:55:34,760
 Oh, we have just enough to get up.
 
-3618
+3617
 03:55:35,080 --> 03:55:36,280
 Oh, thank god.
 
-3619
+3618
 03:55:42,190 --> 03:55:43,310
 We got all the signs.
 
-3620
+3619
 03:55:45,230 --> 03:55:45,870
 Close it.
 
-3621
+3620
 03:55:47,310 --> 03:55:50,870
 Yeah, the fucking antenna got knocked off, so we have no connection, but that's okay.
 
-3622
+3621
 03:55:51,590 --> 03:55:53,990
 Jebediah, you're gonna have to do the flying of your life now.
 
-3623
+3622
 03:55:55,650 --> 03:55:56,450
 I'm serious.
 
-3624
+3623
 03:55:56,750 --> 03:55:57,970
 This needs to be on point.
 
-3625
+3624
 03:56:00,510 --> 03:56:01,550
 On point.
 
-3626
+3625
 03:56:05,830 --> 03:56:06,490
 You ready?
 
-3627
+3626
 03:56:07,970 --> 03:56:10,070
 Three, two, one.
 
-3628
+3627
 03:56:14,400 --> 03:56:15,320
 It's not on point!
 
-3629
+3628
 03:56:17,140 --> 03:56:17,980
 It's not on point.
 
-3630
+3629
 03:56:42,770 --> 03:56:43,630
 Do we have a limiter?
 
-3631
+3630
 03:56:43,790 --> 03:56:43,950
 No.
 
-3632
+3631
 03:56:46,330 --> 03:56:47,970
 The poodle, the poodle, the poodle!
 
-3633
+3632
 03:56:50,750 --> 03:56:51,670
 Bye-bye, Duna!
 
-3634
+3633
 03:56:52,250 --> 03:56:52,910
 Bye-bye!
 
-3635
+3634
 03:57:26,440 --> 03:57:27,060
 Uh-oh, wait a minute.
 
-3636
+3635
 03:57:27,240 --> 03:57:28,640
 We're being slowed down right now by the atmosphere.
 
-3637
+3636
 03:57:33,280 --> 03:57:33,800
 Actually, it's fine.
 
-3638
+3637
 03:57:33,920 --> 03:57:34,060
 It's fine.
 
-3639
+3638
 03:57:43,640 --> 03:57:43,920
 346?
 
-3640
+3639
 03:57:44,120 --> 03:57:44,320
 Okay.
 
-3641
+3640
 03:58:24,340 --> 03:58:40,800
 Oh man, this is... You ready to burn?
 
-3642
+3641
 03:59:09,750 --> 03:59:10,350
 Man.
 
-3643
+3642
 03:59:10,350 --> 03:59:11,450
 1100 Delta V.
 
-3644
+3643
 03:59:11,770 --> 03:59:13,910
 We got here with a thousand and something.
 
-3645
+3644
 03:59:14,890 --> 03:59:15,930
 It's possible.
 
-3646
+3645
 03:59:17,110 --> 03:59:21,250
 This has to be the best maneuver of my life, though.
 
-3647
+3646
 03:59:22,070 --> 03:59:24,430
 And we have to be correctly positioned as well.
 
-3648
+3647
 03:59:31,950 --> 03:59:32,830
 We're gonna have to wait.
 
-3649
+3648
 03:59:34,190 --> 03:59:35,170
 We're gonna have to wait.
 
-3650
+3649
 03:59:35,670 --> 03:59:37,150
 Also, how are the other people doing up here?
 
-3651
+3650
 03:59:37,230 --> 03:59:38,310
 I mean, they're gonna stay here, obviously.
 
-3652
+3651
 03:59:38,470 --> 03:59:39,410
 They can't come home.
 
-3653
+3652
 03:59:40,410 --> 03:59:43,810
 Their time is gonna be spent up here.
 
-3654
+3653
 03:59:44,830 --> 03:59:46,190
 The Duna exploration ship.
 
-3655
+3654
 03:59:49,250 --> 03:59:51,870
 Yeah, they're gonna be in orbit for quite a while.
 
-3656
+3655
 03:59:58,940 --> 03:59:59,480
 Okay.
 
-3657
+3656
 03:59:59,480 --> 04:00:00,020
 So.
 
-3658
+3657
 04:00:00,720 --> 04:00:02,520
 It's just time to fast forward, I guess.
 
-3659
+3658
 04:00:03,380 --> 04:00:04,280
 Ultimate fast forward.
 
-3660
+3659
 04:00:07,930 --> 04:00:08,810
 Same orientation.
 
-3661
+3660
 04:00:09,970 --> 04:00:15,870
 Kerbin should be... well, about 40-ish degrees behind me.
 
-3662
+3661
 04:00:16,350 --> 04:00:17,650
 And then we burn that way.
 
-3663
+3662
 04:00:19,630 --> 04:00:20,070
 Yeah.
 
-3664
+3663
 04:00:21,010 --> 04:00:22,410
 Or like that way, technically.
 
-3665
+3664
 04:00:22,670 --> 04:00:23,830
 To make it that way.
 
-3666
+3665
 04:00:25,590 --> 04:00:26,410
 Oh, but wait a minute.
 
-3667
+3666
 04:00:26,490 --> 04:00:33,730
 We also have to get... The only way we get home... is if we hit the atmosphere of Kerbin with this burn.
 
-3668
+3667
 04:00:35,050 --> 04:00:35,750
 By the way.
 
-3669
+3668
 04:00:36,010 --> 04:00:37,010
 And we have to hit it hard.
 
-3670
+3669
 04:00:37,570 --> 04:00:39,210
 Like, we have to slam into Kerbin.
 
-3671
+3670
 04:00:41,970 --> 04:00:42,970
 Another slam maneuver.
 
-3672
+3671
 04:00:45,010 --> 04:00:45,610
 Fast forward.
 
-3673
+3672
 04:00:47,070 --> 04:00:48,130
 Oh, wait, what was that?
 
-3674
+3673
 04:00:49,530 --> 04:00:52,170
 Cannot warp faster than 10x while below 60,000... Oh.
 
-3675
+3674
 04:00:53,850 --> 04:00:54,950
 Oh, we have a peri absence.
 
-3676
+3675
 04:00:55,090 --> 04:00:55,410
 That's bad.
 
-3677
+3676
 04:00:57,790 --> 04:00:58,590
 I didn't realize.
 
-3678
+3677
 04:01:01,330 --> 04:01:01,750
 Fuck!
 
-3679
+3678
 04:01:06,400 --> 04:01:07,240
 How?
 
-3680
+3679
 04:01:07,240 --> 04:01:08,080
 How?
 
-3681
+3680
 04:01:13,480 --> 04:01:14,320
 What?
 
-3682
+3681
 04:01:15,040 --> 04:01:17,160
 No, I don't have Delta V for this.
 
-3683
+3682
 04:01:20,300 --> 04:01:21,540
 Oh, shit.
 
-3684
+3683
 04:01:39,920 --> 04:01:41,440
 I don't like... I don't like this!
 
-3685
+3684
 04:01:45,860 --> 04:01:48,900
 How are we... How are we dropping?
 
-3686
+3685
 04:01:50,880 --> 04:01:51,680
 Actually, how?
 
-3687
+3686
 04:01:53,260 --> 04:01:57,180
 If this is periapsis 49 and this is 70, how are we not going up?
 
-3688
+3687
 04:02:03,300 --> 04:02:05,360
 Oh, oh, it's because I had it on land.
 
-3689
+3688
 04:02:06,440 --> 04:02:07,520
 Thank god.
 
-3690
+3689
 04:02:10,760 --> 04:02:11,460
 Oh, man.
 
-3691
+3690
 04:02:11,620 --> 04:02:12,080
 Heart attack.
 
-3692
+3691
 04:02:14,560 --> 04:02:16,180
 Maybe we didn't need to burn that just now.
 
-3693
+3692
 04:02:18,940 --> 04:02:19,340
 Man.
 
-3694
+3693
 04:02:20,720 --> 04:02:21,500
 That was scary.
 
-3695
+3694
 04:02:22,780 --> 04:02:24,800
 Okay, maybe we, uh... Yeah, yeah, yeah.
 
-3696
+3695
 04:02:24,960 --> 04:02:27,060
 We gotta take this a little higher than 49.
 
-3697
+3696
 04:02:28,820 --> 04:02:29,220
 Absolutely.
 
-3698
+3697
 04:02:30,420 --> 04:02:30,820
 Wow.
 
-3699
+3698
 04:02:31,580 --> 04:02:32,620
 Look at this fucking planet.
 
-3700
+3699
 04:02:32,720 --> 04:02:33,300
 It looks amazing.
 
-3701
+3700
 04:02:36,960 --> 04:02:37,580
 Really cool.
 
-3702
+3701
 04:02:39,620 --> 04:02:40,840
 Yeah, come on, faster, faster, faster!
 
-3703
+3702
 04:02:47,300 --> 04:02:48,340
 Going on the dark side.
 
-3704
+3703
 04:02:56,480 --> 04:02:57,140
 70 is good.
 
-3705
+3704
 04:02:58,140 --> 04:03:00,180
 We're gonna make this 70 as well, I guess.
 
-3706
+3705
 04:03:01,720 --> 04:03:07,040
 Okay, so the way we're gonna do this, we're gonna have to make so many freaking corrections here, dude.
 
-3707
+3706
 04:03:07,820 --> 04:03:08,520
 This is the way.
 
-3708
+3707
 04:03:09,120 --> 04:03:10,680
 And we may even have to go out and push.
 
-3709
+3708
 04:03:11,980 --> 04:03:12,820
 Hear me out, okay?
 
-3710
+3709
 04:03:14,240 --> 04:03:15,240
 Just let me cook on this.
 
-3711
+3710
 04:03:16,600 --> 04:03:17,300
 We're coming home.
 
-3712
+3711
 04:03:30,320 --> 04:03:32,240
 We also have monopropellant inside this.
 
-3713
+3712
 04:03:32,420 --> 04:03:33,020
 Let's not forget.
 
-3714
+3713
 04:03:34,460 --> 04:03:35,940
 Somehow this one has RCS.
 
-3715
+3714
 04:03:37,400 --> 04:03:38,140
 30 of it.
 
-3716
+3715
 04:03:39,260 --> 04:03:40,480
 We can use that, perhaps.
 
-3717
+3716
 04:03:42,200 --> 04:03:42,980
 Okay, no more.
 
-3718
+3717
 04:03:43,200 --> 04:03:43,940
 No more burning.
 
-3719
+3718
 04:03:44,260 --> 04:03:44,580
 That's it.
 
-3720
+3719
 04:03:44,740 --> 04:03:45,880
 1100 delta V.
 
-3721
+3720
 04:03:48,100 --> 04:03:49,400
 Let's plan this out, shall we?
 
-3722
+3721
 04:03:51,220 --> 04:03:52,460
 Can I now fast forward?
 
-3723
+3722
 04:03:54,580 --> 04:03:55,380
 Like crazy?
 
-3724
+3723
 04:04:00,290 --> 04:04:01,110
 Now we wait.
 
-3725
+3724
 04:04:03,190 --> 04:04:04,490
 Oh man, I'm scared.
 
-3726
+3725
 04:04:08,410 --> 04:04:09,790
 I have my protractor ready.
 
-3727
+3726
 04:04:10,030 --> 04:04:10,450
 Oh my god.
 
-3728
+3727
 04:04:12,990 --> 04:04:17,030
 I'm gonna track this so proly, I'm bringing them home.
 
-3729
+3728
 04:04:19,730 --> 04:04:22,010
 Making sure we're not running out of electric charge or something.
 
-3730
+3729
 04:04:23,230 --> 04:04:24,370
 That would be a disaster.
 
-3731
+3730
 04:04:27,380 --> 04:04:28,400
 Let me just see here.
 
-3732
+3731
 04:04:29,820 --> 04:04:30,940
 I mean, yeah, we're charging.
 
-3733
+3732
 04:04:32,800 --> 04:04:33,320
 Good.
 
-3734
+3733
 04:04:42,580 --> 04:04:50,160
 I need to make this.
 
-3735
+3734
 04:04:51,520 --> 04:04:52,620
 This needs to happen.
 
-3736
+3735
 04:05:02,300 --> 04:05:03,120
 Still a while.
 
-3737
+3736
 04:05:03,620 --> 04:05:06,880
 This mission has been going on for almost three years now.
 
-3738
+3737
 04:05:11,080 --> 04:05:13,960
 This is the biggest mission of the space program so far, I think.
 
-3739
+3738
 04:05:30,480 --> 04:05:31,760
 We cannot miss this window.
 
-3740
+3739
 04:05:39,360 --> 04:05:40,380
 Okay, so we have to remember.
 
-3741
+3740
 04:05:41,100 --> 04:05:42,500
 We have to burn opposite now.
 
-3742
+3741
 04:05:43,620 --> 04:05:45,720
 We're gonna experiment with all kinds of things now.
 
-3743
+3742
 04:05:47,440 --> 04:05:48,580
 Let me see where we're at now.
 
-3744
+3743
 04:05:48,640 --> 04:05:50,680
 I just need to see the meeting markers.
 
-3745
+3744
 04:05:52,080 --> 04:05:53,100
 As it were.
 
-3746
+3745
 04:05:54,660 --> 04:05:55,060
 Yo!
 
-3747
+3746
 04:05:55,240 --> 04:05:55,600
 Wait a minute!
 
-3748
+3747
 04:05:58,990 --> 04:06:00,430
 Maybe a bit of a slingshot on the way out.
 
-3749
+3748
 04:06:12,180 --> 04:06:13,100
 That's gonna give us a kick.
 
-3750
+3749
 04:06:13,880 --> 04:06:15,060
 But it's gonna shoot us up.
 
-3751
+3750
 04:06:15,300 --> 04:06:16,320
 Mmm, don't like that.
 
-3752
+3751
 04:06:17,800 --> 04:06:19,000
 That's because we're at an angle.
 
-3753
+3752
 04:06:21,760 --> 04:06:22,900
 Yeah, we don't like that.
 
-3754
+3753
 04:06:25,180 --> 04:06:26,140
 In fact, we hate it.
 
-3755
+3754
 04:06:28,760 --> 04:06:29,560
 Let me see here.
 
-3756
+3755
 04:06:30,600 --> 04:06:32,360
 600 Delta V just for that one, though.
 
-3757
+3756
 04:06:33,500 --> 04:06:34,420
 And now turn it.
 
-3758
+3757
 04:06:38,780 --> 04:06:40,840
 I just need to see where we are at here.
 
-3759
+3758
 04:06:43,620 --> 04:06:45,580
 Bring it back that way.
 
-3760
+3759
 04:06:48,280 --> 04:06:48,820
 Nope.
 
-3761
+3760
 04:06:49,260 --> 04:06:49,620
 Zoom out.
 
-3762
+3761
 04:06:52,640 --> 04:06:54,680
 If I take Kerbin now, target.
 
-3763
+3762
 04:06:57,840 --> 04:07:00,080
 Wait, we kind of already have a close encounter?
 
-3764
+3763
 04:07:00,480 --> 04:07:02,360
 But that's all the way around.
 
-3765
+3764
 04:07:02,480 --> 04:07:03,880
 It's like another trip around the sun.
 
-3766
+3765
 04:07:04,740 --> 04:07:06,140
 Hey, but it's cheap.
 
-3767
+3766
 04:07:07,520 --> 04:07:08,840
 It can actually work.
 
-3768
+3767
 04:07:10,840 --> 04:07:11,840
 It's cheap as hell.
 
-3769
+3768
 04:07:12,680 --> 04:07:13,540
 Let me see here.
 
-3770
+3769
 04:07:14,360 --> 04:07:15,420
 How does that even work?
 
-3771
+3770
 04:07:16,140 --> 04:07:17,100
 Okay, so now it's not good.
 
-3772
+3771
 04:07:19,440 --> 04:07:20,480
 There's no fucking way!
 
-3773
+3772
 04:07:20,600 --> 04:07:21,360
 Wait, we have an encounter!
 
-3774
+3773
 04:07:22,900 --> 04:07:24,680
 It's in a long time, but...
 
-3775
+3774
 04:07:25,500 --> 04:07:28,120
 And we can definitely do a correction on the way for inclination.
 
-3776
+3775
 04:07:31,380 --> 04:07:32,120
 Let me see here.
 
-3777
+3776
 04:07:48,960 --> 04:07:49,980
 I can do it in this burn.
 
-3778
+3777
 04:08:00,650 --> 04:08:03,530
 At this point, I don't even care if it's gonna take us 10 years to get home.
 
-3779
+3778
 04:08:05,670 --> 04:08:06,390
 I'm coming home.
 
-3780
+3779
 04:08:11,010 --> 04:08:11,910
 Oops, that was too much.
 
-3781
+3780
 04:08:25,730 --> 04:08:27,110
 How is this happening?
 
-3782
+3781
 04:08:29,790 --> 04:08:34,530
 And I checked early, this was just a random inclination, but I guess we just found one on the other side of the sun.
 
-3783
+3782
 04:08:37,490 --> 04:08:38,670
 63 million meters.
 
-3784
+3783
 04:08:39,110 --> 04:08:39,930
 That's not bad.
 
-3785
+3784
 04:08:40,230 --> 04:08:42,670
 I mean, we're gonna correct that.
 
-3786
+3785
 04:08:46,990 --> 04:08:47,870
 Wait, wait, hold on.
 
-3787
+3786
 04:08:47,950 --> 04:08:48,810
 We can probably do even better.
 
-3788
+3787
 04:08:49,990 --> 04:08:52,110
 This is, of course, assuming we can hit this burn.
 
-3789
+3788
 04:08:53,250 --> 04:08:54,710
 Which may not be the case.
 
-3790
+3789
 04:08:59,990 --> 04:09:00,870
 Wait, are we close?
 
-3791
+3790
 04:09:01,030 --> 04:09:04,790
 Do we happen to be close to a... a node right now?
 
-3792
+3791
 04:09:04,870 --> 04:09:08,070
 Is that why we have so much authority over the inclination?
 
-3793
+3792
 04:09:11,350 --> 04:09:12,870
 It's not even showing me the node.
 
-3794
+3793
 04:09:14,590 --> 04:09:15,210
 Why not?
 
-3795
+3794
 04:09:24,110 --> 04:09:25,090
 Wait, what?
 
-3796
+3795
 04:09:25,770 --> 04:09:26,850
 Like, huh?
 
-3797
+3796
 04:09:29,050 --> 04:09:31,190
 Do I have multiple encounters with Kerbin?
 
-3798
+3797
 04:09:31,810 --> 04:09:32,610
 The hell?
 
-3799
+3798
 04:09:37,310 --> 04:09:39,410
 I guess we're just moving so slow out here.
 
-3800
+3799
 04:09:39,530 --> 04:09:39,630
 Look.
 
-3801
+3800
 04:09:40,390 --> 04:09:41,690
 Kerbin encounter here.
 
-3802
+3801
 04:09:42,330 --> 04:09:44,070
 In a year from now, approximately.
 
-3803
+3802
 04:09:44,970 --> 04:09:45,990
 And then escape.
 
-3804
+3803
 04:09:51,210 --> 04:09:52,050
 367 days.
 
-3805
+3804
 04:09:54,410 --> 04:09:55,770
 Wait, something's wrong.
 
-3806
+3805
 04:10:01,590 --> 04:10:02,910
 This makes no sense.
 
-3807
+3806
 04:10:13,610 --> 04:10:15,830
 Wait, what the fuck is going on here?
 
-3808
+3807
 04:10:19,720 --> 04:10:20,760
 Maybe I don't question it.
 
-3809
+3808
 04:10:21,100 --> 04:10:23,480
 I just... I take it, you know?
 
-3810
+3809
 04:10:24,040 --> 04:10:25,100
 Oh, there's the nodes.
 
-3811
+3810
 04:10:25,320 --> 04:10:26,380
 Okay, so the node is over there.
 
-3812
+3811
 04:10:27,500 --> 04:10:29,780
 Ideally, we burn that over there, then, to get the angle, right?
 
-3813
+3812
 04:10:32,100 --> 04:10:36,460
 Okay, so let's just... I mean, this is good.
 
-3814
+3813
 04:10:37,060 --> 04:10:38,140
 I like what we have here.
 
-3815
+3814
 04:10:38,320 --> 04:10:39,340
 This is... I'm fine with it.
 
-3816
+3815
 04:10:40,500 --> 04:10:42,980
 All we gotta do now is bring it somewhat close to Kerbin here.
 
-3817
+3816
 04:10:43,340 --> 04:10:45,080
 In this direction, which it already is, kinda.
 
-3818
+3817
 04:10:46,650 --> 04:10:48,230
 Let's try and bring it almost right on top.
 
-3819
+3818
 04:10:48,930 --> 04:10:51,110
 I don't mind crashing into Kerbin, that's, like, the point.
 
-3820
+3819
 04:10:54,120 --> 04:10:54,920
 Like that, you know?
 
-3821
+3820
 04:10:56,580 --> 04:10:57,440
 That's really close.
 
-3822
+3821
 04:10:58,860 --> 04:11:00,020
 And then we fix the inclination.
 
-3823
+3822
 04:11:00,160 --> 04:11:00,280
 Yep!
 
-3824
+3823
 04:11:00,960 --> 04:11:01,680
 That's what we do!
 
-3825
+3824
 04:11:02,400 --> 04:11:03,380
 Burn in 45 minutes.
 
-3826
+3825
 04:11:04,240 --> 04:11:05,060
 Get ready, people!
 
-3827
+3826
 04:11:05,640 --> 04:11:06,300
 Oh my god.
 
-3828
+3827
 04:11:08,940 --> 04:11:10,240
 Here we go, here we go, here we go.
 
-3829
+3828
 04:11:12,420 --> 04:11:13,460
 Angle yourself accordingly.
 
-3830
+3829
 04:11:15,540 --> 04:11:16,340
 And you know what?
 
-3831
+3830
 04:11:16,540 --> 04:11:17,640
 Dude, we're not even done here.
 
-3832
+3831
 04:11:18,520 --> 04:11:19,900
 We're in space right now, aren't we?
 
-3833
+3832
 04:11:20,300 --> 04:11:21,360
 Let's do some more science.
 
-3834
+3833
 04:11:24,970 --> 04:11:27,350
 I can't reuse that one, unfortunately.
 
-3835
+3834
 04:11:30,870 --> 04:11:32,650
 Let me do some temperature logging.
 
-3836
+3835
 04:11:34,430 --> 04:11:35,190
 A bit of this.
 
-3837
+3836
 04:11:35,270 --> 04:11:36,870
 Oh, seismic is not good here, of course.
 
-3838
+3837
 04:11:37,190 --> 04:11:37,990
 Pressure data, sure.
 
-3839
+3838
 04:11:39,330 --> 04:11:41,030
 Atmosphere analysis can't be done right now.
 
-3840
+3839
 04:11:41,170 --> 04:11:41,610
 Makes sense.
 
-3841
+3840
 04:11:42,450 --> 04:11:43,230
 Maybe a crew report.
 
-3842
+3841
 04:11:43,510 --> 04:11:45,530
 Oh, I didn't even do a crew report from the surface.
 
-3843
+3842
 04:11:46,370 --> 04:11:46,750
 Mistake.
 
-3844
+3843
 04:11:48,650 --> 04:11:50,230
 Let's do Jebediah this time.
 
-3845
+3844
 04:11:50,570 --> 04:11:53,010
 Jebediah, you are now on EVA duty.
 
-3846
+3845
 04:11:54,690 --> 04:11:58,150
 And you are going to go ahead and grab some items.
 
-3847
+3846
 04:12:00,400 --> 04:12:01,320
 Let me see here.
 
-3848
+3847
 04:12:04,300 --> 04:12:04,700
 Inventory.
 
-3849
+3848
 04:12:04,960 --> 04:12:05,360
 Edrim.
 
-3850
+3849
 04:12:05,500 --> 04:12:05,940
 You have it.
 
-3851
+3850
 04:12:07,760 --> 04:12:08,900
 You can have my parachute.
 
-3852
+3851
 04:12:11,440 --> 04:12:12,220
 EVA report.
 
-3853
+3852
 04:12:12,500 --> 04:12:12,840
 Oh, yeah.
 
-3854
+3853
 04:12:14,160 --> 04:12:17,900
 You look down and try to imagine the Midland Sea when it was still full of water.
 
-3855
+3854
 04:12:18,100 --> 04:12:20,060
 It's hard, given the state of the place now.
 
-3856
+3855
 04:12:20,440 --> 04:12:22,540
 So there was water on Doona in the past.
 
-3857
+3856
 04:12:23,900 --> 04:12:25,000
 Let's watch a spinny thing.
 
-3858
+3857
 04:12:29,200 --> 04:12:30,860
 Spin my little spinny thing.
 
-3859
+3858
 04:12:33,840 --> 04:12:34,560
 Beautiful.
 
-3860
+3859
 04:12:36,000 --> 04:12:38,780
 And then... What else?
 
-3861
+3860
 04:12:39,180 --> 04:12:41,860
 EVA report... That's pretty much it, I think.
 
-3862
+3861
 04:12:44,910 --> 04:12:45,810
 Get back in.
 
-3863
+3862
 04:12:46,230 --> 04:12:47,770
 Why are you angled like that, dummy?
 
-3864
+3863
 04:12:49,970 --> 04:12:50,970
 Oh, we missed the burn!
 
-3865
+3864
 04:12:52,570 --> 04:12:53,050
 Fuck!
 
-3866
+3865
 04:12:53,770 --> 04:12:54,750
 It'll be fine, right?
 
-3867
+3866
 04:12:56,410 --> 04:12:57,270
 Oh, shit.
 
-3868
+3867
 04:12:59,950 --> 04:13:00,570
 Oh, no.
 
-3869
+3868
 04:13:01,850 --> 04:13:02,310
 Burn!
 
-3870
+3869
 04:13:04,030 --> 04:13:04,990
 I'm going for it.
 
-3871
+3870
 04:13:08,100 --> 04:13:09,440
 Oh wait, it's this one I need to look at.
 
-3872
+3871
 04:13:10,780 --> 04:13:11,520
 Ah, fuck it.
 
-3873
+3872
 04:13:14,180 --> 04:13:14,880
 We got it, right?
 
-3874
+3873
 04:13:14,980 --> 04:13:15,360
 We got it.
 
-3875
+3874
 04:13:17,220 --> 04:13:18,820
 This should be fine.
 
-3876
+3875
 04:13:25,480 --> 04:13:29,400
 Wait, did I get inside with my guy before I... I hope I did.
 
-3877
+3876
 04:13:48,940 --> 04:13:50,060
 It should be any minute.
 
-3878
+3877
 04:13:50,860 --> 04:13:51,880
 I don't even see it!
 
-3879
+3878
 04:13:54,940 --> 04:13:55,880
 Guys, we fucked up.
 
-3880
+3879
 04:13:57,280 --> 04:13:58,800
 We... we fucked up.
 
-3881
+3880
 04:14:01,100 --> 04:14:01,520
 Fuck.
 
-3882
+3881
 04:14:01,800 --> 04:14:02,820
 We gotta make another burn.
 
-3883
+3882
 04:14:05,860 --> 04:14:06,280
 Where?
 
-3884
+3883
 04:14:06,460 --> 04:14:07,480
 Oh wait, this is curbing.
 
-3885
+3884
 04:14:13,100 --> 04:14:14,060
 Let's make a burn here.
 
-3886
+3885
 04:14:14,640 --> 04:14:15,300
 Let's see what we can do.
 
-3887
+3886
 04:14:15,440 --> 04:14:16,300
 Let's see if we can salvage this.
 
-3888
+3887
 04:14:18,660 --> 04:14:19,940
 We should be approximately there.
 
-3889
+3888
 04:14:20,100 --> 04:14:21,180
 Like, we should be so close.
 
-3890
+3889
 04:14:26,940 --> 04:14:27,560
 Yeah, look at this.
 
-3891
+3890
 04:14:29,920 --> 04:14:31,480
 Okay, so what do we need to do here?
 
-3892
+3891
 04:14:50,200 --> 04:14:50,860
 Yes.
 
-3893
+3892
 04:14:51,740 --> 04:14:52,400
 Yes.
 
-3894
+3893
 04:14:53,940 --> 04:14:55,100
 That looks good.
 
-3895
+3894
 04:15:08,640 --> 04:15:13,420
 I mean... Man, this is Delta-V I don't have!
 
-3896
+3895
 04:15:16,420 --> 04:15:22,520
 How did I... Wait, how did... I should have just made it... I should have cancelled the burn and made another one.
 
-3897
+3896
 04:15:23,940 --> 04:15:24,960
 This is a major mistake.
 
-3898
+3897
 04:15:29,920 --> 04:15:30,940
 It's actually the other way.
 
-3899
+3898
 04:15:32,840 --> 04:15:34,160
 Oh, wait, wait, wait, wait, wait.
 
-3900
+3899
 04:15:35,140 --> 04:15:36,160
 We may have something here.
 
-3901
+3900
 04:15:37,360 --> 04:15:38,280
 Something very cheap.
 
-3902
+3901
 04:15:39,640 --> 04:15:39,940
 Ooh!
 
-3903
+3902
 04:15:40,620 --> 04:15:41,360
 Yeah, there it is.
 
-3904
+3903
 04:15:42,900 --> 04:15:43,840
 There it is, there it is.
 
-3905
+3904
 04:15:44,200 --> 04:15:44,740
 We're back.
 
-3906
+3905
 04:15:46,380 --> 04:15:46,780
 Yes.
 
-3907
+3906
 04:15:47,340 --> 04:15:48,380
 Bring it real close.
 
-3908
+3907
 04:15:49,260 --> 04:15:50,040
 It's maybe too close.
 
-3909
+3908
 04:15:53,180 --> 04:15:53,800
 That's nice.
 
-3910
+3909
 04:15:54,140 --> 04:15:55,040
 9.4 meters.
 
-3911
+3910
 04:15:55,300 --> 04:15:55,900
 Come on, we can do this.
 
-3912
+3911
 04:15:56,120 --> 04:15:57,120
 In 16 seconds.
 
-3913
+3912
 04:15:57,360 --> 04:15:58,140
 Don't mess it up.
 
-3914
+3913
 04:16:04,070 --> 04:16:06,110
 Dude, my stomach is growling.
 
-3915
+3914
 04:16:06,190 --> 04:16:06,670
 I'm so hungry.
 
-3916
+3915
 04:16:07,910 --> 04:16:08,970
 I have to do this first.
 
-3917
+3916
 04:16:10,870 --> 04:16:11,750
 And... burn.
 
-3918
+3917
 04:16:16,310 --> 04:16:16,710
 Oh!
 
-3919
+3918
 04:16:18,530 --> 04:16:19,170
 There it is.
 
-3920
+3919
 04:16:20,890 --> 04:16:21,290
 Okay.
 
-3921
+3920
 04:16:21,590 --> 04:16:21,950
 Okay.
 
-3922
+3921
 04:16:22,290 --> 04:16:23,670
 Now we wait for a node?
 
-3923
+3922
 04:16:25,530 --> 04:16:26,890
 Node, no, no, no, no, no, no, no, no.
 
-3924
+3923
 04:16:27,010 --> 04:16:27,430
 Where is it?
 
-3925
+3924
 04:16:28,550 --> 04:16:29,970
 Node is... there.
 
-3926
+3925
 04:16:34,700 --> 04:16:35,520
 Add a maneuver.
 
-3927
+3926
 04:16:36,520 --> 04:16:37,340
 Focus curbing.
 
-3928
+3927
 04:16:39,920 --> 04:16:40,440
 Ready?
 
-3929
+3928
 04:16:40,800 --> 04:16:41,360
 Here we go.
 
-3930
+3929
 04:16:45,120 --> 04:16:46,620
 Let's see how much we can affect this.
 
-3931
+3930
 04:16:50,900 --> 04:16:52,020
 Feels like we are doing nothing.
 
-3932
+3931
 04:17:01,180 --> 04:17:06,420
 Wait, what the... Wait, nothing's being... Oh, hold on, there's something wrong.
 
-3933
+3932
 04:17:07,120 --> 04:17:07,760
 What is wrong?
 
-3934
+3933
 04:17:09,440 --> 04:17:10,300
 We are here now.
 
-3935
+3934
 04:17:13,520 --> 04:17:14,260
 Node is there.
 
-3936
+3935
 04:17:18,140 --> 04:17:19,340
 Did that say in one year?
 
-3937
+3936
 04:17:21,440 --> 04:17:22,420
 Hold on, that can't be right.
 
-3938
+3937
 04:17:23,420 --> 04:17:24,560
 Did that say in one year?
 
-3939
+3938
 04:17:33,810 --> 04:17:35,010
 Oh my god, 219.
 
-3940
+3939
 04:17:35,730 --> 04:17:37,310
 Oh, wait, wait, wait, wait, wait.
 
-3941
+3940
 04:17:39,510 --> 04:17:43,970
 Bro, this is an insane way home, isn't it?
 
-3942
+3941
 04:17:48,390 --> 04:17:49,710
 I mean, I think I did it right.
 
-3943
+3942
 04:17:49,710 --> 04:17:51,830
 I just need to focus Kerbin now.
 
-3944
+3943
 04:17:53,230 --> 04:17:54,710
 And see how this changes, no?
 
-3945
+3944
 04:17:58,490 --> 04:18:00,110
 Anuver... Ah, there we go, there we go.
 
-3946
+3945
 04:18:01,130 --> 04:18:01,990
 Now it's moving.
 
-3947
+3946
 04:18:03,890 --> 04:18:04,770
 Panels is alive.
 
-3948
+3947
 04:18:08,090 --> 04:18:09,390
 Bring it up.
 
-3949
+3948
 04:18:10,730 --> 04:18:12,730
 Ideally, we want to hit atmosphere with this burn.
 
-3950
+3949
 04:18:13,030 --> 04:18:13,950
 I'm not even joking.
 
-3951
+3950
 04:18:33,900 --> 04:18:35,280
 Oh, man.
 
-3952
+3951
 04:18:35,620 --> 04:18:53,480
 If we can make this... 16 kilometers?
 
-3953
+3952
 04:18:55,340 --> 04:18:56,180
 Yo!
 
-3954
+3953
 04:19:00,490 --> 04:19:01,370
 Dude.
 
-3955
+3954
 04:19:03,110 --> 04:19:05,910
 I can't go in smaller steps.
 
-3956
+3955
 04:19:06,330 --> 04:19:07,570
 Let's try that one.
 
-3957
+3956
 04:19:08,410 --> 04:19:08,850
 46.
 
-3958
+3957
 04:19:09,510 --> 04:19:11,690
 This is in 219 days we're burning.
 
-3959
+3958
 04:19:12,370 --> 04:19:13,210
 That's nuts.
 
-3960
+3959
 04:19:14,250 --> 04:19:16,090
 Okay, let's angle ourselves.
 
-3961
+3960
 04:19:17,310 --> 04:19:19,490
 This is crazy, man.
 
-3962
+3961
 04:19:20,950 --> 04:19:21,810
 Wow.
 
-3963
+3962
 04:19:23,110 --> 04:19:23,630
 Duna.
 
-3964
+3963
 04:19:25,890 --> 04:19:27,250
 This is nuts.
 
-3965
+3964
 04:19:29,880 --> 04:19:30,720
 You ready?
 
-3966
+3965
 04:19:31,460 --> 04:19:32,220
 Bye, Doona!
 
-3967
+3966
 04:19:33,500 --> 04:19:34,000
 Whoa!
 
-3968
+3967
 04:19:36,520 --> 04:19:37,720
 We are underway.
 
-3969
+3968
 04:19:39,680 --> 04:19:41,380
 It's gonna be a long trip.
 
-3970
+3969
 04:19:42,060 --> 04:19:45,460
 200 days just to reach the node, and then we burn.
 
-3971
+3970
 04:19:45,920 --> 04:19:48,080
 Probably another 200 days after that.
 
-3972
+3971
 04:19:48,580 --> 04:19:51,900
 And Jebediah and Edrim can come home and see their families.
 
-3973
+3972
 04:19:53,260 --> 04:19:55,120
 And before Christmas as well.
 
-3974
+3973
 04:19:58,270 --> 04:20:00,130
 This is absolutely wild.
 
-3975
+3974
 04:20:01,310 --> 04:20:04,570
 Look how much time is flying on Kerben.
 
-3976
+3975
 04:20:06,090 --> 04:20:06,910
 Wow.
 
-3977
+3976
 04:20:07,630 --> 04:20:08,890
 We are zooming.
 
-3978
+3977
 04:20:27,960 --> 04:20:29,160
 Get ready for a burn.
 
-3979
+3978
 04:20:30,500 --> 04:20:31,880
 In just a moment here.
 
-3980
+3979
 04:20:38,220 --> 04:20:39,000
 There it is.
 
-3981
+3980
 04:20:40,000 --> 04:20:40,920
 Burn in one minute.
 
-3982
+3981
 04:20:41,040 --> 04:20:42,960
 But honestly, we could probably do it now.
 
-3983
+3982
 04:20:43,080 --> 04:20:43,920
 But let's not.
 
-3984
+3983
 04:20:44,160 --> 04:20:45,560
 Let's actually wait the whole minute.
 
-3985
+3984
 04:20:46,320 --> 04:20:47,460
 Just to be safe, you know.
 
-3986
+3985
 04:20:49,180 --> 04:20:49,900
 Let's see here.
 
-3987
+3986
 04:20:51,480 --> 04:20:53,500
 Let's see if we can't hit this crazy burn.
 
-3988
+3987
 04:20:57,200 --> 04:20:58,260
 Fast forward.
 
-3989
+3988
 04:21:02,240 --> 04:21:03,260
 Get ready.
 
-3990
+3989
 04:21:04,560 --> 04:21:07,940
 3... 2... 1... Burn.
 
-3991
+3990
 04:21:09,760 --> 04:21:11,400
 Now go really slow.
 
-3992
+3991
 04:21:12,780 --> 04:21:15,380
 I'm saying slow, slow, slow, slow.
 
-3993
+3992
 04:21:16,060 --> 04:21:17,960
 That's our orbit, it's coming in.
 
-3994
+3993
 04:21:21,340 --> 04:21:22,800
 Slow the engine even more.
 
-3995
+3994
 04:21:27,680 --> 04:21:28,520
 It's coming.
 
-3996
+3995
 04:21:30,780 --> 04:21:31,880
 Align with the blue.
 
-3997
+3996
 04:21:34,240 --> 04:21:35,440
 Align with the blue.
 
-3998
+3997
 04:21:37,480 --> 04:21:38,720
 Let's hit it precisely.
 
-3999
+3998
 04:21:42,980 --> 04:21:44,260
 Go a little faster.
 
-4000
+3999
 04:21:46,880 --> 04:21:47,840
 Here it comes.
 
-4001
+4000
 04:21:57,540 --> 04:21:58,380
 Where are we at?
 
-4002
+4001
 04:22:00,100 --> 04:22:01,220
 26 kilometers.
 
-4003
+4002
 04:22:02,220 --> 04:22:03,100
 That's atmosphere.
 
-4004
+4003
 04:22:04,200 --> 04:22:05,300
 We're gonna be hitting it.
 
-4005
+4004
 04:22:05,360 --> 04:22:06,320
 We're gonna be hitting it hard.
 
-4006
+4005
 04:22:06,880 --> 04:22:09,440
 We even have fucking Delta V to spare.
 
-4007
+4006
 04:22:10,260 --> 04:22:13,160
 And we're gonna be burning that over here somewhere.
 
-4008
+4007
 04:22:14,240 --> 04:22:17,780
 The cherry on top would be coming home on the bright side as well.
 
-4009
+4008
 04:22:19,340 --> 04:22:21,480
 Let me put a maneuver node here.
 
-4010
+4009
 04:22:22,340 --> 04:22:23,680
 And do something like that.
 
-4011
+4010
 04:22:23,800 --> 04:22:25,180
 And then fast forward to that maneuver node.
 
-4012
+4011
 04:22:25,480 --> 04:22:26,760
 That's 149 days.
 
-4013
+4012
 04:22:37,140 --> 04:22:38,540
 Here we go.
 
-4014
+4013
 04:22:45,460 --> 04:22:46,780
 Coming in.
 
-4015
+4014
 04:22:47,400 --> 04:22:48,360
 50 days.
 
-4016
+4015
 04:22:54,490 --> 04:22:55,390
 15 days.
 
-4017
+4016
 04:22:57,290 --> 04:22:58,290
 There she is!
 
-4018
+4017
 04:22:59,490 --> 04:23:00,630
 Kerbin is in sight!
 
-4019
+4018
 04:23:07,610 --> 04:23:08,670
 Slow down, slow down.
 
-4020
+4019
 04:23:20,170 --> 04:23:22,290
 Man, look at that fucking angle there.
 
-4021
+4020
 04:23:22,690 --> 04:23:23,850
 That is unbelievable.
 
-4022
+4021
 04:23:26,030 --> 04:23:27,530
 I'm actually not even trusting this.
 
-4023
+4022
 04:23:27,610 --> 04:23:27,890
 Let me see.
 
-4024
+4023
 04:23:30,650 --> 04:23:31,730
 Does that look right?
 
-4025
+4024
 04:23:32,230 --> 04:23:33,830
 It says 26 kilometers.
 
-4026
+4025
 04:23:34,850 --> 04:23:35,390
 Okay.
 
-4027
+4026
 04:23:44,010 --> 04:23:44,750
 Coming in.
 
-4028
+4027
 04:23:45,710 --> 04:23:46,870
 That Minmus down there?
 
-4029
+4028
 04:23:59,760 --> 04:24:00,880
 Moon is on the left.
 
-4030
+4029
 04:24:13,560 --> 04:24:14,860
 Home is within grasp!
 
-4031
+4030
 04:24:30,320 --> 04:24:32,720
 Man, this is just euphoric.
 
-4032
+4031
 04:24:40,480 --> 04:24:41,240
 Here we come.
 
-4033
+4032
 04:24:42,100 --> 04:24:44,660
 We're gonna be on the dark side, unfortunately, I think.
 
-4034
+4033
 04:24:45,420 --> 04:24:46,520
 Nothing to do about that.
 
-4035
+4034
 04:24:48,660 --> 04:24:49,800
 Look at us coming in.
 
-4036
+4035
 04:24:50,940 --> 04:24:52,100
 I'm gonna slow down now?
 
-4037
+4036
 04:24:58,400 --> 04:24:59,600
 Actually... How fast are we moving?
 
-4038
+4037
 04:24:59,680 --> 04:25:00,260
 2,700?
 
-4039
+4038
 04:25:00,480 --> 04:25:01,180
 It's not even that bad.
 
-4040
+4039
 04:25:02,960 --> 04:25:03,320
 Retro.
 
-4041
+4040
 04:25:06,080 --> 04:25:06,800
 Delete this maneuver.
 
-4042
+4041
 04:25:13,500 --> 04:25:14,420
 Dark side it is.
 
-4043
+4042
 04:25:14,820 --> 04:25:15,480
 It's okay, though.
 
-4044
+4043
 04:25:15,640 --> 04:25:16,660
 Oh, 3,400.
 
-4045
+4044
 04:25:16,660 --> 04:25:17,480
 That's kind of fast.
 
-4046
+4045
 04:25:19,100 --> 04:25:20,180
 I'm gonna slow down, I think.
 
-4047
+4046
 04:25:21,220 --> 04:25:22,320
 Burn the remaining we have.
 
-4048
+4047
 04:25:24,100 --> 04:25:24,720
 Just do it.
 
-4049
+4048
 04:25:32,600 --> 04:25:37,680
 And now we're gonna get rid of all the science... Oh, did I actually... I never grabbed it, did I?
 
-4050
+4049
 04:25:38,300 --> 04:25:40,260
 The science, and put it in the... Shit.
 
-4051
+4050
 04:25:43,280 --> 04:25:44,000
 Do we have time?
 
-4052
+4051
 04:25:44,140 --> 04:25:44,380
 We have time.
 
-4053
+4052
 04:25:44,600 --> 04:25:45,840
 Edrum, get it quick.
 
-4054
+4053
 04:25:47,420 --> 04:25:48,120
 Get the science!
 
-4055
+4054
 04:25:50,000 --> 04:25:51,280
 Other side, other side, other side.
 
-4056
+4055
 04:25:53,920 --> 04:25:54,780
 Before we hit atmosphere.
 
-4057
+4056
 04:25:57,120 --> 04:25:57,480
 Temperature.
 
-4058
+4057
 04:25:59,440 --> 04:26:00,000
 Take data.
 
-4059
+4058
 04:26:04,980 --> 04:26:05,760
 Take data.
 
-4060
+4059
 04:26:06,360 --> 04:26:07,380
 Oh shit, what's happening?
 
-4061
+4060
 04:26:08,760 --> 04:26:09,700
 Aw, sunset.
 
-4062
+4061
 04:26:11,280 --> 04:26:13,180
 Do a quick EVA report out here.
 
-4063
+4062
 04:26:14,140 --> 04:26:15,660
 Do some quick EVA science.
 
-4064
+4063
 04:26:17,080 --> 04:26:19,080
 Uh, nah, get in, get in, get in.
 
-4065
+4064
 04:26:19,420 --> 04:26:19,980
 Just get in.
 
-4066
+4065
 04:26:22,680 --> 04:26:23,240
 Okay.
 
-4067
+4066
 04:26:24,020 --> 04:26:24,880
 Detachment time.
 
-4068
+4067
 04:26:26,740 --> 04:26:27,300
 Decouple.
 
-4069
+4068
 04:26:29,320 --> 04:26:30,540
 Uh, go.
 
-4070
+4069
 04:26:34,710 --> 04:26:35,670
 We're coming back.
 
-4071
+4070
 04:26:55,130 --> 04:26:56,010
 Hold retro.
 
-4072
+4071
 04:27:04,640 --> 04:27:05,760
 3,300.
 
-4073
+4072
 04:27:10,580 --> 04:27:13,200
 Oh, we are... getting some heat.
 
-4074
+4073
 04:27:15,200 --> 04:27:16,200
 But it should be okay.
 
-4075
+4074
 04:27:34,280 --> 04:27:35,500
 Oh, we're slowing down.
 
-4076
+4075
 04:27:40,860 --> 04:27:42,280
 Things are exploding back there.
 
-4077
+4076
 04:27:48,100 --> 04:27:48,800
 What's that?
 
-4078
+4077
 04:27:49,960 --> 04:27:51,440
 Seafield's rescue mission, touchdown.
 
-4079
+4078
 04:27:51,680 --> 04:27:52,920
 Oh, that's down there, huh?
 
-4080
+4079
 04:27:54,600 --> 04:27:55,980
 Is Seafield even still with us?
 
-4081
+4080
 04:28:00,230 --> 04:28:01,490
 Guys, I think that's all she wrote.
 
-4082
+4081
 04:28:02,530 --> 04:28:03,910
 But we still have the parachutes.
 
-4083
+4082
 04:28:04,270 --> 04:28:05,530
 They were repacked.
 
-4084
+4083
 04:28:06,170 --> 04:28:07,750
 Maybe there's issues with the parachutes.
 
-4085
+4084
 04:28:07,810 --> 04:28:08,130
 Who knows?
 
-4086
+4085
 04:28:08,810 --> 04:28:10,650
 I've never done this where I repack them.
 
-4087
+4086
 04:28:15,140 --> 04:28:15,980
 Take me down.
 
-4088
+4087
 04:28:17,860 --> 04:28:19,640
 Do we go for stunts on the way down?
 
-4089
+4088
 04:28:20,300 --> 04:28:20,820
 Parachuting?
 
-4090
+4089
 04:28:22,240 --> 04:28:22,760
 Nah.
 
-4091
+4090
 04:28:23,080 --> 04:28:23,860
 No stunts.
 
-4092
+4091
 04:28:24,360 --> 04:28:24,880
 Don't do it.
 
-4093
+4092
 04:28:26,520 --> 04:28:27,800
 Ooh, they look healthy!
 
-4094
+4093
 04:28:28,180 --> 04:28:28,960
 Ho ho ho!
 
-4095
+4094
 04:28:30,220 --> 04:28:32,540
 Let's fucking go get rid of the heat shield.
 
-4096
+4095
 04:28:33,920 --> 04:28:34,620
 Oh, what?
 
-4097
+4096
 04:28:35,640 --> 04:28:36,160
 Oh.
 
-4098
+4097
 04:28:36,400 --> 04:28:37,040
 Well, that's awkward.
 
-4099
+4098
 04:28:37,360 --> 04:28:40,600
 I guess it's gonna fall off when the parachutes actually start deploying properly.
 
-4100
+4099
 04:28:47,210 --> 04:28:49,930
 Oh my god, it's so good to see the green earth.
 
-4101
+4100
 04:28:51,970 --> 04:28:52,630
 Bye-bye.
 
-4102
+4101
 04:28:55,850 --> 04:28:57,470
 Oh, we're flipping a little bit here.
 
-4103
+4102
 04:28:58,650 --> 04:28:59,090
 Whee!
 
-4104
+4103
 04:29:00,570 --> 04:29:01,010
 Whee!
 
-4105
+4104
 04:29:02,190 --> 04:29:02,630
 Whee!
 
-4106
+4105
 04:29:05,050 --> 04:29:07,770
 The spin is getting worse, by the way.
 
-4107
+4106
 04:29:11,340 --> 04:29:13,620
 We may have to use some SAS on this.
 
-4108
+4107
 04:29:14,500 --> 04:29:17,260
 Imagine we get the parachutes tangled so much that they actually snap.
 
-4109
+4108
 04:29:17,360 --> 04:29:17,580
 Hold on.
 
-4110
+4109
 04:29:19,420 --> 04:29:20,320
 Is that even a thing?
 
-4111
+4110
 04:29:23,500 --> 04:29:24,940
 Just leave him like that, please.
 
-4112
+4111
 04:29:28,860 --> 04:29:29,300
 Okay.
 
-4113
+4112
 04:29:29,640 --> 04:29:30,800
 This does not look stable.
 
-4114
+4113
 04:29:31,700 --> 04:29:36,040
 But of course, with the reaction wheels... Touchdown, Iron Curvin!
 
-4115
+4114
 04:29:37,360 --> 04:29:37,800
 Guys!
 
-4116
+4115
 04:29:42,590 --> 04:29:43,810
 Voting is cl... Oh, wait, what?
 
-4117
+4116
 04:29:44,230 --> 04:29:45,550
 Oh, no, I have to click here, of course.
 
-4118
+4117
 04:29:46,590 --> 04:29:47,810
 Will we land and return?
 
-4119
+4118
 04:29:48,150 --> 04:29:49,390
 Yes, we will.
 
-4120
+4119
 04:29:50,910 --> 04:29:52,330
 There it is, man.
 
-4121
+4120
 04:29:53,010 --> 04:29:55,210
 Let's see the amount of science we came home with here.
 
-4122
+4121
 04:29:58,230 --> 04:29:58,630
 Damn.
 
-4123
+4122
 04:30:06,040 --> 04:30:07,480
 Was that 500-ish?
 
-4124
+4123
 04:30:07,600 --> 04:30:08,900
 Oh, we have 800 science.
 
-4125
+4124
 04:30:09,320 --> 04:30:11,100
 Yo, 18 XP gained.
 
-4126
+4125
 04:30:12,220 --> 04:30:14,340
 Jebediah is now a real veteran.
 
-4127
+4126
 04:30:15,840 --> 04:30:17,180
 That's crazy, bro.
 
-4128
+4127
 04:30:21,380 --> 04:30:22,040
 Nice.
 
-4129
+4128
 04:30:22,440 --> 04:30:23,200
 Nice, nice.
 
-4130
+4129
 04:30:24,260 --> 04:30:24,920
 Wow.
 
-4131
+4130
 04:30:25,780 --> 04:30:26,140
 Wow.
 
-4132
+4131
 04:30:27,020 --> 04:30:27,240
 What?
 
-4133
+4132
 04:30:28,060 --> 04:30:29,360
 Stop giving me this mission.
 
-4134
+4133
 04:30:29,580 --> 04:30:30,640
 I've done it before, man.
 
-4135
+4134
 04:30:32,320 --> 04:30:32,980
 No.
 
-4136
+4135
 04:30:34,410 --> 04:30:36,750
 How about giving me some Duna missions?
 
-4137
+4136
 04:30:36,970 --> 04:30:38,410
 Like planting a flag on Duna, perhaps?
 
-4138
+4137
 04:30:39,930 --> 04:30:42,710
 See, that would have been something I... I could have done that, actually.
 
-4139
+4138
 04:30:42,770 --> 04:30:44,930
 I can't believe I didn't do that while I was there.
 
-4140
+4139
 04:30:48,180 --> 04:30:49,820
 Alright, well, that's it for then.
 
-4141
+4140
 04:30:50,060 --> 04:30:51,100
 Or for now, I mean.
 
-4142
+4141
 04:30:51,420 --> 04:30:52,900
 We actually freaking did it.
 
-4143
+4142
 04:30:54,600 --> 04:30:55,940
 That is surprising to me.
 
-4144
+4143
 04:30:56,420 --> 04:30:58,340
 I really did not think we were gonna make it.
 
-4145
+4144
 04:30:58,940 --> 04:31:03,240
 The believers... were believing more than I was.
 
-4146
+4145
 04:31:04,180 --> 04:31:05,940
 And I think the believers fueled me.
 
-4147
+4146
 04:31:08,100 --> 04:31:08,580
 Wow.
 
-4148
+4147
 04:31:11,040 --> 04:31:11,520
 Damn.
 
-4149
+4148
 04:31:12,440 --> 04:31:13,480
 Oy, oy, oy.
 
-4150
+4149
 04:31:16,950 --> 04:31:18,910
 That was such a good stream, man.
 
-4151
+4150
 04:31:20,050 --> 04:31:21,630
 Four and a half hours of pure madness.
 
-4152
+4151
 04:31:24,510 --> 04:31:27,470
 You can drag and mouse wheel and maneuver... Oh, yeah, I know that, actually.
 
-4153
+4152
 04:31:27,550 --> 04:31:28,910
 I just don't do it for some reason.
 
-4154
+4153
 04:31:30,230 --> 04:31:31,430
 I do like clicking on it, though.
 
-4155
+4154
 04:31:31,510 --> 04:31:32,230
 It's very precise.
 
-4156
+4155
 04:31:36,500 --> 04:31:39,380
 Almost lost a Kerbal for science and space low above Kerbin.
 
-4157
+4156
 04:31:41,480 --> 04:31:43,060
 That was close, I will say that.
 
-4158
+4157
 04:31:44,540 --> 04:31:45,820
 It was getting a little risky.
 
-4159
+4158
 04:31:50,010 --> 04:31:53,270
 You had a perfect rocket fluid, totally scuffed, and it still worked.
 
-4160
+4159
 04:31:53,330 --> 04:31:54,030
 What do you mean scuffed?
 
-4161
+4160
 04:31:54,110 --> 04:31:55,210
 I think I nailed that.
 
-4162
+4161
 04:31:56,950 --> 04:31:59,390
 I set out to do something and I did it, didn't I?
 
-4163
+4162
 04:32:00,330 --> 04:32:02,790
 And now I've learned a bunch of things for next time.
 
-4164
+4163
 04:32:03,370 --> 04:32:05,750
 For example, bring RCS.
 
-4165
+4164
 04:32:08,230 --> 04:32:09,350
 Man, that was annoying.
 
-4166
+4165
 04:32:09,650 --> 04:32:11,810
 Like, turning that bastard was actually the worst.
 
-4167
+4166
 04:32:12,790 --> 04:32:13,790
 I can't believe it.
 
-4168
+4167
 04:32:16,060 --> 04:32:17,560
 Rip the Duna orbit Kerbals?
 
-4169
+4168
 04:32:17,960 --> 04:32:18,640
 What do you mean, rip?
 
-4170
+4169
 04:32:18,780 --> 04:32:19,620
 They're supposed to be there.
 
-4171
+4170
 04:32:20,580 --> 04:32:21,320
 That's their whole job.
 
-4172
+4171
 04:32:21,440 --> 04:32:22,280
 They have a science thing there.
 
-4173
+4172
 04:32:22,360 --> 04:32:23,600
 They're doing science around Duna.
 
-4174
+4173
 04:32:23,700 --> 04:32:24,160
 That was the point.
 
-4175
+4174
 04:32:25,140 --> 04:32:26,260
 They were never gonna come home.
 
-4176
+4175
 04:32:27,820 --> 04:32:30,820
 No, they're in... Guys, they're in orbit around Duna to do science.
 
-4177
+4176
 04:32:30,960 --> 04:32:32,260
 They have a science vessel and everything.
 
-4178
+4177
 04:32:38,060 --> 04:32:42,640
 Honestly, that triple rescue plus docking around the moon was even more impressive than the Duna one for me.
 
-4179
+4178
 04:32:42,920 --> 04:32:43,500
 Wait, really?
 
-4180
+4179
 04:32:45,320 --> 04:32:46,320
 Why, Witch Slayer?
 
-4181
+4180
 04:32:46,880 --> 04:32:51,660
 I'm a god at, you know, rescuing people, so that was kind of easy mode for me.
 
-4182
+4181
 04:32:52,680 --> 04:32:56,300
 Definitely Duna was way harder for me, you know?
 
-4183
+4182
 04:33:02,480 --> 04:33:03,680
 Do they have enough snack?
 
-4184
+4183
 04:33:03,880 --> 04:33:04,660
 Oh, dude, yes.
 
-4185
+4184
 04:33:04,920 --> 04:33:06,300
 They can photosynthesize, don't forget.
 
-4186
+4185
 04:33:07,320 --> 04:33:09,140
 They're green little guys, you know?
 
-4187
+4186
 04:33:10,840 --> 04:33:14,820
 In fact, they have a snack photosynthesizer machine.
 
-4188
+4187
 04:33:15,180 --> 04:33:17,960
 Where, you know, the solar panels take the energy from the sun.
 
-4189
+4188
 04:33:18,840 --> 04:33:22,920
 And, you know, that energy is then radiated inside the capsule on the kerbals.
 
-4190
+4189
 04:33:23,300 --> 04:33:28,240
 And when the kerbals poop and pee, that organic material gets processed into snacks.
 
-4191
+4190
 04:33:28,850 --> 04:33:31,830
 So they're essentially just eating their own poop, but it's like delicious, okay?
 
-4192
+4191
 04:33:32,130 --> 04:33:33,730
 It's not disgusting as it sounds.
 
-4193
+4192
 04:33:34,350 --> 04:33:35,670
 That's just the science behind it.
 
-4194
+4193
 04:33:38,430 --> 04:33:39,090
 It's great.
 
-4195
+4194
 04:33:41,330 --> 04:33:41,730
 Hydroponics.
 
-4196
+4195
 04:33:41,870 --> 04:33:42,010
 Yeah.
 
-4197
+4196
 04:33:46,730 --> 04:33:47,990
 Oh, free IVA?
 
-4198
+4197
 04:33:48,450 --> 04:33:49,790
 It sounds like some kind of movement.
 
-4199
+4198
 04:33:49,950 --> 04:33:51,030
 Free the IVA.
 
-4200
+4199
 04:33:51,370 --> 04:33:51,910
 You know?
 
-4201
+4200
 04:33:53,510 --> 04:33:55,330
 Yeah, I actually forgot about that.
 
-4202
+4201
 04:33:55,410 --> 04:33:56,650
 I'm gonna have to take another look at it.
 
-4203
+4202
 04:33:57,790 --> 04:33:59,730
 Dude, I don't know why you guys are so obsessed with that.
 
-4204
+4203
 04:34:00,350 --> 04:34:01,950
 Like, to me, it's not even that exciting.
 
-4205
+4204
 04:34:02,550 --> 04:34:04,730
 Like, just the concept behind it.
 
-4206
+4205
 04:34:05,430 --> 04:34:08,190
 Like, I tried it briefly, and it just seemed so incredibly janky.
 
-4207
+4206
 04:34:08,370 --> 04:34:09,030
 Like, it was horrible.
 
-4208
+4207
 04:34:11,290 --> 04:34:13,610
 I'm not even excited to give it another shot, honestly.
 
-4209
+4208
 04:34:15,250 --> 04:34:21,030
 It's just that I never expected you would do a 90-degree inclination change and then rendezvous with RCS and dock and return.
 
-4210
+4209
 04:34:21,970 --> 04:34:25,450
 Yeah, and we did the orbital... What was it?
 
-4211
+4210
 04:34:28,060 --> 04:34:28,460
 Reverse?
 
-4212
+4211
 04:34:28,460 --> 04:34:29,460
 Wait, how was it?
 
-4213
+4212
 04:34:29,540 --> 04:34:30,840
 Orbital reverse maneuver?
 
-4214
+4213
 04:34:31,160 --> 04:34:31,560
 The ORM.
 
-4215
+4214
 04:34:32,460 --> 04:34:37,840
 Yeah, the fact that we went the wrong way as well was not great, so we had to do a little fun maneuver there.
 
-4216
+4215
 04:34:38,060 --> 04:34:38,700
 The ORM.
 
-4217
+4216
 04:34:44,340 --> 04:34:45,740
 It's awesome on big stations.
 
-4218
+4217
 04:34:45,940 --> 04:34:46,820
 Okay, okay.
 
-4219
+4218
 04:34:47,760 --> 04:34:49,400
 I'll try and remember for next time, okay?
 
-4220
+4219
 04:34:50,260 --> 04:34:54,420
 I just don't feel like I need it in a way, but I'm gonna try it again.
 
-4221
+4220
 04:34:58,840 --> 04:35:00,740
 Like, the controls of it were just really janky.
 
-4222
+4221
 04:35:01,720 --> 04:35:02,420
 In my opinion.
 
-4223
+4222
 04:35:02,820 --> 04:35:04,160
 But I guess I can just fix that.
 
-4224
+4223
 04:35:06,560 --> 04:35:08,340
 Oh, it was Opposite Rendezvous Maneuver.
 
-4225
+4224
 04:35:08,400 --> 04:35:09,140
 Yeah, I think you're right.
 
-4226
+4225
 04:35:10,140 --> 04:35:11,680
 I forgot my own acronym.
 
-4227
+4226
 04:35:14,600 --> 04:35:15,460
 Thank you, Witch Slayer.
 
-4228
+4227
 04:35:15,560 --> 04:35:16,300
 I'm glad you enjoyed it.
 
-4229
+4228
 04:35:25,020 --> 04:35:27,080
 Since GTA is cancelled, do you know what game is next?
 
-4230
+4229
 04:35:27,520 --> 04:35:29,220
 I have an idea for something I want to do.
 
-4231
+4230
 04:35:29,700 --> 04:35:31,560
 You'll find out within the next week, okay?
 
-4232
+4231
 04:35:32,080 --> 04:35:34,380
 Within seven days, probably, you'll see something on my channel.
 
-4233
+4232
 04:35:35,280 --> 04:35:37,240
 But we're still going to play Grand Theft Auto 6.
 
-4234
+4233
 04:35:37,600 --> 04:35:38,460
 I'm going to say it again.
 
-4235
+4234
 04:35:38,540 --> 04:35:39,580
 I said it at the start of the stream.
 
-4236
+4235
 04:35:39,800 --> 04:35:45,540
 But my plan now is to get the ultimate experience playing Grand Theft Auto 6.
 
-4237
+4236
 04:35:45,920 --> 04:35:50,180
 Meaning we turn on all the music, all the radio stations, everything gets on.
 
-4238
+4237
 04:35:50,660 --> 04:35:54,300
 And we're gonna play it on PC with like 120 frames when it comes out.
 
-4239
+4238
 04:35:54,520 --> 04:35:57,920
 It's gonna be the ultimate experience, and I'm not gonna, you know, compromise anything.
 
-4240
+4239
 04:35:58,520 --> 04:36:00,580
 And I'm gonna get those VODs out there somehow.
 
-4241
+4240
 04:36:00,840 --> 04:36:02,540
 If it's YouTube or not, I don't care.
 
-4242
+4241
 04:36:02,780 --> 04:36:03,740
 We're gonna get them out.
 
-4243
+4242
 04:36:04,420 --> 04:36:04,820
 Somehow.
 
-4244
+4243
 04:36:05,180 --> 04:36:06,520
 Maybe on Patreon or something.
 
-4245
+4244
 04:36:08,460 --> 04:36:13,260
 But I'm gonna get my experience, you know, with all the frames and all the music.
 
-4246
+4245
 04:36:14,040 --> 04:36:15,140
 And I can't wait, man.
 
-4247
+4246
 04:36:15,260 --> 04:36:18,260
 Like, I am actually pining right now for more Grand Theft Auto.
 
-4248
+4247
 04:36:18,830 --> 04:36:21,650
 But I think it's better if I wait and get the ultimate experience.
 
-4249
+4248
 04:36:22,610 --> 04:36:25,790
 Because I will say, man, the 30 frames is rough.
 
-4250
+4249
 04:36:26,630 --> 04:36:29,130
 Especially when you go back into even this game, you know?
 
-4251
+4250
 04:36:29,690 --> 04:36:33,290
 This game is running at like 100 frames for me, and it's just like night and day.
 
-4252
+4251
 04:36:34,510 --> 04:36:43,050
 I don't know if you guys noticed, but in Grand Theft Auto 6, if you open the map on console, trying to actually target some of those markers is difficult.
 
-4253
+4252
 04:36:43,930 --> 04:36:46,950
 Because there is so much input lag with 30 frames.
 
-4254
+4253
 04:36:47,850 --> 04:36:50,590
 It's wild how bad the controls are in the map.
 
-4255
+4254
 04:36:52,270 --> 04:36:56,110
 It's less bad, you know, when you're driving and stuff, but you can still really feel it.
 
-4256
+4255
 04:36:56,290 --> 04:36:57,370
 I'm very sensitive to that.
 
-4257
+4256
 04:37:01,310 --> 04:37:03,210
 Apparently, Grand Theft Auto 6 got cracked.
 
-4258
+4257
 04:37:05,010 --> 04:37:07,190
 Is that confirmed, though, or is it just hearsay?
 
-4259
+4258
 04:37:08,090 --> 04:37:09,950
 Because a lot of people are just talking shit, you know?
 
-4260
+4259
 04:37:11,170 --> 04:37:15,130
 They're probably gonna try and push a coin on you guys or something.
 
-4261
+4260
 04:37:23,140 --> 04:37:25,180
 About the control from here option not being there.
 
-4262
+4261
 04:37:25,400 --> 04:37:26,500
 It is there only on flight.
 
-4263
+4262
 04:37:26,620 --> 04:37:27,100
 Yeah, I noticed.
 
-4264
+4263
 04:37:27,700 --> 04:37:33,720
 In VAB, you have to use reroute to change route part of the rocket and along with it original... Oh, okay.
 
-4265
+4264
 04:37:34,540 --> 04:37:39,920
 So it's just a little more complicated to do that in the VAB compared to just flying.
 
-4266
+4265
 04:37:40,920 --> 04:37:42,100
 Okay, okay, I see.
 
-4267
+4266
 04:37:47,130 --> 04:37:48,650
 Oh, next time, SkyEye?
 
-4268
+4267
 04:37:48,730 --> 04:37:49,190
 Let me think.
 
-4269
+4268
 04:37:51,090 --> 04:37:53,450
 Next time, we're gonna be spending some science.
 
-4270
+4269
 04:37:54,490 --> 04:37:57,350
 And I'm gonna be buying some really cool tech, I think.
 
-4271
+4270
 04:37:57,670 --> 04:37:59,110
 And then we'll see what to do with that.
 
-4272
+4271
 04:37:59,190 --> 04:38:05,790
 Maybe I'll try this telescope thing with the... with the infrared telescope stuff.
 
-4273
+4272
 04:38:06,450 --> 04:38:07,290
 That could be cool.
 
-4274
+4273
 04:38:11,780 --> 04:38:12,780
 Oh, we have planes.
 
-4275
+4274
 04:38:14,980 --> 04:38:17,060
 I'm honestly not interested at all in making a plane.
 
-4276
+4275
 04:38:18,020 --> 04:38:20,580
 If I have nothing else to do in the game, maybe I'll give it a shot.
 
-4277
+4276
 04:38:21,240 --> 04:38:23,500
 Like, I have zero interest in making a plane.
 
-4278
+4277
 04:38:25,380 --> 04:38:28,340
 Like, if I want to fly a plane, I'll play Microsoft Flight Simulator, you know?
 
-4279
+4278
 04:38:33,770 --> 04:38:35,390
 But I will try it at some point.
 
-4280
+4279
 04:38:35,490 --> 04:38:37,910
 It's just that I have all kinds of other things I'd rather do first.
 
-4281
+4280
 04:38:39,390 --> 04:38:40,610
 You ever heard of endicopia?
 
-4282
+4281
 04:38:41,090 --> 04:38:41,490
 Nope.
 
-4283
+4282
 04:38:41,690 --> 04:38:44,650
 Sounds like a disease that you have in your eye.
 
-4284
+4283
 04:38:51,430 --> 04:38:53,570
 My engineer heart hurts hearing that.
 
-4285
+4284
 04:38:54,090 --> 04:38:57,390
 Dude, Microsoft Flight Simulator is, like, amazing for flying.
 
-4286
+4285
 04:39:05,440 --> 04:39:07,620
 It's a strange game by a strange animator.
 
-4287
+4286
 04:39:07,900 --> 04:39:10,900
 Well, there's nearly 400 games on my backlog, you know?
 
-4288
+4287
 04:39:12,240 --> 04:39:16,040
 I feel like I should stop taking requests, actually, unless it's, like, really sick.
 
-4289
+4288
 04:39:16,660 --> 04:39:21,420
 I will never be able to finish that backlog, even as it is right now.
 
-4290
+4289
 04:39:21,980 --> 04:39:22,960
 It's unfinishable.
 
-4291
+4290
 04:39:24,700 --> 04:39:25,640
 It's just too big.
 
-4292
+4291
 04:39:29,050 --> 04:39:31,050
 Guys, maybe the plan is I play a smaller game.
 
-4293
+4292
 04:39:32,890 --> 04:39:33,570
 Like now.
 
-4294
+4293
 04:39:33,790 --> 04:39:35,050
 Not right now, in this moment.
 
-4295
+4294
 04:39:35,270 --> 04:39:37,770
 But, you know, as the next one.
 
-4296
+4295
 04:39:38,030 --> 04:39:42,570
 And then after that, we're gonna throw in a big one that you guys are gonna wanna see.
 
-4297
+4296
 04:39:45,110 --> 04:39:45,790
 Actually, hold on.
 
-4298
+4297
 04:39:45,990 --> 04:39:47,530
 Endicopia is already on my list, dude.
 
-4299
+4298
 04:39:48,510 --> 04:39:50,090
 It's already on my backlog, so boom.
 
-4300
+4299
 04:39:50,210 --> 04:39:50,610
 There it is.
 
-4301
+4300
 04:39:51,190 --> 04:39:53,070
 Somebody already suggested that to me, I guess.
 
-4302
+4301
 04:39:53,490 --> 04:39:54,230
 I just forgot.
 
-4303
+4302
 04:39:59,390 --> 04:40:00,850
 You read the server for that website?
 
-4304
+4303
 04:40:00,850 --> 04:40:01,250
 I do.
 
-4305
+4304
 04:40:01,510 --> 04:40:02,570
 But it's very, very cheap.
 
-4306
+4305
 04:40:05,650 --> 04:40:07,090
 Well, actually, the server is free.
 
-4307
+4306
 04:40:08,410 --> 04:40:10,430
 But the domain name costs money.
 
-4308
+4307
 04:40:10,570 --> 04:40:12,090
 And it's like 10 bucks per year or so.
 
-4309
+4308
 04:40:13,150 --> 04:40:14,550
 Maybe like 9 bucks, I think.
 
-4310
+4309
 04:40:18,110 --> 04:40:19,410
 Yeah, the hosting is free, I guess.
 
-4311
+4310
 04:40:20,970 --> 04:40:22,470
 Using Vercel.
 
-4312
+4311
 04:40:26,310 --> 04:40:27,090
 Yeah, free.
 
-4313
+4312
 04:40:27,450 --> 04:40:27,830
 Free!
 
-4314
+4313
 04:40:29,050 --> 04:40:30,250
 Obviously, there's limits to it.
 
-4315
+4314
 04:40:30,450 --> 04:40:35,290
 Like, I can't, you know... have a... like, there are, like, size limits and stuff like that.
 
-4316
+4315
 04:40:43,130 --> 04:40:45,890
 Your favorite indie game is Red Dead Redemption 2.
 
-4317
+4316
 04:40:46,430 --> 04:40:46,870
 Bro.
 
-4318
+4317
 04:40:53,800 --> 04:40:59,880
 Speaking of RDR2, if you hadn't heard yet, the problems I had with it are fixed now.
 
-4319
+4318
 04:41:00,460 --> 04:41:01,960
 Like all the audio stuff, it's gone.
 
-4320
+4319
 04:41:03,360 --> 04:41:05,620
 Fucking Claude is once again saving the day.
 
-4321
+4320
 04:41:07,060 --> 04:41:08,580
 Absolutely impeccable stuff.
 
-4322
+4321
 04:41:09,860 --> 04:41:11,560
 At least from what I tested in the beginning.
 
-4323
+4322
 04:41:12,200 --> 04:41:13,400
 Yeah, it's fixed.
 
-4324
+4323
 04:41:14,420 --> 04:41:18,140
 I actually went in and edited the freaking memory of it.
 
-4325
+4324
 04:41:20,240 --> 04:41:23,460
 I just have to be careful not to go online in the game, otherwise I could get banned.
 
-4326
+4325
 04:41:23,580 --> 04:41:25,760
 Because you can't have mods, apparently, online in that game.
 
-4327
+4326
 04:41:27,060 --> 04:41:28,000
 What was the problem?
 
-4328
+4327
 04:41:29,740 --> 04:41:33,240
 Honestly, I don't remember exactly what Claude said, but it was basically a bug.
 
-4329
+4328
 04:41:33,440 --> 04:41:40,020
 There were a bunch of bugs related to the audio that were not there in the console version, that were there on PC.
 
-4330
+4329
 04:41:40,920 --> 04:41:45,360
 And it had something to do with how the audio was layered, basically.
 
-4331
+4330
 04:41:45,820 --> 04:41:48,760
 So if one audio sample would play something...
 
-4332
+4331
 04:41:48,840 --> 04:41:53,720
 And another one would start at a specific time before the first one ended.
 
-4333
+4332
 04:41:54,060 --> 04:41:57,740
 And the first one would end abruptly and produce a click or something.
 
-4334
+4333
 04:41:58,320 --> 04:42:01,000
 So now it's basically all smoothed out as it should be.
 
-4335
+4334
 04:42:02,320 --> 04:42:07,520
 Like the audio is not changed, the code is changed now to actually allow all the audio to play and it's perfect now.
 
-4336
+4335
 04:42:08,500 --> 04:42:09,300
 Something like that.
 
-4337
+4336
 04:42:10,260 --> 04:42:11,820
 I'm not an expert at it at all.
 
-4338
+4337
 04:42:13,080 --> 04:42:16,080
 In fact, I have no idea how that fix works, but it works.
 
-4339
+4338
 04:42:20,320 --> 04:42:21,400
 I'm looking forward to it, man.
 
-4340
+4339
 04:42:25,000 --> 04:42:25,920
 Yeah, I'll have to show you.
 
-4341
+4340
 04:42:26,940 --> 04:42:27,860
 Alright, guys, I'm out of here.
 
-4342
+4341
 04:42:28,020 --> 04:42:28,540
 Thank you for watching.
 
-4343
+4342
 04:42:28,700 --> 04:42:29,780
 I am starving to death.
 
-4344
+4343
 04:42:30,260 --> 04:42:33,100
 I appreciate you checking out the stream, hanging out.
 
-4345
+4344
 04:42:33,660 --> 04:42:35,000
 And yeah, I'll see you in the next one.
 
-4346
+4345
 04:42:35,400 --> 04:42:35,980
 Have a good one.
 
-4347
+4346
 04:42:36,380 --> 04:42:36,700
 Bye!

@@ -18199,1850 +18199,1846 @@ There.
 Torch!
 
 4551
-04:31:23,250 --> 04:31:23,250
-Torch!
-
-4552
 04:31:23,890 --> 04:31:24,310
 Torch!
 
-4553
+4552
 04:31:24,330 --> 04:31:24,350
 Torch!
 
-4554
+4553
 04:31:24,370 --> 04:31:24,410
 Torch!
 
-4555
+4554
 04:31:29,010 --> 04:31:32,970
 I would say it's not like we didn't learn anything from this little expedition.
 
-4556
+4555
 04:31:33,450 --> 04:31:36,170
 I feel like I learned a little bit from the mob stuff.
 
-4557
+4556
 04:31:39,560 --> 04:31:43,640
 I feel like I'm onto something for sure there, with the cab and everything.
 
-4558
+4557
 04:31:45,720 --> 04:32:00,000
 So, the problem with that is, in my village, when I'm testing stuff like the little cave I made, I can never be sure if anything I'm changing is the cause of what's happening, or because mobs in random places decide to despawn, you know?
 
-4559
+4558
 04:32:01,040 --> 04:32:03,160
 And then others are allowed to spawn suddenly.
 
-4560
+4559
 04:32:05,440 --> 04:32:07,060
 Like, it's...
 
-4561
+4560
 04:32:07,580 --> 04:32:12,760
 It's a million variables at once, you know, and I don't know if changing one of them had any effect at all.
 
-4562
+4561
 04:32:13,120 --> 04:32:14,140
 That is the problem.
 
-4563
+4562
 04:32:15,300 --> 04:32:16,160
 Look at all these!
 
-4564
+4563
 04:32:16,460 --> 04:32:17,920
 Now, what's happening here?
 
-4565
+4564
 04:32:19,020 --> 04:32:19,760
 Where's my home?
 
-4566
+4565
 04:32:20,580 --> 04:32:21,660
 I see a beacon there.
 
-4567
+4566
 04:32:23,400 --> 04:32:24,220
 Where's my house?
 
-4568
+4567
 04:32:25,180 --> 04:32:25,840
 Is that my house?
 
-4569
+4568
 04:32:25,900 --> 04:32:26,440
 That's not my house.
 
-4570
+4569
 04:32:28,520 --> 04:32:30,640
 My house should be... I don't fucking know.
 
-4571
+4570
 04:32:31,360 --> 04:32:34,960
 Where is it?
 
-4572
+4571
 04:32:35,260 --> 04:32:36,240
 I recognize this.
 
-4573
+4572
 04:32:40,730 --> 04:32:41,470
 There's beacons everywhere.
 
-4574
+4573
 04:32:41,530 --> 04:32:42,710
 I mean, I'm close to home.
 
-4575
+4574
 04:32:43,870 --> 04:32:45,030
 I have a compass, don't I?
 
-4576
+4575
 04:32:45,150 --> 04:32:45,830
 I don't!
 
-4577
+4576
 04:32:51,370 --> 04:32:52,990
 Oh wait, it's over here, it's over here, I think.
 
-4578
+4577
 04:32:54,570 --> 04:32:55,290
 No, wait.
 
-4579
+4578
 04:32:59,030 --> 04:33:00,690
 I don't know where my house is.
 
-4580
+4579
 04:33:03,250 --> 04:33:04,070
 It's up here, it's up here.
 
-4581
+4580
 04:33:07,810 --> 04:33:10,210
 I am so not sure where I am.
 
-4582
+4581
 04:33:11,490 --> 04:33:12,530
 I'm very sure where I am.
 
-4583
+4582
 04:33:12,590 --> 04:33:12,850
 It's up here.
 
-4584
+4583
 04:33:14,370 --> 04:33:15,330
 My dog is over there.
 
-4585
+4584
 04:33:15,590 --> 04:33:16,070
 Everything's good.
 
-4586
+4585
 04:33:17,410 --> 04:33:19,110
 Okay, so it is actually straight below.
 
-4587
+4586
 04:33:19,910 --> 04:33:20,590
 Very nice.
 
-4588
+4587
 04:33:22,190 --> 04:33:23,690
 And now we're gonna check the cave.
 
-4589
+4588
 04:33:23,690 --> 04:33:28,410
 Now that I have killed a bunch of mops down in the big cave, we're gonna check the little cave I made now.
 
-4590
+4589
 04:33:29,590 --> 04:33:34,230
 I was... I'm gonna say... There's a... There's a... There's a mop down there now.
 
-4591
+4590
 04:33:39,860 --> 04:33:41,000
 Mob in the cave, yes or no?
 
-4592
+4591
 04:33:41,120 --> 04:33:41,220
 Go.
 
-4593
+4592
 04:33:42,200 --> 04:33:43,460
 100%, there's a mob down there.
 
-4594
+4593
 04:33:43,640 --> 04:33:44,240
 I'm calling it.
 
-4595
+4594
 04:33:44,980 --> 04:33:46,460
 And you know I'm right about these things.
 
-4596
+4595
 04:33:49,560 --> 04:33:50,380
 He's there now.
 
-4597
+4596
 04:33:50,820 --> 04:33:54,180
 I've given them every opportunity to spawn a mob there.
 
-4598
+4597
 04:33:57,280 --> 04:33:58,200
 Every opportunity.
 
-4599
+4598
 04:34:01,020 --> 04:34:01,760
 Let's see it.
 
-4600
+4599
 04:34:03,020 --> 04:34:03,700
 You ready?
 
-4601
+4600
 04:34:03,900 --> 04:34:04,680
 Here we go.
 
-4602
+4601
 04:34:08,170 --> 04:34:08,610
 Oh, no, wait.
 
-4603
+4602
 04:34:08,690 --> 04:34:09,290
 Did I put a light?
 
-4604
+4603
 04:34:10,110 --> 04:34:10,790
 Oh, no.
 
-4605
+4604
 04:34:19,720 --> 04:34:20,120
 Fuck!
 
-4606
+4605
 04:34:20,380 --> 04:34:21,640
 I don't understand this game.
 
-4607
+4606
 04:34:23,320 --> 04:34:25,760
 But like I said, this is a fool's errand anyway.
 
-4608
+4607
 04:34:25,960 --> 04:34:26,940
 This is like, whatever.
 
-4609
+4608
 04:34:27,800 --> 04:34:28,880
 This shit ain't happening.
 
-4610
+4609
 04:34:29,060 --> 04:34:31,680
 I need to figure out a whole... I need to find a creeper spawner.
 
-4611
+4610
 04:34:32,380 --> 04:34:35,920
 Because if I have that, hello, it's super easy, right?
 
-4612
+4611
 04:34:37,540 --> 04:34:41,180
 We just built a room around that and figured out a kill solution after.
 
-4613
+4612
 04:34:41,940 --> 04:34:42,960
 That's gonna be the plan.
 
-4614
+4613
 04:34:43,800 --> 04:34:44,840
 I need to note that down.
 
-4615
+4614
 04:34:47,170 --> 04:34:48,630
 This is good findings.
 
-4616
+4615
 04:34:48,830 --> 04:34:52,830
 It's way too... what do you even call it?
 
-4617
+4616
 04:34:54,530 --> 04:34:58,870
 Unreliable to make use of the natural mob spawning.
 
-4618
+4617
 04:34:59,750 --> 04:35:00,830
 No, not this one.
 
-4619
+4618
 04:35:02,510 --> 04:35:04,750
 Redstone, I guess, is really what it is.
 
-4620
+4619
 04:35:06,810 --> 04:35:15,110
 And we're gonna write... I... regarding... automatically...
 
-4621
+4620
 04:35:15,470 --> 04:35:30,510
 Murdering lots of creepers, natural spawning solutions seem questionable at best.
 
-4622
+4621
 04:35:32,290 --> 04:35:34,990
 So, current idea?
 
-4623
+4622
 04:35:36,190 --> 04:35:43,050
 Find a goddamn creeper spawner and get to work.
 
-4624
+4623
 04:35:44,340 --> 04:35:47,820
 We need a room built around it.
 
-4625
+4624
 04:35:51,640 --> 04:35:55,640
 With pillars... and ballerinas.
 
-4626
+4625
 04:35:56,440 --> 04:35:57,040
 Dancing.
 
-4627
+4626
 04:35:59,120 --> 04:36:01,380
 40... bushels.
 
-4628
+4627
 04:36:01,680 --> 04:36:02,500
 At least.
 
-4629
+4628
 04:36:04,800 --> 04:36:05,920
 Put it back in.
 
-4630
+4629
 04:36:06,700 --> 04:36:08,080
 That's the plan for that.
 
-4631
+4630
 04:36:08,480 --> 04:36:09,840
 That's a good place to stop anyway.
 
-4632
+4631
 04:36:10,960 --> 04:36:11,800
 Right there.
 
-4633
+4632
 04:36:12,320 --> 04:36:13,200
 We're gonna put it here.
 
-4634
+4633
 04:36:13,280 --> 04:36:14,000
 Ask your doctor!
 
-4635
+4634
 04:36:14,700 --> 04:36:16,800
 Actually, good advice in general.
 
-4636
+4635
 04:36:17,000 --> 04:36:18,760
 If you're unsure about something.
 
-4637
+4636
 04:36:19,340 --> 04:36:20,020
 Do it.
 
-4638
+4637
 04:36:20,380 --> 04:36:20,760
 Just do it.
 
-4639
+4638
 04:36:24,020 --> 04:36:24,660
 Alrighty.
 
-4640
+4639
 04:36:25,640 --> 04:36:26,880
 How about them apples?
 
-4641
+4640
 04:36:31,100 --> 04:36:32,480
 I feel like this was a disaster.
 
-4642
+4641
 04:36:32,720 --> 04:36:37,140
 I mean, I had fun, but I don't know how much fun you guys had watching this shit.
 
-4643
+4642
 04:36:38,340 --> 04:36:44,360
 Me standing there, actually just standing still, looking at a dark area of screen.
 
-4644
+4643
 04:36:45,360 --> 04:36:46,780
 Very interesting stuff, huh?
 
-4645
+4644
 04:36:47,420 --> 04:36:49,520
 I feel like that's what Minecraft has become now.
 
-4646
+4645
 04:36:49,660 --> 04:36:55,880
 It's me exploring how the inner workings of the game function, you know?
 
-4647
+4646
 04:36:57,900 --> 04:37:06,200
 Because the stuff I'm trying to do in this game now kind of needs a big understanding of some of those internal workings, I feel like.
 
-4648
+4647
 04:37:08,860 --> 04:37:11,400
 Oh yeah, that was villager watching too, you're right.
 
-4649
+4648
 04:37:12,000 --> 04:37:16,480
 We've been watching villagers, mobs, I mean enemy mobs.
 
-4650
+4649
 04:37:17,460 --> 04:37:18,500
 A lot of watching.
 
-4651
+4650
 04:37:18,800 --> 04:37:20,140
 Even with observers too.
 
-4652
+4651
 04:37:20,600 --> 04:37:22,040
 We've done a lot of that today.
 
-4653
+4652
 04:37:22,880 --> 04:37:25,200
 That water bucket MLG clutch was amazing.
 
-4654
+4653
 04:37:25,320 --> 04:37:26,040
 Nice, thank you.
 
-4655
+4654
 04:37:27,220 --> 04:37:27,660
 Yeah.
 
-4656
+4655
 04:37:28,580 --> 04:37:35,080
 I had the same feeling when I did down the cliffside, you know, where I put the block when I fell.
 
-4657
+4656
 04:37:35,850 --> 04:37:39,330
 I feel like that one is a little harder, but then again, I only tried this once, so I don't know.
 
-4658
+4657
 04:37:41,330 --> 04:37:43,010
 Definitely working on advanced stuff now.
 
-4659
+4658
 04:37:43,150 --> 04:37:43,790
 Yeah, I am.
 
-4660
+4659
 04:37:46,130 --> 04:37:47,490
 Glad to see the baby villagers.
 
-4661
+4660
 04:37:47,670 --> 04:37:49,550
 Me too, but I don't know where they came from.
 
-4662
+4661
 04:37:52,850 --> 04:37:54,290
 The block one felt cooler.
 
-4663
+4662
 04:37:54,430 --> 04:37:54,910
 Yeah, I agree.
 
-4664
+4663
 04:37:59,570 --> 04:38:00,710
 The Aqueduct is real.
 
-4665
+4664
 04:38:00,830 --> 04:38:01,450
 Yeah, exactly!
 
-4666
+4665
 04:38:04,190 --> 04:38:05,110
 Actually so cool.
 
-4667
+4666
 04:38:08,110 --> 04:38:08,510
 Ryanorosa!
 
-4668
+4667
 04:38:08,730 --> 04:38:10,470
 Hey, Oliver, been a fan since Outer Wilds days.
 
-4669
+4668
 04:38:10,870 --> 04:38:15,210
 I watched most of Season 1 live on YouTube, but I've only been watching the Voughts of Season 2.
 
-4670
+4669
 04:38:15,310 --> 04:38:16,450
 This is my first time using Twitch.
 
-4671
+4670
 04:38:16,610 --> 04:38:18,050
 Hey, welcome, Ryanorosa!
 
-4672
+4671
 04:38:18,750 --> 04:38:19,650
 Glad to have you.
 
-4673
+4672
 04:38:20,310 --> 04:38:21,930
 How are you enjoying Season 2 so far?
 
-4674
+4673
 04:38:23,010 --> 04:38:24,010
 I'm having a blast.
 
-4675
+4674
 04:38:25,090 --> 04:38:27,310
 This game somehow still manages to...
 
-4676
+4675
 04:38:28,170 --> 04:38:30,070
 To pique my interest in the weirdest ways.
 
-4677
+4676
 04:38:31,050 --> 04:38:32,030
 Let me just say this.
 
-4678
+4677
 04:38:32,470 --> 04:38:36,470
 I did not expect when I started Season 2 to be doing this kind of stuff.
 
-4679
+4678
 04:38:37,850 --> 04:38:41,470
 You know, I was expecting more of the stuff I did in Season 1, which was exactly what I wanted.
 
-4680
+4679
 04:38:41,610 --> 04:38:42,090
 It was great.
 
-4681
+4680
 04:38:43,870 --> 04:38:46,870
 But now I'm doing, like, really weird shit in the game.
 
-4682
+4681
 04:38:47,710 --> 04:38:49,190
 Like, what am I doing nowadays?
 
-4683
+4682
 04:38:50,090 --> 04:38:50,870
 It's legendary?
 
-4684
+4683
 04:38:51,010 --> 04:38:51,370
 Nice.
 
-4685
+4684
 04:38:51,430 --> 04:38:52,210
 I'm glad you like it.
 
-4686
+4685
 04:38:55,100 --> 04:38:58,300
 Can't believe a creeper spawned into this waiting screen, but not into the cave.
 
-4687
+4686
 04:38:58,400 --> 04:38:58,780
 Wait, really?
 
-4688
+4687
 04:38:58,920 --> 04:38:59,600
 I didn't even see one.
 
-4689
+4688
 04:39:01,920 --> 04:39:02,820
 Is there a creeper here?
 
-4690
+4689
 04:39:10,420 --> 04:39:11,540
 You beat the tutorial.
 
-4691
+4690
 04:39:12,280 --> 04:39:13,420
 Now it's the real game.
 
-4692
+4691
 04:39:14,180 --> 04:39:14,860
 I mean, yeah.
 
-4693
+4692
 04:39:16,740 --> 04:39:20,720
 I guess, I mean, this game really is make your own adventure, find your own fun, you know?
 
-4694
+4693
 04:39:21,280 --> 04:39:23,120
 Create your own objectives, that sort of thing.
 
-4695
+4694
 04:39:23,660 --> 04:39:26,020
 And I feel like that's what I'm doing, and it's kind of fun.
 
-4696
+4695
 04:39:26,380 --> 04:39:28,580
 I'm not usually good at that with video games.
 
-4697
+4696
 04:39:29,260 --> 04:39:32,480
 I usually need the game to tell me what to do at any given time.
 
-4698
+4697
 04:39:34,240 --> 04:39:36,600
 Not like on rails, you know, but...
 
-4699
+4698
 04:39:36,880 --> 04:39:39,060
 There needs to be some kind of purpose, usually.
 
-4700
+4699
 04:39:40,160 --> 04:39:45,440
 And I guess there also is, in a way, in this game, but I usually make my own goals, right?
 
-4701
+4700
 04:39:46,580 --> 04:39:48,660
 And I think that's really healthy, in a way, too.
 
-4702
+4701
 04:39:49,440 --> 04:39:55,520
 Just from a creative perspective, and trying something a little different than just being led all the time.
 
-4703
+4702
 04:39:56,900 --> 04:39:57,720
 I think it's big.
 
-4704
+4703
 04:40:01,480 --> 04:40:04,440
 Can you label your break timer as add button timer, too, please?
 
-4705
+4704
 04:40:05,400 --> 04:40:08,160
 Label your break timer as add... Oh, shit, I forgot.
 
-4706
+4705
 04:40:08,940 --> 04:40:09,840
 Oh, goddammit.
 
-4707
+4706
 04:40:10,080 --> 04:40:10,540
 Yeah, you're right.
 
-4708
+4707
 04:40:10,640 --> 04:40:11,900
 And you know what else I want to do?
 
-4709
+4708
 04:40:12,420 --> 04:40:18,280
 I think I need to have, like, a sign that says break when I'm on a break, so people don't think the stream is ending or something, or starting.
 
-4710
+4709
 04:40:19,880 --> 04:40:23,620
 That makes a lot of sense, actually, in hindsight, when I think about that.
 
-4711
+4710
 04:40:24,380 --> 04:40:25,280
 That needs to be a thing.
 
-4712
+4711
 04:40:28,230 --> 04:40:29,610
 That's what's Minecraft all about.
 
-4713
+4712
 04:40:29,770 --> 04:40:30,150
 Yeah, yeah.
 
-4714
+4713
 04:40:35,310 --> 04:40:36,990
 You've been watching Subnautica.
 
-4715
+4714
 04:40:37,150 --> 04:40:37,610
 Hey, nice.
 
-4716
+4715
 04:40:38,390 --> 04:40:43,530
 On non-Minecraft days and thought I should let you know that when I played last year, I named my Seamoth Oliver.
 
-4717
+4716
 04:40:44,070 --> 04:40:45,550
 Oliver was a great travel buddy.
 
-4718
+4717
 04:40:45,650 --> 04:40:46,070
 That's good.
 
-4719
+4718
 04:40:46,690 --> 04:40:48,250
 It didn't get destroyed, did it?
 
-4720
+4719
 04:40:48,550 --> 04:40:49,330
 At any point?
 
-4721
+4720
 04:40:49,670 --> 04:40:50,990
 I held steady.
 
-4722
+4721
 04:40:54,360 --> 04:40:55,280
 Always love these streams.
 
-4723
+4722
 04:40:55,620 --> 04:40:56,460
 Thank you, Dimwit.
 
-4724
+4723
 04:40:57,420 --> 04:40:59,020
 I didn't call him a Dimwit.
 
-4725
+4724
 04:40:59,360 --> 04:41:00,120
 It's his name.
 
-4726
+4725
 04:41:00,800 --> 04:41:01,640
 Just for the record.
 
-4727
+4726
 04:41:06,560 --> 04:41:08,880
 I remember someone on YouTube was called Dumbass.
 
-4728
+4727
 04:41:09,900 --> 04:41:11,180
 And I wrote a response.
 
-4729
+4728
 04:41:11,360 --> 04:41:12,660
 He was saying something really nice.
 
-4730
+4729
 04:41:12,800 --> 04:41:14,100
 I was like, thank you, Dumbass.
 
-4731
+4730
 04:41:14,260 --> 04:41:15,540
 That's what I wrote as a response.
 
-4732
+4731
 04:41:16,840 --> 04:41:18,860
 And it felt so wrong, but that was his name.
 
-4733
+4732
 04:41:24,680 --> 04:41:25,360
 Reincarnation when?
 
-4734
+4733
 04:41:25,800 --> 04:41:32,980
 I've been watching these Minecraft bots religiously and wanted to say that I can't wait for them every week, so I hope it goes on for a long time too.
 
-4735
+4734
 04:41:33,120 --> 04:41:33,420
 Thank you.
 
-4736
+4735
 04:41:34,120 --> 04:41:35,840
 Thank you for watching and enjoying.
 
-4737
+4736
 04:41:36,540 --> 04:41:37,400
 That means a lot.
 
-4738
+4737
 04:41:37,980 --> 04:41:38,760
 Thank you for being here.
 
-4739
+4738
 04:41:40,640 --> 04:41:44,460
 And regarding your question, I don't know when you're gonna be reincarnated.
 
-4740
+4739
 04:41:45,600 --> 04:41:46,320
 If at all.
 
-4741
+4740
 04:41:52,190 --> 04:41:54,830
 You discovered sustainable flight with mending on elytra.
 
-4742
+4741
 04:41:55,350 --> 04:41:57,050
 What were your thoughts when you saw that you could do that?
 
-4743
+4742
 04:41:58,010 --> 04:41:59,530
 Honestly, the thought was, of course.
 
-4744
+4743
 04:42:01,030 --> 04:42:02,190
 It's a piece of armor.
 
-4745
+4744
 04:42:02,870 --> 04:42:05,310
 For some reason, in my mind, I saw it as something different.
 
-4746
+4745
 04:42:06,350 --> 04:42:07,650
 Because it is so different, right?
 
-4747
+4746
 04:42:07,810 --> 04:42:11,690
 But, I mean, when you think about it... Then again, I can't put protection on it, right?
 
-4748
+4747
 04:42:12,230 --> 04:42:15,410
 I can't put any of the other stuff on it that I could put on normal things.
 
-4749
+4748
 04:42:16,830 --> 04:42:18,590
 So it is a little bit different, in a way.
 
-4750
+4749
 04:42:19,420 --> 04:42:20,940
 But I'm glad I discovered the mending.
 
-4751
+4750
 04:42:24,100 --> 04:42:26,300
 Do you have any music recommendations, Oliver?
 
-4752
+4751
 04:42:26,460 --> 04:42:28,440
 What kind of music do you like to listen to, Lily?
 
-4753
+4752
 04:42:32,400 --> 04:42:33,360
 I can give you a playlist.
 
-4754
+4753
 04:42:36,360 --> 04:42:37,640
 The problem is fireworks now.
 
-4755
+4754
 04:42:37,740 --> 04:42:39,220
 Yeah, I need to figure out a way to fix that.
 
-4756
+4755
 04:42:39,680 --> 04:42:40,400
 That's the big one.
 
-4757
+4756
 04:42:43,520 --> 04:42:45,880
 Why don't people just enchant their bodies with mending?
 
-4758
+4757
 04:42:45,980 --> 04:42:46,820
 We could cure aging.
 
-4759
+4758
 04:42:47,680 --> 04:42:48,580
 You're right, man.
 
-4760
+4759
 04:42:50,400 --> 04:42:54,220
 But that would mean we could only stop aging whenever we get experience.
 
-4761
+4760
 04:42:55,180 --> 04:42:57,260
 And how do you get experience in real life?
 
-4762
+4761
 04:42:58,240 --> 04:42:59,160
 Applying for jobs.
 
-4763
+4762
 04:42:59,320 --> 04:43:00,060
 Your CV, right?
 
-4764
+4763
 04:43:01,160 --> 04:43:02,580
 How much experience do you have?
 
-4765
+4764
 04:43:05,260 --> 04:43:06,120
 Something like that.
 
-4766
+4765
 04:43:12,730 --> 04:43:13,970
 Hold on, let me actually find something.
 
-4767
+4766
 04:43:18,750 --> 04:43:22,310
 I guess I can just link you my Spotify.
 
-4768
+4767
 04:43:22,610 --> 04:43:24,230
 I mean, I have playlists on there.
 
-4769
+4768
 04:43:28,890 --> 04:43:31,050
 I recommend all the music I have on my Spotify.
 
-4770
+4769
 04:43:31,350 --> 04:43:32,870
 I mean, that's just how it works.
 
-4771
+4770
 04:43:34,090 --> 04:43:35,290
 I don't even know how to link it.
 
-4772
+4771
 04:43:35,530 --> 04:43:36,970
 How do I even link that?
 
-4773
+4772
 04:43:37,130 --> 04:43:37,550
 I don't know.
 
-4774
+4773
 04:43:38,530 --> 04:43:38,890
 Profile.
 
-4775
+4774
 04:43:46,090 --> 04:43:46,350
 Share?
 
-4776
+4775
 04:43:46,470 --> 04:43:47,130
 Is there a share button?
 
-4777
+4776
 04:43:50,840 --> 04:43:52,400
 Copy link to profile.
 
-4778
+4777
 04:43:52,520 --> 04:43:52,820
 There we go.
 
-4779
+4778
 04:43:54,320 --> 04:43:55,200
 There, music.
 
-4780
+4779
 04:43:57,280 --> 04:43:59,820
 I recommend the Disco slash Popbangers one.
 
-4781
+4780
 04:43:59,940 --> 04:44:01,180
 I love that playlist.
 
-4782
+4781
 04:44:01,920 --> 04:44:05,820
 I also really like my Techno Electronic The Trance.
 
-4783
+4782
 04:44:05,920 --> 04:44:08,240
 Also, by the way, these names are totally not descriptive at all.
 
-4784
+4783
 04:44:08,780 --> 04:44:10,080
 It's a mishmash of everything.
 
-4785
+4784
 04:44:10,260 --> 04:44:12,640
 Don't count on getting what the title says.
 
-4786
+4785
 04:44:13,100 --> 04:44:14,080
 It's weird shit.
 
-4787
+4786
 04:44:14,560 --> 04:44:15,560
 Everything's just sort of mixed.
 
-4788
+4787
 04:44:16,820 --> 04:44:18,460
 Report back with your thoughts, okay.
 
-4789
+4788
 04:44:18,960 --> 04:44:19,620
 Sounds good.
 
-4790
+4789
 04:44:24,880 --> 04:44:26,800
 Do you look at fan art somewhere on the Discord?
 
-4791
+4790
 04:44:28,080 --> 04:44:31,720
 Sometimes I see some when I just browse whenever.
 
-4792
+4791
 04:44:32,680 --> 04:44:36,600
 Like, I look in the art channel once in a while, you know, and sometimes there's something in there.
 
-4793
+4792
 04:44:41,020 --> 04:44:42,200
 My playlist 30?
 
-4794
+4793
 04:44:44,220 --> 04:44:46,120
 Wait, do I have one of those that sounds like that?
 
-4795
+4794
 04:44:55,160 --> 04:44:56,200
 I couldn't tell you.
 
-4796
+4795
 04:44:58,660 --> 04:45:01,700
 Also my hip-hop slash rap, I like that one a lot.
 
-4797
+4796
 04:45:04,700 --> 04:45:07,260
 So I guess I would say my favorite genre is probably that.
 
-4798
+4797
 04:45:09,400 --> 04:45:10,700
 But like, a little more old school.
 
-4799
+4798
 04:45:13,880 --> 04:45:16,420
 What's your thoughts on mods that don't change how the game functions?
 
-4800
+4799
 04:45:16,580 --> 04:45:18,900
 For example, there's a mod that names villagers automatically.
 
-4801
+4800
 04:45:19,360 --> 04:45:20,900
 Oh, villages or villagers.
 
-4802
+4801
 04:45:23,080 --> 04:45:26,480
 I mean, it's not like I have a big opinion on that.
 
-4803
+4802
 04:45:26,640 --> 04:45:30,360
 It's just... I guess it wouldn't change a lot for me.
 
-4804
+4803
 04:45:33,490 --> 04:45:37,170
 So in that case, I would just prefer not to have it on, just to keep things simple.
 
-4805
+4804
 04:45:38,330 --> 04:45:39,530
 Oh, villagers, yeah.
 
-4806
+4805
 04:45:40,090 --> 04:45:44,930
 I think it's kind of cool that I name my own, but I need to figure out a steady way to get those nameplates.
 
-4807
+4806
 04:45:47,550 --> 04:45:48,530
 They're all named Jeremy.
 
-4808
+4807
 04:45:51,770 --> 04:45:54,730
 I would say I'm watching your stream to practice my English listening.
 
-4809
+4808
 04:45:55,110 --> 04:45:56,910
 Though your first language isn't English.
 
-4810
+4809
 04:45:57,470 --> 04:45:59,510
 Yeah, I don't know if you should do that.
 
-4811
+4810
 04:46:01,470 --> 04:46:06,630
 I'm definitely mispronouncing a lot of words, and I wouldn't trust the stuff that comes out of my mouth.
 
-4812
+4811
 04:46:11,680 --> 04:46:12,040
 Uterus.
 
-4813
+4812
 04:46:12,560 --> 04:46:12,920
 Exactly.
 
-4814
+4813
 04:46:16,040 --> 04:46:16,400
 Precisely.
 
-4815
+4814
 04:46:16,820 --> 04:46:17,180
 Yep.
 
-4816
+4815
 04:46:18,040 --> 04:46:19,720
 Guys, we should have an emote of a uterus.
 
-4817
+4816
 04:46:20,500 --> 04:46:23,280
 Just so people can be like, what the fuck is this?
 
-4818
+4817
 04:46:23,400 --> 04:46:25,660
 When they see that, you know, like new people, they're like, why?
 
-4819
+4818
 04:46:27,800 --> 04:46:28,160
 No!
 
-4820
+4819
 04:46:32,580 --> 04:46:34,040
 Isansi's not happy with that one.
 
-4821
+4820
 04:46:35,200 --> 04:46:36,560
 That would be weird, actually.
 
-4822
+4821
 04:46:37,470 --> 04:46:39,210
 Okay, but your English is perfectly good.
 
-4823
+4822
 04:46:39,350 --> 04:46:39,650
 Thank you.
 
-4824
+4823
 04:46:39,830 --> 04:46:51,250
 I think I tend to not stutter, but... What's the word for not being very clear in your enunciation?
 
-4825
+4824
 04:46:52,630 --> 04:46:53,030
 Mumble.
 
-4826
+4825
 04:46:53,210 --> 04:46:55,090
 I think I mumble a little too much sometimes.
 
-4827
+4826
 04:46:56,650 --> 04:46:58,830
 Yeah, slur is more like if you're drunk, right?
 
-4828
+4827
 04:47:00,050 --> 04:47:01,590
 I wouldn't say I slur my words.
 
-4829
+4828
 04:47:01,590 --> 04:47:04,410
 It's more like I mumble a little, like, if I speak like this, you know?
 
-4830
+4829
 04:47:06,170 --> 04:47:13,230
 In my mind, I know what I'm saying, but when my mouth moves and, you know, it's not quite the same thing.
 
-4831
+4830
 04:47:17,480 --> 04:47:18,900
 I love how you're reading out loud.
 
-4832
+4831
 04:47:19,060 --> 04:47:19,440
 Just perfect.
 
-4833
+4832
 04:47:19,600 --> 04:47:19,820
 I envy.
 
-4834
+4833
 04:47:20,180 --> 04:47:26,440
 You know, I actually... So, for example, when I play stuff like Cyberpunk right now, there's a lot of reading in that game.
 
-4835
+4834
 04:47:27,080 --> 04:47:29,520
 And other games as well where there has been a lot of reading.
 
-4836
+4835
 04:47:30,340 --> 04:47:37,920
 I actually use that as an opportunity every time I see that to be like... Let me practice my fucking English here, you know, by reading it out loud.
 
-4837
+4836
 04:47:38,580 --> 04:47:41,920
 Because before I started doing all of this YouTube stuff, I never really did that.
 
-4838
+4837
 04:47:42,740 --> 04:47:45,560
 Reading things out loud is not really something you do usually.
 
-4839
+4838
 04:47:46,500 --> 04:47:49,200
 Maybe unless you have a kid, you know, and you want to tell them a story.
 
-4840
+4839
 04:47:51,300 --> 04:47:53,060
 So I think that has helped me quite a lot.
 
-4841
+4840
 04:47:54,080 --> 04:47:54,700
 Doing that.
 
-4842
+4841
 04:47:56,180 --> 04:47:58,040
 No, I don't feel weird at all, Dr. Cray.
 
-4843
+4842
 04:47:58,680 --> 04:48:00,660
 It's become totally normal.
 
-4844
+4843
 04:48:01,720 --> 04:48:03,860
 I tell myself my neighbor thinks I have a kid, you know?
 
-4845
+4844
 04:48:04,040 --> 04:48:11,560
 And I tell my kid nighttime stories about, you know, cyber psychos before they go to bed.
 
-4846
+4845
 04:48:11,700 --> 04:48:12,620
 In the morning, apparently.
 
-4847
+4846
 04:48:13,160 --> 04:48:13,760
 At times.
 
-4848
+4847
 04:48:15,390 --> 04:48:16,210
 I don't know.
 
-4849
+4848
 04:48:16,610 --> 04:48:17,710
 It's not weird at all.
 
-4850
+4849
 04:48:18,150 --> 04:48:20,270
 It was a little weird when I first started, yeah.
 
-4851
+4850
 04:48:25,330 --> 04:48:27,250
 The best nighttime stories.
 
-4852
+4851
 04:48:28,170 --> 04:48:28,890
 I agree.
 
-4853
+4852
 04:48:32,410 --> 04:48:34,870
 You used cyberpunk to get better at English.
 
-4854
+4853
 04:48:35,530 --> 04:48:41,290
 So what, now you go around saying choom and delta and all these other weird slang words?
 
-4855
+4854
 04:48:42,710 --> 04:48:44,370
 Are you fluent in German too?
 
-4856
+4855
 04:48:45,150 --> 04:48:52,050
 I can understand any German person talking, no matter how complicated, I will understand 100% of what they're saying.
 
-4857
+4856
 04:48:52,370 --> 04:48:54,550
 I can't talk myself, though.
 
-4858
+4857
 04:48:54,970 --> 04:48:57,750
 I mean, I can get across what I'm trying to say, but...
 
-4859
+4858
 04:48:57,750 --> 04:49:00,910
 I just do not have the vocabulary for German anymore.
 
-4860
+4859
 04:49:02,070 --> 04:49:09,850
 But when I hear someone talk and they mention these words, I recognize all words when I hear them, but I can't bring those words up on my own to form sentences.
 
-4861
+4860
 04:49:11,110 --> 04:49:12,950
 There should be a Golem sign!
 
-4862
+4861
 04:49:13,230 --> 04:49:13,530
 Genau.
 
-4863
+4862
 04:49:14,630 --> 04:49:15,490
 Genau, Alter.
 
-4864
+4863
 04:49:16,710 --> 04:49:17,290
 Du weißt es.
 
-4865
+4864
 04:49:19,190 --> 04:49:21,370
 German dialects as well, like Bavarian?
 
-4866
+4865
 04:49:22,590 --> 04:49:25,710
 I think... I used to have a really good German...
 
-4867
+4866
 04:49:27,170 --> 04:49:29,190
 But it's not that good anymore.
 
-4868
+4867
 04:49:29,470 --> 04:49:32,530
 People can totally tell I'm not speaking proper German anymore.
 
-4869
+4868
 04:49:34,430 --> 04:49:35,030
 Interessant.
 
-4870
+4869
 04:49:36,230 --> 04:49:38,470
 I go around saying foul tarnished.
 
-4871
+4870
 04:49:38,950 --> 04:49:40,910
 Who are you calling foul tarnished?
 
-4872
+4871
 04:49:41,350 --> 04:49:41,950
 Tabon X.
 
-4873
+4872
 04:49:44,390 --> 04:49:46,210
 You can quote Lord of the Wheat though, right?
 
-4874
+4873
 04:49:46,690 --> 04:49:47,050
 Ja, natürlich.
 
-4875
+4874
 04:49:48,550 --> 04:49:49,710
 Ich liebe Lord of the Wheat.
 
-4876
+4875
 04:49:51,070 --> 04:49:51,610
 Ah.
 
-4877
+4876
 04:49:52,810 --> 04:49:53,950
 Schnee im Sommer.
 
-4878
+4877
 04:50:00,780 --> 04:50:02,460
 That's such a good one.
 
-4879
+4878
 04:50:04,560 --> 04:50:14,280
 There's so many... That, man, I don't think I've ever laughed as much in my life as the first time I saw a Lord of the Wheat when I was a young lad in Germany.
 
-4880
+4879
 04:50:14,680 --> 04:50:22,080
 I was literally on the floor, rolling around, holding my belly, you know, like in the cartoons when people laugh.
 
-4881
+4880
 04:50:22,280 --> 04:50:22,900
 That was me.
 
-4882
+4881
 04:50:23,950 --> 04:50:24,890
 Hast du Brot?
 
-4883
+4882
 04:50:27,090 --> 04:50:33,770
 I also love when he says Aufsmaul or something like when he's leading Gandalf to the house, you know.
 
-4884
+4883
 04:50:34,810 --> 04:50:37,810
 I feel like I cannot talk about this with very many people.
 
-4885
+4884
 04:50:37,930 --> 04:50:39,730
 They don't understand these references, you know.
 
-4886
+4885
 04:50:42,530 --> 04:50:44,950
 Why does the amount of villagers seem declined in your village?
 
-4887
+4886
 04:50:45,170 --> 04:50:47,330
 I think it's because there's a sickness that broke out.
 
-4888
+4887
 04:50:48,690 --> 04:50:51,750
 And that sickness was there was simply not enough...
 
-4889
+4888
 04:50:52,640 --> 04:50:55,100
 Following the rules, you know, that was the sickness.
 
-4890
+4889
 04:50:56,420 --> 04:51:01,940
 And unfortunately, you know, things had to happen because of that, and people died.
 
-4891
+4890
 04:51:05,700 --> 04:51:06,260
 Axoritis.
 
-4892
+4891
 04:51:09,040 --> 04:51:10,760
 Yes, that's a good one.
 
-4893
+4892
 04:51:14,560 --> 04:51:16,860
 Sickness of jumping in blocks where Oliver is working.
 
-4894
+4893
 04:51:17,040 --> 04:51:34,040
 Bro, Danilo, it may not have been that obvious from that stream, but when they kept jumping on that fucking block and I tried to get them to get me the mending, that... I was, like... I'm very rarely, like, annoyed like that.
 
-4895
+4894
 04:51:34,180 --> 04:51:36,800
 That was a very... I was very annoyed.
 
-4896
+4895
 04:51:37,200 --> 04:51:40,800
 Like, I was ready to fucking, I don't know, punch a baby.
 
-4897
+4896
 04:51:42,650 --> 04:51:43,670
 In a video game.
 
-4898
+4897
 04:51:44,330 --> 04:51:45,330
 In a video game.
 
-4899
+4898
 04:51:46,270 --> 04:51:48,630
 But I was very annoyed at that moment, man.
 
-4900
+4899
 04:51:49,430 --> 04:51:51,130
 That really pissed me off.
 
-4901
+4900
 04:51:52,530 --> 04:51:54,070
 You sounded so furious.
 
-4902
+4901
 04:51:54,070 --> 04:51:55,210
 I was, man.
 
-4903
+4902
 04:51:55,830 --> 04:51:57,730
 That one pissed me so much off.
 
-4904
+4903
 04:51:58,730 --> 04:52:00,070
 Those damn villagers.
 
-4905
+4904
 04:52:01,490 --> 04:52:03,830
 Typical villager experience, is it really?
 
-4906
+4905
 04:52:04,170 --> 04:52:05,630
 I'm glad I'm not the only one.
 
-4907
+4906
 04:52:07,910 --> 04:52:09,470
 You were ready to slaughter someone.
 
-4908
+4907
 04:52:09,550 --> 04:52:10,030
 And I did.
 
-4909
+4908
 04:52:10,190 --> 04:52:10,570
 I did.
 
-4910
+4909
 04:52:10,990 --> 04:52:13,690
 Out of anger, and it felt better afterwards.
 
-4911
+4910
 04:52:15,090 --> 04:52:16,350
 I was molding, yeah.
 
-4912
+4911
 04:52:16,850 --> 04:52:19,590
 I lost a lot of hair during that stream.
 
-4913
+4912
 04:52:23,990 --> 04:52:34,970
 Can you guys guess, for those of you that have watched most of the stuff that I've done, or played, what my most frustrating moment was, where I almost gave up on something?
 
-4914
+4913
 04:52:35,170 --> 04:52:36,150
 What do you think that was?
 
-4915
+4914
 04:52:36,770 --> 04:52:37,490
 Which game?
 
-4916
+4915
 04:52:41,530 --> 04:52:42,410
 Can you guess it?
 
-4917
+4916
 04:52:51,350 --> 04:52:52,490
 It wasn't the boat plug?
 
-4918
+4917
 04:52:52,630 --> 04:52:53,410
 No, no, no, no, no.
 
-4919
+4918
 04:52:53,550 --> 04:52:54,250
 Not even close.
 
-4920
+4919
 04:52:54,450 --> 04:52:55,110
 Not even close.
 
-4921
+4920
 04:52:58,570 --> 04:52:59,790
 It was Rain World.
 
-4922
+4921
 04:53:00,710 --> 04:53:04,250
 There were moments in that game where it was so difficult.
 
-4923
+4922
 04:53:05,110 --> 04:53:06,650
 It's not like I was mad.
 
-4924
+4923
 04:53:07,330 --> 04:53:08,650
 I was just defeated.
 
-4925
+4924
 04:53:09,590 --> 04:53:13,590
 I legitimately thought I am just not good enough for this game.
 
-4926
+4925
 04:53:15,750 --> 04:53:19,530
 Like, I had moments when I thought of, man, I can't play this.
 
-4927
+4926
 04:53:19,990 --> 04:53:21,790
 I can't cut it, you know?
 
-4928
+4927
 04:53:22,130 --> 04:53:23,250
 I'm not good enough.
 
-4929
+4928
 04:53:25,930 --> 04:53:27,130
 And then I was good enough.
 
-4930
+4929
 04:53:27,270 --> 04:53:34,310
 Yeah, but, you know, a lot of that was also RNG, I believe, from how the creatures moved around and happened to spawn and all of that.
 
-4931
+4930
 04:53:36,130 --> 04:53:37,610
 But I am glad that I pushed through.
 
-4932
+4931
 04:53:37,730 --> 04:53:39,530
 That was a crazy cool experience.
 
-4933
+4932
 04:53:39,970 --> 04:53:41,730
 I have such fond memories of that game.
 
-4934
+4933
 04:53:49,410 --> 04:53:54,170
 Ryan or Rosa, just be prepared when you start the game to be frustrated, okay?
 
-4935
+4934
 04:53:54,290 --> 04:53:57,270
 It's part of the experience, and you should learn to appreciate that.
 
-4936
+4935
 04:53:58,070 --> 04:54:01,390
 And I think I actually learned that over the course of it.
 
-4937
+4936
 04:54:03,270 --> 04:54:06,710
 But maybe I am also a little more patient than most people when it comes to that.
 
-4938
+4937
 04:54:06,990 --> 04:54:14,630
 A lot of people have told me they gave up much earlier than me, so... I don't know.
 
-4939
+4938
 04:54:15,820 --> 04:54:17,700
 I think it's one of those hate it or love it games.
 
-4940
+4939
 04:54:26,000 --> 04:54:27,820
 One must imagine Jackie happy.
 
-4941
+4940
 04:54:29,900 --> 04:54:34,580
 Yeah, the highs in that game were insanely high.
 
-4942
+4941
 04:54:35,020 --> 04:54:36,040
 That felt so good.
 
-4943
+4942
 04:54:37,180 --> 04:54:40,260
 Getting the lore, the whole pearl thing.
 
-4944
+4943
 04:54:40,380 --> 04:54:41,800
 Obviously I'm spoiling a little bit here, sorry.
 
-4945
+4944
 04:54:42,980 --> 04:54:48,200
 But it's gonna not make sense to you if you haven't played it anyway, so... Don't be too worried.
 
-4946
+4945
 04:54:51,160 --> 04:54:53,060
 What's the game you've spent the most time playing?
 
-4947
+4946
 04:54:53,240 --> 04:54:55,960
 You mean on the channel or in, like, overall in my life?
 
-4948
+4947
 04:55:02,020 --> 04:55:07,380
 My channel, it's gotta be... Probably Minecraft, actually.
 
-4949
+4948
 04:55:09,560 --> 04:55:15,020
 I mean, outside of the streaming stuff?
 
-4950
+4949
 04:55:15,200 --> 04:55:15,960
 Yeah, wow, for sure.
 
-4951
+4950
 04:55:16,160 --> 04:55:17,240
 Yeah, not even close.
 
-4952
+4951
 04:55:20,240 --> 04:55:21,600
 The game you've played most overall.
 
-4953
+4952
 04:55:21,760 --> 04:55:22,600
 It's gotta be World of Warcraft.
 
-4954
+4953
 04:55:23,920 --> 04:55:26,320
 Maybe after that... Battlefield?
 
-4955
+4954
 04:55:27,140 --> 04:55:29,580
 Like... And here I'm thinking all the Battlefields combined.
 
-4956
+4955
 04:55:30,840 --> 04:55:34,700
 I spent so much time playing Battlefield 1942 back in the day when it came out.
 
-4957
+4956
 04:55:34,820 --> 04:55:36,460
 Oh my god, that game is golden.
 
-4958
+4957
 04:55:37,440 --> 04:55:38,140
 Goated game.
 
-4959
+4958
 04:55:39,460 --> 04:55:40,320
 Battlefield 2.
 
-4960
+4959
 04:55:40,640 --> 04:55:42,560
 Battlefield Vietnam was... Eh, it was okay.
 
-4961
+4960
 04:55:43,680 --> 04:55:44,480
 Battlefield 3.
 
-4962
+4961
 04:55:44,720 --> 04:55:47,660
 Oh man, I spent a lot of... I still have videos of Battlefield.
 
-4963
+4962
 04:55:48,200 --> 04:55:49,160
 On my channel today.
 
-4964
+4963
 04:55:49,740 --> 04:55:50,940
 One of my oldest videos.
 
-4965
+4964
 04:55:52,340 --> 04:55:53,580
 How much WoW have you played?
 
-4966
+4965
 04:55:53,640 --> 04:55:54,460
 I couldn't tell you.
 
-4967
+4966
 04:55:54,900 --> 04:55:56,120
 I could not tell you.
 
-4968
+4967
 04:55:56,780 --> 04:56:01,580
 But it is definitely... I think it's definitely over a year.
 
-4969
+4968
 04:56:02,100 --> 04:56:04,920
 Like, in-game over a year of my life.
 
-4970
+4969
 04:56:05,720 --> 04:56:06,840
 I shit you not.
 
-4971
+4970
 04:56:07,900 --> 04:56:08,780
 I think so.
 
-4972
+4971
 04:56:09,120 --> 04:56:11,640
 Maybe I'm wrong, but I think it's over a year.
 
-4973
+4972
 04:56:16,780 --> 04:56:17,820
 Nah, that can't be right.
 
-4974
+4973
 04:56:17,940 --> 04:56:18,380
 There's no way.
 
-4975
+4974
 04:56:18,440 --> 04:56:19,260
 That's a long time.
 
-4976
+4975
 04:56:20,820 --> 04:56:21,400
 That's the thing.
 
-4977
+4976
 04:56:21,480 --> 04:56:22,280
 I don't really know.
 
-4978
+4977
 04:56:22,720 --> 04:56:24,020
 It's definitely half a year.
 
-4979
+4978
 04:56:24,220 --> 04:56:25,060
 Half a year for sure.
 
-4980
+4979
 04:56:28,710 --> 04:56:29,650
 Yeah, it's an MMO.
 
-4981
+4980
 04:56:29,770 --> 04:56:33,170
 Yeah, you're right, there's a lot of just AFKing, you know, but still.
 
-4982
+4981
 04:56:35,890 --> 04:56:37,270
 How many years does that span through?
 
-4983
+4982
 04:56:37,470 --> 04:56:39,770
 Probably since I was 14.
 
-4984
+4983
 04:56:40,690 --> 04:56:42,130
 So what is that, like 17 years?
 
-4985
+4984
 04:56:44,470 --> 04:56:45,350
 Something like that.
 
-4986
+4985
 04:56:49,050 --> 04:56:49,790
 18 years?
 
-4987
+4986
 04:56:59,090 --> 04:56:59,810
 Alright, guys.
 
-4988
+4987
 04:57:01,110 --> 04:57:02,210
 This was a weird stream.
 
-4989
+4988
 04:57:02,530 --> 04:57:06,890
 I had a lot of fun, but I felt like my goals were all over the place in this one.
 
-4990
+4989
 04:57:07,430 --> 04:57:08,670
 Definitely learned some good stuff.
 
-4991
+4990
 04:57:09,610 --> 04:57:11,630
 And had some fun with it, so that's nice.
 
-4992
+4991
 04:57:12,510 --> 04:57:14,370
 Next stream is gonna be Elden Ring.
 
-4993
+4992
 04:57:14,930 --> 04:57:15,930
 Looking forward to that one.
 
-4994
+4993
 04:57:16,070 --> 04:57:17,650
 I'm in a very cool place right now in that game.
 
-4995
+4994
 04:57:18,090 --> 04:57:19,490
 I really can't wait for that one.
 
-4996
+4995
 04:57:19,830 --> 04:57:20,850
 So look forward to that.
 
-4997
+4996
 04:57:20,910 --> 04:57:23,290
 I'm gonna put an announcement in the Discord.
 
-4998
+4997
 04:57:23,490 --> 04:57:24,530
 I mean, one of the events.
 
-4999
+4998
 04:57:25,030 --> 04:57:26,190
 So you can see when it happens.
 
-5000
+4999
 04:57:27,500 --> 04:57:31,460
 And other than that, I just want to say have a wonderful little Friday slash Thursday.
 
-5001
+5000
 04:57:32,440 --> 04:57:34,760
 And tomorrow is Friday, which is amazing.
 
-5002
+5001
 04:57:35,420 --> 04:57:36,800
 So that's going to be great.
 
-5003
+5002
 04:57:37,540 --> 04:57:39,380
 Thank you all for watching and subbing.
 
-5004
+5003
 04:57:39,460 --> 04:57:42,500
 I look at the queue here, the activity feed.
 
-5005
+5004
 04:57:42,700 --> 04:57:43,780
 It's freaking awesome.
 
-5006
+5005
 04:57:43,920 --> 04:57:44,560
 You guys are the best.
 
-5007
+5006
 04:57:45,840 --> 04:57:48,580
 You're actually... Disco Elysium, I've already played it.
 
-5008
+5007
 04:57:49,260 --> 04:57:50,400
 Thiga74, I see you.
 
-5009
+5008
 04:57:53,620 --> 04:57:55,280
 But it's a solid suggestion.
 
-5010
+5009
 04:57:56,840 --> 04:57:57,780
 Great game.
 
-5011
+5010
 04:57:58,960 --> 04:57:59,960
 Alright, goodnight everybody.
 
-5012
+5011
 04:58:00,860 --> 04:58:01,940
 I'll see you next time.
 

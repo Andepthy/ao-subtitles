@@ -10427,6473 +10427,6465 @@ I get out of the way.
 Attack.
 
 2608
-02:49:14,850 --> 02:49:14,850
-Dodge.
-
-2609
-02:49:15,430 --> 02:49:15,430
-Dodge.
-
-2610
 02:49:16,930 --> 02:49:17,290
 Dodge.
 
-2611
+2609
 02:49:17,970 --> 02:49:18,850
 Ah, I was too slow there.
 
-2612
+2610
 02:49:19,350 --> 02:49:19,610
 Too slow.
 
-2613
+2611
 02:49:20,890 --> 02:49:22,050
 Oh, that hurt a lot, actually.
 
-2614
+2612
 02:49:28,090 --> 02:49:28,850
 Too slow again.
 
-2615
+2613
 02:49:35,220 --> 02:49:35,620
 Oh, god.
 
-2616
+2614
 02:49:38,360 --> 02:49:38,900
 Damn it.
 
-2617
+2615
 02:49:40,880 --> 02:49:42,180
 Come on, shield down, at least.
 
-2618
+2616
 02:49:42,440 --> 02:49:42,560
 Thank you.
 
-2619
+2617
 02:49:42,620 --> 02:49:42,880
 There we go.
 
-2620
+2618
 02:49:43,000 --> 02:49:43,220
 There we go.
 
-2621
+2619
 02:49:43,360 --> 02:49:43,620
 There we go.
 
-2622
+2620
 02:49:45,000 --> 02:49:45,780
 Focus up, focus up.
 
-2623
+2621
 02:49:47,420 --> 02:49:48,220
 Okay, I hit him again.
 
-2624
+2622
 02:49:52,320 --> 02:49:52,620
 Shield is gone.
 
-2625
+2623
 02:49:53,320 --> 02:49:54,300
 Ah, it's gone.
 
-2626
+2624
 02:49:54,520 --> 02:49:55,040
 Oh, wait, wait.
 
-2627
+2625
 02:49:55,320 --> 02:49:56,760
 It's actually gone until I attack, actually.
 
-2628
+2626
 02:49:59,700 --> 02:50:01,200
 Okay, trench warfare.
 
-2629
+2627
 02:50:04,040 --> 02:50:04,880
 Out of the way, out of the way.
 
-2630
+2628
 02:50:05,680 --> 02:50:08,400
 Wait, wait, wait, wait, wait, wait, wait, wait.
 
-2631
+2629
 02:50:09,000 --> 02:50:09,780
 Okay, get out of the way.
 
-2632
+2630
 02:50:11,360 --> 02:50:13,260
 Oh, that hurt, that hurt a lot, that hurt a lot.
 
-2633
+2631
 02:50:15,540 --> 02:50:16,560
 Get the fuck out of here.
 
-2634
+2632
 02:50:21,490 --> 02:50:21,970
 Come on.
 
-2635
+2633
 02:50:22,750 --> 02:50:23,050
 Shield's gone.
 
-2636
+2634
 02:50:23,370 --> 02:50:23,450
 Good.
 
-2637
+2635
 02:50:24,570 --> 02:50:25,270
 I'm very low HP.
 
-2638
+2636
 02:50:28,870 --> 02:50:29,630
 Shield is still up.
 
-2639
+2637
 02:50:30,710 --> 02:50:31,430
 Dodge out of the way.
 
-2640
+2638
 02:50:32,170 --> 02:50:32,530
 Shield is down.
 
-2641
+2639
 02:50:32,790 --> 02:50:33,150
 Hit him.
 
-2642
+2640
 02:50:33,710 --> 02:50:34,530
 Get the fuck away from him.
 
-2643
+2641
 02:50:37,150 --> 02:50:37,670
 Shield is down.
 
-2644
+2642
 02:50:38,390 --> 02:50:38,670
 Dodge.
 
-2645
+2643
 02:50:41,400 --> 02:50:42,380
 Come on, come on.
 
-2646
+2644
 02:50:43,920 --> 02:50:44,840
 One more shot, one more shot.
 
-2647
+2645
 02:50:44,960 --> 02:50:46,180
 Come on.
 
-2648
+2646
 02:50:53,360 --> 02:50:54,200
 Fucking got him.
 
-2649
+2647
 02:50:54,440 --> 02:50:55,280
 I got him.
 
-2650
+2648
 02:50:58,170 --> 02:50:59,330
 That's how you do it, baby.
 
-2651
+2649
 02:51:02,350 --> 02:51:04,890
 Okay, that was a bit sketchy.
 
-2652
+2650
 02:51:04,970 --> 02:51:05,950
 I lost a lot of health there.
 
-2653
+2651
 02:51:06,270 --> 02:51:06,750
 Oh, man.
 
-2654
+2652
 02:51:07,830 --> 02:51:08,150
 Oh, man.
 
-2655
+2653
 02:51:08,370 --> 02:51:08,630
 Oh, man.
 
-2656
+2654
 02:51:10,170 --> 02:51:11,210
 Let me get rid of some stuff here.
 
-2657
+2655
 02:51:13,410 --> 02:51:13,990
 Which ones are good?
 
-2658
+2656
 02:51:15,770 --> 02:51:17,030
 I forget which ones are which.
 
-2659
+2657
 02:51:18,170 --> 02:51:19,790
 I don't like that one very much.
 
-2660
+2658
 02:51:21,930 --> 02:51:24,970
 Copies the two following spells in the Wand when cast.
 
-2661
+2659
 02:51:25,250 --> 02:51:25,370
 Cool.
 
-2662
+2660
 02:51:32,980 --> 02:51:34,460
 Uh, that's scary, actually.
 
-2663
+2661
 02:51:35,240 --> 02:51:35,900
 Just wait it out.
 
-2664
+2662
 02:51:42,990 --> 02:51:44,530
 Uh, hello?
 
-2665
+2663
 02:51:47,190 --> 02:51:48,210
 Wow, that took a while.
 
-2666
+2664
 02:51:50,530 --> 02:51:53,130
 Copies every static projectile type spell in the Wand when cast.
 
-2667
+2665
 02:51:53,830 --> 02:51:56,570
 I will grab the last one too, but let me do this first.
 
-2668
+2666
 02:51:56,570 --> 02:51:57,390
 Oh,
 
-2669
+2667
 02:52:01,470 --> 02:52:03,410
 no, I still see some bullshit down there.
 
-2670
+2668
 02:52:06,350 --> 02:52:07,050
 Get rid of it.
 
-2671
+2669
 02:52:09,130 --> 02:52:09,930
 Are we okay?
 
-2672
+2670
 02:52:10,150 --> 02:52:10,750
 I think we're okay.
 
-2673
+2671
 02:52:11,530 --> 02:52:13,070
 Quickly grab and get out.
 
-2674
+2672
 02:52:17,150 --> 02:52:18,590
 Cast a copy of the last spell in your Wand.
 
-2675
+2673
 02:52:18,730 --> 02:52:19,850
 Okay, that's amazing.
 
-2676
+2674
 02:52:21,250 --> 02:52:22,190
 Fuck yeah, dude.
 
-2677
+2675
 02:52:24,130 --> 02:52:24,910
 Very cool.
 
-2678
+2676
 02:52:26,730 --> 02:52:27,810
 Wait, how did I heal?
 
-2679
+2677
 02:52:31,630 --> 02:52:32,310
 Wait, what just happened?
 
-2680
+2678
 02:52:33,010 --> 02:52:33,450
 How?
 
-2681
+2679
 02:52:34,570 --> 02:52:36,250
 Oh, he must have dropped some health or something.
 
-2682
+2680
 02:52:37,750 --> 02:52:38,650
 I didn't even notice.
 
-2683
+2681
 02:52:40,630 --> 02:52:41,070
 What the hell?
 
-2684
+2682
 02:52:42,890 --> 02:52:43,950
 That's news to me.
 
-2685
+2683
 02:52:48,210 --> 02:52:48,890
 The heck?
 
-2686
+2684
 02:52:51,450 --> 02:52:52,350
 Okay, hold on.
 
-2687
+2685
 02:52:53,370 --> 02:52:55,550
 Let's just, uh, calm down for a bit.
 
-2688
+2686
 02:52:57,190 --> 02:52:57,790
 What is the plan?
 
-2689
+2687
 02:53:00,810 --> 02:53:02,550
 Now I have these amazing spells.
 
-2690
+2688
 02:53:02,690 --> 02:53:04,750
 I think the plan is to just go straight down here again.
 
-2691
+2689
 02:53:05,410 --> 02:53:07,330
 We need to, uh, we need to edit once.
 
-2692
+2690
 02:53:10,580 --> 02:53:12,020
 That's really all there is to it.
 
-2693
+2691
 02:53:13,500 --> 02:53:14,640
 Really need to fill out this.
 
-2694
+2692
 02:53:14,720 --> 02:53:16,300
 I'm gonna fill this out after this dream for sure.
 
-2695
+2693
 02:53:17,720 --> 02:53:19,700
 I know approximately how this layout is now.
 
-2696
+2694
 02:53:21,060 --> 02:53:23,160
 I'm like here, I wouldn't say.
 
-2697
+2695
 02:53:23,300 --> 02:53:24,160
 Or maybe there.
 
-2698
+2696
 02:53:25,480 --> 02:53:27,300
 Hard to say, but approximately.
 
-2699
+2697
 02:53:30,220 --> 02:53:30,580
 Yeah.
 
-2700
+2698
 02:53:32,140 --> 02:53:34,060
 Now we have to go through all the portals.
 
-2701
+2699
 02:53:35,140 --> 02:53:36,200
 All the way down.
 
-2702
+2700
 02:53:39,150 --> 02:53:40,050
 That's fine with me.
 
-2703
+2701
 02:53:41,470 --> 02:53:43,610
 Let's get the hell on with it.
 
-2704
+2702
 02:53:45,190 --> 02:53:47,030
 And you know what the good thing is here?
 
-2705
+2703
 02:53:47,450 --> 02:53:48,230
 Oh, there's the berserkium.
 
-2706
+2704
 02:53:48,690 --> 02:53:50,490
 Uh, I'll take some of it.
 
-2707
+2705
 02:53:52,840 --> 02:53:54,900
 You know, okay, so my, uh, here's the plan.
 
-2708
+2706
 02:53:55,060 --> 02:53:55,780
 We're gonna go down there.
 
-2709
+2707
 02:53:56,300 --> 02:53:57,720
 We're gonna make infinite black holes.
 
-2710
+2708
 02:54:00,460 --> 02:54:03,600
 And the healing situation is a little bit more problematic.
 
-2711
+2709
 02:54:04,800 --> 02:54:11,260
 So I guess we'll go to, uh, Wandmart, as people call it, and find some healing again.
 
-2712
+2710
 02:54:11,400 --> 02:54:18,880
 We're practically in the same position as we were last time I had a good run going, which is, you know, gotta find that healing.
 
-2713
+2711
 02:54:19,780 --> 02:54:22,660
 And then with that healing, I'm gonna go east.
 
-2714
+2712
 02:54:25,520 --> 02:54:26,640
 So we can find more perks.
 
-2715
+2713
 02:54:34,950 --> 02:54:38,050
 Okay, the best way back is to just, uh, I guess I'm gonna make a black hole.
 
-2716
+2714
 02:54:38,170 --> 02:54:38,390
 I don't care.
 
-2717
+2715
 02:54:40,270 --> 02:54:41,130
 I don't have any left.
 
-2718
+2716
 02:54:41,630 --> 02:54:42,670
 Oh, damn, okay.
 
-2719
+2717
 02:54:44,490 --> 02:54:44,990
 Nah, I'm good.
 
-2720
+2718
 02:54:45,490 --> 02:54:46,530
 Uh, okay, it's fine.
 
-2721
+2719
 02:54:49,550 --> 02:54:50,290
 Shit, I can't see.
 
-2722
+2720
 02:54:50,370 --> 02:54:50,630
 I can't see.
 
-2723
+2721
 02:54:50,730 --> 02:54:51,030
 I can't see.
 
-2724
+2722
 02:54:51,130 --> 02:54:51,510
 There we go.
 
-2725
+2723
 02:54:54,590 --> 02:54:55,430
 Good stuff, good stuff.
 
-2726
+2724
 02:54:59,450 --> 02:54:59,950
 That's one.
 
-2727
+2725
 02:55:01,050 --> 02:55:01,750
 Uh, let me grab that.
 
-2728
+2726
 02:55:02,990 --> 02:55:03,170
 Thanks.
 
-2729
+2727
 02:55:04,090 --> 02:55:07,550
 Also, I can just take another look at all the stuff that I may have missed here that I would like to grab.
 
-2730
+2728
 02:55:09,090 --> 02:55:10,710
 And maybe I will even...
 
-2731
+2729
 02:55:12,290 --> 02:55:15,570
 So, when I take the portal, you arrive... here.
 
-2732
+2730
 02:55:17,250 --> 02:55:19,010
 So, let me make it easier for myself in the future.
 
-2733
+2731
 02:55:20,350 --> 02:55:21,930
 I'm gonna make a black hole straight down from here.
 
-2734
+2732
 02:55:23,670 --> 02:55:24,590
 Oh, are you kidding me?
 
-2735
+2733
 02:55:26,910 --> 02:55:27,230
 Bro.
 
-2736
+2734
 02:55:30,510 --> 02:55:31,250
 There we go.
 
-2737
+2735
 02:55:32,390 --> 02:55:35,610
 Man, that black hole went on for a while.
 
-2738
+2736
 02:55:47,610 --> 02:55:48,950
 Man, this actually kills me.
 
-2739
+2737
 02:55:50,530 --> 02:55:53,670
 Toxic is no joke, even right now.
 
-2740
+2738
 02:55:58,200 --> 02:55:58,680
 There we go.
 
-2741
+2739
 02:56:00,200 --> 02:56:01,820
 Wait, did I already make a hole here?
 
-2742
+2740
 02:56:02,020 --> 02:56:02,340
 I guess I did.
 
-2743
+2741
 02:56:03,060 --> 02:56:04,040
 Oh, and I have healing here too?
 
-2744
+2742
 02:56:04,160 --> 02:56:04,680
 That's so nice.
 
-2745
+2743
 02:56:05,800 --> 02:56:06,280
 Good to know.
 
-2746
+2744
 02:56:24,750 --> 02:56:25,330
 What's that?
 
-2747
+2745
 02:56:28,250 --> 02:56:28,410
 Nah.
 
-2748
+2746
 02:56:30,110 --> 02:56:30,650
 I'm okay.
 
-2749
+2747
 02:56:37,090 --> 02:56:38,390
 Just want to see what that one contains.
 
-2750
+2748
 02:56:42,890 --> 02:56:43,210
 Really?
 
-2751
+2749
 02:56:43,970 --> 02:56:44,830
 Critical on wet enemies?
 
-2752
+2750
 02:56:46,610 --> 02:56:46,650
 Huh.
 
-2753
+2751
 02:56:51,670 --> 02:56:51,990
 No!
 
-2754
+2752
 02:56:52,750 --> 02:56:52,970
 Fuck!
 
-2755
+2753
 02:56:53,410 --> 02:56:54,270
 Didn't mean to pick it up!
 
-2756
+2754
 02:56:56,170 --> 02:56:56,690
 Ah well.
 
-2757
+2755
 02:56:58,350 --> 02:56:58,970
 That's a bummer.
 
-2758
+2756
 02:57:00,810 --> 02:57:01,750
 Is what it is.
 
-2759
+2757
 02:57:04,010 --> 02:57:04,890
 That was a huge mistake.
 
-2760
+2758
 02:57:05,050 --> 02:57:05,510
 Oh, okay, nice.
 
-2761
+2759
 02:57:05,590 --> 02:57:06,370
 We got some blood here at least.
 
-2762
+2760
 02:57:19,710 --> 02:57:20,290
 Uh, yeah.
 
-2763
+2761
 02:57:20,690 --> 02:57:21,770
 Jesus Christ, look at all that blood.
 
-2764
+2762
 02:57:23,830 --> 02:57:27,890
 Ah, let me take a quick look at the... stuff we got here.
 
-2765
+2763
 02:57:33,930 --> 02:57:34,610
 What is that right there?
 
-2766
+2764
 02:57:35,850 --> 02:57:36,670
 Oh, teleport bolt.
 
-2767
+2765
 02:57:37,910 --> 02:57:38,310
 Eh, I'm good.
 
-2768
+2766
 02:57:41,770 --> 02:57:42,570
 Eh, actually...
 
-2769
+2767
 02:57:42,570 --> 02:57:43,310
 No, I'm good.
 
-2770
+2768
 02:57:45,770 --> 02:57:46,350
 I'm okay.
 
-2771
+2769
 02:57:57,910 --> 02:57:58,650
 Everyone's immune here?
 
-2772
+2770
 02:57:58,690 --> 02:57:58,950
 What's happening?
 
-2773
+2771
 02:58:05,340 --> 02:58:05,900
 The fuck?
 
-2774
+2772
 02:58:07,960 --> 02:58:09,140
 There's a party going on!
 
-2775
+2773
 02:58:09,920 --> 02:58:11,160
 And I was not invited!
 
-2776
+2774
 02:58:12,940 --> 02:58:16,040
 I mean, I probably would have declined anyway, but you know, I have to get the invitation.
 
-2777
+2775
 02:58:24,930 --> 02:58:24,930
 Interesting.
 
-2778
+2776
 02:58:25,650 --> 02:58:26,850
 Always casts electric arc.
 
-2779
+2777
 02:58:28,590 --> 02:58:29,830
 That's kind of dope for me.
 
-2780
+2778
 02:58:32,370 --> 02:58:34,310
 But the one is not fantastic, you know.
 
-2781
+2779
 02:58:36,090 --> 02:58:36,630
 I'm okay.
 
-2782
+2780
 02:58:50,390 --> 02:58:50,830
 Hello!
 
-2783
+2781
 02:58:52,110 --> 02:58:54,610
 Matilda made an appearance.
 
-2784
+2782
 02:59:00,450 --> 02:59:02,030
 I don't think there's anything here I want.
 
-2785
+2783
 02:59:02,950 --> 02:59:03,490
 Maybe oil.
 
-2786
+2784
 02:59:05,290 --> 02:59:06,090
 Actually, wait a minute.
 
-2787
+2785
 02:59:08,990 --> 02:59:11,410
 Oh, I can't... oh, but I can pick it up, of course.
 
-2788
+2786
 02:59:11,570 --> 02:59:12,490
 I can still pick it up.
 
-2789
+2787
 02:59:13,670 --> 02:59:13,990
 Give me that.
 
-2790
+2788
 02:59:16,650 --> 02:59:17,710
 Let me make a hole here.
 
-2791
+2789
 02:59:21,130 --> 02:59:21,370
 Nice.
 
-2792
+2790
 02:59:25,460 --> 02:59:26,620
 I think just keeps going, huh?
 
-2793
+2791
 02:59:29,710 --> 02:59:30,650
 Look how far it goes!
 
-2794
+2792
 02:59:42,500 --> 02:59:43,680
 Let's see what we got here.
 
-2795
+2793
 02:59:46,860 --> 02:59:49,820
 Basically, what I'm looking for here as well is also something like...
 
-2796
+2794
 02:59:52,240 --> 02:59:53,240
 Oh, what's it called again?
 
-2797
+2795
 02:59:53,300 --> 02:59:54,880
 The one that makes your spells hurt yourself.
 
-2798
+2796
 02:59:55,800 --> 02:59:57,640
 In case I find deadly heal, you know.
 
-2799
+2797
 02:59:58,780 --> 03:00:00,540
 I would like to be able to use it as well.
 
-2800
+2798
 03:00:07,510 --> 03:00:09,130
 Okay, well, we almost made it.
 
-2801
+2799
 03:00:10,050 --> 03:00:11,270
 Honestly, kind of fast.
 
-2802
+2800
 03:00:11,570 --> 03:00:13,330
 I was expecting this journey to take a little longer.
 
-2803
+2801
 03:00:13,330 --> 03:00:13,610
 Here.
 
-2804
+2802
 03:00:15,890 --> 03:00:16,590
 Nice blood.
 
-2805
+2803
 03:00:31,030 --> 03:00:31,710
 This way.
 
-2806
+2804
 03:00:33,310 --> 03:00:33,630
 Here.
 
-2807
+2805
 03:00:35,890 --> 03:00:37,550
 This place is kind of annoying to get through.
 
-2808
+2806
 03:00:39,950 --> 03:00:41,230
 I guess I could use a black hole.
 
-2809
+2807
 03:00:42,110 --> 03:00:43,310
 All right, here we are.
 
-2810
+2808
 03:00:44,110 --> 03:00:44,850
 We can change once!
 
-2811
+2809
 03:00:45,990 --> 03:00:46,270
 Amazing.
 
-2812
+2810
 03:00:53,490 --> 03:00:56,250
 Can I just please go somewhere where the electricity is not gonna be annoying?
 
-2813
+2811
 03:00:57,590 --> 03:00:58,030
 Here we go.
 
-2814
+2812
 03:00:59,450 --> 03:01:01,350
 Okay, let's have a look-see.
 
-2815
+2813
 03:01:03,470 --> 03:01:05,770
 Kind of want to put light shot on this one, honestly.
 
-2816
+2814
 03:01:07,990 --> 03:01:08,790
 Not that it matters.
 
-2817
+2815
 03:01:10,950 --> 03:01:11,790
 I'm gonna have infinite.
 
-2818
+2816
 03:01:14,270 --> 03:01:15,470
 Cast a copy of the last spell.
 
-2819
+2817
 03:01:15,610 --> 03:01:16,110
 I think I want that.
 
-2820
+2818
 03:01:19,570 --> 03:01:20,730
 We only need one of these.
 
-2821
+2819
 03:01:22,010 --> 03:01:22,210
 Fuck off.
 
-2822
+2820
 03:01:25,730 --> 03:01:26,390
 There it is.
 
-2823
+2821
 03:01:29,600 --> 03:01:30,440
 And that's it.
 
-2824
+2822
 03:01:32,200 --> 03:01:32,720
 Infinite.
 
-2825
+2823
 03:01:34,620 --> 03:01:35,240
 But wait a minute.
 
-2826
+2824
 03:01:38,220 --> 03:01:39,920
 Why is it not getting null shot?
 
-2827
+2825
 03:01:49,510 --> 03:01:49,930
 Aha!
 
-2828
+2826
 03:01:54,050 --> 03:01:54,990
 Oh, okay.
 
-2829
+2827
 03:01:56,370 --> 03:01:57,530
 Well, it works.
 
-2830
+2828
 03:02:01,180 --> 03:02:03,580
 Why does it sound like someone is fapping off screen?
 
-2831
+2829
 03:02:05,820 --> 03:02:06,480
 Do you hear that?
 
-2832
+2830
 03:02:09,020 --> 03:02:10,120
 What the hell is going on?
 
-2833
+2831
 03:02:12,520 --> 03:02:13,320
 Who's doing that?
 
-2834
+2832
 03:02:22,370 --> 03:02:23,050
 Oh, was it this guy?
 
-2835
+2833
 03:02:25,130 --> 03:02:26,850
 I think it was this guy flapping his wings.
 
-2836
+2834
 03:02:27,110 --> 03:02:27,450
 It's just like...
 
-2837
+2835
 03:02:30,470 --> 03:02:31,890
 I was so confused.
 
-2838
+2836
 03:02:33,190 --> 03:02:33,890
 All right, go up here.
 
-2839
+2837
 03:02:34,690 --> 03:02:35,970
 Now, this one is solid.
 
-2840
+2838
 03:02:36,330 --> 03:02:36,590
 Done.
 
-2841
+2839
 03:02:37,850 --> 03:02:40,550
 Next, what do I want to make infinite of?
 
-2842
+2840
 03:02:40,910 --> 03:02:41,870
 Maybe this one.
 
-2843
+2841
 03:02:42,250 --> 03:02:42,870
 No, wait, where is it?
 
-2844
+2842
 03:02:43,510 --> 03:02:43,890
 That one.
 
-2845
+2843
 03:02:44,590 --> 03:02:45,470
 Projectile Thunderfield.
 
-2846
+2844
 03:02:45,890 --> 03:02:47,150
 It does cost 140 mana.
 
-2847
+2845
 03:02:48,910 --> 03:02:49,650
 But it could be fun.
 
-2848
+2846
 03:02:56,170 --> 03:02:56,610
 Orbiting Ark.
 
-2849
+2847
 03:02:56,810 --> 03:02:58,610
 A projectile orbits the point of its origin?
 
-2850
+2848
 03:03:01,650 --> 03:03:04,390
 That could be cool with Deadly Heal if I find it.
 
-2851
+2849
 03:03:08,080 --> 03:03:10,340
 So what I'm thinking with oil, by the way, is...
 
-2852
+2850
 03:03:13,600 --> 03:03:18,200
 If I can put that on fire every time, say with a burning modifier.
 
-2853
+2851
 03:03:21,020 --> 03:03:22,500
 We can put everything on fire.
 
-2854
+2852
 03:03:22,660 --> 03:03:23,280
 Wouldn't that be great?
 
-2855
+2853
 03:03:23,940 --> 03:03:24,920
 But wait, how does this actually work?
 
-2856
+2854
 03:03:27,780 --> 03:03:31,140
 Whoa, this one also reduces a bunch of castile and recharge time.
 
-2857
+2855
 03:03:33,360 --> 03:03:34,140
 What the hell?
 
-2858
+2856
 03:03:38,930 --> 03:03:39,850
 Where's the oil though?
 
-2859
+2857
 03:03:40,030 --> 03:03:41,030
 Oh, there's a bit of oil.
 
-2860
+2858
 03:03:49,210 --> 03:03:50,110
 Yeah, I think I'm okay.
 
-2861
+2859
 03:03:50,710 --> 03:03:51,770
 We don't have any fire anyway.
 
-2862
+2860
 03:03:55,490 --> 03:03:56,370
 I think...
 
-2863
+2861
 03:03:57,170 --> 03:03:59,430
 I'm trying to... Okay, so here's the thing.
 
-2864
+2862
 03:04:00,710 --> 03:04:03,670
 The problem is we can't change our wands, right?
 
-2865
+2863
 03:04:04,270 --> 03:04:08,270
 So if we go to Wand Mart, we really need to be able to pick up some wands that we find.
 
-2866
+2864
 03:04:08,470 --> 03:04:10,190
 I don't want to be... I don't want to have to come back here.
 
-2867
+2865
 03:04:11,630 --> 03:04:16,890
 So I'm almost considering dropping teleport or even combining these two somehow.
 
-2868
+2866
 03:04:19,110 --> 03:04:20,790
 Let me see what that would feel like.
 
-2869
+2867
 03:04:24,450 --> 03:04:26,250
 Whoops, let's be careful where I shoot that actually.
 
-2870
+2868
 03:04:27,190 --> 03:04:28,470
 And maybe one of them would be enough.
 
-2871
+2869
 03:04:28,570 --> 03:04:30,070
 We don't need to make it that far.
 
-2872
+2870
 03:04:31,670 --> 03:04:33,250
 I actually don't like it when it's too far.
 
-2873
+2871
 03:04:33,670 --> 03:04:35,130
 I can always shoot more if I need it, right?
 
-2874
+2872
 03:04:38,090 --> 03:04:39,630
 Uh, let's get rid of this one.
 
-2875
+2873
 03:04:44,020 --> 03:04:46,040
 So wait, I'm thinking...
 
-2876
+2874
 03:04:46,880 --> 03:04:47,660
 Like that?
 
-2877
+2875
 03:04:58,950 --> 03:05:01,110
 Oh, I don't have enough mana?
 
-2878
+2876
 03:05:04,860 --> 03:05:05,880
 Wait, how does that work?
 
-2879
+2877
 03:05:10,140 --> 03:05:11,660
 There's 900 mana max.
 
-2880
+2878
 03:05:11,660 --> 03:05:12,440
 That shouldn't be an issue.
 
-2881
+2879
 03:05:13,400 --> 03:05:13,720
 No!
 
-2882
+2880
 03:05:17,020 --> 03:05:18,400
 I hate myself.
 
-2883
+2881
 03:05:21,750 --> 03:05:22,990
 I can't believe it.
 
-2884
+2882
 03:05:25,850 --> 03:05:27,050
 Why is this not working?
 
-2885
+2883
 03:05:27,870 --> 03:05:30,030
 So it should cast teleport bolt and then it should cast...
 
-2886
+2884
 03:05:32,490 --> 03:05:33,290
 That one.
 
-2887
+2885
 03:05:37,040 --> 03:05:37,680
 Uh, hmm.
 
-2888
+2886
 03:05:39,520 --> 03:05:41,380
 Cast a copy of the last spell and you want.
 
-2889
+2887
 03:05:43,200 --> 03:05:44,340
 What if I put this after?
 
-2890
+2888
 03:05:44,440 --> 03:05:44,900
 What happened then?
 
-2891
+2889
 03:05:47,740 --> 03:05:49,220
 Then it works, kind of.
 
-2892
+2890
 03:05:49,660 --> 03:05:50,660
 But that's not what I want.
 
-2893
+2891
 03:05:50,760 --> 03:05:51,860
 I don't want to do that.
 
-2894
+2892
 03:05:52,160 --> 03:05:52,580
 That seems...
 
-2895
+2893
 03:05:53,900 --> 03:05:54,440
 You know what?
 
-2896
+2894
 03:05:54,460 --> 03:05:56,540
 Maybe I will drop the teleport for now.
 
-2897
+2895
 03:05:56,600 --> 03:05:57,440
 It sounds crazy!
 
-2898
+2896
 03:05:59,180 --> 03:06:03,540
 Teleport is really a lifesaver, but I don't want to have to come back here twice.
 
-2899
+2897
 03:06:04,920 --> 03:06:06,040
 It is that bad.
 
-2900
+2898
 03:06:06,680 --> 03:06:08,060
 You don't want to have to come back here twice.
 
-2901
+2899
 03:06:11,120 --> 03:06:12,280
 I'm gonna drop these two ones.
 
-2902
+2900
 03:06:12,480 --> 03:06:13,480
 I get... Oh, whoa, whoa, whoa, whoa.
 
-2903
+2901
 03:06:13,480 --> 03:06:13,900
 Also forgot.
 
-2904
+2902
 03:06:14,020 --> 03:06:15,320
 I need to transfer all my stuff to this wand.
 
-2905
+2903
 03:06:15,820 --> 03:06:16,200
 What the fuck am I doing?
 
-2906
+2904
 03:06:17,440 --> 03:06:18,240
 Forgot about that part.
 
-2907
+2905
 03:06:20,540 --> 03:06:22,340
 Can you stop electrifying shit?
 
-2908
+2906
 03:06:22,700 --> 03:06:23,580
 Oh god, it's so annoying.
 
-2909
+2907
 03:06:24,940 --> 03:06:25,260
 There we go.
 
-2910
+2908
 03:06:25,720 --> 03:06:26,800
 Oh, but then I can't change.
 
-2911
+2909
 03:06:26,960 --> 03:06:27,240
 Here we go.
 
-2912
+2910
 03:06:27,380 --> 03:06:27,620
 Here we go.
 
-2913
+2911
 03:06:27,680 --> 03:06:27,900
 Here we go.
 
-2914
+2912
 03:06:28,940 --> 03:06:29,940
 Uh, put it down here.
 
-2915
+2913
 03:06:32,020 --> 03:06:33,340
 Almost forgot about that part.
 
-2916
+2914
 03:06:34,620 --> 03:06:35,840
 Would have been quite funny, wouldn't it?
 
-2917
+2915
 03:06:39,050 --> 03:06:39,690
 Uh, whoops.
 
-2918
+2916
 03:06:41,790 --> 03:06:43,910
 I feel like maybe I need some different damage here.
 
-2919
+2917
 03:06:43,990 --> 03:06:45,770
 I only have damage slice.
 
-2920
+2918
 03:06:46,650 --> 03:06:48,570
 Which seems to be a problem with some enemies.
 
-2921
+2919
 03:06:50,050 --> 03:06:51,170
 If I go like that instead.
 
-2922
+2920
 03:06:56,370 --> 03:06:59,190
 I mean, it does reduce my mana, but it's definitely enough.
 
-2923
+2921
 03:06:59,370 --> 03:07:00,470
 It recharges quite fast.
 
-2924
+2922
 03:07:01,730 --> 03:07:02,450
 I think this is cool.
 
-2925
+2923
 03:07:03,790 --> 03:07:05,870
 You know, just have a bit of different damage in there.
 
-2926
+2924
 03:07:05,950 --> 03:07:07,610
 And there's some explosive stuff as well.
 
-2927
+2925
 03:07:07,750 --> 03:07:08,310
 It's kind of cool.
 
-2928
+2926
 03:07:09,050 --> 03:07:09,530
 And it digs!
 
-2929
+2927
 03:07:10,150 --> 03:07:11,410
 Which is awesome as well, actually.
 
-2930
+2928
 03:07:12,310 --> 03:07:13,270
 I like it.
 
-2931
+2929
 03:07:15,830 --> 03:07:17,630
 Um, so that's my damage wand.
 
-2932
+2930
 03:07:20,790 --> 03:07:21,910
 Could even throw another one on there.
 
-2933
+2931
 03:07:24,810 --> 03:07:25,470
 Is that okay?
 
-2934
+2932
 03:07:27,150 --> 03:07:28,090
 One, two, three, four.
 
-2935
+2933
 03:07:30,850 --> 03:07:31,710
 That is totally fine.
 
-2936
+2934
 03:07:32,270 --> 03:07:33,070
 Nice, more damage.
 
-2937
+2935
 03:07:35,390 --> 03:07:36,210
 Uh, okay.
 
-2938
+2936
 03:07:36,330 --> 03:07:38,650
 Then we have this guy and then we replace two wands.
 
-2939
+2937
 03:07:44,930 --> 03:07:46,550
 Yep, that seems good.
 
-2940
+2938
 03:07:49,070 --> 03:07:51,870
 Honestly, this one is even better right now.
 
-2941
+2939
 03:07:51,890 --> 03:07:53,310
 It has more charge speed, but...
 
-2942
+2940
 03:07:57,200 --> 03:07:58,320
 This one is solid.
 
-2943
+2941
 03:08:00,480 --> 03:08:03,080
 If we find an add mana, we're probably gonna find one.
 
-2944
+2942
 03:08:03,740 --> 03:08:04,660
 All right, let's go.
 
-2945
+2943
 03:08:04,760 --> 03:08:05,080
 Let's move.
 
-2946
+2944
 03:08:07,680 --> 03:08:08,560
 Actually, wait a minute.
 
-2947
+2945
 03:08:11,770 --> 03:08:12,850
 How much does this cost?
 
-2948
+2946
 03:08:15,910 --> 03:08:16,270
 70.
 
-2949
+2947
 03:08:18,370 --> 03:08:19,350
 No, that's not gonna work.
 
-2950
+2948
 03:08:19,850 --> 03:08:20,430
 That's too much.
 
-2951
+2949
 03:08:21,910 --> 03:08:22,670
 I'll keep it though.
 
-2952
+2950
 03:08:24,910 --> 03:08:26,010
 All right, let's go.
 
-2953
+2951
 03:08:26,010 --> 03:08:26,710
 No.
 
-2954
+2952
 03:08:27,950 --> 03:08:29,030
 Right, no teleports.
 
-2955
+2953
 03:08:30,130 --> 03:08:31,690
 Good thing I have the levitation boost, huh?
 
-2956
+2954
 03:08:32,270 --> 03:08:34,610
 That's gonna help me out a lot, actually, when I ascend here.
 
-2957
+2955
 03:08:39,850 --> 03:08:41,330
 Just to confirm that I have infinite.
 
-2958
+2956
 03:08:47,190 --> 03:08:50,070
 Wait, hold up, hold up.
 
-2959
+2957
 03:08:52,350 --> 03:08:53,290
 We got an issue.
 
-2960
+2958
 03:08:56,760 --> 03:08:57,700
 It's not working.
 
-2961
+2959
 03:08:58,480 --> 03:08:58,800
 Wait a minute.
 
-2962
+2960
 03:09:07,550 --> 03:09:08,090
 There we go.
 
-2963
+2961
 03:09:08,750 --> 03:09:09,350
 There we go.
 
-2964
+2962
 03:09:09,650 --> 03:09:09,950
 There we go.
 
-2965
+2963
 03:09:10,850 --> 03:09:11,510
 There we go.
 
-2966
+2964
 03:09:14,150 --> 03:09:15,090
 We are back on track.
 
-2967
+2965
 03:09:16,330 --> 03:09:17,530
 Imagine I went too far.
 
-2968
+2966
 03:09:17,690 --> 03:09:19,270
 I mean, I couldn't have gone too far, because I need the black.
 
-2969
+2967
 03:09:19,350 --> 03:09:20,810
 Now I can just use black hole to go up.
 
-2970
+2968
 03:09:21,470 --> 03:09:22,590
 Really super easy too.
 
-2971
+2969
 03:09:24,490 --> 03:09:28,070
 In fact, since I'm here and I have a black hole, how about we have some fun with this dude?
 
-2972
+2970
 03:09:34,210 --> 03:09:34,850
 Excuse you?
 
-2973
+2971
 03:09:37,550 --> 03:09:38,690
 Wow, you're gonna be like that?
 
-2974
+2972
 03:09:46,060 --> 03:09:46,660
 Hey, sir.
 
-2975
+2973
 03:09:49,300 --> 03:09:50,680
 That is not okay.
 
-2976
+2974
 03:10:00,090 --> 03:10:01,710
 Huh, he doesn't wake up.
 
-2977
+2975
 03:10:04,540 --> 03:10:04,860
 All right.
 
-2978
+2976
 03:10:05,700 --> 03:10:07,020
 I guess you do need an egg after all.
 
-2979
+2977
 03:10:07,740 --> 03:10:09,760
 I thought I could maybe wake him up like that.
 
-2980
+2978
 03:10:11,040 --> 03:10:12,140
 Actually, I don't want to go that way.
 
-2981
+2979
 03:10:12,420 --> 03:10:13,080
 It's too much lava.
 
-2982
+2980
 03:10:17,440 --> 03:10:18,320
 Also, I just had an idea.
 
-2983
+2981
 03:10:18,460 --> 03:10:19,380
 Why don't I just go right?
 
-2984
+2982
 03:10:20,780 --> 03:10:22,860
 And go up from there instead of going through all the regions?
 
-2985
+2983
 03:10:25,040 --> 03:10:25,580
 Ah, you know what?
 
-2986
+2984
 03:10:26,220 --> 03:10:27,700
 I have changed my mind.
 
-2987
+2985
 03:10:28,540 --> 03:10:33,080
 I'm gonna go back and put a null shot on it.
 
-2988
+2986
 03:10:33,620 --> 03:10:34,820
 I want it to last a little longer.
 
-2989
+2987
 03:10:36,980 --> 03:10:37,900
 There's an issue here.
 
-2990
+2988
 03:10:38,620 --> 03:10:39,600
 I don't know what the issue is.
 
-2991
+2989
 03:10:39,660 --> 03:10:40,120
 What is the issue?
 
-2992
+2990
 03:10:41,260 --> 03:10:44,300
 Oh, this one adds a bunch of castile and so does that.
 
-2993
+2991
 03:10:44,620 --> 03:10:47,460
 We're actually castile limited on that one.
 
-2994
+2992
 03:10:47,540 --> 03:10:48,120
 It's kind of annoying.
 
-2995
+2993
 03:10:49,000 --> 03:10:50,360
 Let me see if I can fix that before I move on.
 
-2996
+2994
 03:10:50,420 --> 03:10:51,600
 This is gonna annoy me for sure.
 
-2997
+2995
 03:10:53,880 --> 03:10:54,540
 Hold up a second.
 
-2998
+2996
 03:10:56,180 --> 03:10:57,860
 Reduce castile that one.
 
-2999
+2997
 03:10:58,700 --> 03:11:00,200
 No, wait, that's recharge time.
 
-3000
+2998
 03:11:01,420 --> 03:11:01,600
 Castile.
 
-3001
+2999
 03:11:02,100 --> 03:11:03,280
 I guess that one reduces.
 
-3002
+3000
 03:11:05,100 --> 03:11:05,900
 And that one reduces.
 
-3003
+3001
 03:11:08,360 --> 03:11:09,500
 Let me just test here.
 
-3004
+3002
 03:11:11,700 --> 03:11:12,680
 That's too long still.
 
-3005
+3003
 03:11:14,200 --> 03:11:18,180
 Let's add some... I guess that one.
 
-3006
+3004
 03:11:22,920 --> 03:11:24,880
 Okay, it's a little bit better, I think.
 
-3007
+3005
 03:11:29,050 --> 03:11:29,590
 Actually, wait a minute.
 
-3008
+3006
 03:11:30,470 --> 03:11:30,810
 Uh,
 
-3009
+3007
 03:11:36,840 --> 03:11:37,960
 the null shot is not affecting it.
 
-3010
+3008
 03:11:41,360 --> 03:11:41,700
 Huh.
 
-3011
+3009
 03:11:45,340 --> 03:11:46,460
 Man, this is a real fucker.
 
-3012
+3010
 03:11:46,600 --> 03:11:46,880
 Wait a minute.
 
-3013
+3011
 03:11:47,220 --> 03:11:48,220
 Maybe I'll try this one instead.
 
-3014
+3012
 03:11:49,400 --> 03:11:49,740
 Tau.
 
-3015
+3013
 03:11:50,400 --> 03:11:52,400
 Copies the two following spells in the Wand when cast.
 
-3016
+3014
 03:11:52,600 --> 03:11:53,320
 Let's try that one instead.
 
-3017
+3015
 03:11:55,540 --> 03:11:56,940
 Let's put the null shot.
 
-3018
+3016
 03:12:00,890 --> 03:12:01,590
 Oh, wait, what?
 
-3019
+3017
 03:12:03,370 --> 03:12:05,010
 Oh, that's expensive mana-wise.
 
-3020
+3018
 03:12:07,210 --> 03:12:08,270
 Let's put it on here instead.
 
-3021
+3019
 03:12:16,280 --> 03:12:17,960
 The following two spells.
 
-3022
+3020
 03:12:20,440 --> 03:12:22,580
 Wait, do I really have to do this?
 
-3023
+3021
 03:12:27,830 --> 03:12:28,390
 Wait, what?
 
-3024
+3022
 03:12:30,050 --> 03:12:33,670
 The black hole was invisible, I think, because of that one.
 
-3025
+3023
 03:12:37,410 --> 03:12:38,550
 Okay, it's a little faster.
 
-3026
+3024
 03:12:43,510 --> 03:12:46,270
 Actually, chainsaw does reduce.
 
-3027
+3025
 03:12:48,170 --> 03:12:49,410
 No, that's recharge time.
 
-3028
+3026
 03:12:49,950 --> 03:12:53,050
 Uh, I'm fine with this.
 
-3029
+3027
 03:12:56,670 --> 03:12:57,410
 I think.
 
-3030
+3028
 03:12:59,610 --> 03:13:02,310
 Copies a cast a copy of the last spell in you want.
 
-3031
+3029
 03:13:04,770 --> 03:13:05,910
 That should work, no?
 
-3032
+3030
 03:13:11,390 --> 03:13:12,470
 There it is.
 
-3033
+3031
 03:13:13,490 --> 03:13:14,570
 There it is.
 
-3034
+3032
 03:13:15,210 --> 03:13:15,690
 Beautiful stuff.
 
-3035
+3033
 03:13:16,850 --> 03:13:17,410
 Now I'm happy.
 
-3036
+3034
 03:13:24,180 --> 03:13:26,880
 I'm thinking of putting the light shot on as well.
 
-3037
+3035
 03:13:26,940 --> 03:13:27,520
 I don't know if I should.
 
-3038
+3036
 03:13:27,520 --> 03:13:28,580
 No, probably not.
 
-3039
+3037
 03:13:29,960 --> 03:13:32,020
 That makes this wand, you know?
 
-3040
+3038
 03:13:32,580 --> 03:13:34,200
 Without that, this wand is not that good.
 
-3041
+3039
 03:13:35,340 --> 03:13:36,360
 It's not very precise.
 
-3042
+3040
 03:13:37,240 --> 03:13:38,060
 It's just kind of trash.
 
-3043
+3041
 03:13:45,160 --> 03:13:46,200
 Put it here, please.
 
-3044
+3042
 03:13:52,870 --> 03:13:55,190
 Yeah, that's the perfect speed, especially when I can't teleport anyway.
 
-3045
+3043
 03:13:55,470 --> 03:13:55,770
 We're fine.
 
-3046
+3044
 03:14:07,340 --> 03:14:07,960
 There we go.
 
-3047
+3045
 03:14:12,020 --> 03:14:15,060
 I do feel naked without teleport, if that makes sense.
 
-3048
+3046
 03:14:16,840 --> 03:14:18,700
 Shit, I need to water myself.
 
-3049
+3047
 03:14:36,170 --> 03:14:40,570
 I keep wanting to try to teleport, but I can't.
 
-3050
+3048
 03:14:47,390 --> 03:14:48,370
 Let me just go this way.
 
-3051
+3049
 03:14:54,220 --> 03:14:56,820
 This whole world is going to look like Swiss cheese when I'm done with it.
 
-3052
+3050
 03:14:59,040 --> 03:14:59,680
 And you know what?
 
-3053
+3051
 03:14:59,740 --> 03:15:00,560
 I'm happy about that.
 
-3054
+3052
 03:15:01,080 --> 03:15:02,160
 I do love me some cheese.
 
-3055
+3053
 03:15:12,920 --> 03:15:14,280
 You don't... Wait, what?
 
-3056
+3054
 03:15:16,500 --> 03:15:18,000
 Oh, no fucking way.
 
-3057
+3055
 03:15:18,680 --> 03:15:19,340
 I'm here?
 
-3058
+3056
 03:15:22,320 --> 03:15:23,080
 Huh, that's funny.
 
-3059
+3057
 03:15:24,580 --> 03:15:24,960
 Wait a minute.
 
-3060
+3058
 03:15:26,280 --> 03:15:27,000
 Let me see this wand.
 
-3061
+3059
 03:15:29,500 --> 03:15:29,820
 Hey!
 
-3062
+3060
 03:15:37,060 --> 03:15:38,260
 Ah, dude.
 
-3063
+3061
 03:15:39,340 --> 03:15:41,120
 I wish I had Tinken with wands.
 
-3064
+3062
 03:15:42,600 --> 03:15:42,600
 Fuck.
 
-3065
+3063
 03:15:44,620 --> 03:15:45,620
 Wake up.
 
-3066
+3064
 03:15:48,810 --> 03:15:50,170
 Wake up, wake up.
 
-3067
+3065
 03:15:52,900 --> 03:15:53,800
 Got him.
 
-3068
+3066
 03:15:58,430 --> 03:15:58,930
 Yes, baby.
 
-3069
+3067
 03:15:59,910 --> 03:16:00,770
 I needed that.
 
-3070
+3068
 03:16:01,390 --> 03:16:04,330
 Now when we find Deadly Heal, we are perfectly fine.
 
-3071
+3069
 03:16:07,680 --> 03:16:08,720
 Oh, that's huge.
 
-3072
+3070
 03:16:09,920 --> 03:16:11,220
 Okay, we're going back down.
 
-3073
+3071
 03:16:12,580 --> 03:16:16,020
 Which sucks ass, but it is what it is.
 
-3074
+3072
 03:16:16,940 --> 03:16:18,220
 I gotta go back down with all this.
 
-3075
+3073
 03:16:20,900 --> 03:16:21,340
 Fuck.
 
-3076
+3074
 03:16:27,780 --> 03:16:28,060
 You know what?
 
-3077
+3075
 03:16:28,160 --> 03:16:28,900
 Make black holes, please.
 
-3078
+3076
 03:16:30,420 --> 03:16:33,140
 What we need is a black hole highway, actually.
 
-3079
+3077
 03:16:33,880 --> 03:16:34,820
 Just straight down, you know?
 
-3080
+3078
 03:16:45,370 --> 03:16:46,130
 Okay, that works.
 
-3081
+3079
 03:17:02,680 --> 03:17:03,680
 Oh, shit.
 
-3082
+3080
 03:17:13,060 --> 03:17:13,780
 Scary stuff?
 
-3083
+3081
 03:17:17,100 --> 03:17:19,400
 That's how fast things can turn, you know?
 
-3084
+3082
 03:17:30,970 --> 03:17:31,970
 And I made it.
 
-3085
+3083
 03:17:35,670 --> 03:17:36,450
 Keep that here.
 
-3086
+3084
 03:17:38,230 --> 03:17:40,070
 This whole wand can go away.
 
-3087
+3085
 03:17:41,890 --> 03:17:43,510
 I will put this on here, I think.
 
-3088
+3086
 03:17:45,530 --> 03:17:45,970
 Yeah.
 
-3089
+3087
 03:17:47,030 --> 03:17:48,330
 And then I don't need Nullshot.
 
-3090
+3088
 03:17:49,150 --> 03:17:50,670
 That'll make it... That's too much.
 
-3091
+3089
 03:17:51,710 --> 03:17:52,910
 That's actually too much.
 
-3092
+3090
 03:17:54,270 --> 03:17:55,510
 Uh, get rid of this one.
 
-3093
+3091
 03:17:56,930 --> 03:17:58,070
 This is more controlled.
 
-3094
+3092
 03:17:59,110 --> 03:18:00,190
 Yeah, I like that more.
 
-3095
+3093
 03:18:00,650 --> 03:18:01,510
 I like that a lot.
 
-3096
+3094
 03:18:03,530 --> 03:18:04,030
 Okay.
 
-3097
+3095
 03:18:04,030 --> 03:18:05,370
 And then we have a rock.
 
-3098
+3096
 03:18:06,450 --> 03:18:07,470
 Definitely want that.
 
-3099
+3097
 03:18:09,110 --> 03:18:13,070
 So let's put that there.
 
-3100
+3098
 03:18:13,630 --> 03:18:14,150
 Get rid of that.
 
-3101
+3099
 03:18:14,870 --> 03:18:15,610
 Now we have a rock.
 
-3102
+3100
 03:18:16,210 --> 03:18:20,010
 We can have... We can make a rock wand if we want to.
 
-3103
+3101
 03:18:20,550 --> 03:18:21,970
 That's super freaking awesome.
 
-3104
+3102
 03:18:23,110 --> 03:18:24,330
 This wand can go away.
 
-3105
+3103
 03:18:25,290 --> 03:18:27,450
 And we're back.
 
-3106
+3104
 03:18:28,010 --> 03:18:28,570
 Let's go again.
 
-3107
+3105
 03:18:31,990 --> 03:18:33,330
 And find some blood on the way up, too.
 
-3108
+3106
 03:18:34,550 --> 03:18:35,110
 That's the plan.
 
-3109
+3107
 03:18:40,310 --> 03:18:41,390
 That's actually so important.
 
-3110
+3108
 03:18:41,490 --> 03:18:43,110
 If we find Deadly Heal, I am set.
 
-3111
+3109
 03:18:48,790 --> 03:18:51,130
 Oh, yeah, the lightshot is totally making the difference here.
 
-3112
+3110
 03:18:51,270 --> 03:18:52,470
 Oh, be careful.
 
-3113
+3111
 03:18:54,890 --> 03:18:57,870
 That's the one problem with shooting black holes upwards, you know?
 
-3114
+3112
 03:18:58,470 --> 03:18:59,190
 It's a bit risky.
 
-3115
+3113
 03:19:01,010 --> 03:19:01,950
 But it's fun.
 
-3116
+3114
 03:19:03,670 --> 03:19:04,850
 You never know what you're gonna get.
 
-3117
+3115
 03:19:19,420 --> 03:19:20,320
 Yeah, that's scary.
 
-3118
+3116
 03:19:22,100 --> 03:19:22,460
 Haha.
 
-3119
+3117
 03:19:23,420 --> 03:19:24,280
 Son, you want some?
 
-3120
+3118
 03:19:26,180 --> 03:19:28,980
 Oh, no, no, no, no, no, no, no, no, no, no, no, that's way too risky.
 
-3121
+3119
 03:19:29,160 --> 03:19:30,380
 Did you see all that polymorphine?
 
-3122
+3120
 03:19:31,660 --> 03:19:31,960
 Yikes.
 
-3123
+3121
 03:19:36,730 --> 03:19:37,870
 More polymorphine.
 
-3124
+3122
 03:19:40,610 --> 03:19:42,490
 I've been polymorphing a lot, actually, in this run.
 
-3125
+3123
 03:19:44,970 --> 03:19:45,970
 Uh, I'll just go here.
 
-3126
+3124
 03:19:48,920 --> 03:19:50,160
 I know this one is safe.
 
-3127
+3125
 03:19:58,980 --> 03:19:59,380
 Lovely.
 
-3128
+3126
 03:19:59,380 --> 03:20:00,340
 And back we are.
 
-3129
+3127
 03:20:00,780 --> 03:20:01,320
 Look at all this blood!
 
-3130
+3128
 03:20:04,760 --> 03:20:05,240
 Oh, wait.
 
-3131
+3129
 03:20:05,720 --> 03:20:09,280
 Uh, can I maybe make the blood over here, please?
 
-3132
+3130
 03:20:12,200 --> 03:20:12,900
 Oh, yeah.
 
-3133
+3131
 03:20:13,140 --> 03:20:13,940
 Oh, yeah.
 
-3134
+3132
 03:20:15,400 --> 03:20:16,180
 That's the stuff.
 
-3135
+3133
 03:20:20,240 --> 03:20:21,020
 There we go.
 
-3136
+3134
 03:20:21,480 --> 03:20:23,120
 I'm gonna fill up my main bottle as well.
 
-3137
+3135
 03:20:23,840 --> 03:20:24,560
 Just a bit.
 
-3138
+3136
 03:20:27,060 --> 03:20:27,760
 There we are.
 
-3139
+3137
 03:20:30,280 --> 03:20:31,180
 Going straight up.
 
-3140
+3138
 03:20:34,710 --> 03:20:41,550
 I need to be ready to emergency black hole either right or left in case something falls down on me.
 
-3141
+3139
 03:20:47,480 --> 03:20:49,000
 Let's make it at an angle, actually.
 
-3142
+3140
 03:20:51,440 --> 03:20:52,360
 A little bit of an angle.
 
-3143
+3141
 03:20:54,100 --> 03:20:54,280
 Aha!
 
-3144
+3142
 03:21:00,440 --> 03:21:00,880
 Whoa.
 
-3145
+3143
 03:21:00,880 --> 03:21:01,840
 Okay, it's just water.
 
-3146
+3144
 03:21:06,930 --> 03:21:07,570
 Hey, dude.
 
-3147
+3145
 03:21:11,090 --> 03:21:12,110
 Oh, I know where to go.
 
-3148
+3146
 03:21:12,210 --> 03:21:13,110
 I know where to go.
 
-3149
+3147
 03:21:19,630 --> 03:21:20,670
 We're going this way.
 
-3150
+3148
 03:21:21,870 --> 03:21:27,650
 Oh, and by the way, uh, we're gonna go get the, uh, music wand.
 
-3151
+3149
 03:21:28,950 --> 03:21:30,670
 Because I have figured out what this means.
 
-3152
+3150
 03:21:31,230 --> 03:21:32,350
 I'm like 99% sure.
 
-3153
+3151
 03:21:33,970 --> 03:21:35,510
 That is indeed music.
 
-3154
+3152
 03:21:36,070 --> 03:21:36,610
 You can play.
 
-3155
+3153
 03:21:36,810 --> 03:21:37,310
 Those are notes.
 
-3156
+3154
 03:21:40,890 --> 03:21:45,430
 I don't know if I told you this last time, but I went on YouTube to actually learn about musical notes.
 
-3157
+3155
 03:21:46,250 --> 03:21:48,050
 And I learned about A, B, C, D, E, F, G.
 
-3158
+3156
 03:21:49,310 --> 03:21:49,910
 Uh, wait, is it here?
 
-3159
+3157
 03:21:52,550 --> 03:21:53,410
 Further up, I think.
 
-3160
+3158
 03:21:53,970 --> 03:21:54,690
 I can hear it.
 
-3161
+3159
 03:21:55,890 --> 03:21:56,310
 There it is.
 
-3162
+3160
 03:21:59,330 --> 03:22:00,410
 Ah, so nice.
 
-3163
+3161
 03:22:00,850 --> 03:22:01,490
 Look at that.
 
-3164
+3162
 03:22:02,790 --> 03:22:03,150
 Cool.
 
-3165
+3163
 03:22:04,510 --> 03:22:05,110
 Very good.
 
-3166
+3164
 03:22:05,850 --> 03:22:06,830
 Even more health.
 
-3167
+3165
 03:22:12,260 --> 03:22:13,100
 What is the best way?
 
-3168
+3166
 03:22:13,300 --> 03:22:14,960
 I can probably make some kind of shortcut.
 
-3169
+3167
 03:22:16,620 --> 03:22:17,540
 The overgrown camera.
 
-3170
+3168
 03:22:17,740 --> 03:22:18,240
 Let's see here.
 
-3171
+3169
 03:22:18,960 --> 03:22:19,720
 So I am here.
 
-3172
+3170
 03:22:23,470 --> 03:22:23,900
 What if I...
 
-3173
+3171
 03:22:28,430 --> 03:22:32,230
 So straight across from where this health was.
 
-3174
+3172
 03:22:34,030 --> 03:22:35,010
 Let's try and be consistent.
 
-3175
+3173
 03:22:35,250 --> 03:22:38,770
 So every time I'm here and I go straight across on the right, what if I black hole that way?
 
-3176
+3174
 03:22:39,570 --> 03:22:40,830
 Let's see where I will end up.
 
-3177
+3175
 03:22:40,890 --> 03:22:43,690
 And I'm gonna try and make it as horizontal as I possibly can here.
 
-3178
+3176
 03:22:45,050 --> 03:22:46,290
 So this is where the health was.
 
-3179
+3177
 03:22:55,460 --> 03:22:56,260
 Oh, okay.
 
-3180
+3178
 03:22:56,640 --> 03:22:56,980
 We're fine.
 
-3181
+3179
 03:22:57,540 --> 03:22:57,960
 Okay, here.
 
-3182
+3180
 03:22:58,580 --> 03:22:58,620
 Right.
 
-3183
+3181
 03:22:59,520 --> 03:23:01,760
 Oh, and I forgot to change the thing, because I could hear the music.
 
-3184
+3182
 03:23:05,020 --> 03:23:06,740
 That's the fail save right there.
 
-3185
+3183
 03:23:09,120 --> 03:23:10,380
 Man, I'm slow walking though.
 
-3186
+3184
 03:23:13,020 --> 03:23:14,400
 Sure wish I had some acceleration.
 
-3187
+3185
 03:23:18,050 --> 03:23:19,710
 It's kind of hard to make it horizontal.
 
-3188
+3186
 03:23:21,950 --> 03:23:23,810
 Okay, so and I keep going horizontal from here.
 
-3189
+3187
 03:23:24,090 --> 03:23:25,450
 Now we're in the desert.
 
-3190
+3188
 03:23:27,570 --> 03:23:28,590
 The air feels hot.
 
-3191
+3189
 03:23:33,170 --> 03:23:34,670
 Oh, oh, I'm invisible.
 
-3192
+3190
 03:23:48,110 --> 03:23:49,550
 Oh, what's up guys?
 
-3193
+3191
 03:23:51,530 --> 03:23:52,330
 How you doing?
 
-3194
+3192
 03:23:57,710 --> 03:23:59,070
 Oh, okay.
 
-3195
+3193
 03:24:00,010 --> 03:24:00,690
 Careful, careful.
 
-3196
+3194
 03:24:01,490 --> 03:24:02,330
 Aim left, aim left.
 
-3197
+3195
 03:24:02,750 --> 03:24:03,990
 Okay, it's gone, it's gone.
 
-3198
+3196
 03:24:07,430 --> 03:24:08,850
 Scary stuff, scary stuff.
 
-3199
+3197
 03:24:11,130 --> 03:24:12,130
 I'm deathly afraid.
 
-3200
+3198
 03:24:15,600 --> 03:24:17,280
 Okay, we got some more dense rock.
 
-3201
+3199
 03:24:20,160 --> 03:24:21,580
 Actually, this will make me walk faster.
 
-3202
+3200
 03:24:23,800 --> 03:24:25,340
 If I recoil a little bit.
 
-3203
+3201
 03:24:28,220 --> 03:24:28,940
 Sand cave, huh?
 
-3204
+3202
 03:24:29,980 --> 03:24:30,680
 That makes sense.
 
-3205
+3203
 03:24:31,180 --> 03:24:36,080
 Look, I think I should make the sand cave a little bit deeper than actually.
 
-3206
+3204
 03:24:37,600 --> 03:24:38,460
 It's not quite correct.
 
-3207
+3205
 03:24:48,750 --> 03:24:49,510
 More like so.
 
-3208
+3206
 03:24:53,210 --> 03:24:54,290
 Let's just make it like that.
 
-3209
+3207
 03:24:56,010 --> 03:24:56,570
 Very cool.
 
-3210
+3208
 03:24:58,150 --> 03:24:58,770
 Switch back.
 
-3211
+3209
 03:25:04,880 --> 03:25:05,860
 Keep going right.
 
-3212
+3210
 03:25:09,520 --> 03:25:10,860
 Straight to Walmart.
 
-3213
+3211
 03:25:16,690 --> 03:25:18,550
 Hit me with that dense rock fam.
 
-3214
+3212
 03:25:21,790 --> 03:25:22,890
 We got poison man.
 
-3215
+3213
 03:25:24,710 --> 03:25:25,370
 Nah, leave him.
 
-3216
+3214
 03:25:26,090 --> 03:25:26,530
 Don't care.
 
-3217
+3215
 03:25:31,430 --> 03:25:33,210
 Oh, let's spun these around.
 
-3218
+3216
 03:25:34,290 --> 03:25:35,010
 Didn't trigger them.
 
-3219
+3217
 03:25:44,160 --> 03:25:48,380
 Oh man, imagine if we can go to the east and find Tinker with Wands.
 
-3220
+3218
 03:25:48,860 --> 03:25:51,900
 Holy shit, that would be insane.
 
-3221
+3219
 03:25:54,520 --> 03:25:54,920
 I have hopes.
 
-3222
+3220
 03:25:56,380 --> 03:25:57,220
 I have hopes.
 
-3223
+3221
 03:26:13,990 --> 03:26:14,590
 Okay, here we go.
 
-3224
+3222
 03:26:17,210 --> 03:26:21,270
 We should be... yeah, we should be almost there.
 
-3225
+3223
 03:26:21,830 --> 03:26:23,730
 We should be pretty much here now.
 
-3226
+3224
 03:26:24,410 --> 03:26:24,670
 Put
 
-3227
+3225
 03:26:28,220 --> 03:26:29,420
 this back, disable that.
 
-3228
+3226
 03:26:30,400 --> 03:26:30,780
 There we go.
 
-3229
+3227
 03:26:31,900 --> 03:26:32,340
 Very good.
 
-3230
+3228
 03:26:36,460 --> 03:26:38,040
 Aha, and here are the Wands.
 
-3231
+3229
 03:26:44,200 --> 03:26:44,640
 Amazing.
 
-3232
+3230
 03:26:46,520 --> 03:26:47,860
 I'm just a little bit scared here.
 
-3233
+3231
 03:26:47,960 --> 03:26:48,780
 Oh wait, I'm immune to melee.
 
-3234
+3232
 03:26:52,120 --> 03:26:53,020
 Don't forget that.
 
-3235
+3233
 03:27:02,640 --> 03:27:04,500
 Show me that wand up there.
 
-3236
+3234
 03:27:12,390 --> 03:27:12,690
 Heavy shot.
 
-3237
+3235
 03:27:13,830 --> 03:27:16,750
 Greatly increases the damage done by a projectile at the cost of its speed.
 
-3238
+3236
 03:27:17,890 --> 03:27:20,550
 Oh, that's pretty good.
 
-3239
+3237
 03:27:20,710 --> 03:27:21,750
 I think I'll take that for now.
 
-3240
+3238
 03:27:22,830 --> 03:27:24,150
 That's a lot of extra damage.
 
-3241
+3239
 03:27:27,090 --> 03:27:28,650
 This is considered a projectile, right?
 
-3242
+3240
 03:27:28,830 --> 03:27:29,070
 Yeah, it is.
 
-3243
+3241
 03:27:29,390 --> 03:27:29,830
 Okay, cool.
 
-3244
+3242
 03:27:35,240 --> 03:27:35,980
 Heavy shot.
 
-3245
+3243
 03:27:37,340 --> 03:27:37,880
 Hell yeah.
 
-3246
+3244
 03:27:39,880 --> 03:27:41,480
 Okay, so let's do the systematic this time.
 
-3247
+3245
 03:27:41,520 --> 03:27:45,960
 I'm gonna go at the very top all the way to the right, then we go one level lower and then... okay, we're already here.
 
-3248
+3246
 03:27:46,120 --> 03:27:46,160
 What?
 
-3249
+3247
 03:27:47,940 --> 03:27:51,640
 Never mind, that plan fell to ruin immediately.
 
-3250
+3248
 03:27:53,660 --> 03:27:56,220
 All right, we're just gonna wing it like we always do.
 
-3251
+3249
 03:28:00,870 --> 03:28:06,490
 We're just gonna go where the wind takes us and go where it feels right, you know?
 
-3252
+3250
 03:28:06,590 --> 03:28:07,570
 It just needs to feel right.
 
-3253
+3251
 03:28:11,570 --> 03:28:13,950
 Do you want to go grab the moon radar?
 
-3254
+3252
 03:28:15,830 --> 03:28:17,630
 That should be here on the right side.
 
-3255
+3253
 03:28:18,450 --> 03:28:18,990
 There's some health.
 
-3256
+3254
 03:28:20,290 --> 03:28:22,770
 And would you look at that?
 
-3257
+3255
 03:28:26,110 --> 03:28:27,930
 We freaking did it.
 
-3258
+3256
 03:28:30,750 --> 03:28:32,290
 It does shoot it quite fast.
 
-3259
+3257
 03:28:35,250 --> 03:28:35,790
 That's interesting.
 
-3260
+3258
 03:28:46,440 --> 03:28:48,620
 But I'm not leaving until we find ad mana as well.
 
-3261
+3259
 03:28:49,400 --> 03:28:49,680
 Or even...
 
-3262
+3260
 03:28:50,460 --> 03:28:53,540
 Dude, the ultimate healing would be the circle healing.
 
-3263
+3261
 03:28:56,020 --> 03:28:57,760
 But of course, that's the ultimate, you know?
 
-3264
+3262
 03:28:57,920 --> 03:28:59,500
 That's the end goal.
 
-3265
+3263
 03:29:05,650 --> 03:29:06,170
 Shit.
 
-3266
+3264
 03:29:07,030 --> 03:29:07,450
 What do we got?
 
-3267
+3265
 03:29:08,830 --> 03:29:09,470
 More healing.
 
-3268
+3266
 03:29:13,170 --> 03:29:14,110
 And some other bullshit.
 
-3269
+3267
 03:29:17,350 --> 03:29:19,130
 Very lucky with the healing here.
 
-3270
+3268
 03:29:22,230 --> 03:29:23,390
 Got an Okuskivi in there?
 
-3271
+3269
 03:29:24,090 --> 03:29:26,930
 Yeah, that did indeed contain an Okuskivi.
 
-3272
+3270
 03:29:31,090 --> 03:29:33,050
 Yo, I heard you like magic bolts.
 
-3273
+3271
 03:29:33,750 --> 03:29:36,110
 So we put a magic bolt inside your magic bolt.
 
-3274
+3272
 03:29:38,550 --> 03:29:39,730
 Is that meme too old?
 
-3275
+3273
 03:29:39,850 --> 03:29:40,890
 Am I getting too fucking old?
 
-3276
+3274
 03:29:42,170 --> 03:29:45,050
 I know that was a funny meme some years ago, but maybe I'm too old.
 
-3277
+3275
 03:29:52,410 --> 03:29:53,290
 Nothing there.
 
-3278
+3276
 03:29:56,400 --> 03:29:57,720
 Show me those ones, fam.
 
-3279
+3277
 03:30:07,010 --> 03:30:08,490
 Oh, that's the one I just checked out.
 
-3280
+3278
 03:30:09,310 --> 03:30:10,070
 So we go down instead.
 
-3281
+3279
 03:30:10,070 --> 03:30:10,670
 A
 
-3282
+3280
 03:30:15,110 --> 03:30:17,010
 bunch of bombs.
 
-3283
+3281
 03:30:19,310 --> 03:30:19,850
 Very cool.
 
-3284
+3282
 03:30:32,820 --> 03:30:34,680
 I'm pretty much immune to most damage in here.
 
-3285
+3283
 03:30:34,840 --> 03:30:35,500
 It's amazing.
 
-3286
+3284
 03:30:38,020 --> 03:30:38,400
 Thunder charge.
 
-3287
+3285
 03:30:40,200 --> 03:30:46,260
 Would love to put that on my wand if I have ad mana or something like it.
 
-3288
+3286
 03:30:46,640 --> 03:30:48,040
 Or five ad manas even.
 
-3289
+3287
 03:30:49,300 --> 03:30:50,580
 We can encourage melee again.
 
-3290
+3288
 03:30:51,460 --> 03:30:52,500
 Maybe I will take it with me.
 
-3291
+3289
 03:30:54,460 --> 03:30:55,180
 Heavy shot.
 
-3292
+3290
 03:30:59,170 --> 03:31:01,490
 I've never really experimented with these weakening curses.
 
-3293
+3291
 03:31:02,350 --> 03:31:03,810
 I think I'm going to try and experiment with it.
 
-3294
+3292
 03:31:04,110 --> 03:31:04,910
 Fuck the heavy shot.
 
-3295
+3293
 03:31:05,750 --> 03:31:06,290
 At least for now.
 
-3296
+3294
 03:31:06,390 --> 03:31:07,210
 Maybe I'll change my mind later.
 
-3297
+3295
 03:31:08,610 --> 03:31:09,470
 And we did that one.
 
-3298
+3296
 03:31:09,570 --> 03:31:09,930
 Let's go left.
 
-3299
+3297
 03:31:15,360 --> 03:31:15,900
 Oh, nice.
 
-3300
+3298
 03:31:16,900 --> 03:31:17,580
 More health.
 
-3301
+3299
 03:31:18,320 --> 03:31:19,160
 Another light shot.
 
-3302
+3300
 03:31:19,260 --> 03:31:20,260
 I've gotten so many of them.
 
-3303
+3301
 03:31:31,520 --> 03:31:32,480
 I see another wand.
 
-3304
+3302
 03:31:38,260 --> 03:31:39,060
 Oh, something I've noticed.
 
-3305
+3303
 03:31:39,180 --> 03:31:40,780
 I haven't had slowdowns in this game for a while.
 
-3306
+3304
 03:31:40,780 --> 03:31:41,860
 Maybe he got patched.
 
-3307
+3305
 03:31:43,220 --> 03:31:45,860
 I am running flawlessly right now.
 
-3308
+3306
 03:31:46,600 --> 03:31:47,920
 Feels good, man.
 
-3309
+3307
 03:31:51,770 --> 03:31:52,190
 Holy shit.
 
-3310
+3308
 03:31:54,870 --> 03:31:57,310
 So many things, but not the one I want.
 
-3311
+3309
 03:31:59,010 --> 03:32:00,770
 Although digging blast could be...
 
-3312
+3310
 03:32:00,770 --> 03:32:01,370
 No, I don't need that.
 
-3313
+3311
 03:32:01,530 --> 03:32:01,890
 I can dig.
 
-3314
+3312
 03:32:02,670 --> 03:32:03,790
 I have infinite digging.
 
-3315
+3313
 03:32:04,690 --> 03:32:06,060
 I have the best digging there is.
 
-3316
+3314
 03:32:09,250 --> 03:32:10,890
 The best digging in the land.
 
-3317
+3315
 03:32:12,330 --> 03:32:13,410
 More thunder charge.
 
-3318
+3316
 03:32:22,280 --> 03:32:22,960
 What's that?
 
-3319
+3317
 03:32:24,780 --> 03:32:26,600
 Always casts vertical barrier.
 
-3320
+3318
 03:32:27,940 --> 03:32:29,320
 That seems like a bit of a death trap.
 
-3321
+3319
 03:32:34,860 --> 03:32:38,360
 Freezing gaze could be cool here actually with the infinite spells we have.
 
-3322
+3320
 03:32:39,640 --> 03:32:40,640
 Well, I gotta prioritize.
 
-3323
+3321
 03:32:41,300 --> 03:32:43,560
 I have two spells that give me infinite spells.
 
-3324
+3322
 03:32:44,220 --> 03:32:47,280
 I need one for black hole and I need one for heal, so we can't actually do that.
 
-3325
+3323
 03:32:48,800 --> 03:32:50,660
 Which means we can't do the rock either.
 
-3326
+3324
 03:32:51,360 --> 03:32:52,780
 No Dwayne Johnson this time.
 
-3327
+3325
 03:32:53,920 --> 03:32:55,740
 Unless we of course find unlimited spells.
 
-3328
+3326
 03:33:00,500 --> 03:33:01,420
 Is that gold?
 
-3329
+3327
 03:33:03,260 --> 03:33:03,260
 Damn.
 
-3330
+3328
 03:33:04,940 --> 03:33:06,440
 Why was there a mountain of gold?
 
-3331
+3329
 03:33:08,360 --> 03:33:09,040
 Very unusual.
 
-3332
+3330
 03:33:12,370 --> 03:33:13,850
 Oh, I just lost a lot of HP there.
 
-3333
+3331
 03:33:13,950 --> 03:33:15,190
 I think I got hit by a bunch of Poland.
 
-3334
+3332
 03:33:19,340 --> 03:33:19,900
 Shit.
 
-3335
+3333
 03:33:20,860 --> 03:33:22,100
 Let me drink some of this.
 
-3336
+3334
 03:33:28,320 --> 03:33:30,500
 Nothing interesting on that wand either.
 
-3337
+3335
 03:33:31,420 --> 03:33:32,240
 Chaotic polymorphine.
 
-3338
+3336
 03:33:32,400 --> 03:33:33,700
 Let me get the fuck away from that.
 
-3339
+3337
 03:33:40,190 --> 03:33:41,110
 I checked that one already.
 
-3340
+3338
 03:33:55,300 --> 03:33:55,860
 Nope.
 
-3341
+3339
 03:33:57,440 --> 03:33:58,520
 No good, sir.
 
-3342
+3340
 03:34:05,520 --> 03:34:06,940
 So many spells here.
 
-3343
+3341
 03:34:20,800 --> 03:34:21,740
 That's my wand.
 
-3344
+3342
 03:34:22,340 --> 03:34:23,480
 I left that there earlier.
 
-3345
+3343
 03:34:32,800 --> 03:34:33,600
 There we go.
 
-3346
+3344
 03:34:33,740 --> 03:34:34,160
 What's this?
 
-3347
+3345
 03:34:36,180 --> 03:34:38,000
 Oh, I think I checked that one.
 
-3348
+3346
 03:34:39,300 --> 03:34:41,280
 Unless there's just multiple thunder charges here.
 
-3349
+3347
 03:34:51,410 --> 03:34:53,670
 Didn't that enemy look like he was in the wrong aspect ratio?
 
-3350
+3348
 03:34:54,190 --> 03:34:55,770
 Kind of hard to explain, but he was like elongated.
 
-3351
+3349
 03:35:03,900 --> 03:35:04,400
 Uh-oh, what's that?
 
-3352
+3350
 03:35:05,240 --> 03:35:06,360
 Oh, I thought it was polymorphine.
 
-3353
+3351
 03:35:07,880 --> 03:35:09,400
 Jesus Christ, look at all those spells.
 
-3354
+3352
 03:35:11,620 --> 03:35:13,620
 Piercing shots, actually.
 
-3355
+3353
 03:35:14,860 --> 03:35:15,560
 Harmful to the caster.
 
-3356
+3354
 03:35:18,000 --> 03:35:19,180
 If I find deadly heal,
 
-3357
+3355
 03:35:22,700 --> 03:35:25,860
 petrify turns a wounded enemy into stone.
 
-3358
+3356
 03:35:27,500 --> 03:35:27,740
 Dude.
 
-3359
+3357
 03:35:29,620 --> 03:35:29,880
 What?
 
-3360
+3358
 03:35:34,350 --> 03:35:36,650
 Toxic mist always casts tentacle.
 
-3361
+3359
 03:35:37,330 --> 03:35:39,210
 I'm kind of intrigued by this one.
 
-3362
+3360
 03:35:39,370 --> 03:35:41,530
 Maybe I'll take that instead of the weakening curse.
 
-3363
+3361
 03:35:43,310 --> 03:35:43,750
 Yeah, I'm okay.
 
-3364
+3362
 03:35:46,860 --> 03:35:48,380
 I'll be grabbing that, thanks.
 
-3365
+3363
 03:35:52,700 --> 03:35:54,300
 Boo, nothing interesting there.
 
-3366
+3364
 03:35:58,470 --> 03:35:59,870
 Blood is kind of scarce down here.
 
-3367
+3365
 03:36:01,610 --> 03:36:03,070
 So there's not going to be any healing.
 
-3368
+3366
 03:36:04,170 --> 03:36:08,730
 Unless we find some liquid we can bathe in and hit ourselves with healing bolt.
 
-3369
+3367
 03:36:09,150 --> 03:36:10,210
 In fact, how much did that heal us for?
 
-3370
+3368
 03:36:11,670 --> 03:36:13,010
 Wait, nine?
 
-3371
+3369
 03:36:13,890 --> 03:36:14,550
 Mine is nine?
 
-3372
+3370
 03:36:17,010 --> 03:36:17,970
 That's not a lot.
 
-3373
+3371
 03:36:20,050 --> 03:36:21,930
 Unless we can find a way to machine gun it.
 
-3374
+3372
 03:36:25,490 --> 03:36:26,570
 That's actually kind of terrible.
 
-3375
+3373
 03:36:31,960 --> 03:36:33,080
 Hey, I need something better.
 
-3376
+3374
 03:36:35,100 --> 03:36:35,900
 Not what I need.
 
-3377
+3375
 03:36:37,160 --> 03:36:38,040
 Did you just take that wand?
 
-3378
+3376
 03:36:39,020 --> 03:36:40,340
 Don't you know all wands belong to me?
 
-3379
+3377
 03:36:44,260 --> 03:36:44,620
 Chaos way.
 
-3380
+3378
 03:36:45,980 --> 03:36:47,360
 What does Larpa even mean?
 
-3381
+3379
 03:36:48,000 --> 03:36:51,420
 Isn't that something people do when they wear robes and stuff in the forest?
 
-3382
+3380
 03:37:02,430 --> 03:37:03,110
 Let's go left.
 
-3383
+3381
 03:37:17,960 --> 03:37:18,800
 I'll be taking this.
 
-3384
+3382
 03:37:18,980 --> 03:37:19,400
 Thank you.
 
-3385
+3383
 03:37:21,620 --> 03:37:24,140
 I'm actually starting to get a respectable amount of HP here.
 
-3386
+3384
 03:37:29,150 --> 03:37:29,510
 Is that blood?
 
-3387
+3385
 03:37:29,970 --> 03:37:30,310
 We got blood.
 
-3388
+3386
 03:37:33,180 --> 03:37:34,540
 I'll be taking that, thanks.
 
-3389
+3387
 03:37:37,340 --> 03:37:38,460
 Also, we could get high.
 
-3390
+3388
 03:37:38,780 --> 03:37:39,520
 Did I ever get high?
 
-3391
+3389
 03:37:40,420 --> 03:37:41,580
 In this run, I don't remember.
 
-3392
+3390
 03:37:41,720 --> 03:37:42,640
 No, no, I didn't.
 
-3393
+3391
 03:37:42,740 --> 03:37:43,800
 I would see it over here.
 
-3394
+3392
 03:37:45,040 --> 03:37:48,060
 I did not get high yet, but it is a risk.
 
-3395
+3393
 03:37:48,680 --> 03:37:50,780
 You do with another heart.
 
-3396
+3394
 03:37:51,040 --> 03:37:52,520
 My god, nice.
 
-3397
+3395
 03:37:53,420 --> 03:37:54,600
 You do throw the dice, right?
 
-3398
+3396
 03:37:54,740 --> 03:37:55,300
 When you do that.
 
-3399
+3397
 03:37:55,840 --> 03:38:01,760
 Oh, but look at all that weird fungus just waiting to be consumed and slurped.
 
-3400
+3398
 03:38:03,220 --> 03:38:03,920
 I've been here already.
 
-3401
+3399
 03:38:06,440 --> 03:38:07,740
 I've been here already as well.
 
-3402
+3400
 03:38:08,040 --> 03:38:08,660
 Just keep going down.
 
-3403
+3401
 03:38:13,490 --> 03:38:13,930
 Jesus.
 
-3404
+3402
 03:38:15,870 --> 03:38:16,250
 Oh, that hurts.
 
-3405
+3403
 03:38:16,990 --> 03:38:17,450
 You bastard.
 
-3406
+3404
 03:38:19,090 --> 03:38:20,190
 That guy is difficult.
 
-3407
+3405
 03:38:20,530 --> 03:38:22,010
 We got to be aware of them.
 
-3408
+3406
 03:38:25,480 --> 03:38:27,300
 Man, what's with the hearts here?
 
-3409
+3407
 03:38:29,240 --> 03:38:29,660
 So many.
 
-3410
+3408
 03:38:32,140 --> 03:38:32,840
 So lucky.
 
-3411
+3409
 03:38:41,300 --> 03:38:41,960
 You need teleports?
 
-3412
+3410
 03:38:48,310 --> 03:38:49,150
 That enemy is scary.
 
-3413
+3411
 03:38:50,690 --> 03:38:52,210
 He's the only one who can hurt me here.
 
-3414
+3412
 03:38:52,670 --> 03:38:53,130
 It's the Poland.
 
-3415
+3413
 03:38:59,830 --> 03:39:02,170
 And, of course, poison or acid.
 
-3416
+3414
 03:39:10,690 --> 03:39:12,830
 We can encourage explosives.
 
-3417
+3415
 03:39:13,910 --> 03:39:14,470
 Huh?
 
-3418
+3416
 03:39:20,050 --> 03:39:20,650
 I don't know.
 
-3419
+3417
 03:39:23,130 --> 03:39:24,150
 Nah, not yet.
 
-3420
+3418
 03:39:30,860 --> 03:39:33,660
 This one, I'm very intrigued by.
 
-3421
+3419
 03:39:33,780 --> 03:39:34,540
 The venomous curse.
 
-3422
+3420
 03:39:35,500 --> 03:39:40,080
 Imbuse a projectile with a curse that makes the target hit by the projectile to waste away.
 
-3423
+3421
 03:39:43,090 --> 03:39:46,690
 The way I read that is like, it's sort of a scaling thing.
 
-3424
+3422
 03:39:46,810 --> 03:39:48,810
 You know, let's say the enemy has a billion HP.
 
-3425
+3423
 03:39:49,350 --> 03:39:53,150
 It would still take like a percentage damage per second or something.
 
-3426
+3424
 03:39:53,190 --> 03:39:55,670
 That's how I imagine that spell when I read it.
 
-3427
+3425
 03:39:57,270 --> 03:39:58,130
 But I don't know.
 
-3428
+3426
 03:39:58,850 --> 03:39:59,310
 Could be wrong.
 
-3429
+3427
 03:40:03,920 --> 03:40:04,420
 Oh my god.
 
-3430
+3428
 03:40:04,520 --> 03:40:04,680
 Oh my god.
 
-3431
+3429
 03:40:04,760 --> 03:40:04,920
 Oh my god.
 
-3432
+3430
 03:40:06,420 --> 03:40:08,980
 Oh, the Poland are fucking insane.
 
-3433
+3431
 03:40:09,760 --> 03:40:10,900
 I'm gonna die to it.
 
-3434
+3432
 03:40:13,280 --> 03:40:14,000
 Come on, man.
 
-3435
+3433
 03:40:14,060 --> 03:40:15,600
 Give me my healing so I can go.
 
-3436
+3434
 03:40:17,720 --> 03:40:19,160
 I need to get the hell out of here.
 
-3437
+3435
 03:40:33,890 --> 03:40:34,750
 I'll take that.
 
-3438
+3436
 03:40:36,230 --> 03:40:37,090
 Random damage.
 
-3439
+3437
 03:40:37,870 --> 03:40:37,870
 No.
 
-3440
+3438
 03:40:45,200 --> 03:40:45,680
 Yeah.
 
-3441
+3439
 03:40:47,480 --> 03:40:48,060
 At mana!
 
-3442
+3440
 03:40:49,380 --> 03:40:50,080
 That's huge.
 
-3443
+3441
 03:40:54,410 --> 03:40:54,890
 Hmm.
 
-3444
+3442
 03:40:56,510 --> 03:40:57,590
 Maybe I'll replace this.
 
-3445
+3443
 03:40:59,270 --> 03:41:00,290
 Is that a crime?
 
-3446
+3444
 03:41:05,420 --> 03:41:07,800
 Unless... Okay, so it's kind of close to the western edge.
 
-3447
+3445
 03:41:08,840 --> 03:41:10,680
 At mana, close to the western edge.
 
-3448
+3446
 03:41:11,000 --> 03:41:12,300
 Let's see what else I can find in here first.
 
-3449
+3447
 03:41:14,160 --> 03:41:17,620
 Because whatever else I find in here will determine whether or not I will take that.
 
-3450
+3448
 03:41:19,560 --> 03:41:23,780
 Let's remember, it is close to the edge here.
 
-3451
+3449
 03:41:24,480 --> 03:41:25,480
 So just somewhere there.
 
-3452
+3450
 03:41:25,880 --> 03:41:26,240
 Good to know.
 
-3453
+3451
 03:41:33,500 --> 03:41:34,160
 What's that?
 
-3454
+3452
 03:41:34,780 --> 03:41:35,000
 No.
 
-3455
+3453
 03:41:35,460 --> 03:41:36,100
 Wait, what does that say?
 
-3456
+3454
 03:41:37,360 --> 03:41:38,700
 Did it say blood to water?
 
-3457
+3455
 03:41:39,660 --> 03:41:40,960
 No, blood to acid.
 
-3458
+3456
 03:41:41,560 --> 03:41:41,900
 Yikes.
 
-3459
+3457
 03:41:43,920 --> 03:41:47,100
 Oh, uh, the little spikes hurt as well, of course.
 
-3460
+3458
 03:41:49,700 --> 03:41:51,660
 That's another thing to be afraid of.
 
-3461
+3459
 03:42:00,050 --> 03:42:01,210
 Come on, show me some love.
 
-3462
+3460
 03:42:05,940 --> 03:42:06,580
 What's that?
 
-3463
+3461
 03:42:10,910 --> 03:42:11,070
 Nah.
 
-3464
+3462
 03:42:12,030 --> 03:42:12,690
 Oh, thanks.
 
-3465
+3463
 03:42:15,210 --> 03:42:17,650
 I'm getting lots of opportunities, though, to get some spells here.
 
-3466
+3464
 03:42:17,730 --> 03:42:18,590
 I'm finding so many wands.
 
-3467
+3465
 03:42:20,410 --> 03:42:21,310
 And more health.
 
-3468
+3466
 03:42:32,020 --> 03:42:33,580
 Sometimes my shots go through the enemies.
 
-3469
+3467
 03:42:33,780 --> 03:42:34,300
 I don't understand.
 
-3470
+3468
 03:42:46,210 --> 03:42:48,210
 Okay, I guess I sort of explored this part.
 
-3471
+3469
 03:42:55,780 --> 03:42:56,940
 Show me them wands.
 
-3472
+3470
 03:43:02,400 --> 03:43:02,900
 Damn it.
 
-3473
+3471
 03:43:05,160 --> 03:43:06,220
 Also a nothing burger.
 
-3474
+3472
 03:43:09,710 --> 03:43:09,930
 Wow.
 
-3475
+3473
 03:43:12,050 --> 03:43:13,470
 Weakening curse projectiles.
 
-3476
+3474
 03:43:14,470 --> 03:43:17,850
 That seems pretty nice, doesn't it?
 
-3477
+3475
 03:43:19,270 --> 03:43:22,210
 Just 25% more damage straight up.
 
-3478
+3476
 03:43:22,210 --> 03:43:24,770
 If you're using projectiles, that's a significant increase.
 
-3479
+3477
 03:43:26,210 --> 03:43:27,450
 Very good scaling, too.
 
-3480
+3478
 03:43:27,570 --> 03:43:31,870
 If you have like a lot of damage, 25% is gonna be quite the extra.
 
-3481
+3479
 03:43:37,830 --> 03:43:39,270
 Getting a little low on HP here.
 
-3482
+3480
 03:43:39,630 --> 03:43:42,950
 If I get below 100, I think I may have to go back and heal.
 
-3483
+3481
 03:43:44,150 --> 03:43:46,810
 Find one of the healing ones in one of the holy mountains.
 
-3484
+3482
 03:43:47,850 --> 03:43:48,750
 Or find some blood, of course.
 
-3485
+3483
 03:43:48,950 --> 03:43:49,970
 Hey, actually, we have some blood here.
 
-3486
+3484
 03:43:50,890 --> 03:43:51,890
 Actually, these guys drop blood.
 
-3487
+3485
 03:43:52,330 --> 03:43:54,130
 I can farm this area a little bit.
 
-3488
+3486
 03:43:54,470 --> 03:43:55,710
 There's a bunch of humans here.
 
-3489
+3487
 03:43:56,830 --> 03:43:57,130
 Humanoids.
 
-3490
+3488
 03:43:59,850 --> 03:44:01,250
 That will produce blood for me.
 
-3491
+3489
 03:44:02,970 --> 03:44:05,330
 Drink, drink, drink, drink, drink, drink, drink.
 
-3492
+3490
 03:44:17,540 --> 03:44:18,000
 Wow.
 
-3493
+3491
 03:44:18,340 --> 03:44:19,660
 That actually looked kind of cool.
 
-3494
+3492
 03:44:19,820 --> 03:44:21,340
 Looked like a fighter squadron.
 
-3495
+3493
 03:44:23,220 --> 03:44:23,840
 Flying information.
 
-3496
+3494
 03:44:34,330 --> 03:44:35,090
 Bad asshole.
 
-3497
+3495
 03:44:41,070 --> 03:44:41,490
 You know what?
 
-3498
+3496
 03:44:41,670 --> 03:44:49,750
 Actually, the energy sphere that I'm using here, or the energy orb, is actually kind of messing with me and my blood collection.
 
-3499
+3497
 03:44:51,510 --> 03:44:54,310
 It's not very ideal for that purpose, I've realized.
 
-3500
+3498
 03:44:56,350 --> 03:45:04,030
 Because it blows up the blood, or the terrain, and then the blood goes away.
 
-3501
+3499
 03:45:05,910 --> 03:45:06,610
 There we go.
 
-3502
+3500
 03:45:06,750 --> 03:45:07,650
 Get some good blood going.
 
-3503
+3501
 03:45:10,870 --> 03:45:12,090
 Wait, I can eat sand?
 
-3504
+3502
 03:45:14,270 --> 03:45:17,870
 Dude, healing with blood right now is not ideal.
 
-3505
+3503
 03:45:19,150 --> 03:45:19,950
 It's too much HP.
 
-3506
+3504
 03:45:24,230 --> 03:45:28,210
 Oh, what the... That was a chaos die.
 
-3507
+3505
 03:45:45,470 --> 03:45:45,810
 Nothing.
 
-3508
+3506
 03:45:47,750 --> 03:45:48,350
 What's up, guys?
 
-3509
+3507
 03:45:50,070 --> 03:45:50,970
 I've been here already.
 
-3510
+3508
 03:45:53,210 --> 03:45:53,970
 Oh, nice.
 
-3511
+3509
 03:45:54,590 --> 03:45:55,130
 More health.
 
-3512
+3510
 03:45:57,010 --> 03:45:58,190
 There's so much of that here.
 
-3513
+3511
 03:46:02,970 --> 03:46:04,270
 Wasn't this place a lot bigger?
 
-3514
+3512
 03:46:04,570 --> 03:46:04,750
 Hold on.
 
-3515
+3513
 03:46:05,130 --> 03:46:06,990
 Where is the moon radar?
 
-3516
+3514
 03:46:07,210 --> 03:46:08,210
 Let's go and find that, actually.
 
-3517
+3515
 03:46:09,510 --> 03:46:11,170
 Probably that will take me to more wands anyway.
 
-3518
+3516
 03:46:12,490 --> 03:46:13,870
 Somewhere up to the right.
 
-3519
+3517
 03:46:16,610 --> 03:46:17,450
 Ah, yeah, up to the right.
 
-3520
+3518
 03:46:18,710 --> 03:46:19,490
 Even more health.
 
-3521
+3519
 03:46:19,890 --> 03:46:20,350
 Jesus Christ.
 
-3522
+3520
 03:46:22,150 --> 03:46:23,150
 This is insanely lucky.
 
-3523
+3521
 03:46:31,880 --> 03:46:33,700
 More healing, but it's the wrong kind.
 
-3524
+3522
 03:46:40,660 --> 03:46:41,040
 Uh-oh.
 
-3525
+3523
 03:46:41,620 --> 03:46:42,840
 That's polymorphism.
 
-3526
+3524
 03:46:49,700 --> 03:46:49,720
 Nope.
 
-3527
+3525
 03:46:51,760 --> 03:46:53,720
 Also, a useless wand.
 
-3528
+3526
 03:46:57,840 --> 03:46:58,680
 What's that?
 
-3529
+3527
 03:46:59,200 --> 03:46:59,560
 Inviscibility.
 
-3530
+3528
 03:47:01,000 --> 03:47:02,380
 I'm not afraid of that.
 
-3531
+3529
 03:47:12,940 --> 03:47:13,520
 More health.
 
-3532
+3530
 03:47:27,180 --> 03:47:28,220
 Come on.
 
-3533
+3531
 03:47:30,560 --> 03:47:31,600
 Be good to me.
 
-3534
+3532
 03:47:32,840 --> 03:47:33,400
 What's that?
 
-3535
+3533
 03:47:33,940 --> 03:47:34,140
 Autoaim.
 
-3536
+3534
 03:47:39,610 --> 03:47:42,420
 The description of that one is confusing to me when I think of...
 
-3537
+3535
 03:47:47,330 --> 03:47:47,750
 homing.
 
-3538
+3536
 03:47:47,750 --> 03:47:48,470
 No, thanks.
 
-3539
+3537
 03:47:50,730 --> 03:47:51,590
 Is there more over here?
 
-3540
+3538
 03:47:55,120 --> 03:47:55,960
 It is unexplored.
 
-3541
+3539
 03:47:58,140 --> 03:47:59,600
 Any wand could be the wand, you know.
 
-3542
+3540
 03:48:01,360 --> 03:48:02,480
 Just concentrate a mana.
 
-3543
+3541
 03:48:02,640 --> 03:48:03,000
 We're fine.
 
-3544
+3542
 03:48:05,380 --> 03:48:05,860
 Bomb cards.
 
-3545
+3543
 03:48:07,260 --> 03:48:08,720
 That's a weird spell.
 
-3546
+3544
 03:48:10,680 --> 03:48:12,480
 Someone is shooting a flitter.
 
-3547
+3545
 03:48:14,140 --> 03:48:15,240
 What the hell is going on?
 
-3548
+3546
 03:48:16,600 --> 03:48:18,140
 Wait, what's happening?
 
-3549
+3547
 03:48:22,380 --> 03:48:22,560
 What?
 
-3550
+3548
 03:48:25,900 --> 03:48:27,180
 Guiding powder.
 
-3551
+3549
 03:48:30,760 --> 03:48:31,880
 It's guiding me.
 
-3552
+3550
 03:48:35,870 --> 03:48:36,330
 Wait, what?
 
-3553
+3551
 03:48:40,980 --> 03:48:42,020
 What the hell is this?
 
-3554
+3552
 03:48:44,340 --> 03:48:45,480
 Can I eat it?
 
-3555
+3553
 03:48:47,600 --> 03:48:48,360
 It's burning.
 
-3556
+3554
 03:48:53,020 --> 03:48:53,480
 Uh, yeah.
 
-3557
+3555
 03:48:55,360 --> 03:48:56,120
 Very confusing.
 
-3558
+3556
 03:48:57,260 --> 03:48:57,960
 Oh, I'm confused now.
 
-3559
+3557
 03:48:58,760 --> 03:49:01,060
 Yo, my whole screen is just shaking near that stuff.
 
-3560
+3558
 03:49:06,170 --> 03:49:07,970
 I wonder if I had a pouch I could pick it up.
 
-3561
+3559
 03:49:09,530 --> 03:49:15,640
 No, that's flammoxium, but...
 
-3562
+3560
 03:49:15,640 --> 03:49:16,440
 guiding powder.
 
-3563
+3561
 03:49:17,860 --> 03:49:19,960
 Doesn't it kind of look like flammoxium but on fire?
 
-3564
+3562
 03:49:20,980 --> 03:49:23,560
 I wonder if that produces guiding powder.
 
-3565
+3563
 03:49:24,420 --> 03:49:27,380
 Oh my god, my screen is shaking so much.
 
-3566
+3564
 03:49:27,460 --> 03:49:28,080
 I gotta get out of here.
 
-3567
+3565
 03:49:33,400 --> 03:49:33,880
 Whoa.
 
-3568
+3566
 03:49:34,880 --> 03:49:35,720
 Give me that.
 
-3569
+3567
 03:49:36,860 --> 03:49:37,800
 Critical on burning?
 
-3570
+3568
 03:49:38,760 --> 03:49:40,140
 Could actually be kind of cool.
 
-3571
+3569
 03:49:41,820 --> 03:49:44,620
 I imagine if you do this right, you can do so much damage.
 
-3572
+3570
 03:49:47,080 --> 03:49:47,700
 You know?
 
-3573
+3571
 03:49:48,500 --> 03:49:50,860
 But you would need the burning thing as well.
 
-3574
+3572
 03:49:59,490 --> 03:50:00,610
 Get out of my sight.
 
-3575
+3573
 03:50:01,770 --> 03:50:02,550
 I'm at 165.
 
-3576
+3574
 03:50:02,950 --> 03:50:04,730
 It's a bit scary.
 
-3577
+3575
 03:50:18,220 --> 03:50:21,060
 Give me the healing that I seek.
 
-3578
+3576
 03:50:25,020 --> 03:50:26,260
 What did that contain?
 
-3579
+3577
 03:50:30,010 --> 03:50:31,810
 Probably an ukuscivi or something.
 
-3580
+3578
 03:50:36,400 --> 03:50:37,360
 Jesus Christ!
 
-3581
+3579
 03:50:39,420 --> 03:50:40,380
 The pollen!
 
-3582
+3580
 03:50:41,060 --> 03:50:41,720
 We're leaving.
 
-3583
+3581
 03:50:45,360 --> 03:50:46,540
 We are leaving.
 
-3584
+3582
 03:50:47,780 --> 03:50:48,580
 No more.
 
-3585
+3583
 03:50:53,000 --> 03:50:55,480
 That's the straw that broke the camel's back.
 
-3586
+3584
 03:50:55,480 --> 03:50:56,600
 Whatever you say.
 
-3587
+3585
 03:51:01,960 --> 03:51:03,600
 I'll explore this one while I'm here.
 
-3588
+3586
 03:51:03,880 --> 03:51:05,060
 Just show me what that is.
 
-3589
+3587
 03:51:14,490 --> 03:51:14,930
 Nope.
 
-3590
+3588
 03:51:14,930 --> 03:51:15,730
 That's scary.
 
-3591
+3589
 03:51:18,010 --> 03:51:18,930
 Don't hit me.
 
-3592
+3590
 03:51:28,880 --> 03:51:29,820
 Let me just see what I have.
 
-3593
+3591
 03:51:29,980 --> 03:51:30,480
 Okay, okay, okay.
 
-3594
+3592
 03:51:31,780 --> 03:51:33,140
 That's a bit risky going there.
 
-3595
+3593
 03:51:34,260 --> 03:51:35,300
 I'm going here instead.
 
-3596
+3594
 03:51:35,620 --> 03:51:36,160
 Also, I'm invisible.
 
-3597
+3595
 03:51:36,360 --> 03:51:36,820
 Everything's fine.
 
-3598
+3596
 03:51:44,530 --> 03:51:44,950
 Okay.
 
-3599
+3597
 03:51:45,990 --> 03:51:46,430
 Left.
 
-3600
+3598
 03:51:49,610 --> 03:51:51,710
 He managed to get one single hit on me there.
 
-3601
+3599
 03:51:51,890 --> 03:51:52,110
 Two hits.
 
-3602
+3600
 03:52:08,120 --> 03:52:09,660
 I could potentially find blood.
 
-3603
+3601
 03:52:09,860 --> 03:52:10,140
 Yeah, exactly.
 
-3604
+3602
 03:52:10,260 --> 03:52:14,920
 There's a bit of blood there, but not really available to be picked up.
 
-3605
+3603
 03:52:15,400 --> 03:52:16,460
 Oh, more of it!
 
-3606
+3604
 03:52:28,880 --> 03:52:30,100
 Just stay on their cover.
 
-3607
+3605
 03:52:31,700 --> 03:52:32,360
 Oh, what's that?
 
-3608
+3606
 03:52:35,000 --> 03:52:35,640
 What am I hearing?
 
-3609
+3607
 03:52:38,740 --> 03:52:39,520
 Oh, we're here!
 
-3610
+3608
 03:52:43,690 --> 03:52:44,110
 Hey!
 
-3611
+3609
 03:52:47,370 --> 03:52:47,650
 Wait a minute.
 
-3612
+3610
 03:52:47,790 --> 03:52:48,770
 Where am I?
 
-3613
+3611
 03:52:53,280 --> 03:52:55,160
 Secrets of undeath have been unlocked to you.
 
-3614
+3612
 03:52:55,220 --> 03:52:55,560
 Wait, hold on.
 
-3615
+3613
 03:52:55,760 --> 03:52:55,760
 What?
 
-3616
+3614
 03:52:58,240 --> 03:53:01,240
 Makes corpses of creatures killed by a projectile rise to your aid.
 
-3617
+3615
 03:53:03,180 --> 03:53:09,880
 Oh, dude, I already got this one before, but because I had to reload an earlier world, remember?
 
-3618
+3616
 03:53:11,980 --> 03:53:13,060
 Oh, man.
 
-3619
+3617
 03:53:19,560 --> 03:53:20,140
 God damn it.
 
-3620
+3618
 03:53:23,460 --> 03:53:27,160
 That's actually so sad, by the way, that I had to do that.
 
-3621
+3619
 03:53:38,700 --> 03:53:39,340
 Wait,
 
-3622
+3620
 03:53:43,710 --> 03:53:46,430
 I'm poisoned, but I'm okay.
 
-3623
+3621
 03:53:51,230 --> 03:53:53,270
 We need to fucking leave.
 
-3624
+3622
 03:53:55,410 --> 03:53:57,030
 I wish I had teleport.
 
-3625
+3623
 03:53:58,170 --> 03:53:59,350
 This is just so risky.
 
-3626
+3624
 03:53:59,530 --> 03:54:00,050
 I need to be invisible.
 
-3627
+3625
 03:54:02,910 --> 03:54:03,550
 Fuck off.
 
-3628
+3626
 03:54:03,770 --> 03:54:03,950
 Fuck off.
 
-3629
+3627
 03:54:04,150 --> 03:54:04,430
 Fuck off.
 
-3630
+3628
 03:54:07,940 --> 03:54:08,380
 Shit.
 
-3631
+3629
 03:54:17,010 --> 03:54:17,450
 Jesus Christ.
 
-3632
+3630
 03:54:18,870 --> 03:54:20,610
 Get this oil off of me.
 
-3633
+3631
 03:54:28,740 --> 03:54:29,460
 God damn.
 
-3634
+3632
 03:54:31,560 --> 03:54:32,540
 Okay, where are we now?
 
-3635
+3633
 03:54:34,820 --> 03:54:35,420
 Here.
 
-3636
+3634
 03:54:35,860 --> 03:54:35,880
 Okay.
 
-3637
+3635
 03:54:36,240 --> 03:54:38,220
 Just stay invisible under the radar.
 
-3638
+3636
 03:54:57,750 --> 03:54:59,170
 Just pass by unnoticed.
 
-3639
+3637
 03:55:01,450 --> 03:55:02,650
 They have no idea.
 
-3640
+3638
 03:55:04,450 --> 03:55:04,990
 Wait, I'm here.
 
-3641
+3639
 03:55:06,730 --> 03:55:07,950
 I know where I am.
 
-3642
+3640
 03:55:09,570 --> 03:55:11,670
 This is the huge rock fungus.
 
-3643
+3641
 03:55:32,590 --> 03:55:34,030
 This is way too close.
 
-3644
+3642
 03:55:34,370 --> 03:55:36,190
 I don't remember exactly where I have healing.
 
-3645
+3643
 03:55:36,690 --> 03:55:38,670
 I think I have it in one of the holy mountains.
 
-3646
+3644
 03:55:38,710 --> 03:55:41,430
 Otherwise, there is blood to be had somewhere, for sure.
 
-3647
+3645
 03:55:43,990 --> 03:55:44,790
 Oh, I'm here now.
 
-3648
+3646
 03:55:44,990 --> 03:55:45,030
 Okay.
 
-3649
+3647
 03:55:46,250 --> 03:55:46,650
 Okay.
 
-3650
+3648
 03:55:48,830 --> 03:55:49,850
 Actually, this may be...
 
-3651
+3649
 03:55:54,530 --> 03:55:58,110
 I think I healed in the very first holy mount.
 
-3652
+3650
 03:55:58,210 --> 03:56:02,550
 I also picked a couple up by accident, of course, which was a huge mistake.
 
-3653
+3651
 03:56:15,250 --> 03:56:16,570
 I'm just gonna fly under the radar here.
 
-3654
+3652
 03:56:16,570 --> 03:56:16,850
 Oh,
 
-3655
+3653
 03:56:21,060 --> 03:56:23,720
 I will actually check this.
 
-3656
+3654
 03:56:25,780 --> 03:56:26,420
 You never know.
 
-3657
+3655
 03:56:27,340 --> 03:56:28,160
 I could have been the one.
 
-3658
+3656
 03:56:36,830 --> 03:56:37,590
 Tell me there's healing.
 
-3659
+3657
 03:56:38,070 --> 03:56:38,870
 Shit, there's not.
 
-3660
+3658
 03:56:41,570 --> 03:56:42,410
 The next one then.
 
-3661
+3659
 03:56:44,190 --> 03:56:46,550
 And get this water off of me.
 
-3662
+3660
 03:56:48,690 --> 03:56:50,390
 Is it just... is it flying through the air?
 
-3663
+3661
 03:56:50,490 --> 03:56:50,990
 Is it walking?
 
-3664
+3662
 03:56:51,170 --> 03:56:51,750
 I'm not quite sure.
 
-3665
+3663
 03:56:52,930 --> 03:56:53,430
 Also, wait a minute.
 
-3666
+3664
 03:56:54,590 --> 03:56:55,270
 Healing bolt, of course.
 
-3667
+3665
 03:56:55,630 --> 03:56:55,950
 Hold on.
 
-3668
+3666
 03:56:57,750 --> 03:56:59,230
 Oh, but the water is going to be so annoying.
 
-3669
+3667
 03:57:02,190 --> 03:57:02,750
 Did that work?
 
-3670
+3668
 03:57:05,510 --> 03:57:05,830
 Yeah.
 
-3671
+3669
 03:57:08,830 --> 03:57:11,670
 Kind of a waste though, that I shoot three at the same time.
 
-3672
+3670
 03:57:12,830 --> 03:57:14,430
 But it is what it is.
 
-3673
+3671
 03:57:18,800 --> 03:57:19,620
 Shit, I missed it.
 
-3674
+3672
 03:57:22,060 --> 03:57:23,240
 Oh, I could also chase it.
 
-3675
+3673
 03:57:23,300 --> 03:57:23,380
 Look.
 
-3676
+3674
 03:57:26,640 --> 03:57:28,880
 That's a... I'm not quite sure what's better.
 
-3677
+3675
 03:57:29,880 --> 03:57:30,560
 Yeah, that's it.
 
-3678
+3676
 03:57:30,660 --> 03:57:31,460
 That works beautifully.
 
-3679
+3677
 03:57:33,180 --> 03:57:33,800
 A chaser.
 
-3680
+3678
 03:57:39,270 --> 03:57:40,250
 This is so scuffed.
 
-3681
+3679
 03:57:40,870 --> 03:57:43,250
 This is the worst way of feeling ever.
 
-3682
+3680
 03:57:43,870 --> 03:57:44,870
 It's so slow.
 
-3683
+3681
 03:57:46,290 --> 03:57:46,970
 Oh, man.
 
-3684
+3682
 03:57:47,790 --> 03:57:49,710
 But right now, I'm just doing it for safety.
 
-3685
+3683
 03:57:49,870 --> 03:57:53,030
 I just need some kind of health buffer here before I go further down.
 
-3686
+3684
 03:57:53,130 --> 03:57:56,290
 This is just too dangerous to go down there with 30 HP, you know?
 
-3687
+3685
 03:57:56,350 --> 03:57:57,410
 You gotta have at least a little bit.
 
-3688
+3686
 03:58:03,060 --> 03:58:04,360
 Actually, maybe I can just stay in the water.
 
-3689
+3687
 03:58:11,010 --> 03:58:11,750
 Wait, I'm out?
 
-3690
+3688
 03:58:12,070 --> 03:58:12,490
 Oh, I'm out.
 
-3691
+3689
 03:58:12,710 --> 03:58:12,750
 Okay.
 
-3692
+3690
 03:58:14,630 --> 03:58:15,530
 But I could take this.
 
-3693
+3691
 03:58:16,770 --> 03:58:17,470
 Not gonna though.
 
-3694
+3692
 03:58:17,630 --> 03:58:18,350
 Actually, I am gonna.
 
-3695
+3693
 03:58:20,610 --> 03:58:21,390
 Yeah, why not?
 
-3696
+3694
 03:58:22,310 --> 03:58:23,090
 Gotta play this safe.
 
-3697
+3695
 03:58:31,020 --> 03:58:32,860
 Shit, I think I missed that one.
 
-3698
+3696
 03:58:35,060 --> 03:58:35,620
 Got it.
 
-3699
+3697
 03:58:47,390 --> 03:58:49,150
 I'm trying to see if I can catch two of them at the same time.
 
-3700
+3698
 03:58:49,310 --> 03:58:49,690
 Probably not.
 
-3701
+3699
 03:58:56,320 --> 03:58:57,200
 Okay, that's a good start.
 
-3702
+3700
 03:58:57,420 --> 03:58:57,660
 Let's go.
 
-3703
+3701
 03:58:58,800 --> 03:59:00,000
 Now we're at least a little bit safe.
 
-3704
+3702
 03:59:06,330 --> 03:59:07,190
 Let's find some blood.
 
-3705
+3703
 03:59:07,330 --> 03:59:07,690
 Here we go.
 
-3706
+3704
 03:59:07,790 --> 03:59:08,550
 Look at this.
 
-3707
+3705
 03:59:12,690 --> 03:59:13,670
 And gold, too.
 
-3708
+3706
 03:59:15,850 --> 03:59:17,450
 Actually, it's on because of the electricity.
 
-3709
+3707
 03:59:17,910 --> 03:59:17,910
 Look.
 
-3710
+3708
 03:59:18,930 --> 03:59:19,490
 Isn't that funny?
 
-3711
+3709
 03:59:22,470 --> 03:59:23,270
 That's hilarious.
 
-3712
+3710
 03:59:25,510 --> 03:59:27,670
 Too bad it's fucking destroying the gold.
 
-3713
+3711
 03:59:31,660 --> 03:59:33,200
 I wonder if I just keep this on.
 
-3714
+3712
 03:59:33,680 --> 03:59:35,400
 How long it will keep going.
 
-3715
+3713
 03:59:43,450 --> 03:59:44,970
 Like, how far down is it gonna...
 
-3716
+3714
 03:59:47,170 --> 03:59:48,530
 Oh, it actually goes quite far.
 
-3717
+3715
 03:59:50,070 --> 03:59:50,470
 Wait, what?
 
-3718
+3716
 03:59:53,330 --> 03:59:54,410
 Wait, what did I just pick up?
 
-3719
+3717
 03:59:54,530 --> 03:59:55,110
 Why did it go ding?
 
-3720
+3718
 03:59:56,930 --> 03:59:58,850
 Was it a chest that contained a wand or what?
 
-3721
+3719
 04:00:13,340 --> 04:00:14,360
 Give me a bit more here.
 
-3722
+3720
 04:00:18,160 --> 04:00:20,440
 I want to make my way all the way down again so I can...
 
-3723
+3721
 04:00:21,700 --> 04:00:29,120
 My plan is to make some kind of machine gun wand out of the healing, at least, so I have something, you know?
 
-3724
+3722
 04:00:39,650 --> 04:00:41,130
 Just gotta get the blood here.
 
-3725
+3723
 04:00:43,270 --> 04:00:43,670
 Beautiful.
 
-3726
+3724
 04:00:47,330 --> 04:00:48,630
 Man, this is gonna take a while.
 
-3727
+3725
 04:00:54,740 --> 04:00:56,360
 This is just not worth it.
 
-3728
+3726
 04:00:57,700 --> 04:00:59,460
 I mean, we're gonna heal up full once.
 
-3729
+3727
 04:01:03,670 --> 04:01:05,590
 Actually, not all the way because I want to test the healing.
 
-3730
+3728
 04:01:06,870 --> 04:01:07,450
 So this is it.
 
-3731
+3729
 04:01:21,590 --> 04:01:23,390
 Yeah, just keep falling.
 
-3732
+3730
 04:01:43,740 --> 04:01:44,940
 Oh, whoops.
 
-3733
+3731
 04:01:45,520 --> 04:01:46,320
 And here we are.
 
-3734
+3732
 04:01:47,840 --> 04:01:49,040
 Okay, so here's my plan.
 
-3735
+3733
 04:01:50,860 --> 04:01:56,520
 I'm gonna try and utilize orbiting arc and machine gun the shit out of these.
 
-3736
+3734
 04:01:58,180 --> 04:02:01,520
 And I'm gonna do it with, I guess, chainsaws and stuff.
 
-3737
+3735
 04:02:02,460 --> 04:02:04,720
 And also, tau.
 
-3738
+3736
 04:02:05,340 --> 04:02:07,820
 Or even, I'll use this one because it costs less for now.
 
-3739
+3737
 04:02:08,540 --> 04:02:08,560
 Gamma.
 
-3740
+3738
 04:02:10,140 --> 04:02:14,820
 Gamma, the last spell, orbiting arc is free.
 
-3741
+3739
 04:02:15,120 --> 04:02:16,300
 Let's see how that even works.
 
-3742
+3740
 04:02:23,980 --> 04:02:25,480
 Hey, not bad.
 
-3743
+3741
 04:02:27,680 --> 04:02:28,280
 Wait.
 
-3744
+3742
 04:02:30,600 --> 04:02:33,000
 Oh, that adds three damage.
 
-3745
+3743
 04:02:34,340 --> 04:02:35,020
 That's funny.
 
-3746
+3744
 04:02:37,240 --> 04:02:40,700
 Kind of annoying, but I still get healed by it.
 
-3747
+3745
 04:02:41,300 --> 04:02:43,080
 Like, the net is still healed, you know?
 
-3748
+3746
 04:02:45,400 --> 04:02:46,960
 Uh, god, I hate that I'm so slippery.
 
-3749
+3747
 04:02:47,240 --> 04:02:52,910
 Can we please not stand here?
 
-3750
+3748
 04:02:53,250 --> 04:02:53,250
 Okay.
 
-3751
+3749
 04:02:54,110 --> 04:02:54,950
 Uh, what else can I do?
 
-3752
+3750
 04:02:59,910 --> 04:03:05,730
 Increases projectiles duration dramatically, but removes all damage and explosion from it, eh?
 
-3753
+3751
 04:03:09,400 --> 04:03:10,320
 Maybe not bad.
 
-3754
+3752
 04:03:10,480 --> 04:03:14,020
 Also, this one sucks, of course, because of the long recharge time, so we gotta put it on something else.
 
-3755
+3753
 04:03:15,560 --> 04:03:16,640
 Let's put it on this one.
 
-3756
+3754
 04:03:29,980 --> 04:03:30,520
 Are they all?
 
-3757
+3755
 04:03:31,720 --> 04:03:32,700
 Wait, just keep orbiting.
 
-3758
+3756
 04:03:37,030 --> 04:03:37,710
 Oh, wait a minute.
 
-3759
+3757
 04:03:44,590 --> 04:03:49,090
 Increases the projectiles duration dramatically, but removes all damage and explosion from it.
 
-3760
+3758
 04:03:51,330 --> 04:03:55,010
 So, oh wait, does the damage minus nine actually count as damage?
 
-3761
+3759
 04:03:58,320 --> 04:04:00,040
 So, it actually removes all the healing.
 
-3762
+3760
 04:04:06,460 --> 04:04:07,560
 Uh, fuck me.
 
-3763
+3761
 04:04:07,820 --> 04:04:08,140
 Wait a minute.
 
-3764
+3762
 04:04:08,620 --> 04:04:09,600
 There's gotta be a way to do this.
 
-3765
+3763
 04:04:12,890 --> 04:04:13,470
 Maybe bloodlust?
 
-3766
+3764
 04:04:13,690 --> 04:04:15,780
 No, that's gonna be... even the net is not gonna be...
 
-3767
+3765
 04:04:18,830 --> 04:04:20,750
 I can try piercing shot, actually.
 
-3768
+3766
 04:04:21,650 --> 04:04:24,690
 That one will not give extra damage, but it will make it damage me.
 
-3769
+3767
 04:04:29,380 --> 04:04:29,740
 No.
 
-3770
+3768
 04:04:31,140 --> 04:04:31,840
 What about?
 
-3771
+3769
 04:04:33,560 --> 04:04:35,020
 Okay, so null shot is bad.
 
-3772
+3770
 04:04:35,520 --> 04:04:36,340
 Put this back.
 
-3773
+3771
 04:04:37,460 --> 04:04:38,400
 What else do I have?
 
-3774
+3772
 04:04:43,660 --> 04:04:45,280
 I guess I can just do it like this.
 
-3775
+3773
 04:04:46,160 --> 04:04:47,940
 I mean, it's totally fine, I guess.
 
-3776
+3774
 04:04:50,320 --> 04:04:53,420
 Like, if I can machine gun this, the net is still healed, you know?
 
-3777
+3775
 04:04:53,720 --> 04:04:53,720
 Look.
 
-3778
+3776
 04:04:56,380 --> 04:04:57,140
 Also, look at this.
 
-3779
+3777
 04:04:57,260 --> 04:04:59,280
 I bleed oil when I take damage from this.
 
-3780
+3778
 04:04:59,320 --> 04:05:00,620
 That's so annoying, so I start fires.
 
-3781
+3779
 04:05:02,220 --> 04:05:03,140
 Like, what the hell?
 
-3782
+3780
 04:05:03,380 --> 04:05:04,160
 Also, if I'm in water...
 
-3783
+3781
 04:05:08,520 --> 04:05:09,940
 Can I make this even... hold on.
 
-3784
+3782
 04:05:10,520 --> 04:05:11,400
 Oh, that's so annoying!
 
-3785
+3783
 04:05:12,140 --> 04:05:13,320
 I need to remove the damage.
 
-3786
+3784
 04:05:16,300 --> 04:05:17,320
 We can't have this.
 
-3787
+3785
 04:05:18,120 --> 04:05:19,120
 Orbiting arc is a no-go.
 
-3788
+3786
 04:05:20,740 --> 04:05:24,580
 I absolutely despise this, because it's gonna make me bleed oil and it removes all the water.
 
-3789
+3787
 04:05:24,680 --> 04:05:25,620
 It's just a disaster.
 
-3790
+3788
 04:05:28,590 --> 04:05:29,210
 Go up here.
 
-3791
+3789
 04:05:32,290 --> 04:05:33,570
 Okay, damage field.
 
-3792
+3790
 04:05:33,750 --> 04:05:37,270
 Gives a projectile an energy field that constantly deals... no, no, no, no, no, no.
 
-3793
+3791
 04:05:39,690 --> 04:05:40,750
 Damage plus... wait.
 
-3794
+3792
 04:05:41,210 --> 04:05:43,790
 Makes the projectile move considerably faster, but deals less damage.
 
-3795
+3793
 04:05:44,510 --> 04:05:44,990
 Hey!
 
-3796
+3794
 04:05:46,890 --> 04:05:47,670
 Wait a minute.
 
-3797
+3795
 04:05:49,310 --> 04:05:50,210
 And then orbiting.
 
-3798
+3796
 04:05:51,570 --> 04:05:56,430
 That way I cancel out the damage, but maybe it will give me healing still.
 
-3799
+3797
 04:05:57,510 --> 04:05:58,630
 Oh, but it's too fast now.
 
-3800
+3798
 04:06:00,430 --> 04:06:01,250
 Ah, fuck.
 
-3801
+3799
 04:06:01,390 --> 04:06:02,130
 It's too fast.
 
-3802
+3800
 04:06:04,170 --> 04:06:04,590
 Crab cakes.
 
-3803
+3801
 04:06:07,460 --> 04:06:11,240
 Fuck, why is it so complicated to heal in this game?
 
-3804
+3802
 04:06:17,360 --> 04:06:19,820
 I really don't want to have to go back up again.
 
-3805
+3803
 04:06:19,940 --> 04:06:21,360
 I gotta have something here.
 
-3806
+3804
 04:06:23,460 --> 04:06:24,520
 There's gotta be something.
 
-3807
+3805
 04:06:25,080 --> 04:06:25,620
 Actually, hold on.
 
-3808
+3806
 04:06:25,680 --> 04:06:26,880
 There's also spells below me.
 
-3809
+3807
 04:06:28,020 --> 04:06:29,040
 Maybe some of this will do.
 
-3810
+3808
 04:06:30,740 --> 04:06:31,380
 What's that?
 
-3811
+3809
 04:06:32,080 --> 04:06:32,820
 Aim, aiming arc.
 
-3812
+3810
 04:06:34,500 --> 04:06:35,460
 Heavy spreads.
 
-3813
+3811
 04:06:40,490 --> 04:06:42,470
 I mean, I could just make... actually, hold on.
 
-3814
+3812
 04:06:42,550 --> 04:06:42,930
 I have an idea.
 
-3815
+3813
 04:06:44,410 --> 04:06:47,950
 We should just make a machine gun one and then I just stand in water and shoot up.
 
-3816
+3814
 04:06:49,210 --> 04:06:52,670
 Just shoot like 20 at a time and then just quickly grab them.
 
-3817
+3815
 04:06:52,890 --> 04:06:54,090
 That's actually not a bad idea.
 
-3818
+3816
 04:06:56,050 --> 04:06:58,470
 Let me go back up here, because I can't stand the electricity sound.
 
-3819
+3817
 04:06:59,890 --> 04:07:02,570
 Uh, we're gonna machine gun the shit out of this now.
 
-3820
+3818
 04:07:03,130 --> 04:07:05,770
 I'll be borrowing from the... actually, hold on.
 
-3821
+3819
 04:07:06,350 --> 04:07:08,050
 Give me the reduced recharge one.
 
-3822
+3820
 04:07:08,430 --> 04:07:09,030
 Where's it there?
 
-3823
+3821
 04:07:13,640 --> 04:07:15,580
 Okay, so we're limited by recharge time?
 
-3824
+3822
 04:07:17,100 --> 04:07:18,640
 Let's steal one chainsaw.
 
-3825
+3823
 04:07:21,980 --> 04:07:22,720
 Wait, what?
 
-3826
+3824
 04:07:23,660 --> 04:07:26,120
 Oh, uh, Gamma's gonna affect that one.
 
-3827
+3825
 04:07:27,460 --> 04:07:28,180
 Oh, yes!
 
-3828
+3826
 04:07:29,360 --> 04:07:29,800
 Oh,
 
-3829
+3827
 04:07:37,860 --> 04:07:39,620
 oh no, wait, wait.
 
-3830
+3828
 04:07:41,100 --> 04:07:44,460
 Why am I... Oh, get rid of that, you idiot.
 
-3831
+3829
 04:07:46,240 --> 04:07:47,620
 No, I ruined it.
 
-3832
+3830
 04:07:48,080 --> 04:07:48,280
 Fuck.
 
-3833
+3831
 04:07:48,920 --> 04:07:50,280
 I gotta go to another holy mountain.
 
-3834
+3832
 04:07:52,140 --> 04:07:53,260
 I ruined it.
 
-3835
+3833
 04:07:53,860 --> 04:07:54,720
 But it works now, look.
 
-3836
+3834
 04:07:56,720 --> 04:07:58,060
 It's a machine gun healing.
 
-3837
+3835
 04:07:58,920 --> 04:08:01,240
 I just need a very nice way to... what is it?
 
-3838
+3836
 04:08:01,460 --> 04:08:01,700
 Warp cast?
 
-3839
+3837
 04:08:02,040 --> 04:08:02,260
 What's that?
 
-3840
+3838
 04:08:02,960 --> 04:08:05,760
 Makes a spell immediately jump a long distance, stopped by walls.
 
-3841
+3839
 04:08:07,820 --> 04:08:08,420
 Uh, no.
 
-3842
+3840
 04:08:11,040 --> 04:08:12,180
 It's almost there, boys.
 
-3843
+3841
 04:08:12,980 --> 04:08:13,900
 I almost got it.
 
-3844
+3842
 04:08:16,080 --> 04:08:17,420
 Honestly, it's already quite good.
 
-3845
+3843
 04:08:17,520 --> 04:08:23,100
 If I can find something that reduces the projectile speed, then we got it.
 
-3846
+3844
 04:08:24,800 --> 04:08:26,040
 And we really got it.
 
-3847
+3845
 04:08:26,160 --> 04:08:27,900
 Something that where I don't need to stand in water, you know?
 
-3848
+3846
 04:08:31,340 --> 04:08:36,940
 I just said a quick word in that context, but it sounded right in my mind.
 
-3849
+3847
 04:08:38,660 --> 04:08:40,040
 What else do we have going for us?
 
-3850
+3848
 04:08:49,740 --> 04:08:53,280
 I mean, if we go up to the surface, I guess, and we just shoot up...
 
-3851
+3849
 04:08:55,260 --> 04:08:57,020
 Oh, but wait, it expires after a while, right?
 
-3852
+3850
 04:08:57,680 --> 04:08:59,780
 So it may not necessarily come back down.
 
-3853
+3851
 04:09:03,440 --> 04:09:07,280
 God, fucking... Why does orbiting fucking have damage on it?
 
-3854
+3852
 04:09:07,540 --> 04:09:08,360
 That's so annoying.
 
-3855
+3853
 04:09:08,760 --> 04:09:10,300
 But actually, wait a minute, maybe it's okay.
 
-3856
+3854
 04:09:11,320 --> 04:09:12,800
 If we don't need to stand in water, right?
 
-3857
+3855
 04:09:14,120 --> 04:09:15,540
 Hold on, we may be okay here.
 
-3858
+3856
 04:09:17,480 --> 04:09:18,840
 Hold up, hold up, hold up.
 
-3859
+3857
 04:09:19,580 --> 04:09:22,780
 Let's say I stand over here, and I just go orbiting.
 
-3860
+3858
 04:09:25,180 --> 04:09:25,500
 Yeah!
 
-3861
+3859
 04:09:28,020 --> 04:09:30,240
 And we're gonna bleed a lot, but who cares?
 
-3862
+3860
 04:09:30,720 --> 04:09:31,180
 Look at that!
 
-3863
+3861
 04:09:31,960 --> 04:09:32,820
 Fuck yeah, I did it!
 
-3864
+3862
 04:09:33,720 --> 04:09:35,000
 That's totally okay for now.
 
-3865
+3863
 04:09:35,040 --> 04:09:36,860
 We're gonna fix it and make it better later, but for now...
 
-3866
+3864
 04:09:38,000 --> 04:09:39,220
 We got it.
 
-3867
+3865
 04:09:41,140 --> 04:09:41,540
 Okay, cool.
 
-3868
+3866
 04:09:42,360 --> 04:09:43,580
 The healing has been achieved.
 
-3869
+3867
 04:09:45,180 --> 04:09:46,540
 That was a tough one.
 
-3870
+3868
 04:09:47,140 --> 04:09:48,340
 Okay, stop slipping!
 
-3871
+3869
 04:09:52,150 --> 04:09:52,590
 Thanks.
 
-3872
+3870
 04:09:54,070 --> 04:09:54,950
 Ah, but now I can't edit.
 
-3873
+3871
 04:09:56,670 --> 04:10:03,680
 Now I want to use... Tau, I guess.
 
-3874
+3872
 04:10:09,190 --> 04:10:10,750
 Actually, wait a minute, let me just quickly check something.
 
-3875
+3873
 04:10:10,750 --> 04:10:17,110
 Some of these spells actually contain stuff like projectile speed changes.
 
-3876
+3874
 04:10:22,420 --> 04:10:26,320
 See, that one actually increases or reduces projectile speed a little bit.
 
-3877
+3875
 04:10:31,220 --> 04:10:31,960
 You know, that's what I mean.
 
-3878
+3876
 04:10:32,080 --> 04:10:34,220
 So if I can find a spell like that, that does something similar.
 
-3879
+3877
 04:10:36,160 --> 04:10:37,860
 I can make it even better with what I have, maybe.
 
-3880
+3878
 04:10:52,110 --> 04:10:52,350
 Wait a minute.
 
-3881
+3879
 04:10:53,010 --> 04:10:53,610
 Uh,
 
-3882
+3880
 04:10:58,540 --> 04:10:59,080
 wait.
 
-3883
+3881
 04:11:02,440 --> 04:11:06,260
 Okay, stupid question, but check this out.
 
-3884
+3882
 04:11:06,840 --> 04:11:09,540
 So a healing bolt does minus nine damage.
 
-3885
+3883
 04:11:11,180 --> 04:11:13,600
 This is totally not gonna work, but imagine.
 
-3886
+3884
 04:11:14,440 --> 04:11:23,380
 What if I take a spark bolt that has three damage, I apply this to it, reduces damage by minus 15, so does that heal me for 12?
 
-3887
+3885
 04:11:25,940 --> 04:11:26,740
 Say what?
 
-3888
+3886
 04:11:27,680 --> 04:11:28,700
 There's no way, right?
 
-3889
+3887
 04:11:33,280 --> 04:11:35,860
 Uh, oh wait, I can't hit myself with that.
 
-3890
+3888
 04:11:37,040 --> 04:11:38,340
 Um, what should I use?
 
-3891
+3889
 04:11:40,840 --> 04:11:41,320
 Maybe.
 
-3892
+3890
 04:11:45,560 --> 04:11:46,040
 No.
 
-3893
+3891
 04:11:48,200 --> 04:11:52,120
 No, but maybe I can actually reduce the damage from the orbiting arc at least.
 
-3894
+3892
 04:11:52,660 --> 04:11:53,620
 Uh, put this back.
 
-3895
+3893
 04:12:01,280 --> 04:12:02,560
 Uh, hold on.
 
-3896
+3894
 04:12:04,080 --> 04:12:04,840
 This one here.
 
-3897
+3895
 04:12:07,940 --> 04:12:09,100
 Oh, I still take damage.
 
-3898
+3896
 04:12:13,800 --> 04:12:14,360
 Wait, no, no.
 
-3899
+3897
 04:12:21,320 --> 04:12:22,560
 No, wait, wait, what?
 
-3900
+3898
 04:12:25,840 --> 04:12:26,880
 Why doesn't that work anymore?
 
-3901
+3899
 04:12:30,330 --> 04:12:31,470
 Wait, why did that work before?
 
-3902
+3900
 04:12:31,590 --> 04:12:31,830
 Wait a minute.
 
-3903
+3901
 04:12:36,380 --> 04:12:37,520
 What the fuck?
 
-3904
+3902
 04:12:44,160 --> 04:12:44,920
 Wait, why did that?
 
-3905
+3903
 04:12:50,020 --> 04:12:50,560
 Huh?
 
-3906
+3904
 04:12:50,560 --> 04:12:51,760
 That's fucking confusing.
 
-3907
+3905
 04:12:52,320 --> 04:12:52,860
 Hold on.
 
-3908
+3906
 04:12:53,980 --> 04:12:55,840
 Uh, put it here, I guess.
 
-3909
+3907
 04:12:58,180 --> 04:12:59,500
 No, I still take damage.
 
-3910
+3908
 04:13:05,240 --> 04:13:08,360
 So minus plus three, minus 15.
 
-3911
+3909
 04:13:09,060 --> 04:13:11,020
 How does this not do zero damage to me now?
 
-3912
+3910
 04:13:13,680 --> 04:13:15,000
 Let's put that there.
 
-3913
+3911
 04:13:17,500 --> 04:13:21,740
 No, I do hate the fucking oil.
 
-3914
+3912
 04:13:21,920 --> 04:13:22,920
 I'm not gonna lie here.
 
-3915
+3913
 04:13:24,900 --> 04:13:27,280
 No, that's weird, man.
 
-3916
+3914
 04:13:29,140 --> 04:13:29,860
 I mean, it works.
 
-3917
+3915
 04:13:30,240 --> 04:13:30,600
 It works.
 
-3918
+3916
 04:13:31,640 --> 04:13:33,080
 Let's not look at gift toys in the mouth.
 
-3919
+3917
 04:13:33,280 --> 04:13:34,080
 It's already quite good.
 
-3920
+3918
 04:13:35,040 --> 04:13:36,400
 Let me just double check my thing works.
 
-3921
+3919
 04:13:36,400 --> 04:13:36,820
 Who?
 
-3922
+3920
 04:13:39,860 --> 04:13:40,260
 Right.
 
-3923
+3921
 04:13:40,880 --> 04:13:41,280
 Light shot.
 
-3924
+3922
 04:13:42,480 --> 04:13:43,760
 I forgot I put that on there.
 
-3925
+3923
 04:13:44,640 --> 04:13:45,360
 Also, is this one still?
 
-3926
+3924
 04:13:47,140 --> 04:13:48,300
 Wait, what the fuck?
 
-3927
+3925
 04:13:48,540 --> 04:13:52,020
 Oh, I forgot about the end.
 
-3928
+3926
 04:13:52,820 --> 04:13:53,360
 That's amazing.
 
-3929
+3927
 04:13:54,580 --> 04:13:55,640
 Uh, I'll keep one up here, I guess.
 
-3930
+3928
 04:13:56,800 --> 04:13:57,700
 Actually, I don't need to do that.
 
-3931
+3929
 04:13:57,940 --> 04:13:58,560
 Put these here.
 
-3932
+3930
 04:14:00,000 --> 04:14:00,980
 Uh, put this up here.
 
-3933
+3931
 04:14:01,680 --> 04:14:03,260
 Put this one on.
 
-3934
+3932
 04:14:03,660 --> 04:14:07,480
 This is my storage wand, I guess, at this point.
 
-3935
+3933
 04:14:10,590 --> 04:14:12,950
 Let me just get rid of some stuff I don't need ever.
 
-3936
+3934
 04:14:15,610 --> 04:14:16,790
 At least I think so.
 
-3937
+3935
 04:14:18,850 --> 04:14:21,510
 Two turns of wounded enemy into stone.
 
-3938
+3936
 04:14:35,080 --> 04:14:36,800
 See, now it's very inaccurate.
 
-3939
+3937
 04:14:39,100 --> 04:14:40,440
 Is that because of that one?
 
-3940
+3938
 04:14:40,660 --> 04:14:41,140
 Wait a minute.
 
-3941
+3939
 04:14:42,740 --> 04:14:44,560
 Why is it so inaccurate now?
 
-3942
+3940
 04:14:45,960 --> 04:14:49,900
 Oh, we're missing the spark bolts, of course.
 
-3943
+3941
 04:14:51,560 --> 04:14:52,100
 I'm an idiot.
 
-3944
+3942
 04:14:55,920 --> 04:14:56,400
 Here.
 
-3945
+3943
 04:14:58,240 --> 04:14:58,940
 Much better.
 
-3946
+3944
 04:14:59,680 --> 04:15:01,320
 It is a little bit too slow now, though.
 
-3947
+3945
 04:15:02,980 --> 04:15:04,320
 That makes that too slow.
 
-3948
+3946
 04:15:04,440 --> 04:15:06,020
 Can we make it even slower with this, maybe?
 
-3949
+3947
 04:15:07,440 --> 04:15:09,800
 No, because it's not Castellae we're dealing with.
 
-3950
+3948
 04:15:09,880 --> 04:15:10,840
 It is the other one.
 
-3951
+3949
 04:15:20,860 --> 04:15:22,140
 Actually, it shoots just as fast.
 
-3952
+3950
 04:15:22,240 --> 04:15:23,500
 It's just a little less damage, I guess.
 
-3953
+3951
 04:15:25,980 --> 04:15:27,360
 And I'm gonna get rid of the energy orb.
 
-3954
+3952
 04:15:29,660 --> 04:15:30,840
 What do I put in instead?
 
-3955
+3953
 04:15:35,970 --> 04:15:36,770
 I don't even know.
 
-3956
+3954
 04:15:38,630 --> 04:15:41,350
 Nah, I'm okay with the energy orb, I guess.
 
-3957
+3955
 04:15:42,030 --> 04:15:42,750
 Actually, maybe this one.
 
-3958
+3956
 04:15:43,890 --> 04:15:44,450
 That is 25.
 
-3959
+3957
 04:15:48,220 --> 04:15:49,640
 Why does that cost just as much?
 
-3960
+3958
 04:15:53,330 --> 04:15:57,030
 Wow, 25 extra almost feels like nothing here for some reason.
 
-3961
+3959
 04:16:00,020 --> 04:16:02,700
 Okay, I definitely want to go grab the ad mana now.
 
-3962
+3960
 04:16:06,420 --> 04:16:07,360
 This is fine.
 
-3963
+3961
 04:16:09,080 --> 04:16:10,680
 That does work every time, right?
 
-3964
+3962
 04:16:11,460 --> 04:16:12,840
 Actually, it should be on another wand.
 
-3965
+3963
 04:16:15,180 --> 04:16:16,420
 I should put it on this wand.
 
-3966
+3964
 04:16:16,880 --> 04:16:18,440
 Ah, but then all my spells.
 
-3967
+3965
 04:16:20,240 --> 04:16:21,560
 Maybe I say fuck the spells.
 
-3968
+3966
 04:16:22,820 --> 04:16:23,660
 Throw them in here.
 
-3969
+3967
 04:16:25,720 --> 04:16:27,440
 Honestly, I don't want any of these, I think.
 
-3970
+3968
 04:16:34,490 --> 04:16:34,930
 Ah, wait, wait.
 
-3971
+3969
 04:16:40,110 --> 04:16:41,270
 This one could come in handy.
 
-3972
+3970
 04:16:47,750 --> 04:16:48,350
 That one.
 
-3973
+3971
 04:16:52,220 --> 04:16:53,160
 What if I do this?
 
-3974
+3972
 04:16:54,120 --> 04:16:54,360
 Whoops.
 
-3975
+3973
 04:16:55,900 --> 04:16:56,320
 Hey!
 
-3976
+3974
 04:16:59,180 --> 04:17:02,740
 I guess it's not bad.
 
-3977
+3975
 04:17:05,760 --> 04:17:07,900
 I mean, I can still heal myself with it.
 
-3978
+3976
 04:17:08,260 --> 04:17:08,880
 It's totally okay.
 
-3979
+3977
 04:17:11,120 --> 04:17:12,640
 But it is a little bit less predictable.
 
-3980
+3978
 04:17:15,870 --> 04:17:17,470
 God, I hate this electricity so much.
 
-3981
+3979
 04:17:20,070 --> 04:17:22,790
 If I could, I would get rid of that perk.
 
-3982
+3980
 04:17:23,570 --> 04:17:25,070
 Not even to get another one, just to get rid of it.
 
-3983
+3981
 04:17:25,170 --> 04:17:25,690
 I would do it.
 
-3984
+3982
 04:17:26,170 --> 04:17:27,550
 I am so tired of that sound.
 
-3985
+3983
 04:17:27,950 --> 04:17:28,950
 I can't even tell you.
 
-3986
+3984
 04:17:32,810 --> 04:17:34,150
 Yeah, we need a chainsaw on that.
 
-3987
+3985
 04:17:38,970 --> 04:17:40,310
 I don't know why it works.
 
-3988
+3986
 04:17:40,730 --> 04:17:42,010
 Oh, wait a minute.
 
-3989
+3987
 04:17:42,310 --> 04:17:43,210
 Spells cast is two.
 
-3990
+3988
 04:17:43,350 --> 04:17:44,430
 That's why it works like that.
 
-3991
+3989
 04:17:45,650 --> 04:17:46,630
 Never mind, I understand.
 
-3992
+3990
 04:17:50,180 --> 04:17:51,320
 That makes a lot of sense.
 
-3993
+3991
 04:17:52,600 --> 04:17:54,440
 Yeah, there it is.
 
-3994
+3992
 04:17:56,000 --> 04:17:57,600
 Do I want petrify though?
 
-3995
+3993
 04:17:59,480 --> 04:18:00,060
 Probably not.
 
-3996
+3994
 04:18:06,720 --> 04:18:10,300
 I really hate that I can't change my spells on the go.
 
-3997
+3995
 04:18:11,420 --> 04:18:13,340
 But I have healing, I have black hole.
 
-3998
+3996
 04:18:15,780 --> 04:18:18,960
 Healing black hole, and then I have a want for whatever.
 
-3999
+3997
 04:18:22,720 --> 04:18:24,860
 I'll get rid of... stop.
 
-4000
+3998
 04:18:28,140 --> 04:18:29,200
 Oh, get up here.
 
-4001
+3999
 04:18:37,560 --> 04:18:37,980
 There we go.
 
-4002
+4000
 04:18:38,540 --> 04:18:40,640
 Four spells, null shot.
 
-4003
+4001
 04:18:41,460 --> 04:18:42,540
 There, throw this away.
 
-4004
+4002
 04:18:43,000 --> 04:18:44,100
 All right, let's go.
 
-4005
+4003
 04:18:45,460 --> 04:18:45,960
 I'm happy.
 
-4006
+4004
 04:18:48,240 --> 04:18:50,440
 Actually, now I want to go to... Oh, hold on, hold on.
 
-4007
+4005
 04:18:51,780 --> 04:18:52,180
 You know what?
 
-4008
+4006
 04:18:52,200 --> 04:18:53,620
 Maybe I am happy with the setup actually.
 
-4009
+4007
 04:18:53,800 --> 04:18:54,540
 We don't need the healing.
 
-4010
+4008
 04:18:54,720 --> 04:18:55,120
 We have healing.
 
-4011
+4009
 04:18:55,260 --> 04:18:55,720
 Healing is good.
 
-4012
+4010
 04:18:57,320 --> 04:18:59,140
 So now I'm going to go up and grab the music wand.
 
-4013
+4011
 04:19:02,880 --> 04:19:04,220
 Yep, we're doing that.
 
-4014
+4012
 04:19:06,780 --> 04:19:07,380
 Actually, no, we're not.
 
-4015
+4013
 04:19:07,520 --> 04:19:08,160
 We're doing that next time.
 
-4016
+4014
 04:19:08,440 --> 04:19:10,140
 Actually, I'm going to stop here.
 
-4017
+4015
 04:19:10,920 --> 04:19:11,720
 It's been a long time.
 
-4018
+4016
 04:19:12,860 --> 04:19:14,020
 And we are in a good place.
 
-4019
+4017
 04:19:14,260 --> 04:19:17,040
 We have black hole, healing, damage.
 
-4020
+4018
 04:19:18,260 --> 04:19:29,120
 Next time we're going to do the wand with the music and we're
 
-4021
+4019
 04:19:34,550 --> 04:19:35,770
 that was successful.
 
-4022
+4020
 04:19:37,570 --> 04:19:38,830
 I would say that's very successful.
 
-4023
+4021
 04:19:50,000 --> 04:19:50,440
 Huh?
 
-4024
+4022
 04:19:50,440 --> 04:19:51,200
 Not bad.
 
-4025
+4023
 04:19:53,880 --> 04:19:55,660
 I mean, it was okay.
 
-4026
+4024
 04:19:56,720 --> 04:19:58,080
 Yes, subjective term.
 
-4027
+4025
 04:19:58,260 --> 04:19:58,320
 Yeah.
 
-4028
+4026
 04:20:02,850 --> 04:20:03,670
 I guess so.
 
-4029
+4027
 04:20:04,870 --> 04:20:07,990
 In my book at least, I got somewhere, you know?
 
-4030
+4028
 04:20:08,450 --> 04:20:09,990
 I solved some problems that I had.
 
-4031
+4029
 04:20:11,630 --> 04:20:12,370
 In fact, I did a lot.
 
-4032
+4030
 04:20:12,970 --> 04:20:14,550
 I killed the Yalchemisti.
 
-4033
+4031
 04:20:14,550 --> 04:20:15,830
 I got the spells.
 
-4034
+4032
 04:20:16,610 --> 04:20:17,390
 I went to Wand Mart.
 
-4035
+4033
 04:20:18,210 --> 04:20:22,130
 I got some more spells and I made a black hole wand, healing wand.
 
-4036
+4034
 04:20:23,090 --> 04:20:24,530
 I improved my damage wand.
 
-4037
+4035
 04:20:24,630 --> 04:20:26,910
 Remember when I started today, my damage wand sucked.
 
-4038
+4036
 04:20:28,110 --> 04:20:29,010
 It was super slow.
 
-4039
+4037
 04:20:29,710 --> 04:20:30,550
 Didn't do anything.
 
-4040
+4038
 04:20:31,250 --> 04:20:31,890
 Made it amazing.
 
-4041
+4039
 04:20:33,410 --> 04:20:35,050
 Definitely set myself up.
 
-4042
+4040
 04:20:36,430 --> 04:20:39,110
 A safe backup just in case you are completely right.
 
-4043
+4041
 04:20:39,870 --> 04:20:40,670
 Holy shit.
 
-4044
+4042
 04:20:41,430 --> 04:20:42,530
 Thanks for pointing that out.
 
-4045
+4043
 04:20:43,630 --> 04:20:45,850
 Now, I just need to remember where exactly it's located.
 
-4046
+4044
 04:20:47,130 --> 04:20:48,530
 Somewhere in app data.
 
-4047
+4045
 04:20:49,490 --> 04:20:51,130
 Local low, I think.
 
-4048
+4046
 04:20:51,590 --> 04:20:52,110
 Knowledge games noise.
 
-4049
+4047
 04:20:52,250 --> 04:20:52,850
 Yeah, there it is.
 
-4050
+4048
 04:20:53,610 --> 04:20:54,190
 Found it.
 
-4051
+4049
 04:20:55,510 --> 04:20:57,350
 That has now been copied over.
 
-4052
+4050
 04:21:01,140 --> 04:21:02,460
 Let's remove the last one.
 
-4053
+4051
 04:21:05,380 --> 04:21:05,580
 Done.
 
-4054
+4052
 04:21:06,380 --> 04:21:07,280
 Oh, safety.
 
-4055
+4053
 04:21:11,200 --> 04:21:13,540
 I was 28 HP.
 
-4056
+4054
 04:21:13,920 --> 04:21:15,500
 Yeah, it was rough.
 
-4057
+4055
 04:21:16,620 --> 04:21:18,960
 But I did the right thing going back, playing safe.
 
-4058
+4056
 04:21:20,240 --> 04:21:23,560
 I think the invisibility helped me a lot too in those situations.
 
-4059
+4057
 04:21:27,080 --> 04:21:28,240
 Chad would not call that successful.
 
-4060
+4058
 04:21:29,020 --> 04:21:30,060
 Ah, that's fine.
 
-4061
+4059
 04:21:30,920 --> 04:21:33,340
 All that matters is what I call successful, right?
 
-4062
+4060
 04:21:35,860 --> 04:21:38,260
 At some point, I'll reach the levels of Chad.
 
-4063
+4061
 04:21:42,610 --> 04:21:45,430
 I have yet to attain this godly knowledge though.
 
-4064
+4062
 04:21:49,150 --> 04:21:50,730
 You don't know the pain you caused us?
 
-4065
+4063
 04:21:52,270 --> 04:22:00,430
 I honestly, I get a sick satisfaction knowing that maybe some people will get mad over certain way I do things.
 
-4066
+4064
 04:22:03,170 --> 04:22:05,010
 It's not schadenfreude or anything.
 
-4067
+4065
 04:22:05,150 --> 04:22:05,570
 I don't know.
 
-4068
+4066
 04:22:05,690 --> 04:22:07,690
 It's just kind of hilarious, you know.
 
-4069
+4067
 04:22:14,800 --> 04:22:20,340
 Your vibe based spell experimentation is exquisite and then a burnt stove emoji.
 
-4070
+4068
 04:22:22,300 --> 04:22:24,140
 Honestly, I like the vibes.
 
-4071
+4069
 04:22:24,440 --> 04:22:25,100
 The vibes are good.
 
-4072
+4070
 04:22:31,110 --> 04:22:33,590
 That one run with infinite circle of vigors was pretty good.
 
-4073
+4071
 04:22:33,810 --> 04:22:33,970
 Yeah.
 
-4074
+4072
 04:22:34,910 --> 04:22:36,450
 That's what I really wanted to find.
 
-4075
+4073
 04:22:36,970 --> 04:22:37,650
 Circle of vigor.
 
-4076
+4074
 04:22:40,630 --> 04:22:41,910
 That is the ultimate healing.
 
-4077
+4075
 04:22:42,090 --> 04:22:44,230
 And I had it on a black hole too.
 
-4078
+4076
 04:22:44,930 --> 04:22:47,330
 The perfect setup for what I was doing that time.
 
-4079
+4077
 04:22:47,890 --> 04:22:48,910
 I was going to the east.
 
-4080
+4078
 04:22:50,090 --> 04:22:52,390
 And you take damage going through all that cursed rock.
 
-4081
+4079
 04:22:52,650 --> 04:22:56,350
 But that black hole plus healing combo kept me at full health at all times.
 
-4082
+4080
 04:23:00,420 --> 04:23:03,560
 Chad thinks anything short of the precise optimal game is not successful.
 
-4083
+4081
 04:23:04,440 --> 04:23:05,120
 I guess so.
 
-4084
+4082
 04:23:08,860 --> 04:23:10,000
 Chad is an amalgamation.
 
-4085
+4083
 04:23:10,380 --> 04:23:11,740
 There are probably people that know less than you.
 
-4086
+4084
 04:23:11,840 --> 04:23:13,080
 I mean, yeah, it's always a balance.
 
-4087
+4085
 04:23:14,420 --> 04:23:18,240
 You know, there's people in the camp that have probably never played this game watching right now.
 
-4088
+4086
 04:23:18,600 --> 04:23:19,040
 Maybe, who knows?
 
-4089
+4087
 04:23:19,940 --> 04:23:20,920
 And then there's the experts.
 
-4090
+4088
 04:23:22,640 --> 04:23:23,620
 At one point, I had...
 
-4091
+4089
 04:23:24,860 --> 04:23:26,360
 I actually forgot his name now.
 
-4092
+4090
 04:23:27,700 --> 04:23:27,800
 Fury.
 
-4093
+4091
 04:23:28,560 --> 04:23:28,840
 Something.
 
-4094
+4092
 04:23:30,240 --> 04:23:30,900
 Fury slam.
 
-4095
+4093
 04:23:31,580 --> 04:23:35,080
 He was in here and he's like a neuter expert, right?
 
-4096
+4094
 04:23:35,540 --> 04:23:37,200
 And then there were people that had never played the game.
 
-4097
+4095
 04:23:37,820 --> 04:23:38,940
 So it's from all camps.
 
-4098
+4096
 04:23:39,960 --> 04:23:41,840
 So you're right in saying that it's an amalgamation.
 
-4099
+4097
 04:23:42,520 --> 04:23:43,280
 It's a bit of everything.
 
-4100
+4098
 04:23:45,320 --> 04:23:46,060
 Fury forged.
 
-4101
+4099
 04:23:46,320 --> 04:23:46,600
 That's right.
 
-4102
+4100
 04:23:46,720 --> 04:23:46,880
 Yeah.
 
-4103
+4101
 04:23:47,720 --> 04:23:48,600
 Fury forged.
 
-4104
+4102
 04:23:52,390 --> 04:23:54,590
 Is it still blind since you watched the video on music notes?
 
-4105
+4103
 04:23:56,490 --> 04:23:57,290
 I guess so.
 
-4106
+4104
 04:23:57,770 --> 04:23:59,550
 I mean, it's like outside of the game knowledge, right?
 
-4107
+4105
 04:24:02,970 --> 04:24:11,490
 The only way to truly play games blind is to be... is to start a game right after you're born when you're a empty tabula rasa, you know?
 
-4108
+4106
 04:24:12,770 --> 04:24:14,070
 I don't know how to say that in English.
 
-4109
+4107
 04:24:14,630 --> 04:24:17,110
 An empty plate, empty tablet, actually.
 
-4110
+4108
 04:24:31,280 --> 04:24:32,460
 No, I came and the stream is ending.
 
-4111
+4109
 04:24:32,620 --> 04:24:33,360
 Hope you had a fun today.
 
-4112
+4110
 04:24:33,500 --> 04:24:36,380
 Dude, I had so much fun because I didn't die.
 
-4113
+4111
 04:24:37,160 --> 04:24:38,320
 I nailed it today.
 
-4114
+4112
 04:24:38,580 --> 04:24:40,500
 Well, by my standards.
 
-4115
+4113
 04:24:42,280 --> 04:24:43,400
 I had a lot of fun.
 
-4116
+4114
 04:24:47,150 --> 04:24:49,930
 Snake Gregory also watched you and some other noises streamers too.
 
-4117
+4115
 04:24:50,070 --> 04:24:53,490
 Yeah, actually, I remember rating him a couple of times and he also rated my stream.
 
-4118
+4116
 04:24:55,790 --> 04:24:56,770
 Dunk or slam.
 
-4119
+4117
 04:24:57,010 --> 04:24:57,710
 That's right.
 
-4120
+4118
 04:24:58,630 --> 04:25:01,070
 Yeah, there are some real noise to experts out there.
 
-4121
+4119
 04:25:07,420 --> 04:25:09,100
 Newborns are called empty tablets.
 
-4122
+4120
 04:25:10,000 --> 04:25:10,940
 Yeah, you know what I mean.
 
-4123
+4121
 04:25:12,840 --> 04:25:13,480
 Tabula rasa.
 
-4124
+4122
 04:25:13,500 --> 04:25:14,540
 Haven't you heard that expression?
 
-4125
+4123
 04:25:14,820 --> 04:25:15,180
 Blank slate.
 
-4126
+4124
 04:25:15,420 --> 04:25:15,660
 That's it.
 
-4127
+4125
 04:25:15,880 --> 04:25:16,240
 Blank slate.
 
-4128
+4126
 04:25:17,280 --> 04:25:18,400
 Thoughts on the Poland man.
 
-4129
+4127
 04:25:19,460 --> 04:25:21,460
 Poland is killing me in real life and in games.
 
-4130
+4128
 04:25:22,700 --> 04:25:24,320
 Confirmed worst enemy of all time.
 
-4131
+4129
 04:25:27,300 --> 04:25:29,240
 Did you get a chance to look at the emotes I post?
 
-4132
+4130
 04:25:29,240 --> 04:25:29,800
 Actually, I didn't.
 
-4133
+4131
 04:25:29,900 --> 04:25:31,040
 Let me do that now.
 
-4134
+4132
 04:25:34,600 --> 04:25:35,100
 Let's see here.
 
-4135
+4133
 04:25:37,020 --> 04:25:38,740
 They're all 7 TV emotes, right?
 
-4136
+4134
 04:25:45,430 --> 04:25:50,250
 There is actually a way to add a bunch at the same time, I think, on 7 TV.
 
-4137
+4135
 04:25:53,700 --> 04:25:55,940
 Oh yeah, I already like them.
 
-4138
+4136
 04:25:58,020 --> 04:25:59,000
 The first one is amazing.
 
-4139
+4137
 04:26:01,380 --> 04:26:03,720
 Is there a... Guys, is there a way to quickly add emotes here?
 
-4140
+4138
 04:26:04,360 --> 04:26:06,360
 Or do I have to go on 7 TV and do things?
 
-4141
+4139
 04:26:09,240 --> 04:26:10,080
 Maybe you don't know that.
 
-4142
+4140
 04:26:10,260 --> 04:26:10,740
 I don't know.
 
-4143
+4141
 04:26:15,860 --> 04:26:17,020
 Add emotes.
 
-4144
+4142
 04:26:20,150 --> 04:26:21,630
 Well, I'm gonna add them for next time.
 
-4145
+4143
 04:26:22,830 --> 04:26:23,270
 Count on it.
 
-4146
+4144
 04:26:23,770 --> 04:26:27,710
 Unless there's something that, of course, breaks a rule or something.
 
-4147
+4145
 04:26:28,910 --> 04:26:30,090
 Like something sexual or something.
 
-4148
+4146
 04:26:30,170 --> 04:26:31,710
 I don't think there is, but you know, just saying.
 
-4149
+4147
 04:26:33,250 --> 04:26:35,450
 I heard Poland and was a bit confused.
 
-4150
+4148
 04:26:36,790 --> 04:26:37,910
 Yeah, it's all in Poland.
 
-4151
+4149
 04:26:38,890 --> 04:26:39,650
 Am I saying that right, Poland?
 
-4152
+4150
 04:26:43,350 --> 04:26:45,210
 Doesn't Poland want to be collected and spread?
 
-4153
+4151
 04:26:45,390 --> 04:26:46,530
 So why does it try to kill us?
 
-4154
+4152
 04:26:46,630 --> 04:26:47,090
 Is it stupid?
 
-4155
+4153
 04:26:49,570 --> 04:26:51,410
 Frank is asking the real questions here.
 
-4156
+4154
 04:26:54,030 --> 04:26:56,490
 There isn't about to overcook emote I saw today.
 
-4157
+4155
 04:26:56,570 --> 04:26:56,690
 Really?
 
-4158
+4156
 04:26:57,030 --> 04:26:57,750
 Which one is that?
 
-4159
+4157
 04:27:00,820 --> 04:27:02,360
 Time to watch the Stanley Parable video.
 
-4160
+4158
 04:27:02,500 --> 04:27:03,720
 Yeah, enjoy it.
 
-4161
+4159
 04:27:04,220 --> 04:27:05,100
 That game is amazing.
 
-4162
+4160
 04:27:05,700 --> 04:27:07,040
 I'm having a blast with it.
 
-4163
+4161
 04:27:07,460 --> 04:27:09,380
 But I'm also constantly mind fucked.
 
-4164
+4162
 04:27:12,720 --> 04:27:15,580
 And the crazy thing is, it's like the game can read my mind.
 
-4165
+4163
 04:27:20,760 --> 04:27:24,960
 Have you made a rate message that explains why you drop us off and leave quickly?
 
-4166
+4164
 04:27:27,440 --> 04:27:28,680
 I don't think I have.
 
-4167
+4165
 04:27:28,800 --> 04:27:29,880
 I didn't even know I could do that.
 
-4168
+4166
 04:27:30,340 --> 04:27:31,400
 Can I make a rate message?
 
-4169
+4167
 04:27:33,840 --> 04:27:34,240
 What?
 
-4170
+4168
 04:27:36,900 --> 04:27:37,700
 Is that a thing?
 
-4171
+4169
 04:27:40,000 --> 04:27:40,960
 That's news to me.
 
-4172
+4170
 04:27:45,890 --> 04:27:49,230
 I should finally play Stanley Parable myself now before watching it.
 
-4173
+4171
 04:27:49,250 --> 04:27:49,690
 Yeah, you should.
 
-4174
+4172
 04:27:49,690 --> 04:27:50,630
 It's really fun.
 
-4175
+4173
 04:27:52,150 --> 04:27:53,790
 I recommend it.
 
-4176
+4174
 04:28:00,570 --> 04:28:01,270
 Been a while.
 
-4177
+4175
 04:28:03,530 --> 04:28:05,310
 Well, something to copy and paste.
 
-4178
+4176
 04:28:06,650 --> 04:28:08,030
 Oh, I see what you mean.
 
-4179
+4177
 04:28:13,480 --> 04:28:15,980
 Is it because the people are expecting me to be there?
 
-4180
+4178
 04:28:29,280 --> 04:28:30,340
 I'm actually not sure.
 
-4181
+4179
 04:28:33,270 --> 04:28:34,010
 I mean, we can try.
 
-4182
+4180
 04:28:42,700 --> 04:28:45,720
 I mean, I usually just rate a channel and then that's it.
 
-4183
+4181
 04:28:45,880 --> 04:28:48,280
 You know, people expect at least a message.
 
-4184
+4182
 04:28:48,460 --> 04:28:49,120
 Oh, okay.
 
-4185
+4183
 04:28:51,160 --> 04:28:52,040
 What should I say?
 
-4186
+4184
 04:28:54,240 --> 04:28:54,940
 Oh, really?
 
-4187
+4185
 04:28:56,280 --> 04:28:59,760
 Oh, I can just say like, okay, so I rated you, but I'm not actually reading chat.
 
-4188
+4186
 04:29:00,380 --> 04:29:04,540
 So yeah, have fun.
 
-4189
+4187
 04:29:04,840 --> 04:29:05,920
 You know, stuff like that.
 
-4190
+4188
 04:29:06,600 --> 04:29:07,560
 Okay, good stuff.
 
-4191
+4189
 04:29:07,780 --> 04:29:09,280
 Thanks actually for saying that to me.
 
-4192
+4190
 04:29:10,500 --> 04:29:10,980
 Ah, okay.
 
-4193
+4191
 04:29:12,320 --> 04:29:13,200
 Thanks for saying that.
 
-4194
+4192
 04:29:13,380 --> 04:29:14,720
 Babbet Raven Warrior and Ducky Bird.
 
-4195
+4193
 04:29:16,020 --> 04:29:17,000
 That's actually good to know.
 
-4196
+4194
 04:29:17,380 --> 04:29:18,400
 I'm gonna do that now then.
 
-4197
+4195
 04:29:18,840 --> 04:29:19,700
 I'm gonna end here anyway.
 
-4198
+4196
 04:29:19,960 --> 04:29:21,140
 Guys, thank you so much for watching.
 
-4199
+4197
 04:29:21,380 --> 04:29:24,140
 And I want to thank, of course, Mindscent.
 
-4200
+4198
 04:29:24,780 --> 04:29:26,600
 You subscribed for three months at tier one.
 
-4201
+4199
 04:29:27,120 --> 04:29:28,140
 That's four hours ago, though.
 
-4202
+4200
 04:29:28,980 --> 04:29:30,960
 Probably not here anymore, but thank you anyway.
 
-4203
+4201
 04:29:31,740 --> 04:29:34,600
 And a cat marionette an hour ago.
 
-4204
+4202
 04:29:34,740 --> 04:29:36,560
 Thank you for subscribing for a single month.
 
-4205
+4203
 04:29:37,060 --> 04:29:37,760
 I appreciate it.
 
-4206
+4204
 04:29:38,480 --> 04:29:38,860
 Mindscent!
 
-4207
+4205
 04:29:39,120 --> 04:29:39,580
 There you are.
 
-4208
+4206
 04:29:40,440 --> 04:29:41,160
 So you are here.
 
-4209
+4207
 04:29:42,880 --> 04:29:43,860
 Good to see you.
 
-4210
+4208
 04:29:44,200 --> 04:29:44,740
 Thank you, man.
 
-4211
+4209
 04:29:46,020 --> 04:29:47,860
 I'm gonna rate someone and let's, I'm gonna send a message.
 
-4212
+4210
 04:29:48,200 --> 04:29:48,200
 Okay.
 
-4213
+4211
 04:29:50,560 --> 04:29:52,600
 Let's see who's, of course, it's gotta be...
 
-4214
+4212
 04:29:57,500 --> 04:30:05,420
 Guys, one of my all-time favorite or like dreams would be to rate someone like day nine and have him be like, acknowledge me, you know?
 
-4215
+4213
 04:30:06,500 --> 04:30:07,620
 But I think he's too big.
 
-4216
+4214
 04:30:08,660 --> 04:30:09,540
 We're gonna wait a bit.
 
-4217
+4215
 04:30:12,100 --> 04:30:13,920
 I'm gonna rate same category.
 
-4218
+4216
 04:30:14,160 --> 04:30:15,860
 Let's see who's dreaming neuter.
 
-4219
+4217
 04:30:19,120 --> 04:30:21,700
 Someone first time playing grass urine.
 
-4220
+4218
 04:30:23,160 --> 04:30:24,300
 Let's go for it.
 
-4221
+4219
 04:30:28,860 --> 04:30:31,820
 I'm gonna send a message in their chat as well, letting them know.
 
-4222
+4220
 04:30:33,320 --> 04:30:34,440
 Guys, thanks for watching.
 
-4223
+4221
 04:30:34,620 --> 04:30:37,880
 I'll see you in the next video slash live stream or on Discord.
 
-4224
+4222
 04:30:38,300 --> 04:30:38,780
 Have a good one.
 
-4225
+4223
 04:30:38,940 --> 04:30:39,160
 Bye bye.

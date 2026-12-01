@@ -12059,101 +12059,97 @@ Okay, there are 680 items.
 No, no, no, wait.
 
 3016
-03:42:40,100 --> 03:42:40,100
-430.
-
-3017
 03:42:42,140 --> 03:42:42,560
 430.
 
-3018
+3017
 03:42:43,740 --> 03:42:44,080
 430.
 
-3019
+3018
 03:42:45,900 --> 03:42:47,220
 That's my final prediction.
 
-3020
+3019
 03:42:52,000 --> 03:42:53,780
 Achievements would spoil it, then I'm not gonna look at achievements.
 
-3021
+3020
 03:42:54,540 --> 03:42:55,480
 We're gonna check next time.
 
-3022
+3021
 03:42:56,680 --> 03:42:57,600
 How did he get us both?
 
-3023
+3022
 03:42:58,320 --> 03:43:00,180
 Come on, it's too easy.
 
-3024
+3023
 03:43:01,120 --> 03:43:01,800
 It's too easy.
 
-3025
+3024
 03:43:02,260 --> 03:43:03,340
 All right, I'm out of here, guys.
 
-3026
+3025
 03:43:03,560 --> 03:43:03,980
 I'm gonna go.
 
-3027
+3026
 03:43:03,980 --> 03:43:05,220
 I'm gonna go chill with my cat.
 
-3028
+3027
 03:43:05,340 --> 03:43:06,040
 I'm gonna make some food.
 
-3029
+3028
 03:43:06,120 --> 03:43:08,940
 I'm gonna hang out with my cat.
 
-3030
+3029
 03:43:09,300 --> 03:43:10,220
 That's all I have.
 
-3031
+3030
 03:43:12,340 --> 03:43:16,000
 And you guys, thanks for being here watching me and chatting.
 
-3032
+3031
 03:43:16,600 --> 03:43:17,900
 It's good to talk to you.
 
-3033
+3032
 03:43:19,000 --> 03:43:21,400
 Anyway, uh, new game on the channel soon.
 
-3034
+3033
 03:43:22,040 --> 03:43:23,220
 You probably sussed it out.
 
-3035
+3034
 03:43:23,300 --> 03:43:24,800
 I was being pretty obvious with it.
 
-3036
+3035
 03:43:25,340 --> 03:43:27,340
 So yeah, so far I'm enjoying it.
 
-3037
+3036
 03:43:27,440 --> 03:43:30,560
 I think I can confidently put it up even without finishing it.
 
-3038
+3037
 03:43:31,300 --> 03:43:32,420
 This one is a banger.
 
-3039
+3038
 03:43:33,400 --> 03:43:34,620
 Yeah, I'll see ya.
 
-3040
+3039
 03:43:35,400 --> 03:43:35,680
 Bye-bye.

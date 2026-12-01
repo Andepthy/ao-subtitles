@@ -15355,9185 +15355,9181 @@ Just to be safe.
 Jim.
 
 3840
-04:05:03,150 --> 04:05:03,150
-Jim.
-
-3841
 04:05:09,510 --> 04:05:09,910
 Here.
 
-3842
+3841
 04:05:11,570 --> 04:05:18,350
 Okay, so now... Wait, are we safe that items are actually flowing in?
 
-3843
+3842
 04:05:18,550 --> 04:05:19,730
 Let me just double check here.
 
-3844
+3843
 04:05:23,250 --> 04:05:24,390
 Let's walk away a bit.
 
-3845
+3844
 04:05:24,610 --> 04:05:25,850
 Give them a chance to spawn.
 
-3846
+3845
 04:05:26,070 --> 04:05:26,610
 Here we go, here we go.
 
-3847
+3846
 04:05:28,050 --> 04:05:28,910
 Let's see what happens.
 
-3848
+3847
 04:05:30,730 --> 04:05:31,830
 Why are you not dying?
 
-3849
+3848
 04:05:34,680 --> 04:05:35,280
 Hello?
 
-3850
+3849
 04:05:37,200 --> 04:05:37,980
 What's that?
 
-3851
+3850
 04:05:38,120 --> 04:05:38,740
 What's that bullshit?
 
-3852
+3851
 04:05:55,440 --> 04:05:56,040
 Huh?
 
-3853
+3852
 04:05:57,780 --> 04:05:58,380
 Wait.
 
-3854
+3853
 04:06:00,580 --> 04:06:02,120
 I don't know what's happening here.
 
-3855
+3854
 04:06:09,020 --> 04:06:09,300
 Items?
 
-3856
+3855
 04:06:12,200 --> 04:06:13,080
 They're falling down!
 
-3857
+3856
 04:06:13,660 --> 04:06:14,920
 Good, okay, okay, that works.
 
-3858
+3857
 04:06:15,040 --> 04:06:15,680
 That's all I need to know.
 
-3859
+3858
 04:06:16,180 --> 04:06:17,340
 So now we can cover this up.
 
-3860
+3859
 04:06:26,140 --> 04:06:26,600
 Oh, shit.
 
-3861
+3860
 04:06:27,000 --> 04:06:28,420
 Let me just make sure.
 
-3862
+3861
 04:06:29,120 --> 04:06:30,620
 Oh, wait, wait, wait, wait, wait, wait, wait.
 
-3863
+3862
 04:06:30,780 --> 04:06:31,660
 Play it safe, play it safe.
 
-3864
+3863
 04:06:38,250 --> 04:06:38,730
 Go!
 
-3865
+3864
 04:06:41,330 --> 04:06:42,130
 There we are.
 
-3866
+3865
 04:06:43,990 --> 04:06:45,770
 Why didn't I just enter via down here?
 
-3867
+3866
 04:06:46,130 --> 04:06:51,630
 I should... Well, didn't think about that.
 
-3868
+3867
 04:06:55,410 --> 04:06:56,790
 That would have been a little easier.
 
-3869
+3868
 04:06:57,330 --> 04:06:58,190
 I admit it.
 
-3870
+3869
 04:07:02,960 --> 04:07:04,780
 Now, how am I going to do this in a nice way?
 
-3871
+3870
 04:07:06,180 --> 04:07:07,200
 Do I cover it?
 
-3872
+3871
 04:07:08,320 --> 04:07:08,960
 With dirt?
 
-3873
+3872
 04:07:09,180 --> 04:07:09,680
 I think I do.
 
-3874
+3873
 04:07:11,660 --> 04:07:12,660
 I think it's dirt time.
 
-3875
+3874
 04:07:14,300 --> 04:07:17,580
 Even though the plan was to have an aqueduct, but, you know, it's fine.
 
-3876
+3875
 04:07:18,760 --> 04:07:20,460
 Don't need that many aqueducts visible.
 
-3877
+3876
 04:07:22,580 --> 04:07:24,180
 After a while, they don't become special, right?
 
-3878
+3877
 04:07:24,200 --> 04:07:25,060
 If you have too many of them.
 
-3879
+3878
 04:07:25,560 --> 04:07:26,520
 They lose their meaning.
 
-3880
+3879
 04:07:28,280 --> 04:07:28,980
 What was I doing?
 
-3881
+3880
 04:07:29,200 --> 04:07:29,560
 Oh, yeah, dirt.
 
-3882
+3881
 04:07:32,100 --> 04:07:33,120
 Give me a bunch of that.
 
-3883
+3882
 04:07:36,820 --> 04:07:38,280
 Let's go out the normal way now.
 
-3884
+3883
 04:07:47,240 --> 04:07:47,680
 Here.
 
-3885
+3884
 04:08:01,400 --> 04:08:02,160
 Oh, crap.
 
-3886
+3885
 04:08:04,440 --> 04:08:07,840
 Uh... Let me think.
 
-3887
+3886
 04:08:09,440 --> 04:08:10,820
 Maybe I go down here.
 
-3888
+3887
 04:08:12,520 --> 04:08:13,120
 Instead.
 
-3889
+3888
 04:08:22,660 --> 04:08:23,560
 Like that.
 
-3890
+3889
 04:08:23,920 --> 04:08:26,340
 Item's gonna fall down, straight into the next one.
 
-3891
+3890
 04:08:38,020 --> 04:08:38,840
 I'll leave it there.
 
-3892
+3891
 04:08:43,600 --> 04:08:45,320
 Oh, exactly the amount!
 
-3893
+3892
 04:08:45,520 --> 04:08:45,680
 Look!
 
-3894
+3893
 04:08:46,540 --> 04:08:47,440
 That's glorious!
 
-3895
+3894
 04:08:49,420 --> 04:08:53,520
 Now, to make sure that it's very clear that this is a drop flow...
 
-3896
+3895
 04:09:03,100 --> 04:09:07,840
 We do not need... Ah, this is fine.
 
-3897
+3896
 04:09:10,480 --> 04:09:11,780
 Just want to cover this up.
 
-3898
+3897
 04:09:13,580 --> 04:09:14,360
 Like that.
 
-3899
+3898
 04:09:17,660 --> 04:09:21,760
 Okay, drop flow needs to be identified here.
 
-3900
+3899
 04:09:22,900 --> 04:09:24,440
 I guess with grates.
 
-3901
+3900
 04:09:27,800 --> 04:09:29,420
 Yeah, let's use grates for that.
 
-3902
+3901
 04:09:39,180 --> 04:09:42,120
 Shit, where's my... Oh no.
 
-3903
+3902
 04:09:42,600 --> 04:09:44,000
 I used them all, I think.
 
-3904
+3903
 04:09:50,420 --> 04:09:52,120
 It's a little scuffed, but it's okay.
 
-3905
+3904
 04:09:57,160 --> 04:09:58,060
 And then you go.
 
-3906
+3905
 04:09:59,960 --> 04:10:00,360
 Whatever.
 
-3907
+3906
 04:10:15,540 --> 04:10:18,120
 Man, the roof is terrible right now.
 
-3908
+3907
 04:10:29,640 --> 04:10:30,580
 That should do it.
 
-3909
+3908
 04:10:31,820 --> 04:10:33,480
 Gonna extend these one more.
 
-3910
+3909
 04:10:37,960 --> 04:10:38,740
 Like that.
 
-3911
+3910
 04:10:40,360 --> 04:10:43,480
 And that indicates a drop flow right here.
 
-3912
+3911
 04:10:47,700 --> 04:10:49,380
 We can even cover it a little bit.
 
-3913
+3912
 04:10:52,640 --> 04:10:53,340
 No, we can't.
 
-3914
+3913
 04:10:53,520 --> 04:10:54,300
 I don't have enough.
 
-3915
+3914
 04:10:57,540 --> 04:10:58,240
 That's good, though.
 
-3916
+3915
 04:10:58,380 --> 04:10:58,820
 I like.
 
-3917
+3916
 04:11:00,240 --> 04:11:02,680
 That's gonna fall into here, which is... Oh, wait a minute.
 
-3918
+3917
 04:11:04,860 --> 04:11:05,640
 Yeah, yeah, yeah.
 
-3919
+3918
 04:11:05,700 --> 04:11:06,280
 Exactly, exactly.
 
-3920
+3919
 04:11:06,400 --> 04:11:07,220
 So everything falls in here.
 
-3921
+3920
 04:11:07,300 --> 04:11:07,660
 That's good.
 
-3922
+3921
 04:11:09,420 --> 04:11:10,580
 And that's perfect.
 
-3923
+3922
 04:11:11,400 --> 04:11:14,560
 Everything except the blasting powder.
 
-3924
+3923
 04:11:14,860 --> 04:11:16,140
 How incredible is that?
 
-3925
+3924
 04:11:19,130 --> 04:11:20,690
 You can't tell me this is not cool.
 
-3926
+3925
 04:11:21,810 --> 04:11:22,950
 I think it's so cool.
 
-3927
+3926
 04:11:25,050 --> 04:11:26,670
 All this gets removed now.
 
-3928
+3927
 04:11:27,850 --> 04:11:28,810
 We clean it up.
 
-3929
+3928
 04:11:31,370 --> 04:11:32,610
 Look at all this crap.
 
-3930
+3929
 04:11:34,250 --> 04:11:35,410
 Oh shit, that's very full.
 
-3931
+3930
 04:11:35,550 --> 04:11:36,750
 Let's just bring you to the end.
 
-3932
+3931
 04:11:37,890 --> 04:11:38,990
 Off you go, little buddy.
 
-3933
+3932
 04:11:40,090 --> 04:11:41,510
 Oh, no, no, stay there, stay there.
 
-3934
+3933
 04:11:42,030 --> 04:11:42,390
 Shit.
 
-3935
+3934
 04:11:48,090 --> 04:11:49,490
 My inventory is a disgrace.
 
-3936
+3935
 04:11:52,410 --> 04:11:54,710
 Don't even have a shulker with me.
 
-3937
+3936
 04:11:59,050 --> 04:11:59,630
 Wow.
 
-3938
+3937
 04:12:05,470 --> 04:12:07,230
 This needs to be filled up again.
 
-3939
+3938
 04:12:09,510 --> 04:12:10,650
 What a mess.
 
-3940
+3939
 04:12:16,030 --> 04:12:17,190
 I'm taking care of that now.
 
-3941
+3940
 04:12:25,070 --> 04:12:26,070
 Rotten flesh?
 
-3942
+3941
 04:12:26,370 --> 04:12:27,710
 I think that is being sorted.
 
-3943
+3942
 04:12:29,090 --> 04:12:29,930
 So is that.
 
-3944
+3943
 04:12:31,850 --> 04:12:32,890
 So are hoppers.
 
-3945
+3944
 04:12:36,250 --> 04:12:37,070
 That one.
 
-3946
+3945
 04:12:38,630 --> 04:12:40,010
 That one, this one.
 
-3947
+3946
 04:12:41,890 --> 04:12:42,750
 That one too.
 
-3948
+3947
 04:12:43,410 --> 04:12:44,090
 Not that one!
 
-3949
+3948
 04:12:44,470 --> 04:12:45,290
 Jesus Christ.
 
-3950
+3949
 04:12:46,850 --> 04:12:48,290
 I want to keep some of these at home.
 
-3951
+3950
 04:12:48,790 --> 04:12:49,310
 Powered rails.
 
-3952
+3951
 04:12:51,210 --> 04:12:52,270
 Not the blue ice.
 
-3953
+3952
 04:12:54,290 --> 04:12:55,050
 Granite, maybe.
 
-3954
+3953
 04:12:55,370 --> 04:12:56,270
 Stone, I think.
 
-3955
+3954
 04:12:56,530 --> 04:12:57,610
 But let's not bring that in.
 
-3956
+3955
 04:12:59,670 --> 04:13:00,870
 Rails, I don't think so.
 
-3957
+3956
 04:13:01,210 --> 04:13:02,290
 But let's just test.
 
-3958
+3957
 04:13:10,220 --> 04:13:10,780
 What's all this?
 
-3959
+3958
 04:13:10,860 --> 04:13:12,080
 Oh, it's all the thingies.
 
-3960
+3959
 04:13:13,040 --> 04:13:15,780
 Now, I probably should go fill up the machine now with all this.
 
-3961
+3960
 04:13:16,840 --> 04:13:18,880
 Because we know none of these are being sorted, right?
 
-3962
+3961
 04:13:20,760 --> 04:13:22,220
 Let's take out the duplicates at least.
 
-3963
+3962
 04:13:31,620 --> 04:13:32,720
 Waxed block of copper.
 
-3964
+3963
 04:13:36,360 --> 04:13:37,240
 Waxed copper bulb.
 
-3965
+3964
 04:13:41,320 --> 04:13:43,120
 Weathered copper trapdoor.
 
-3966
+3965
 04:13:47,440 --> 04:13:48,680
 Duplicate... that's a duplicate.
 
-3967
+3966
 04:13:49,840 --> 04:13:50,540
 Duplicate.
 
-3968
+3967
 04:13:52,560 --> 04:13:54,580
 Waxed weathered copper bulb.
 
-3969
+3968
 04:13:55,680 --> 04:14:01,320
 Waxed oxidized... man, this naming scheme is... frying my brain.
 
-3970
+3969
 04:14:04,640 --> 04:14:06,760
 Waxed oxidized cut copper slab.
 
-3971
+3970
 04:14:07,300 --> 04:14:09,040
 That's the same, so get rid of that.
 
-3972
+3971
 04:14:13,790 --> 04:14:15,250
 Okay, we can put this shit in here now.
 
-3973
+3972
 04:14:20,830 --> 04:14:23,470
 Wait, this one's full, so something's definitely backed up somewhere.
 
-3974
+3973
 04:14:25,130 --> 04:14:25,490
 Yep.
 
-3975
+3974
 04:14:41,750 --> 04:14:42,790
 Ah, deep slate.
 
-3976
+3975
 04:14:44,370 --> 04:14:45,350
 I'm so scared.
 
-3977
+3976
 04:14:48,310 --> 04:14:56,970
 I know I'm a little bit all over the place right now with what I'm doing.
 
-3978
+3977
 04:14:57,690 --> 04:14:59,830
 But in my brain, it makes sense, okay?
 
-3979
+3978
 04:15:00,870 --> 04:15:04,390
 There's a meaning with the madness.
 
-3980
+3979
 04:15:05,210 --> 04:15:06,570
 Or whatever the saying is.
 
-3981
+3980
 04:15:10,240 --> 04:15:11,520
 This one is uranium.
 
-3982
+3981
 04:15:13,760 --> 04:15:14,300
 Wait, what?
 
-3983
+3982
 04:15:16,300 --> 04:15:18,020
 Oh, I even have stuff here.
 
-3984
+3983
 04:15:18,100 --> 04:15:18,420
 Oh my god.
 
-3985
+3984
 04:15:34,420 --> 04:15:35,960
 Gunpowder should be going in here.
 
-3986
+3985
 04:15:36,060 --> 04:15:36,520
 That should work.
 
-3987
+3986
 04:15:38,320 --> 04:15:39,360
 So is raw chicken.
 
-3988
+3987
 04:15:42,140 --> 04:15:43,720
 This one is here.
 
-3989
+3988
 04:15:47,340 --> 04:15:49,200
 Oh, wow, wow, wow, wow, wow.
 
-3990
+3989
 04:15:49,400 --> 04:15:50,060
 Let me think.
 
-3991
+3990
 04:15:50,720 --> 04:15:51,740
 That goes in there.
 
-3992
+3991
 04:15:54,960 --> 04:15:55,440
 Uranium.
 
-3993
+3992
 04:16:01,860 --> 04:16:03,680
 Fuck out of the way, Donovan.
 
-3994
+3993
 04:16:04,960 --> 04:16:06,740
 You're blocking me.
 
-3995
+3994
 04:16:18,100 --> 04:16:19,300
 Here you go.
 
-3996
+3995
 04:16:20,080 --> 04:16:20,980
 That one.
 
-3997
+3996
 04:16:21,840 --> 04:16:22,460
 Farming.
 
-3998
+3997
 04:16:23,140 --> 04:16:24,680
 Spruce sapling?
 
-3999
+3998
 04:16:26,560 --> 04:16:28,700
 Um... Bones, or drops?
 
-4000
+3999
 04:16:33,540 --> 04:16:41,080
 The reason I'm manually sorting right now is because I'm not 100% sure about everything that is being sorted, so I'm just, you know, doing it this way.
 
-4001
+4000
 04:16:42,660 --> 04:16:43,740
 We're almost there, though.
 
-4002
+4001
 04:16:45,880 --> 04:16:47,280
 These two are for sure being sorted.
 
-4003
+4002
 04:16:49,200 --> 04:16:49,880
 So is that.
 
-4004
+4003
 04:16:50,980 --> 04:16:57,940
 The button, though, um... I was gonna say redstone, but running out of spots, so maybe in here instead.
 
-4005
+4004
 04:16:59,780 --> 04:17:00,820
 Nah, that is redstone.
 
-4006
+4005
 04:17:01,520 --> 04:17:02,500
 It's the Redstone thing.
 
-4007
+4006
 04:17:02,700 --> 04:17:03,860
 Like, there's no other use for that.
 
-4008
+4007
 04:17:08,260 --> 04:17:09,300
 The rest is looking good.
 
-4009
+4008
 04:17:11,280 --> 04:17:11,980
 Alright, cool.
 
-4010
+4009
 04:17:12,060 --> 04:17:13,760
 That was a good little clean-up session there.
 
-4011
+4010
 04:17:15,440 --> 04:17:16,760
 Why did I come back here again?
 
-4012
+4011
 04:17:18,020 --> 04:17:22,000
 We did all that... Oh, right, I was cleaning up the Orphan Crusher.
 
-4013
+4012
 04:17:22,920 --> 04:17:25,900
 So, the Orphan Crusher, we needed stone for that.
 
-4014
+4013
 04:17:27,900 --> 04:17:28,720
 A lot of it.
 
-4015
+4014
 04:17:30,180 --> 04:17:30,900
 Normal stone.
 
-4016
+4015
 04:17:33,220 --> 04:17:34,560
 Or even this, it doesn't matter.
 
-4017
+4016
 04:17:46,640 --> 04:17:47,820
 And decide whatever.
 
-4018
+4017
 04:17:49,060 --> 04:17:49,760
 That's fine.
 
-4019
+4018
 04:17:50,960 --> 04:17:52,180
 I do not have enough, though.
 
-4020
+4019
 04:17:55,040 --> 04:17:57,120
 Then I also needed something else for that.
 
-4021
+4020
 04:17:57,280 --> 04:17:57,800
 What was it?
 
-4022
+4021
 04:17:59,020 --> 04:18:00,420
 I think probably just more stone.
 
-4023
+4022
 04:18:02,380 --> 04:18:05,100
 It sounds crazy, but I think I may need to cook more cobblestone.
 
-4024
+4023
 04:18:14,220 --> 04:18:14,580
 Yeah.
 
-4025
+4024
 04:18:14,580 --> 04:18:15,560
 Let's cook some of this.
 
-4026
+4025
 04:18:17,580 --> 04:18:19,920
 May as well get the furnaces running, right?
 
-4027
+4026
 04:18:23,820 --> 04:18:27,400
 We're also going to need a lot more stone later for the foundation here.
 
-4028
+4027
 04:18:27,580 --> 04:18:29,200
 We're not done underneath.
 
-4029
+4028
 04:18:29,380 --> 04:18:30,380
 And also the roof.
 
-4030
+4029
 04:18:31,840 --> 04:18:32,740
 Things need to happen.
 
-4031
+4030
 04:18:35,520 --> 04:18:36,760
 Not all of the cobblestone, though.
 
-4032
+4031
 04:18:36,840 --> 04:18:37,560
 We're going to leave some of it.
 
-4033
+4032
 04:18:41,990 --> 04:18:43,350
 Let me grab normal stone.
 
-4034
+4033
 04:18:45,310 --> 04:18:47,070
 That should probably be enough.
 
-4035
+4034
 04:18:49,390 --> 04:18:50,830
 Oh yeah, I remembered now.
 
-4036
+4035
 04:18:51,090 --> 04:18:52,830
 I needed to empty the goddamn minecart.
 
-4037
+4036
 04:18:54,330 --> 04:18:56,530
 That's why I even... Ah, shit.
 
-4038
+4037
 04:18:56,850 --> 04:18:57,310
 Give me that one.
 
-4039
+4038
 04:18:59,690 --> 04:19:01,910
 The stuff in the minecart goes in the shulker.
 
-4040
+4039
 04:19:12,020 --> 04:19:13,080
 Oh, it's down here.
 
-4041
+4040
 04:19:19,180 --> 04:19:19,940
 Wait, what?
 
-4042
+4041
 04:19:36,400 --> 04:19:37,020
 Nice.
 
-4043
+4042
 04:19:44,740 --> 04:19:45,540
 That's it.
 
-4044
+4043
 04:19:46,160 --> 04:19:46,880
 I think.
 
-4045
+4044
 04:19:51,780 --> 04:19:52,760
 This one's empty.
 
-4046
+4045
 04:19:53,260 --> 04:19:54,540
 Get rid of it!
 
-4047
+4046
 04:19:54,860 --> 04:19:55,580
 There we go.
 
-4048
+4047
 04:20:00,160 --> 04:20:02,100
 Time to clean up this mess.
 
-4049
+4048
 04:20:08,080 --> 04:20:10,220
 I start from the top and work my way down, I think.
 
-4050
+4049
 04:20:12,460 --> 04:20:13,460
 Actually, it doesn't matter.
 
-4051
+4050
 04:20:15,180 --> 04:20:16,040
 Let's start from the bottom.
 
-4052
+4051
 04:20:30,790 --> 04:20:35,210
 I somehow knew at the time when I was doing this flow here that it was something temporary.
 
-4053
+4052
 04:20:35,430 --> 04:20:36,630
 It was really ugly.
 
-4054
+4053
 04:20:37,030 --> 04:20:38,090
 I do admit that.
 
-4055
+4054
 04:20:41,890 --> 04:20:44,730
 I know I'm podcasting right now, but it's by design.
 
-4056
+4055
 04:21:22,260 --> 04:21:23,160
 Oh, we're doing a drop.
 
-4057
+4056
 04:21:23,280 --> 04:21:23,720
 Wait, where am I?
 
-4058
+4057
 04:21:24,240 --> 04:21:25,040
 The fuck is this?
 
-4059
+4058
 04:21:30,300 --> 04:21:30,860
 Wait, what?
 
-4060
+4059
 04:21:33,220 --> 04:21:35,840
 I guess I must have made a stone here to block things.
 
-4061
+4060
 04:21:36,080 --> 04:21:36,720
 I don't know why.
 
-4062
+4061
 04:21:36,960 --> 04:21:37,420
 Oh, what the?
 
-4063
+4062
 04:21:41,000 --> 04:21:42,100
 I'm so confused.
 
-4064
+4063
 04:21:42,720 --> 04:21:43,620
 What is happening?
 
-4065
+4064
 04:21:43,780 --> 04:21:44,240
 What is this?
 
-4066
+4065
 04:21:46,580 --> 04:21:47,260
 Where am I?
 
-4067
+4066
 04:21:47,400 --> 04:21:47,860
 What's my name?
 
-4068
+4067
 04:21:49,380 --> 04:21:50,440
 Where did I just come from?
 
-4069
+4068
 04:21:52,320 --> 04:21:53,160
 Wait, what?
 
-4070
+4069
 04:22:02,080 --> 04:22:05,100
 What are the chances that it's aligned perfectly with this?
 
-4071
+4070
 04:22:10,360 --> 04:22:11,620
 That doesn't even make any sense.
 
-4072
+4071
 04:22:14,380 --> 04:22:16,620
 What the fuck is going on?
 
-4073
+4072
 04:22:22,980 --> 04:22:26,700
 Like, I... I got a good bag up here.
 
-4074
+4073
 04:22:27,620 --> 04:22:29,080
 Throw that crap away.
 
-4075
+4074
 04:22:31,220 --> 04:22:32,680
 Where's my rockets at?
 
-4076
+4075
 04:22:33,600 --> 04:22:34,480
 Oh, I don't have any.
 
-4077
+4076
 04:22:34,560 --> 04:22:35,080
 Oh, I do, I do.
 
-4078
+4077
 04:22:36,580 --> 04:22:37,240
 There they are.
 
-4079
+4078
 04:22:41,840 --> 04:22:44,120
 Take me to the very beginning where the flow started.
 
-4080
+4079
 04:22:45,000 --> 04:22:46,360
 The origins of the flow.
 
-4081
+4080
 04:22:49,580 --> 04:22:50,600
 We start from here.
 
-4082
+4081
 04:22:55,080 --> 04:22:56,120
 We work our way down.
 
-4083
+4082
 04:23:13,960 --> 04:23:14,320
 Oh,
 
-4084
+4083
 04:23:19,880 --> 04:23:21,200
 I think I understand what's happening here now.
 
-4085
+4084
 04:23:22,700 --> 04:23:23,620
 I understand what's happening.
 
-4086
+4085
 04:23:23,920 --> 04:23:24,400
 We're fine.
 
-4087
+4086
 04:23:30,020 --> 04:23:33,440
 Yeah, it's just weird that it's aligned perfectly here, but, you know, it's what it is.
 
-4088
+4087
 04:23:40,750 --> 04:23:41,610
 And there we are.
 
-4089
+4088
 04:23:41,890 --> 04:23:42,450
 That should do it.
 
-4090
+4089
 04:23:43,610 --> 04:23:45,590
 The OG flow has been demolished.
 
-4091
+4090
 04:23:46,170 --> 04:23:47,530
 And boy does it feel good.
 
-4092
+4091
 04:23:52,750 --> 04:23:53,870
 We're gonna cover this up.
 
-4093
+4092
 04:24:11,020 --> 04:24:12,220
 You know, something like that.
 
-4094
+4093
 04:24:12,640 --> 04:24:13,260
 Seems good.
 
-4095
+4094
 04:24:15,460 --> 04:24:16,340
 Nobody will know.
 
-4096
+4095
 04:24:17,880 --> 04:24:20,700
 And then we have a little bit of a cave here, which is weird AF.
 
-4097
+4096
 04:24:21,060 --> 04:24:21,820
 Where does that lead?
 
-4098
+4097
 04:24:24,280 --> 04:24:25,220
 Just a weird cave.
 
-4099
+4098
 04:24:26,000 --> 04:24:26,700
 Leads to nowhere.
 
-4100
+4099
 04:24:27,280 --> 04:24:28,260
 I wanna fill it out.
 
-4101
+4100
 04:24:31,500 --> 04:24:32,460
 What are you gonna do about it?
 
-4102
+4101
 04:24:33,460 --> 04:24:34,820
 I love plugging these holes.
 
-4103
+4102
 04:24:43,770 --> 04:24:47,010
 This is just yet another place for enemies to become a problem.
 
-4104
+4103
 04:24:48,510 --> 04:24:49,870
 And I don't trust the lights.
 
-4105
+4104
 04:25:00,790 --> 04:25:02,810
 My base will be immaculate and clean.
 
-4106
+4105
 04:25:03,050 --> 04:25:08,010
 So when the authorities come knocking, I have nothing to be afraid of or ashamed about.
 
-4107
+4106
 04:25:08,410 --> 04:25:09,350
 Everything is in order.
 
-4108
+4107
 04:25:09,450 --> 04:25:12,070
 The papers are all done.
 
-4109
+4108
 04:25:18,210 --> 04:25:19,850
 No crime shall be committed today.
 
-4110
+4109
 04:25:39,190 --> 04:25:39,770
 And you know what?
 
-4111
+4110
 04:25:39,770 --> 04:25:41,710
 It was worth it, because we saved a couple torches, you know?
 
-4112
+4111
 04:25:41,870 --> 04:25:44,330
 We got two extra torches out of it.
 
-4113
+4112
 04:25:47,590 --> 04:25:49,170
 I'm sorry, I couldn't say that with a straight face.
 
-4114
+4113
 04:26:15,870 --> 04:26:16,770
 And here we are.
 
-4115
+4114
 04:26:18,370 --> 04:26:19,290
 That should do it.
 
-4116
+4115
 04:26:34,830 --> 04:26:35,990
 This is our base, you know?
 
-4117
+4116
 04:26:36,370 --> 04:26:37,210
 Gotta keep it nice.
 
-4118
+4117
 04:26:40,100 --> 04:26:40,820
 There you go.
 
-4119
+4118
 04:26:41,160 --> 04:26:41,960
 That one's ugly.
 
-4120
+4119
 04:26:42,880 --> 04:26:43,480
 Fix it.
 
-4121
+4120
 04:26:43,960 --> 04:26:44,920
 These ones are ugly.
 
-4122
+4121
 04:26:47,660 --> 04:26:48,240
 Fix it.
 
-4123
+4122
 04:26:50,880 --> 04:26:52,880
 Remember, this will connect to the Turbulent Garden.
 
-4124
+4123
 04:26:53,700 --> 04:26:56,140
 So all of this will have to be beautiful.
 
-4125
+4124
 04:26:58,060 --> 04:26:58,900
 Nice landscape.
 
-4126
+4125
 04:27:03,930 --> 04:27:04,950
 Okay, nice.
 
-4127
+4126
 04:27:05,610 --> 04:27:06,830
 So that's taken care of.
 
-4128
+4127
 04:27:08,250 --> 04:27:12,490
 Now we go in here, because now this is done sorting, or, you know, trying to sort.
 
-4129
+4128
 04:27:12,910 --> 04:27:14,290
 We're gonna fix the rest.
 
-4130
+4129
 04:27:16,130 --> 04:27:17,210
 Just gonna put this in there.
 
-4131
+4130
 04:27:18,790 --> 04:27:19,190
 Rail.
 
-4132
+4131
 04:27:19,890 --> 04:27:20,930
 I think I had him here.
 
-4133
+4132
 04:27:22,210 --> 04:27:22,610
 Minecart.
 
-4134
+4133
 04:27:24,190 --> 04:27:24,590
 Toolbox.
 
-4135
+4134
 04:27:25,070 --> 04:27:25,750
 What do I have in there?
 
-4136
+4135
 04:27:25,830 --> 04:27:26,290
 What is all this?
 
-4137
+4136
 04:27:27,030 --> 04:27:27,770
 Oh yeah, right.
 
-4138
+4137
 04:27:28,030 --> 04:27:28,630
 That's true.
 
-4139
+4138
 04:27:33,820 --> 04:27:34,640
 You know what?
 
-4140
+4139
 04:27:36,140 --> 04:27:37,420
 All of this can be sorted.
 
-4141
+4140
 04:27:39,440 --> 04:27:40,540
 Everything's safe to be sorted.
 
-4142
+4141
 04:27:48,780 --> 04:27:49,980
 Even bamboo, I think.
 
-4143
+4142
 04:28:00,210 --> 04:28:02,270
 Oh, I had... Oh, nice!
 
-4144
+4143
 04:28:02,510 --> 04:28:03,190
 More fireworks.
 
-4145
+4144
 04:28:09,420 --> 04:28:10,380
 Okay, that should do it.
 
-4146
+4145
 04:28:12,880 --> 04:28:18,200
 Except, I don't think I actually put any arrows in the drops one, so they're just gonna come back up here.
 
-4147
+4146
 04:28:18,320 --> 04:28:18,680
 That's okay.
 
-4148
+4147
 04:28:19,660 --> 04:28:20,440
 I don't mind.
 
-4149
+4148
 04:28:20,960 --> 04:28:21,800
 That's what it is.
 
-4150
+4149
 04:28:24,220 --> 04:28:25,280
 Put this there for now.
 
-4151
+4150
 04:28:27,440 --> 04:28:33,200
 Okay, so while that's happening, let's go in there and... Ah, but the problem is, while this is happening...
 
-4152
+4151
 04:28:38,130 --> 04:28:38,970
 That's kind of annoying.
 
-4153
+4152
 04:28:39,170 --> 04:28:39,890
 I didn't think about that.
 
-4154
+4153
 04:28:41,150 --> 04:28:44,750
 I'm not going to be able to pick things up in there or change things because they're going to be in the way.
 
-4155
+4154
 04:28:46,770 --> 04:28:47,730
 Put them in here for now.
 
-4156
+4155
 04:28:49,790 --> 04:28:51,370
 temporary storage location.
 
-4157
+4156
 04:28:54,830 --> 04:28:59,050
 I need the machine to be non-active right now while I'm, you know, changing it.
 
-4158
+4157
 04:29:07,810 --> 04:29:09,410
 Blue ice, that's construction.
 
-4159
+4158
 04:29:11,110 --> 04:29:14,150
 So is... no, that's... I would say that's in here.
 
-4160
+4159
 04:29:18,670 --> 04:29:19,030
 Torches.
 
-4161
+4160
 04:29:20,510 --> 04:29:21,430
 This is the toolbox.
 
-4162
+4161
 04:29:21,610 --> 04:29:22,630
 We can put stuff like this in here.
 
-4163
+4162
 04:29:36,060 --> 04:29:36,420
 Okay.
 
-4164
+4163
 04:29:40,620 --> 04:29:41,480
 Let's grab some items.
 
-4165
+4164
 04:29:42,020 --> 04:29:42,540
 These ones.
 
-4166
+4165
 04:29:44,100 --> 04:29:45,920
 We're doing construction, I guess.
 
-4167
+4166
 04:29:57,620 --> 04:29:58,440
 Any duplicates?
 
-4168
+4167
 04:29:58,980 --> 04:30:01,840
 Waxed, cut, copper, slab, waxed, cut... Yeah, these are the same.
 
-4169
+4168
 04:30:02,080 --> 04:30:02,900
 Oh, but they're... Okay, I see.
 
-4170
+4169
 04:30:08,520 --> 04:30:09,000
 There.
 
-4171
+4170
 04:30:09,280 --> 04:30:10,460
 This is all construction.
 
-4172
+4171
 04:30:13,020 --> 04:30:15,200
 Let's put him in a temporary folder.
 
-4173
+4172
 04:30:16,020 --> 04:30:16,680
 This guy.
 
-4174
+4173
 04:30:25,100 --> 04:30:26,280
 Wait, tough bricks.
 
-4175
+4174
 04:30:28,940 --> 04:30:31,880
 No, I would say that is actually stone.
 
-4176
+4175
 04:30:34,580 --> 04:30:36,900
 Yeah, I'm gonna say that's stone.
 
-4177
+4176
 04:30:38,560 --> 04:30:39,940
 I don't like this being in here.
 
-4178
+4177
 04:30:41,460 --> 04:30:42,700
 That's definitely stone.
 
-4179
+4178
 04:30:53,720 --> 04:30:55,140
 Polish, tough, slab.
 
-4180
+4179
 04:30:55,300 --> 04:30:56,160
 That's also stone.
 
-4181
+4180
 04:31:04,500 --> 04:31:06,360
 Do I say... no, rails are redstone.
 
-4182
+4181
 04:31:06,660 --> 04:31:06,880
 No!
 
-4183
+4182
 04:31:07,880 --> 04:31:08,360
 Construction.
 
-4184
+4183
 04:31:09,820 --> 04:31:10,340
 Air construction.
 
-4185
+4184
 04:31:14,660 --> 04:31:15,240
 Yeah.
 
-4186
+4185
 04:31:15,980 --> 04:31:16,280
 Okay.
 
-4187
+4186
 04:31:17,980 --> 04:31:19,100
 Let's go fill it up.
 
-4188
+4187
 04:31:24,060 --> 04:31:25,540
 One category at a time here.
 
-4189
+4188
 04:31:29,120 --> 04:31:29,600
 Construction.
 
-4190
+4189
 04:31:30,320 --> 04:31:31,420
 One, that one is full.
 
-4191
+4190
 04:31:32,180 --> 04:31:34,980
 Two, I don't think we ever filled number two completely.
 
-4192
+4191
 04:31:38,160 --> 04:31:38,780
 Did we?
 
-4193
+4192
 04:31:43,440 --> 04:31:44,080
 We did.
 
-4194
+4193
 04:31:44,280 --> 04:31:44,400
 Wow.
 
-4195
+4194
 04:31:49,150 --> 04:31:50,570
 That is construction two.
 
-4196
+4195
 04:31:51,870 --> 04:31:52,850
 Construction three.
 
-4197
+4196
 04:31:53,170 --> 04:31:55,270
 Man, we're gonna run out of slots.
 
-4198
+4197
 04:31:58,010 --> 04:31:58,970
 Like, for sure.
 
-4199
+4198
 04:32:02,770 --> 04:32:03,290
 What?
 
-4200
+4199
 04:32:05,290 --> 04:32:07,630
 Yeah, see, this is what happens when items are running through.
 
-4201
+4200
 04:32:11,430 --> 04:32:12,450
 That'll be fast.
 
-4202
+4201
 04:32:35,740 --> 04:32:36,840
 Yeah, we don't have enough.
 
-4203
+4202
 04:32:37,020 --> 04:32:37,600
 Oh my god.
 
-4204
+4203
 04:32:39,460 --> 04:32:41,180
 We're gonna need to expand it.
 
-4205
+4204
 04:32:43,180 --> 04:32:43,620
 Shit.
 
-4206
+4205
 04:32:56,600 --> 04:32:57,300
 Ah, but wait.
 
-4207
+4206
 04:32:57,740 --> 04:32:58,360
 Chisel, tough.
 
-4208
+4207
 04:32:59,380 --> 04:32:59,960
 That stone.
 
-4209
+4208
 04:33:03,620 --> 04:33:04,360
 Ah, this one, though.
 
-4210
+4209
 04:33:08,660 --> 04:33:08,980
 Shit.
 
-4211
+4210
 04:33:11,100 --> 04:33:12,880
 We have ru... Okay, you know what?
 
-4212
+4211
 04:33:15,740 --> 04:33:18,000
 How about we sort glass differently?
 
-4213
+4212
 04:33:18,140 --> 04:33:19,140
 Because there's just so much glass.
 
-4214
+4213
 04:33:20,880 --> 04:33:25,640
 I mean, we can probably... What do you call it?
 
-4215
+4214
 04:33:26,960 --> 04:33:28,560
 We can outsource the glass.
 
-4216
+4215
 04:33:28,880 --> 04:33:31,600
 Because we have so many empty slots over here.
 
-4217
+4216
 04:33:32,500 --> 04:33:35,500
 Do we outsource the glass to somewhere in the city?
 
-4218
+4217
 04:33:36,780 --> 04:33:38,380
 Maybe we have a glassblower.
 
-4219
+4218
 04:33:40,280 --> 04:33:41,020
 You know?
 
-4220
+4219
 04:33:41,320 --> 04:33:42,380
 A sand hut.
 
-4221
+4220
 04:33:42,720 --> 04:33:44,380
 Everything glass-related.
 
-4222
+4221
 04:33:46,120 --> 04:33:53,320
 In fact, all the glass I have is red, blue, green, cyan, yellow, whatever.
 
-4223
+4222
 04:33:53,900 --> 04:33:55,480
 Maybe we put all that with the dyes.
 
-4224
+4223
 04:33:55,940 --> 04:33:57,560
 Everything color-related goes in there.
 
-4225
+4224
 04:34:00,180 --> 04:34:02,960
 Because that way, I also need to figure out where to put my color, right?
 
-4226
+4225
 04:34:03,900 --> 04:34:07,260
 Think about the guy from Breath of the Wild, the color guy, the crazy dude.
 
-4227
+4226
 04:34:08,400 --> 04:34:09,180
 Is it...
 
-4228
+4227
 04:34:09,600 --> 04:34:09,960
 Kakariko?
 
-4229
+4228
 04:34:10,100 --> 04:34:11,260
 No, I forgot the name of that place.
 
-4230
+4229
 04:34:11,400 --> 04:34:13,360
 But there's a guy who's all about colors.
 
-4231
+4230
 04:34:15,220 --> 04:34:16,320
 We're gonna have a color hut.
 
-4232
+4231
 04:34:20,680 --> 04:34:21,620
 There's all this glass.
 
-4233
+4232
 04:34:21,800 --> 04:34:22,420
 I don't know, man.
 
-4234
+4233
 04:34:23,800 --> 04:34:24,620
 It ain't good.
 
-4235
+4234
 04:34:26,460 --> 04:34:27,420
 Yeah, I think I've decided.
 
-4236
+4235
 04:34:29,160 --> 04:34:29,800
 We're doing that.
 
-4237
+4236
 04:34:30,700 --> 04:34:31,760
 We take all the glass.
 
-4238
+4237
 04:34:33,760 --> 04:34:35,880
 But we gotta be quick putting some stuff back.
 
-4239
+4238
 04:34:42,000 --> 04:34:43,720
 Oh, no, wait, that wasn't... that was fine.
 
-4240
+4239
 04:34:53,400 --> 04:34:55,180
 We could even call it fragile, I guess.
 
-4241
+4240
 04:35:00,500 --> 04:35:01,180
 That's glass.
 
-4242
+4241
 04:35:19,730 --> 04:35:22,790
 Maybe I put these in instead now, before I forget.
 
-4243
+4242
 04:35:30,830 --> 04:35:32,750
 Did I oxidize the copper bulb?
 
-4244
+4243
 04:35:33,630 --> 04:35:34,130
 Wax?
 
-4245
+4244
 04:35:34,230 --> 04:35:35,330
 Okay, so it is different.
 
-4246
+4245
 04:35:51,470 --> 04:35:54,830
 This one... That one.
 
-4247
+4246
 04:35:56,170 --> 04:35:57,170
 What do I put in there?
 
-4248
+4247
 04:35:57,950 --> 04:35:58,530
 This guy.
 
-4249
+4248
 04:36:00,890 --> 04:36:02,430
 Then we have this guy here.
 
-4250
+4249
 04:36:02,670 --> 04:36:03,690
 Do I have some leftovers?
 
-4251
+4250
 04:36:04,030 --> 04:36:04,610
 Shit, I don't.
 
-4252
+4251
 04:36:05,470 --> 04:36:06,150
 Well, okay.
 
-4253
+4252
 04:36:06,670 --> 04:36:10,710
 In that case, one, two, three... I guess these are missing, then.
 
-4254
+4253
 04:36:10,790 --> 04:36:11,050
 That's fine.
 
-4255
+4254
 04:36:13,430 --> 04:36:14,210
 There's just two of them.
 
-4256
+4255
 04:36:17,580 --> 04:36:19,820
 We outsource the glass and the dyes.
 
-4257
+4256
 04:36:20,620 --> 04:36:24,220
 We're gonna call it... colors.
 
-4258
+4257
 04:36:28,360 --> 04:36:29,620
 Or glassblower.
 
-4259
+4258
 04:36:29,720 --> 04:36:30,480
 What's the better name?
 
-4260
+4259
 04:36:32,480 --> 04:36:37,420
 What's the... I'm trying to think of a name of a guy that deals with colors.
 
-4261
+4260
 04:36:39,180 --> 04:36:41,260
 Maybe... Pantone?
 
-4262
+4261
 04:36:42,180 --> 04:36:42,820
 Pantone?
 
-4263
+4262
 04:36:42,860 --> 04:36:43,640
 Is it Pantone?
 
-4264
+4263
 04:36:43,780 --> 04:36:44,460
 Pantone colors?
 
-4265
+4264
 04:36:44,980 --> 04:36:45,840
 Pantone man.
 
-4266
+4265
 04:36:46,220 --> 04:36:46,900
 Pantone Peter.
 
-4267
+4266
 04:36:47,280 --> 04:36:48,700
 We need a Pantone Peter.
 
-4268
+4267
 04:36:49,680 --> 04:36:50,760
 In the village.
 
-4269
+4268
 04:36:53,920 --> 04:36:55,840
 Green... Where do we...
 
-4270
+4269
 04:36:57,070 --> 04:36:57,670
 Outsource that.
 
-4271
+4270
 04:36:58,790 --> 04:37:00,590
 So we have green one here.
 
-4272
+4271
 04:37:01,830 --> 04:37:04,030
 The one that definitely doesn't have a lot is farming, right?
 
-4273
+4272
 04:37:04,150 --> 04:37:06,970
 Brewing is all the way at the end, and farming stops already over here.
 
-4274
+4273
 04:37:07,110 --> 04:37:08,410
 Like, farming is... yeah, look at that.
 
-4275
+4274
 04:37:08,530 --> 04:37:09,690
 There's almost no farming stuff.
 
-4276
+4275
 04:37:10,270 --> 04:37:12,590
 So we can definitely outsource the middle section here.
 
-4277
+4276
 04:37:13,130 --> 04:37:17,630
 Have them go towards the center, and then down, right into Pantone Peter.
 
-4278
+4277
 04:37:19,610 --> 04:37:20,910
 So when does the brewing start?
 
-4279
+4278
 04:37:21,270 --> 04:37:23,590
 It starts... all the way over here!
 
-4280
+4279
 04:37:23,690 --> 04:37:24,530
 Okay, so let's just...
 
-4281
+4280
 04:37:24,830 --> 04:37:25,650
 Give it some room.
 
-4282
+4281
 04:37:25,770 --> 04:37:27,450
 Let's say this is the start of brewing here.
 
-4283
+4282
 04:37:27,990 --> 04:37:29,610
 And here we Pantone Peter.
 
-4284
+4283
 04:37:31,130 --> 04:37:32,310
 Meaning we go the other way.
 
-4285
+4284
 04:37:32,530 --> 04:37:33,210
 That way.
 
-4286
+4285
 04:37:37,410 --> 04:37:38,410
 That's gonna be the plan.
 
-4287
+4286
 04:37:42,670 --> 04:37:43,310
 Thank you.
 
-4288
+4287
 04:37:44,010 --> 04:37:44,450
 There.
 
-4289
+4288
 04:37:45,830 --> 04:37:51,970
 Now, there's a lot of glass and a lot of dyes, so we probably need... a bit more.
 
-4290
+4289
 04:37:54,390 --> 04:37:55,470
 Let me think.
 
-4291
+4290
 04:37:58,630 --> 04:38:00,310
 When does farming stop?
 
-4292
+4291
 04:38:01,290 --> 04:38:01,690
 Start.
 
-4293
+4292
 04:38:03,290 --> 04:38:04,210
 All the way here.
 
-4294
+4293
 04:38:05,090 --> 04:38:06,030
 Okay, farming is here.
 
-4295
+4294
 04:38:07,030 --> 04:38:08,470
 Oh shit, I'm going against the grain.
 
-4296
+4295
 04:38:09,070 --> 04:38:10,110
 No, what am I doing?
 
-4297
+4296
 04:38:10,730 --> 04:38:11,190
 Get up.
 
-4298
+4297
 04:38:11,390 --> 04:38:11,950
 I can't.
 
-4299
+4298
 04:38:14,210 --> 04:38:14,610
 Yikes.
 
-4300
+4299
 04:38:16,310 --> 04:38:17,710
 Maybe this is the spot right here.
 
-4301
+4300
 04:38:18,730 --> 04:38:19,990
 That should be more than fine.
 
-4302
+4301
 04:38:22,730 --> 04:38:23,830
 Yeah, I think I like that.
 
-4303
+4302
 04:38:25,250 --> 04:38:26,710
 Which means we go the other way now.
 
-4304
+4303
 04:38:31,030 --> 04:38:31,950
 Give me that.
 
-4305
+4304
 04:38:32,730 --> 04:38:33,190
 Here.
 
-4306
+4305
 04:38:34,090 --> 04:38:36,830
 So they all end up here.
 
-4307
+4306
 04:38:37,690 --> 04:38:39,630
 This is where shit goes down.
 
-4308
+4307
 04:38:39,790 --> 04:38:40,230
 Literally.
 
-4309
+4308
 04:38:41,810 --> 04:38:43,010
 That's actually so funny.
 
-4310
+4309
 04:38:43,230 --> 04:38:43,970
 I'm so funny!
 
-4311
+4310
 04:38:44,150 --> 04:38:44,770
 Okay, here we go.
 
-4312
+4311
 04:38:45,090 --> 04:38:46,830
 That goes straight down into a hole now.
 
-4313
+4312
 04:38:47,190 --> 04:38:48,350
 Just like over there.
 
-4314
+4313
 04:38:49,170 --> 04:38:54,710
 And then we're gonna Pantone Peter that straight into a Pantone Peter hut.
 
-4315
+4314
 04:38:55,710 --> 04:38:56,150
 Place.
 
-4316
+4315
 04:38:56,330 --> 04:38:57,530
 The Pantone Peter place.
 
-4317
+4316
 04:38:57,630 --> 04:38:57,870
 PPP.
 
-4318
+4317
 04:39:01,200 --> 04:39:03,080
 Yep, that's fine.
 
-4319
+4318
 04:39:03,660 --> 04:39:08,060
 And I think I dislike the tinted glass situation we got going over there.
 
-4320
+4319
 04:39:08,160 --> 04:39:09,620
 I want to change that, I think.
 
-4321
+4320
 04:39:10,320 --> 04:39:16,480
 Because when we have a downflow, dropflow, we're going to need to use grates.
 
-4322
+4321
 04:39:17,280 --> 04:39:20,520
 Actually, whenever you're in doubt, use grates.
 
-4323
+4322
 04:39:21,540 --> 04:39:23,020
 That's my saying.
 
-4324
+4323
 04:39:24,020 --> 04:39:24,820
 So, yeah.
 
-4325
+4324
 04:39:26,840 --> 04:39:28,180
 Let's just fill this guy up.
 
-4326
+4325
 04:39:32,600 --> 04:39:34,860
 I only have one ice on me?
 
-4327
+4326
 04:39:35,040 --> 04:39:35,280
 Really?
 
-4328
+4327
 04:39:36,720 --> 04:39:37,200
 Okay.
 
-4329
+4328
 04:39:38,500 --> 04:39:42,900
 I would say that fits into the glass too.
 
-4330
+4329
 04:39:43,440 --> 04:39:45,000
 It's fragile in a way, right?
 
-4331
+4330
 04:39:46,060 --> 04:39:47,620
 I would say that even goes in there.
 
-4332
+4331
 04:39:49,220 --> 04:39:49,700
 Yep.
 
-4333
+4332
 04:39:50,060 --> 04:39:50,800
 That's perfect.
 
-4334
+4333
 04:39:51,700 --> 04:39:52,660
 This is uranium.
 
-4335
+4334
 04:39:52,980 --> 04:39:53,580
 Careful with it.
 
-4336
+4335
 04:39:56,120 --> 04:39:57,680
 This one goes in here for now.
 
-4337
+4336
 04:40:00,710 --> 04:40:02,050
 No, actually, this can stay here.
 
-4338
+4337
 04:40:03,410 --> 04:40:04,490
 This one can go away.
 
-4339
+4338
 04:40:04,850 --> 04:40:05,490
 I hate it.
 
-4340
+4339
 04:40:07,570 --> 04:40:10,970
 Okay, we gotta bring out the map again and create a... Let me think.
 
-4341
+4340
 04:40:11,130 --> 04:40:16,270
 How would Pantone Peter's place look like?
 
-4342
+4341
 04:40:20,350 --> 04:40:23,110
 It would have to be made of colorful stuff.
 
-4343
+4342
 04:40:24,070 --> 04:40:24,490
 Right?
 
-4344
+4343
 04:40:24,610 --> 04:40:25,770
 Because it's all about colors.
 
-4345
+4344
 04:40:26,670 --> 04:40:28,770
 And maybe he has a lot of painting inside.
 
-4346
+4345
 04:40:30,590 --> 04:40:31,970
 And colorful beds.
 
-4347
+4346
 04:40:32,270 --> 04:40:32,930
 You know, everything.
 
-4348
+4347
 04:40:33,550 --> 04:40:34,650
 Very colorful, dude.
 
-4349
+4348
 04:40:36,870 --> 04:40:38,030
 Where is he going to be located?
 
-4350
+4349
 04:40:38,670 --> 04:40:41,110
 Oh, it could be the little hut we have over here, actually.
 
-4351
+4350
 04:40:43,250 --> 04:40:43,870
 Right here.
 
-4352
+4351
 04:40:44,850 --> 04:40:45,710
 Remember this one?
 
-4353
+4352
 04:40:47,510 --> 04:40:47,930
 Huh?
 
-4354
+4353
 04:40:48,520 --> 04:40:49,560
 I like it!
 
-4355
+4354
 04:40:50,440 --> 04:40:52,300
 This is... yeah, I've decided.
 
-4356
+4355
 04:40:52,720 --> 04:40:53,200
 That's it.
 
-4357
+4356
 04:40:54,920 --> 04:40:55,940
 Oh, I have a sign.
 
-4358
+4357
 04:40:58,140 --> 04:40:58,620
 Pantone.
 
-4359
+4358
 04:40:59,740 --> 04:41:00,220
 Peter.
 
-4360
+4359
 04:41:01,060 --> 04:41:01,540
 Place.
 
-4361
+4360
 04:41:07,120 --> 04:41:07,600
 Nice.
 
-4362
+4361
 04:41:08,360 --> 04:41:10,220
 And then we have to look at the map now.
 
-4363
+4362
 04:41:16,140 --> 04:41:17,420
 We're gonna outsource it.
 
-4364
+4363
 04:41:20,740 --> 04:41:23,060
 Stone pressure plate in here.
 
-4365
+4364
 04:41:24,500 --> 04:41:25,260
 Map time.
 
-4366
+4365
 04:41:26,080 --> 04:41:26,900
 Ah, but wait.
 
-4367
+4366
 04:41:31,380 --> 04:41:31,980
 Something's wrong.
 
-4368
+4367
 04:41:32,100 --> 04:41:33,220
 Where's my other map?
 
-4369
+4368
 04:41:34,580 --> 04:41:35,900
 This ain't the map, is it?
 
-4370
+4369
 04:41:37,660 --> 04:41:38,900
 No, this is the wrong map.
 
-4371
+4370
 04:41:40,340 --> 04:41:41,640
 But I guess I'll need this too.
 
-4372
+4371
 04:41:42,300 --> 04:41:43,540
 Where the hell did I leave my other map?
 
-4373
+4372
 04:41:45,600 --> 04:41:46,700
 Ah, shit.
 
-4374
+4373
 04:41:55,730 --> 04:42:06,290
 Where on earth... Oh yeah, right, that belongs there.
 
-4375
+4374
 04:42:07,090 --> 04:42:08,370
 Just checking this real quick.
 
-4376
+4375
 04:42:13,050 --> 04:42:21,590
 Man, where the hell... Can I throw it down here?
 
-4377
+4376
 04:42:24,540 --> 04:42:26,720
 I had it on me when I was doing this.
 
-4378
+4377
 04:42:28,160 --> 04:42:29,340
 Then I went up.
 
-4379
+4378
 04:42:31,760 --> 04:42:32,540
 Through there.
 
-4380
+4379
 04:42:36,480 --> 04:42:37,260
 I have no clue.
 
-4381
+4380
 04:42:37,380 --> 04:42:38,040
 I'm making a new one.
 
-4382
+4381
 04:42:38,340 --> 04:42:38,660
 Fuck it.
 
-4383
+4382
 04:42:39,180 --> 04:42:40,440
 I have no idea where that is.
 
-4384
+4383
 04:42:43,680 --> 04:42:44,940
 Let's just double checking these.
 
-4385
+4384
 04:42:47,360 --> 04:42:48,400
 Yeah, no, it's not here.
 
-4386
+4385
 04:42:50,320 --> 04:42:51,440
 It's not on me, is it?
 
-4387
+4386
 04:42:51,580 --> 04:42:51,720
 Okay.
 
-4388
+4387
 04:42:54,380 --> 04:42:57,200
 Let's just... I think that's the one right there.
 
-4389
+4388
 04:42:57,980 --> 04:42:58,600
 Oh, nice.
 
-4390
+4389
 04:42:58,660 --> 04:42:58,960
 I got it.
 
-4391
+4390
 04:42:59,020 --> 04:42:59,300
 I got it.
 
-4392
+4391
 04:42:59,480 --> 04:42:59,720
 Perfect.
 
-4393
+4392
 04:43:01,780 --> 04:43:02,200
 Nice.
 
-4394
+4393
 04:43:04,920 --> 04:43:07,240
 Okay, so that's Pantone Peter Place.
 
-4395
+4394
 04:43:19,500 --> 04:43:22,100
 We may actually be kind of aligned already.
 
-4396
+4395
 04:43:24,860 --> 04:43:26,200
 If not, we make a quick turn.
 
-4397
+4396
 04:43:26,340 --> 04:43:26,860
 It's not a big deal.
 
-4398
+4397
 04:43:30,140 --> 04:43:31,360
 Let's figure out the elevation.
 
-4399
+4398
 04:43:33,340 --> 04:43:34,420
 Maybe bring the book.
 
-4400
+4399
 04:43:35,500 --> 04:43:37,020
 Because I tend to forget this shit.
 
-4401
+4400
 04:43:41,660 --> 04:43:42,100
 Notebook.
 
-4402
+4401
 04:43:55,530 --> 04:43:56,490
 Actually, I do want to kill you.
 
-4403
+4402
 04:43:58,450 --> 04:43:59,570
 There's been so many of these today.
 
-4404
+4403
 04:44:05,070 --> 04:44:05,870
 Come at me, bro.
 
-4405
+4404
 04:44:06,150 --> 04:44:06,790
 Come at me, bro.
 
-4406
+4405
 04:44:11,080 --> 04:44:12,620
 I actually killed him in one hit.
 
-4407
+4406
 04:44:12,980 --> 04:44:13,980
 It's got to be the smite.
 
-4408
+4407
 04:44:15,720 --> 04:44:16,240
 Nice.
 
-4409
+4408
 04:44:17,580 --> 04:44:19,300
 Okay, so I'm at zero now.
 
-4410
+4409
 04:44:20,280 --> 04:44:21,340
 I'm at zero now.
 
-4411
+4410
 04:44:24,200 --> 04:44:25,000
 One, two.
 
-4412
+4411
 04:44:28,720 --> 04:44:31,300
 Three, four, five, six.
 
-4413
+4412
 04:44:35,880 --> 04:44:47,820
 7, 8... 9... 10... 9... 9, 8, 7, of course.
 
-4414
+4413
 04:44:56,720 --> 04:45:05,040
 8... 8...
 
-4415
+4414
 04:45:10,520 --> 04:45:11,260
 We're at 8.
 
-4416
+4415
 04:45:15,400 --> 04:45:15,800
 Okay.
 
-4417
+4416
 04:45:18,240 --> 04:45:21,880
 So that's actually... really nearby.
 
-4418
+4417
 04:45:22,160 --> 04:45:26,880
 But I guess the reason why I went so deep last time is because... Wait, why did I go so deep?
 
-4419
+4418
 04:45:30,150 --> 04:45:32,930
 Why on earth did I go that deep when I didn't need to?
 
-4420
+4419
 04:45:34,650 --> 04:45:35,510
 Was there a reason?
 
-4421
+4420
 04:45:38,330 --> 04:45:39,610
 Oh, I guess the sound.
 
-4422
+4421
 04:45:39,770 --> 04:45:41,310
 We don't want to be hearing the water, that's right.
 
-4423
+4422
 04:45:41,510 --> 04:45:43,510
 Until we get to the actual hut.
 
-4424
+4423
 04:45:44,570 --> 04:45:45,650
 Right, that's true.
 
-4425
+4424
 04:45:47,290 --> 04:45:48,470
 Okay, so where was I?
 
-4426
+4425
 04:45:48,890 --> 04:45:49,170
 Eight.
 
-4427
+4426
 04:45:50,190 --> 04:45:54,070
 Alright, so we want to go... way further down, I guess.
 
-4428
+4427
 04:45:56,470 --> 04:45:56,870
 So...
 
-4429
+4428
 04:45:58,630 --> 04:46:03,530
 7, 6, 5, 4, 3, 2, 1, 0.
 
-4430
+4429
 04:46:03,730 --> 04:46:05,270
 So now we are at the same elevation as the hut.
 
-4431
+4430
 04:46:14,300 --> 04:46:15,260
 Hut, zero.
 
-4432
+4431
 04:46:17,300 --> 04:46:28,680
 Okay, so 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
 
-4433
+4432
 04:46:29,500 --> 04:46:30,900
 I don't want to go too deep either.
 
-4434
+4433
 04:46:32,400 --> 04:46:34,380
 That's probably enough not to hear it, right?
 
-4435
+4434
 04:46:34,580 --> 04:46:35,260
 Let's go to 20.
 
-4436
+4435
 04:46:35,560 --> 04:46:37,140
 17, 18, 19, 20.
 
-4437
+4436
 04:46:37,260 --> 04:46:38,100
 I don't want to cross streams.
 
-4438
+4437
 04:46:38,160 --> 04:46:39,960
 I don't want to accidentally go into...
 
-4439
+4438
 04:46:40,540 --> 04:46:43,480
 One of the other streams I make, but what are the chances, right?
 
-4440
+4439
 04:46:43,620 --> 04:46:45,080
 Probably very close to zero here.
 
-4441
+4440
 04:46:46,700 --> 04:46:48,340
 Okay, so we're at 20 now.
 
-4442
+4441
 04:46:53,540 --> 04:46:53,980
 20.
 
-4443
+4442
 04:46:54,580 --> 04:46:55,900
 Actually, just put a sign here.
 
-4444
+4443
 04:46:56,640 --> 04:46:57,540
 Actually, it's down there.
 
-4445
+4444
 04:46:58,780 --> 04:46:59,500
 Minus 20.
 
-4446
+4445
 04:47:01,920 --> 04:47:02,620
 Here we go.
 
-4447
+4446
 04:47:18,080 --> 04:47:18,840
 Oh, look at that.
 
-4448
+4447
 04:47:20,860 --> 04:47:22,280
 I didn't bring my pickaxe?
 
-4449
+4448
 04:47:25,340 --> 04:47:25,840
 Oh, I did.
 
-4450
+4449
 04:47:25,980 --> 04:47:26,440
 I see it.
 
-4451
+4450
 04:47:46,800 --> 04:47:47,400
 Andesides.
 
-4452
+4451
 04:47:50,160 --> 04:47:51,800
 Andesides actually kind of looks cool.
 
-4453
+4452
 04:47:52,480 --> 04:47:54,960
 I can see myself making something with that.
 
-4454
+4453
 04:48:16,920 --> 04:48:18,060
 I hear water.
 
-4455
+4454
 04:48:18,160 --> 04:48:19,240
 That worries me a little bit.
 
-4456
+4455
 04:48:19,520 --> 04:48:21,540
 Oh, what are the chances?
 
-4457
+4456
 04:48:22,560 --> 04:48:23,300
 What?
 
-4458
+4457
 04:48:25,640 --> 04:48:28,000
 What are the chances, guys?
 
-4459
+4458
 04:48:29,500 --> 04:48:34,540
 Not only are we perfectly aligned with this, we're also at the correct elevation.
 
-4460
+4459
 04:48:34,960 --> 04:48:37,040
 I'm so unlucky.
 
-4461
+4460
 04:48:38,920 --> 04:48:40,140
 It's crazy.
 
-4462
+4461
 04:48:45,150 --> 04:48:45,790
 Wow!
 
-4463
+4462
 04:48:47,330 --> 04:48:49,030
 I cannot believe that!
 
-4464
+4463
 04:49:00,150 --> 04:49:03,670
 Like, that is just some next level crazy unlock.
 
-4465
+4464
 04:49:06,090 --> 04:49:08,630
 Bad lock is the word you use for that.
 
-4466
+4465
 04:49:10,030 --> 04:49:10,970
 So here's the plan.
 
-4467
+4466
 04:49:11,130 --> 04:49:12,130
 We're gonna go this way first.
 
-4468
+4467
 04:49:14,710 --> 04:49:20,390
 No, we're gonna... A little further down.
 
-4469
+4468
 04:49:23,650 --> 04:49:24,110
 23.
 
-4470
+4469
 04:49:29,040 --> 04:49:29,620
 Wait, what?
 
-4471
+4470
 04:49:31,880 --> 04:49:32,900
 It's so dark in here.
 
-4472
+4471
 04:49:38,180 --> 04:49:40,100
 Go a little bit this way until we're aligned.
 
-4473
+4472
 04:49:40,500 --> 04:49:41,740
 Well, as much as possible.
 
-4474
+4473
 04:49:52,270 --> 04:49:53,470
 I'm hearing enemies.
 
-4475
+4474
 04:49:54,710 --> 04:49:55,990
 Sabotaging the Orphan Crusher.
 
-4476
+4475
 04:49:58,250 --> 04:49:59,350
 What's happening there?
 
-4477
+4476
 04:50:01,590 --> 04:50:03,210
 I gotta find them and sniff them out.
 
-4478
+4477
 04:50:13,270 --> 04:50:14,310
 You're right here.
 
-4479
+4478
 04:50:18,870 --> 04:50:20,730
 What the fuck is this?
 
-4480
+4479
 04:50:34,600 --> 04:50:35,160
 What?
 
-4481
+4480
 04:50:35,160 --> 04:50:35,920
 Wait, what?
 
-4482
+4481
 04:50:39,060 --> 04:50:40,920
 You're below me, I think.
 
-4483
+4482
 04:50:56,790 --> 04:50:57,590
 I'm close.
 
-4484
+4483
 04:51:04,850 --> 04:51:05,370
 Aha!
 
-4485
+4484
 04:51:09,450 --> 04:51:10,610
 Well, well, well!
 
-4486
+4485
 04:51:10,830 --> 04:51:11,790
 Would you look at that!
 
-4487
+4486
 04:51:14,750 --> 04:51:17,650
 We have a little rebellion going on up here.
 
-4488
+4487
 04:51:18,910 --> 04:51:19,870
 Rebel hideout.
 
-4489
+4488
 04:51:25,090 --> 04:51:26,250
 Man, this is beautiful looking.
 
-4490
+4489
 04:51:27,710 --> 04:51:28,890
 Wait, where's the enemies down there?
 
-4491
+4490
 04:51:28,970 --> 04:51:29,750
 Oh, he probably fell.
 
-4492
+4491
 04:51:30,810 --> 04:51:31,610
 I would imagine.
 
-4493
+4492
 04:51:31,990 --> 04:51:33,050
 Okay, we should be okay now.
 
-4494
+4493
 04:51:54,630 --> 04:51:55,870
 Side mission completed.
 
-4495
+4494
 04:52:04,430 --> 04:52:05,590
 Okay, now.
 
-4496
+4495
 04:52:06,130 --> 04:52:06,950
 Let's see the map.
 
-4497
+4496
 04:52:08,470 --> 04:52:14,470
 Let's just keep going south until we're aligned with Pantone Peter's place.
 
-4498
+4497
 04:52:24,190 --> 04:52:27,090
 There's no way we're encountering another stream, right?
 
-4499
+4498
 04:52:27,250 --> 04:52:29,130
 That would be insanely unlucky.
 
-4500
+4499
 04:52:33,090 --> 04:52:34,950
 Like, once I'll believe, but twice?
 
-4501
+4500
 04:52:45,860 --> 04:52:46,900
 Okay, I don't mind.
 
-4502
+4501
 04:52:47,100 --> 04:52:47,560
 That's cool.
 
-4503
+4502
 04:52:49,300 --> 04:52:50,020
 I like it.
 
-4504
+4503
 04:52:52,000 --> 04:52:52,760
 Almost aligned.
 
-4505
+4504
 04:53:00,600 --> 04:53:01,760
 It's actually kind of funny.
 
-4506
+4505
 04:53:04,920 --> 04:53:06,480
 Okay, so that's a little too much.
 
-4507
+4506
 04:53:09,340 --> 04:53:10,700
 I would say right here.
 
-4508
+4507
 04:53:23,710 --> 04:53:28,750
 Actually, at this time, I think it's better if we... Let me see.
 
-4509
+4508
 04:53:30,070 --> 04:53:31,770
 We're at minus 23 right now.
 
-4510
+4509
 04:53:32,150 --> 04:53:35,890
 I go back to the hut, find a place I want to go, and then I go west.
 
-4511
+4510
 04:53:36,770 --> 04:53:37,970
 That's a better way of doing it.
 
-4512
+4511
 04:53:39,330 --> 04:53:40,430
 How do I get out fast?
 
-4513
+4512
 04:53:42,410 --> 04:53:43,430
 Do we have a nice exit?
 
-4514
+4513
 04:53:54,130 --> 04:53:54,930
 Right here, maybe?
 
-4515
+4514
 04:54:00,550 --> 04:54:01,510
 Nice wet chicken.
 
-4516
+4515
 04:54:08,910 --> 04:54:12,350
 I have no clue what this cave is, but I've obviously been here.
 
-4517
+4516
 04:54:24,350 --> 04:54:25,310
 Yeah, take me out.
 
-4518
+4517
 04:54:31,690 --> 04:54:32,650
 Oh, I'm here.
 
-4519
+4518
 04:54:33,250 --> 04:54:33,690
 Okay.
 
-4520
+4519
 04:54:42,790 --> 04:54:43,570
 Here we are.
 
-4521
+4520
 04:54:44,330 --> 04:54:46,510
 Oh, and let me just check the other one again here.
 
-4522
+4521
 04:54:47,630 --> 04:54:50,250
 So the water comes up.
 
-4523
+4522
 04:54:50,450 --> 04:54:51,970
 It's just like 2x2.
 
-4524
+4523
 04:54:53,790 --> 04:54:54,250
 2x2.
 
-4525
+4524
 04:54:54,850 --> 04:54:55,310
 Yeah.
 
-4526
+4525
 04:54:56,350 --> 04:54:56,810
 4x2.
 
-4527
+4526
 04:54:58,430 --> 04:54:58,890
 4x2.
 
-4528
+4527
 04:55:01,750 --> 04:55:04,470
 So let's say he comes up here.
 
-4529
+4528
 04:55:05,090 --> 04:55:06,330
 1, 2, 3, 4.
 
-4530
+4529
 04:55:06,470 --> 04:55:07,190
 That's pretty good, right?
 
-4531
+4530
 04:55:07,910 --> 04:55:08,730
 Comes up there.
 
-4532
+4531
 04:55:09,720 --> 04:55:11,700
 We can even have it on this side, so right here.
 
-4533
+4532
 04:55:13,300 --> 04:55:26,260
 Minus 1, minus 2, minus 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.
 
-4534
+4533
 04:55:26,540 --> 04:55:27,020
 There it is.
 
-4535
+4534
 04:55:27,960 --> 04:55:29,100
 And now we go this way.
 
-4536
+4535
 04:55:30,420 --> 04:55:33,880
 And we should encounter that cave we were in.
 
-4537
+4536
 04:55:37,300 --> 04:55:38,620
 And it'll be glorious.
 
-4538
+4537
 04:56:06,200 --> 04:56:07,180
 Any moment now.
 
-4539
+4538
 04:56:26,760 --> 04:56:28,060
 Any second now.
 
-4540
+4539
 04:56:29,800 --> 04:56:30,880
 I don't want to look at the map.
 
-4541
+4540
 04:56:31,220 --> 04:56:31,960
 Okay, I'm looking at the map.
 
-4542
+4541
 04:56:32,560 --> 04:56:33,040
 We should be there.
 
-4543
+4542
 04:56:40,100 --> 04:56:40,980
 Oh god, come on.
 
-4544
+4543
 04:56:46,240 --> 04:56:46,820
 Uh-oh.
 
-4545
+4544
 04:56:49,520 --> 04:56:50,640
 Ah, ah, here we are!
 
-4546
+4545
 04:56:50,860 --> 04:56:53,240
 Oh my god, look how close I almost nailed it.
 
-4547
+4546
 04:56:53,660 --> 04:56:54,680
 Or was it that one?
 
-4548
+4547
 04:56:54,940 --> 04:56:56,220
 I actually forgot which one.
 
-4549
+4548
 04:56:56,340 --> 04:56:57,360
 It was this one, I think.
 
-4550
+4549
 04:56:59,280 --> 04:57:01,500
 I was one block off using the map.
 
-4551
+4550
 04:57:02,120 --> 04:57:03,040
 That's insanity.
 
-4552
+4551
 04:57:06,340 --> 04:57:07,840
 Uh, don't want to use gravel.
 
-4553
+4552
 04:57:14,380 --> 04:57:16,820
 And we lead the water around like this.
 
-4554
+4553
 04:57:17,560 --> 04:57:18,040
 Yeah.
 
-4555
+4554
 04:57:20,300 --> 04:57:21,300
 Yeah, dude.
 
-4556
+4555
 04:57:21,940 --> 04:57:22,820
 Look at that.
 
-4557
+4556
 04:57:23,220 --> 04:57:26,880
 Now, we don't want any... What do you call it?
 
-4558
+4557
 04:57:28,480 --> 04:57:32,440
 Not infection, but... Complication.
 
-4559
+4558
 04:57:32,600 --> 04:57:35,400
 We don't want any contamination in here.
 
-4560
+4559
 04:57:36,020 --> 04:57:38,700
 We're just gonna, you know, do this.
 
-4561
+4560
 04:57:40,360 --> 04:57:42,020
 No contamination, please.
 
-4562
+4561
 04:57:48,990 --> 04:57:49,790
 There we go.
 
-4563
+4562
 04:57:50,750 --> 04:57:52,890
 Nice little cave.
 
-4564
+4563
 04:57:54,910 --> 04:57:55,270
 Okay.
 
-4565
+4564
 04:57:56,750 --> 04:57:57,590
 Minus 23.
 
-4566
+4565
 04:57:58,230 --> 04:57:58,590
 Perfect.
 
-4567
+4566
 04:58:01,410 --> 04:58:02,010
 Give me that.
 
-4568
+4567
 04:58:03,030 --> 04:58:04,630
 I guess I go back up now.
 
-4569
+4568
 04:58:04,730 --> 04:58:05,150
 No, no, wait.
 
-4570
+4569
 04:58:05,390 --> 04:58:07,270
 The water's just... They're just going to fall down here, right?
 
-4571
+4570
 04:58:07,410 --> 04:58:08,330
 So that's a given.
 
-4572
+4571
 04:58:08,910 --> 04:58:10,990
 So now we start with the water, except I don't have enough.
 
-4573
+4572
 04:58:11,170 --> 04:58:12,110
 So that's kind of annoying.
 
-4574
+4573
 04:58:18,200 --> 04:58:19,060
 Give me that.
 
-4575
+4574
 04:58:21,020 --> 04:58:22,560
 Yeah, let's go grab some buckets.
 
-4576
+4575
 04:58:24,120 --> 04:58:30,260
 Best way to do that is... What's the best way back?
 
-4577
+4576
 04:58:32,020 --> 04:58:33,240
 Probably just ascend here.
 
-4578
+4577
 04:58:39,840 --> 04:58:42,060
 That was cool.
 
-4579
+4578
 04:58:44,360 --> 04:58:45,700
 I'm gonna have to go out this way.
 
-4580
+4579
 04:58:52,350 --> 04:58:57,710
 Damn it, I don't wanna... This is actually so fucking annoying when you're inside of one of these.
 
-4581
+4580
 04:58:58,150 --> 04:58:59,190
 Like, what can you do?
 
-4582
+4581
 04:58:59,690 --> 04:59:00,550
 How do you exit?
 
-4583
+4582
 04:59:06,230 --> 04:59:07,030
 Whatever, it's fine.
 
-4584
+4583
 04:59:07,470 --> 04:59:08,150
 We made it.
 
-4585
+4584
 04:59:13,770 --> 04:59:14,290
 Okay.
 
-4586
+4585
 04:59:14,290 --> 04:59:15,270
 Now that is done.
 
-4587
+4586
 04:59:15,350 --> 04:59:15,670
 What's up, Tina?
 
-4588
+4587
 04:59:16,470 --> 04:59:18,330
 We're gonna... what are we gonna do?
 
-4589
+4588
 04:59:18,910 --> 04:59:19,550
 Right, water.
 
-4590
+4589
 04:59:20,670 --> 04:59:21,570
 Water buckets.
 
-4591
+4590
 04:59:22,750 --> 04:59:23,670
 I have them.
 
-4592
+4591
 04:59:29,830 --> 04:59:31,110
 Quick manual sorting.
 
-4593
+4592
 04:59:41,440 --> 04:59:43,220
 Oh shit, this goes in there.
 
-4594
+4593
 04:59:44,720 --> 04:59:45,400
 Signs here.
 
-4595
+4594
 04:59:46,020 --> 04:59:46,400
 Iron in.
 
-4596
+4595
 04:59:47,340 --> 04:59:48,560
 Did I even do this one?
 
-4597
+4596
 04:59:48,680 --> 04:59:49,160
 Raw iron?
 
-4598
+4597
 04:59:49,240 --> 04:59:50,640
 I don't think I have that sorted.
 
-4599
+4598
 04:59:51,540 --> 04:59:54,120
 I also don't have raw copper sorted.
 
-4600
+4599
 04:59:55,320 --> 04:59:56,600
 That's still on the to-do list.
 
-4601
+4600
 05:00:00,330 --> 05:00:00,890
 This one.
 
-4602
+4601
 05:00:01,030 --> 05:00:02,070
 We don't need these maps right now.
 
-4603
+4602
 05:00:04,430 --> 05:00:05,190
 Off they go.
 
-4604
+4603
 05:00:07,210 --> 05:00:08,090
 Phantom Membrane.
 
-4605
+4604
 05:00:09,370 --> 05:00:10,150
 That gets sorted.
 
-4606
+4605
 05:00:13,130 --> 05:00:14,810
 It's gonna go to the hut, isn't that incredible?
 
-4607
+4606
 05:00:16,070 --> 05:00:18,850
 Just knowing that is filling me with so much glee!
 
-4608
+4607
 05:00:23,730 --> 05:00:25,490
 I feel like this one needs to be in here instead.
 
-4609
+4608
 05:00:27,010 --> 05:00:27,950
 Not sure what I'm doing here.
 
-4610
+4609
 05:00:31,970 --> 05:00:33,130
 Now we get the water.
 
-4611
+4610
 05:00:37,090 --> 05:00:39,270
 Let's get 16 buckets of water.
 
-4612
+4611
 05:00:39,430 --> 05:00:41,070
 16 times the water.
 
-4613
+4612
 05:00:54,590 --> 05:00:58,050
 We have probably run out of ice, actually.
 
-4614
+4613
 05:00:58,910 --> 05:01:00,210
 That may be a concern.
 
-4615
+4614
 05:01:03,990 --> 05:01:05,350
 17, that should be enough, right?
 
-4616
+4615
 05:01:07,170 --> 05:01:07,890
 Gimme that.
 
-4617
+4616
 05:01:09,770 --> 05:01:10,690
 Should be fine.
 
-4618
+4617
 05:01:12,450 --> 05:01:13,370
 I think we're good.
 
-4619
+4618
 05:01:19,790 --> 05:01:21,930
 Ah, feels good making these veins, huh?
 
-4620
+4619
 05:01:22,890 --> 05:01:24,730
 Filling out the machines, oh yeah.
 
-4621
+4620
 05:01:28,480 --> 05:01:29,200
 Go to bed.
 
-4622
+4621
 05:01:29,600 --> 05:01:31,340
 So the orphan crusher can crush.
 
-4623
+4622
 05:01:33,480 --> 05:01:35,080
 And now that one should be working.
 
-4624
+4623
 05:01:35,800 --> 05:01:37,400
 Oh no, I never... Did I connect?
 
-4625
+4624
 05:01:37,540 --> 05:01:38,000
 I did connect.
 
-4626
+4625
 05:01:38,760 --> 05:01:40,020
 Let me actually take a look here.
 
-4627
+4626
 05:01:40,600 --> 05:01:41,620
 So it's day right now.
 
-4628
+4627
 05:01:42,100 --> 05:01:43,520
 Let's see if items are falling down.
 
-4629
+4628
 05:01:47,640 --> 05:01:48,480
 Wait for it.
 
-4630
+4629
 05:01:48,820 --> 05:01:50,940
 We're gonna see gunpowder fall down right here.
 
-4631
+4630
 05:01:52,720 --> 05:01:53,400
 Just wait.
 
-4632
+4631
 05:01:57,460 --> 05:01:58,500
 Any moment now.
 
-4633
+4632
 05:02:13,280 --> 05:02:14,080
 Come on.
 
-4634
+4633
 05:02:17,120 --> 05:02:18,300
 Let's see it.
 
-4635
+4634
 05:02:21,380 --> 05:02:22,760
 God, I hope I did this right.
 
-4636
+4635
 05:02:25,810 --> 05:02:27,030
 I'm staring like a hawk.
 
-4637
+4636
 05:02:27,150 --> 05:02:29,170
 Because when it falls, it's going to get absorbed so quick.
 
-4638
+4637
 05:02:29,270 --> 05:02:31,730
 We really have to be looking like a hawk.
 
-4639
+4638
 05:02:43,130 --> 05:02:44,010
 Maybe a quick peek.
 
-4640
+4639
 05:02:46,490 --> 05:02:47,650
 Actually, staying like this is better.
 
-4641
+4640
 05:02:47,770 --> 05:02:48,290
 We can see it coming.
 
-4642
+4641
 05:02:53,360 --> 05:02:54,280
 Come on!
 
-4643
+4642
 05:02:58,400 --> 05:02:59,300
 Come on!
 
-4644
+4643
 05:03:00,700 --> 05:03:01,680
 Do something!
 
-4645
+4644
 05:03:11,520 --> 05:03:13,600
 Okay, there should be something falling at this point.
 
-4646
+4645
 05:03:13,740 --> 05:03:14,500
 There's probably something wrong.
 
-4647
+4646
 05:03:14,760 --> 05:03:15,720
 Let's go check it out.
 
-4648
+4647
 05:03:17,600 --> 05:03:18,960
 Ah, goddammit.
 
-4649
+4648
 05:03:20,200 --> 05:03:20,640
 Oh!
 
-4650
+4649
 05:03:21,460 --> 05:03:22,120
 Something fell!
 
-4651
+4650
 05:03:22,280 --> 05:03:23,020
 Oh, yeah!
 
-4652
+4651
 05:03:23,460 --> 05:03:24,860
 I just want to double check now, though.
 
-4653
+4652
 05:03:25,840 --> 05:03:26,460
 Hold on.
 
-4654
+4653
 05:03:28,920 --> 05:03:29,800
 Something came there.
 
-4655
+4654
 05:03:31,780 --> 05:03:33,120
 Let me also grab some torches.
 
-4656
+4655
 05:03:34,280 --> 05:03:36,400
 Let me just double check everything is working as it should.
 
-4657
+4656
 05:03:39,020 --> 05:03:39,460
 Eh.
 
-4658
+4657
 05:03:39,790 --> 05:03:41,570
 Eh, eh, eh.
 
-4659
+4658
 05:03:42,350 --> 05:03:43,750
 Oh, wait, we gotta go up again.
 
-4660
+4659
 05:03:43,870 --> 05:03:44,490
 Oh, no.
 
-4661
+4660
 05:03:44,790 --> 05:03:45,750
 Okay, this is a bad path.
 
-4662
+4661
 05:03:47,770 --> 05:03:48,990
 We don't want to do this.
 
-4663
+4662
 05:03:51,710 --> 05:03:52,630
 Let's go the other way.
 
-4664
+4663
 05:03:52,690 --> 05:03:54,510
 I just need to check if everything's working, actually.
 
-4665
+4664
 05:04:01,990 --> 05:04:04,730
 What's the best place to test that?
 
-4666
+4665
 05:04:05,490 --> 05:04:06,250
 Probably here.
 
-4667
+4666
 05:04:16,210 --> 05:04:17,070
 Um, yeah.
 
-4668
+4667
 05:04:19,110 --> 05:04:21,570
 Feels bad, but, you know, it is what it is.
 
-4669
+4668
 05:04:30,640 --> 05:04:31,260
 Okay.
 
-4670
+4669
 05:04:33,140 --> 05:04:34,600
 Yeah, yeah, yeah, yeah.
 
-4671
+4670
 05:04:36,520 --> 05:04:37,420
 Here they go.
 
-4672
+4671
 05:04:39,120 --> 05:04:40,540
 Yay, look at them.
 
-4673
+4672
 05:04:43,160 --> 05:04:44,140
 Yes, sir.
 
-4674
+4673
 05:04:44,360 --> 05:04:44,900
 It's working.
 
-4675
+4674
 05:04:46,120 --> 05:04:46,740
 Wee!
 
-4676
+4675
 05:04:51,040 --> 05:04:52,300
 Oh, oh, yeah, of course.
 
-4677
+4676
 05:04:52,580 --> 05:04:54,320
 I wouldn't see gunpowder down there.
 
-4678
+4677
 05:04:54,940 --> 05:04:56,720
 I would see anything but gunpowder.
 
-4679
+4678
 05:04:57,340 --> 05:04:57,700
 Right.
 
-4680
+4679
 05:04:58,220 --> 05:04:59,880
 But you know what I meant, right?
 
-4681
+4680
 05:04:59,980 --> 05:05:00,560
 You know what I meant.
 
-4682
+4681
 05:05:03,680 --> 05:05:10,240
 One thing I'm a little bit concerned about here is that when I'm on the Infiniflow and I throw items down on a hopper, they can stay stuck.
 
-4683
+4682
 05:05:13,500 --> 05:05:14,260
 So you know what?
 
-4684
+4683
 05:05:16,100 --> 05:05:17,200
 Oh, shit, I can't do that.
 
-4685
+4684
 05:05:17,580 --> 05:05:17,920
 No!
 
-4686
+4685
 05:05:25,000 --> 05:05:26,220
 Ah, you know what I can do, though?
 
-4687
+4686
 05:05:26,780 --> 05:05:27,140
 That.
 
-4688
+4687
 05:05:27,760 --> 05:05:29,280
 There's no way they get stuck now.
 
-4689
+4688
 05:05:31,800 --> 05:05:32,780
 Okay, they get stuck now.
 
-4690
+4689
 05:05:35,520 --> 05:05:37,000
 Maybe if I have two flows.
 
-4691
+4690
 05:05:37,720 --> 05:05:38,900
 One there, and one down here.
 
-4692
+4691
 05:05:41,240 --> 05:05:42,840
 There's no way they get stuck now, right?
 
-4693
+4692
 05:05:44,380 --> 05:05:47,540
 We're giving it a little bit of extra... In fact, I'm even gonna put one here.
 
-4694
+4693
 05:05:49,540 --> 05:05:50,160
 Wait, am I?
 
-4695
+4694
 05:05:51,760 --> 05:05:52,420
 Is it stuck?
 
-4696
+4695
 05:05:53,340 --> 05:05:54,500
 No, it's coming, it's coming.
 
-4697
+4696
 05:05:55,720 --> 05:05:57,280
 But, um, hmm.
 
-4698
+4697
 05:05:59,880 --> 05:06:00,780
 It's kind of slow.
 
-4699
+4698
 05:06:04,760 --> 05:06:05,740
 Nah, it's probably fine.
 
-4700
+4699
 05:06:06,300 --> 05:06:06,700
 Let's go.
 
-4701
+4700
 05:06:09,880 --> 05:06:11,760
 The best way to get out is to follow the flow.
 
-4702
+4701
 05:06:12,220 --> 05:06:12,800
 Oh no.
 
-4703
+4702
 05:06:27,390 --> 05:06:28,110
 Okay, that's fine.
 
-4704
+4703
 05:06:28,670 --> 05:06:29,590
 I'm happy with that.
 
-4705
+4704
 05:06:30,550 --> 05:06:31,850
 I think we checked that properly.
 
-4706
+4705
 05:06:39,870 --> 05:06:45,550
 Okay, so now we're gonna go fill out the next flow, which is located down here.
 
-4707
+4706
 05:06:50,890 --> 05:06:53,130
 Actually, I just want to take a quick look at it falling down.
 
-4708
+4707
 05:06:53,230 --> 05:06:53,950
 I never saw it falling.
 
-4709
+4708
 05:07:05,010 --> 05:07:06,030
 Nah, I saw it falling.
 
-4710
+4709
 05:07:06,290 --> 05:07:07,310
 We saw one, right?
 
-4711
+4710
 05:07:07,610 --> 05:07:08,570
 It totally works.
 
-4712
+4711
 05:07:10,630 --> 05:07:12,630
 Maybe there is a thing such as too much testing.
 
-4713
+4712
 05:07:14,730 --> 05:07:15,970
 You can have too much testing.
 
-4714
+4713
 05:07:20,750 --> 05:07:21,150
 Whee!
 
-4715
+4714
 05:07:26,970 --> 05:07:27,690
 Here they come.
 
-4716
+4715
 05:07:27,870 --> 05:07:28,810
 They're gonna fall down like this.
 
-4717
+4716
 05:07:33,300 --> 05:07:34,100
 Wait, that's death.
 
-4718
+4717
 05:07:34,220 --> 05:07:47,640
 If I drop down there... I thought the water got further!
 
-4719
+4718
 05:07:48,720 --> 05:07:50,140
 I gave it ample time!
 
-4720
+4719
 05:07:50,300 --> 05:07:50,980
 I don't understand.
 
-4721
+4720
 05:08:18,450 --> 05:08:19,790
 Hmm, that's annoying.
 
-4722
+4721
 05:08:23,830 --> 05:08:24,450
 There we go.
 
-4723
+4722
 05:08:42,010 --> 05:08:43,210
 Oh shit, I'm gonna grab this.
 
-4724
+4723
 05:09:00,760 --> 05:09:02,440
 I got no stone on me.
 
-4725
+4724
 05:09:05,340 --> 05:09:06,340
 Oh, no.
 
-4726
+4725
 05:09:08,720 --> 05:09:10,440
 Well, that's really annoying.
 
-4727
+4726
 05:09:16,560 --> 05:09:18,100
 Ah, fuck.
 
-4728
+4727
 05:09:22,860 --> 05:09:26,300
 I really don't want to do this right now, but here we are.
 
-4729
+4728
 05:09:30,020 --> 05:09:32,240
 Yeah, I gotta go find more stone.
 
-4730
+4729
 05:09:32,440 --> 05:09:33,660
 It's that ridiculous.
 
-4731
+4730
 05:09:37,220 --> 05:09:38,340
 I should have brought stone.
 
-4732
+4731
 05:09:38,560 --> 05:09:39,400
 I should have seen that coming.
 
-4733
+4732
 05:10:01,750 --> 05:10:03,230
 I can hear you.
 
-4734
+4733
 05:10:04,430 --> 05:10:05,790
 What the fuck?
 
-4735
+4734
 05:10:06,150 --> 05:10:07,590
 What are the chances?
 
-4736
+4735
 05:10:12,290 --> 05:10:13,070
 No!
 
-4737
+4736
 05:10:22,110 --> 05:10:23,350
 Actually, insanity.
 
-4738
+4737
 05:10:29,500 --> 05:10:31,240
 Give me stone, lots of it.
 
-4739
+4738
 05:10:32,600 --> 05:10:33,120
 Thanks.
 
-4740
+4739
 05:10:35,320 --> 05:10:36,760
 Okay, now I'm happy.
 
-4741
+4740
 05:10:37,440 --> 05:10:40,080
 Maybe I can take a bit more water, since I'm here.
 
-4742
+4741
 05:11:30,550 --> 05:11:31,810
 There we are.
 
-4743
+4742
 05:11:32,450 --> 05:11:33,530
 Okay, finally.
 
-4744
+4743
 05:11:46,250 --> 05:11:48,210
 Oof, much better.
 
-4745
+4744
 05:11:48,990 --> 05:11:49,930
 Now I'm happy.
 
-4746
+4745
 05:12:00,000 --> 05:12:01,700
 I'm actually gonna take this as well, I think.
 
-4747
+4746
 05:12:12,340 --> 05:12:12,700
 Ew.
 
-4748
+4747
 05:12:16,880 --> 05:12:18,420
 What's up with my inventory right now?
 
-4749
+4748
 05:12:19,480 --> 05:12:20,200
 Stack these, please.
 
-4750
+4749
 05:12:42,590 --> 05:12:44,350
 Oh no, the upflow is gonna be a nightmare.
 
-4751
+4750
 05:12:45,330 --> 05:12:46,070
 Like always.
 
-4752
+4751
 05:12:48,330 --> 05:12:50,210
 I may have to do a little bit of a well first.
 
-4753
+4752
 05:12:55,850 --> 05:12:56,250
 Huh.
 
-4754
+4753
 05:12:57,310 --> 05:12:59,530
 What a nice coincidence that it just stops there.
 
-4755
+4754
 05:13:23,970 --> 05:13:24,810
 Probably good enough.
 
-4756
+4755
 05:13:35,410 --> 05:13:36,590
 Now we put one here.
 
-4757
+4756
 05:13:38,030 --> 05:13:38,970
 And then we go up.
 
-4758
+4757
 05:13:41,230 --> 05:13:42,430
 Oh, wait, wait, wait, wait, wait.
 
-4759
+4758
 05:13:45,290 --> 05:13:47,650
 No, no, we do ice here.
 
-4760
+4759
 05:13:49,610 --> 05:13:50,690
 Did I use all my ice?
 
-4761
+4760
 05:13:53,590 --> 05:13:54,450
 That can't be real.
 
-4762
+4761
 05:13:59,680 --> 05:14:01,000
 I guess we don't need it.
 
-4763
+4762
 05:14:03,300 --> 05:14:04,960
 Why don't we put a slab?
 
-4764
+4763
 05:14:07,020 --> 05:14:08,700
 Or just do this?
 
-4765
+4764
 05:14:10,540 --> 05:14:11,180
 No, wait.
 
-4766
+4765
 05:14:12,440 --> 05:14:15,420
 Maybe do that... here.
 
-4767
+4766
 05:14:17,700 --> 05:14:18,820
 How did I do this again?
 
-4768
+4767
 05:14:20,340 --> 05:14:24,180
 I did do... Can I do s- oh man.
 
-4769
+4768
 05:14:28,130 --> 05:14:28,990
 Like, are you kidding?
 
-4770
+4769
 05:14:29,250 --> 05:14:30,750
 I needed one more ice?
 
-4771
+4770
 05:14:32,950 --> 05:14:33,390
 Ugh.
 
-4772
+4771
 05:14:34,410 --> 05:14:34,850
 Fuck!
 
-4773
+4772
 05:14:36,130 --> 05:14:37,530
 Fine, I'm getting more ice.
 
-4774
+4773
 05:14:38,410 --> 05:14:39,610
 I'm going to the freezer.
 
-4775
+4774
 05:14:40,290 --> 05:14:41,330
 Getting the ice pick.
 
-4776
+4775
 05:14:42,410 --> 05:14:43,350
 Don't give a shit.
 
-4777
+4776
 05:14:44,470 --> 05:14:45,470
 We're getting the ice.
 
-4778
+4777
 05:14:50,390 --> 05:14:51,930
 The game wants to play Heart Ball?
 
-4779
+4778
 05:14:52,050 --> 05:14:52,670
 That's fine with me.
 
-4780
+4779
 05:14:53,470 --> 05:14:54,410
 I'm down for that.
 
-4781
+4780
 05:14:58,510 --> 05:15:00,970
 This is now the temporary bucket place.
 
-4782
+4781
 05:15:08,830 --> 05:15:09,390
 Whatever.
 
-4783
+4782
 05:15:09,790 --> 05:15:10,210
 Let's go.
 
-4784
+4783
 05:15:11,330 --> 05:15:11,890
 Ice!
 
-4785
+4784
 05:15:12,190 --> 05:15:12,970
 Ice baby.
 
-4786
+4785
 05:15:13,130 --> 05:15:14,010
 Straight up, we're getting ice.
 
-4787
+4786
 05:15:23,270 --> 05:15:25,110
 Here comes the bitrate killer.
 
-4788
+4787
 05:15:28,720 --> 05:15:30,160
 I spot it, captain.
 
-4789
+4788
 05:15:33,180 --> 05:15:34,940
 This is my ice harvesting site.
 
-4790
+4789
 05:15:35,000 --> 05:15:36,200
 You can tell there's a bunch missing.
 
-4791
+4790
 05:15:39,980 --> 05:15:41,840
 Something doesn't look quite right here.
 
-4792
+4791
 05:15:42,520 --> 05:15:43,700
 Oh my god, the snow.
 
-4793
+4792
 05:15:46,140 --> 05:15:47,240
 Oh, I can't see shit.
 
-4794
+4793
 05:16:03,040 --> 05:16:05,180
 Maybe I'll do the trick where I go in one line again.
 
-4795
+4794
 05:16:06,840 --> 05:16:08,420
 So I can collect everything I get.
 
-4796
+4795
 05:16:08,860 --> 05:16:09,540
 Probably better.
 
-4797
+4796
 05:16:15,100 --> 05:16:17,360
 Except in this case there's gonna be water below me.
 
-4798
+4797
 05:16:42,940 --> 05:16:43,540
 Leave me alone.
 
-4799
+4798
 05:16:45,800 --> 05:16:46,980
 Why am I not picking everything up?
 
-4800
+4799
 05:16:47,080 --> 05:16:47,680
 Is it because of the water?
 
-4801
+4800
 05:17:04,620 --> 05:17:07,100
 Hmm... Crafting... Wait, where's my... Ah, there it is.
 
-4802
+4801
 05:17:15,400 --> 05:17:15,960
 Nice.
 
-4803
+4802
 05:17:15,960 --> 05:17:16,960
 I'm happy with that.
 
-4804
+4803
 05:17:17,080 --> 05:17:17,320
 I'm leaving.
 
-4805
+4804
 05:17:18,480 --> 05:17:19,220
 Sup, bro?
 
-4806
+4805
 05:17:33,140 --> 05:17:34,580
 What is that fire there?
 
-4807
+4806
 05:17:35,540 --> 05:17:36,380
 Forest fire?
 
-4808
+4807
 05:17:41,270 --> 05:17:42,250
 Looks like it.
 
-4809
+4808
 05:17:42,850 --> 05:17:44,170
 Doesn't that look insane?
 
-4810
+4809
 05:17:59,670 --> 05:18:00,570
 Here we are.
 
-4811
+4810
 05:18:11,230 --> 05:18:12,590
 Okay, we continue.
 
-4812
+4811
 05:18:14,990 --> 05:18:16,570
 There's a quick little excursion.
 
-4813
+4812
 05:18:28,770 --> 05:18:29,610
 Here we are.
 
-4814
+4813
 05:18:36,420 --> 05:18:41,200
 Put ice here, pressure plate, and then we ascend.
 
-4815
+4814
 05:18:43,760 --> 05:18:45,100
 With Gorb, of course.
 
-4816
+4815
 05:18:57,220 --> 05:19:00,880
 I can't even remember if Gorp actually says ascent with me or something.
 
-4817
+4816
 05:19:01,920 --> 05:19:04,020
 It's just so ingrained in my mind to say that now.
 
-4818
+4817
 05:19:04,900 --> 05:19:07,260
 I've got no clue if that's what he actually says.
 
-4819
+4818
 05:19:08,260 --> 05:19:09,400
 Wait, what happened to the well down here?
 
-4820
+4819
 05:19:09,460 --> 05:19:10,140
 Did I fill it out?
 
-4821
+4820
 05:19:14,420 --> 05:19:15,960
 I forgot.
 
-4822
+4821
 05:19:19,700 --> 05:19:20,560
 I guess I did.
 
-4823
+4822
 05:19:30,580 --> 05:19:31,640
 Shit, I don't have enough.
 
-4824
+4823
 05:19:32,520 --> 05:19:33,940
 Let's try the rocket thing.
 
-4825
+4824
 05:19:38,100 --> 05:19:39,060
 Okay, it worked!
 
-4826
+4825
 05:19:40,560 --> 05:19:42,180
 I think I used two rockets though.
 
-4827
+4826
 05:20:00,380 --> 05:20:01,340
 That should be enough.
 
-4828
+4827
 05:20:05,820 --> 05:20:06,640
 A bit more.
 
-4829
+4828
 05:20:10,660 --> 05:20:11,480
 You never know.
 
-4830
+4829
 05:20:26,100 --> 05:20:27,300
 That was kind of nerve-wracking.
 
-4831
+4830
 05:20:45,200 --> 05:20:46,340
 Okay, nice.
 
-4832
+4831
 05:20:47,520 --> 05:20:52,260
 Now the way we do it is... I remember this.
 
-4833
+4832
 05:20:52,440 --> 05:20:56,360
 We go into a hopper, into a chest, and the chest is down here.
 
-4834
+4833
 05:20:56,680 --> 05:20:58,800
 Let's just grab those things right now.
 
-4835
+4834
 05:21:06,320 --> 05:21:08,320
 We need chests and we need hoppers.
 
-4836
+4835
 05:21:10,000 --> 05:21:10,980
 Don't have any chests.
 
-4837
+4836
 05:21:17,720 --> 05:21:18,620
 One hopper.
 
-4838
+4837
 05:21:19,820 --> 05:21:22,140
 I think one is all we need, I think.
 
-4839
+4838
 05:21:24,220 --> 05:21:25,600
 Grab three just in case.
 
-4840
+4839
 05:21:32,860 --> 05:21:33,420
 Yep.
 
-4841
+4840
 05:21:34,540 --> 05:21:35,420
 Seems good.
 
-4842
+4841
 05:21:40,020 --> 05:21:41,220
 Frank is hanging out.
 
-4843
+4842
 05:21:41,760 --> 05:21:43,960
 He's excited about what's happening in this place.
 
-4844
+4843
 05:21:47,400 --> 05:21:49,920
 That's right, this is gonna be Peter's hut.
 
-4845
+4844
 05:21:51,200 --> 05:21:52,360
 The Pantone guy.
 
-4846
+4845
 05:21:53,620 --> 05:21:54,720
 Wait, I fucked this up.
 
-4847
+4846
 05:21:54,880 --> 05:21:55,900
 This needs to be over here.
 
-4848
+4847
 05:21:59,200 --> 05:21:59,720
 Whoops.
 
-4849
+4848
 05:22:01,200 --> 05:22:01,720
 There.
 
-4850
+4849
 05:22:02,980 --> 05:22:05,920
 And then I think it's flapjack time!
 
-4851
+4850
 05:22:06,840 --> 05:22:07,660
 Forgot those.
 
-4852
+4851
 05:22:13,530 --> 05:22:14,570
 Just peek at that again.
 
-4853
+4852
 05:22:15,110 --> 05:22:16,650
 Right, I had some kind of thing before it.
 
-4854
+4853
 05:22:16,770 --> 05:22:17,210
 Okay, cool.
 
-4855
+4854
 05:22:18,610 --> 05:22:19,210
 Very cool.
 
-4856
+4855
 05:22:24,630 --> 05:22:25,530
 I'll take some of it.
 
-4857
+4856
 05:22:25,650 --> 05:22:27,010
 Don't I have any logs?
 
-4858
+4857
 05:22:28,930 --> 05:22:30,250
 I guess I'll take spruce.
 
-4859
+4858
 05:22:32,230 --> 05:22:33,370
 And then the trapdoors.
 
-4860
+4859
 05:22:34,090 --> 05:22:34,950
 That should do it.
 
-4861
+4860
 05:22:38,790 --> 05:22:40,250
 I'm so proud of this construction here.
 
-4862
+4861
 05:22:40,370 --> 05:22:40,990
 It took me ages.
 
-4863
+4862
 05:22:43,010 --> 05:22:44,810
 But I'm so happy with how that turned out.
 
-4864
+4863
 05:22:53,830 --> 05:22:54,970
 Here... No, no, no.
 
-4865
+4864
 05:22:56,410 --> 05:23:00,110
 Here we have a... Why is that falling down?
 
-4866
+4865
 05:23:06,510 --> 05:23:07,330
 Okay, it's coming up.
 
-4867
+4866
 05:23:07,550 --> 05:23:07,910
 It's coming up.
 
-4868
+4867
 05:23:08,410 --> 05:23:10,210
 In fact, we should probably test that right now.
 
-4869
+4868
 05:23:11,190 --> 05:23:12,690
 Let's just put something at the very bottom.
 
-4870
+4869
 05:23:14,370 --> 05:23:15,510
 And see if it rises.
 
-4871
+4870
 05:23:16,190 --> 05:23:16,590
 There we go.
 
-4872
+4871
 05:23:16,690 --> 05:23:17,670
 It's all the way down there now.
 
-4873
+4872
 05:23:20,010 --> 05:23:21,570
 This is a test that you have to do.
 
-4874
+4873
 05:23:42,100 --> 05:23:42,480
 Yeah!
 
-4875
+4874
 05:23:42,480 --> 05:23:43,700
 Let's see if it enters the chest.
 
-4876
+4875
 05:23:47,900 --> 05:23:49,460
 This is like a workbench, I guess.
 
-4877
+4876
 05:23:51,440 --> 05:23:52,120
 I'm peeking.
 
-4878
+4877
 05:23:52,720 --> 05:23:53,140
 Oh, wait, wait, wait.
 
-4879
+4878
 05:23:58,420 --> 05:23:59,060
 There we go.
 
-4880
+4879
 05:24:06,770 --> 05:24:07,570
 Come on.
 
-4881
+4880
 05:24:07,770 --> 05:24:09,050
 Yeah, there it is.
 
-4882
+4881
 05:24:09,550 --> 05:24:10,090
 Wonderful.
 
-4883
+4882
 05:24:10,510 --> 05:24:11,130
 Test confirmed.
 
-4884
+4883
 05:24:11,810 --> 05:24:12,290
 Okay, good.
 
-4885
+4884
 05:24:13,570 --> 05:24:14,450
 I like that.
 
-4886
+4885
 05:24:14,610 --> 05:24:16,810
 Pantone Peter's place is up and running.
 
-4887
+4886
 05:24:21,040 --> 05:24:22,020
 Uh, yeah.
 
-4888
+4887
 05:24:23,340 --> 05:24:23,960
 That's good.
 
-4889
+4888
 05:24:24,880 --> 05:24:27,020
 Now we just gotta put all the glass in there.
 
-4890
+4889
 05:24:27,180 --> 05:24:32,080
 And the dyes, and... Kinda wanna say sand as well.
 
-4891
+4890
 05:24:32,760 --> 05:24:37,320
 But then again, that is... kind of stone, isn't it?
 
-4892
+4891
 05:24:37,400 --> 05:24:38,760
 Yeah, let's keep that on stone for now.
 
-4893
+4892
 05:24:39,540 --> 05:24:41,980
 Cause there's also other uses for sand other than glass.
 
-4894
+4893
 05:24:43,240 --> 05:24:43,680
 Right?
 
-4895
+4894
 05:24:43,960 --> 05:24:44,740
 I think so.
 
-4896
+4895
 05:24:46,440 --> 05:24:47,440
 Okay, glass time.
 
-4897
+4896
 05:24:48,030 --> 05:24:50,010
 I didn't extract all the glass yet.
 
-4898
+4897
 05:24:52,470 --> 05:24:53,370
 Let's see here.
 
-4899
+4898
 05:24:53,530 --> 05:24:54,230
 You know what else?
 
-4900
+4899
 05:24:55,750 --> 05:24:59,150
 Something I should probably do... I just thought of this.
 
-4901
+4900
 05:25:00,470 --> 05:25:12,390
 If we were to ascend or elevate this whole construction a little bit up to here, we could have these chests go into each other with hoppers.
 
-4902
+4901
 05:25:15,970 --> 05:25:16,530
 Basically...
 
-4903
+4902
 05:25:20,060 --> 05:25:23,280
 I'm trying to think how I can stack these in a cool way.
 
-4904
+4903
 05:25:23,620 --> 05:25:34,640
 If I do, like, a crisscross pattern... Let's say I would do this... Right?
 
-4905
+4904
 05:25:38,660 --> 05:25:44,080
 Into... Nah, I don't like that.
 
-4906
+4905
 05:25:47,470 --> 05:25:49,950
 I mean, I could just do that, I guess.
 
-4907
+4906
 05:25:50,990 --> 05:25:52,590
 And then hopper like this.
 
-4908
+4907
 05:25:56,070 --> 05:25:58,970
 But that's... I don't know about that.
 
-4909
+4908
 05:26:01,150 --> 05:26:03,790
 Or I do a... Oh!
 
-4910
+4909
 05:26:04,630 --> 05:26:06,150
 Look at this outline here on the wall!
 
-4911
+4910
 05:26:06,370 --> 05:26:07,230
 Oh my god, wait.
 
-4912
+4911
 05:26:08,590 --> 05:26:10,070
 We're gonna follow the outline.
 
-4913
+4912
 05:26:11,130 --> 05:26:11,890
 Check this out.
 
-4914
+4913
 05:26:19,170 --> 05:26:20,710
 Oh, wait, no, it needs to go the other way then.
 
-4915
+4914
 05:26:21,030 --> 05:26:21,330
 Fuck.
 
-4916
+4915
 05:26:22,050 --> 05:26:22,610
 Never mind.
 
-4917
+4916
 05:26:23,330 --> 05:26:23,870
 Never mind.
 
-4918
+4917
 05:26:25,690 --> 05:26:28,130
 But we can do it, like, across here, I guess.
 
-4919
+4918
 05:26:30,110 --> 05:26:31,070
 Why do I keep doing that?
 
-4920
+4919
 05:26:31,570 --> 05:26:36,750
 So here... We need to get rid of this.
 
-4921
+4920
 05:26:44,170 --> 05:26:45,050
 Bro.
 
-4922
+4921
 05:26:45,050 --> 05:26:45,930
 Hey!
 
-4923
+4922
 05:26:47,090 --> 05:26:47,970
 Huh?
 
-4924
+4923
 05:26:48,630 --> 05:26:49,830
 Oh my god.
 
-4925
+4924
 05:26:50,610 --> 05:26:51,430
 That's it.
 
-4926
+4925
 05:26:53,830 --> 05:26:56,270
 And then we do... maybe one more.
 
-4927
+4926
 05:27:02,200 --> 05:27:03,700
 Holy shit, that's genius!
 
-4928
+4927
 05:27:05,020 --> 05:27:05,860
 Water goes up.
 
-4929
+4928
 05:27:08,360 --> 05:27:09,040
 Things go in.
 
-4930
+4929
 05:27:09,080 --> 05:27:09,800
 You can't explain that.
 
-4931
+4930
 05:27:11,240 --> 05:27:15,400
 Maybe we move the chest over... We can even build it into the wall a little bit.
 
-4932
+4931
 05:27:15,620 --> 05:27:16,860
 Be a little naughty here?
 
-4933
+4932
 05:27:17,540 --> 05:27:18,800
 That's naughty, isn't it?
 
-4934
+4933
 05:27:21,220 --> 05:27:22,320
 Is that too naughty, though?
 
-4935
+4934
 05:27:22,420 --> 05:27:23,180
 Is that too much?
 
-4936
+4935
 05:27:33,960 --> 05:27:34,940
 No, no.
 
-4937
+4936
 05:27:35,120 --> 05:27:35,900
 Oh, shit.
 
-4938
+4937
 05:27:36,340 --> 05:27:37,400
 Oh, wait!
 
-4939
+4938
 05:27:46,500 --> 05:27:48,560
 Oh, right, okay, okay, okay, they can still open.
 
-4940
+4939
 05:27:50,200 --> 05:27:51,260
 Okay, that's good, that's good.
 
-4941
+4940
 05:27:52,600 --> 05:27:55,420
 I'm probably gonna expand this wall one more in this direction then.
 
-4942
+4941
 05:27:57,700 --> 05:27:59,280
 Yeah, get rid of that one, right?
 
-4943
+4942
 05:28:01,680 --> 05:28:03,400
 Or we do stairs there.
 
-4944
+4943
 05:28:03,840 --> 05:28:04,780
 We know that works.
 
-4945
+4944
 05:28:07,660 --> 05:28:08,780
 I'm gonna have to play around with that.
 
-4946
+4945
 05:28:10,440 --> 05:28:11,160
 Give me these.
 
-4947
+4946
 05:28:11,900 --> 05:28:12,760
 Where's the last...
 
-4948
+4947
 05:28:20,720 --> 05:28:21,980
 And then we simply do this.
 
-4949
+4948
 05:28:22,140 --> 05:28:22,940
 Oh my god, this is so good.
 
-4950
+4949
 05:28:26,700 --> 05:28:27,760
 Ho ho ho!
 
-4951
+4950
 05:28:28,000 --> 05:28:29,700
 Tell me that isn't fantastic!
 
-4952
+4951
 05:28:31,420 --> 05:28:31,820
 Wow!
 
-4953
+4952
 05:28:38,790 --> 05:28:40,450
 Then we do hopper here.
 
-4954
+4953
 05:28:42,170 --> 05:28:43,470
 Hopper, hopper, hopper.
 
-4955
+4954
 05:28:44,790 --> 05:28:47,190
 Wait, where's my... don't I have an extra hopper?
 
-4956
+4955
 05:28:48,530 --> 05:28:49,310
 Oh, there it is.
 
-4957
+4956
 05:28:52,610 --> 05:28:53,050
 Here.
 
-4958
+4957
 05:28:56,230 --> 05:28:59,010
 Looks a little funky, but, you know, it's fine.
 
-4959
+4958
 05:29:08,760 --> 05:29:09,960
 Why can't I... Oh!
 
-4960
+4959
 05:29:13,300 --> 05:29:34,580
 There... Oh shit, um... Oh my god!
 
-4961
+4960
 05:29:43,130 --> 05:29:44,030
 Like that.
 
-4962
+4961
 05:29:46,210 --> 05:29:53,970
 Then we do... Dude, it doesn't get more perfect than this!
 
-4963
+4962
 05:29:56,110 --> 05:29:57,270
 Are you kidding me?
 
-4964
+4963
 05:30:09,820 --> 05:30:12,300
 I don't like this little part there, though.
 
-4965
+4964
 05:30:13,080 --> 05:30:14,860
 Can I... Maybe we can cover it even more.
 
-4966
+4965
 05:30:16,700 --> 05:30:17,480
 Holy shit.
 
-4967
+4966
 05:30:17,960 --> 05:30:18,880
 We don't need to see these.
 
-4968
+4967
 05:30:19,320 --> 05:30:20,440
 We don't need to see these!
 
-4969
+4968
 05:30:23,360 --> 05:30:25,260
 I mean, I guess they're nice for storage.
 
-4970
+4969
 05:30:29,540 --> 05:30:30,340
 Yeah, okay.
 
-4971
+4970
 05:30:32,960 --> 05:30:34,160
 Maybe it is nice to see them.
 
-4972
+4971
 05:30:37,870 --> 05:30:39,210
 I mean, this is good.
 
-4973
+4972
 05:30:39,350 --> 05:30:39,790
 I like this.
 
-4974
+4973
 05:30:39,950 --> 05:30:47,190
 We can even put something up here instead, like a little... there, or maybe a staircase, you know, maybe even one of these beams across.
 
-4975
+4974
 05:30:47,950 --> 05:30:48,610
 Many options.
 
-4976
+4975
 05:30:49,750 --> 05:30:51,030
 Definitely many options there.
 
-4977
+4976
 05:30:54,870 --> 05:30:58,790
 Maybe even switch up the flapjacks here for different styles all across, you know.
 
-4978
+4977
 05:30:58,950 --> 05:30:59,670
 Many options.
 
-4979
+4978
 05:31:02,170 --> 05:31:03,450
 Let's expand this.
 
-4980
+4979
 05:31:25,180 --> 05:31:26,220
 There we go.
 
-4981
+4980
 05:31:27,880 --> 05:31:28,920
 Boop, boop.
 
-4982
+4981
 05:31:38,060 --> 05:31:39,360
 Wait, something's off here.
 
-4983
+4982
 05:31:44,220 --> 05:31:45,660
 Oh yeah, these need to be moved.
 
-4984
+4983
 05:31:46,780 --> 05:31:47,520
 Of course.
 
-4985
+4984
 05:32:05,480 --> 05:32:06,460
 Ah no, that stays.
 
-4986
+4985
 05:32:16,220 --> 05:32:16,960
 Like that.
 
-4987
+4986
 05:32:18,900 --> 05:32:20,000
 Now we go down one.
 
-4988
+4987
 05:32:36,820 --> 05:32:38,000
 Something like that, I guess.
 
-4989
+4988
 05:32:47,060 --> 05:32:47,720
 Ran out.
 
-4990
+4989
 05:32:48,180 --> 05:32:48,860
 Let's get more.
 
-4991
+4990
 05:32:50,220 --> 05:32:51,880
 And we don't have to go all the way down with that.
 
-4992
+4991
 05:32:51,960 --> 05:32:53,880
 We can make the wall and be happy with that.
 
-4993
+4992
 05:32:54,700 --> 05:32:55,880
 Just want to get a couple more logs.
 
-4994
+4993
 05:33:00,040 --> 05:33:02,680
 I think I had those down here.
 
-4995
+4994
 05:33:07,430 --> 05:33:08,030
 Someone.
 
-4996
+4995
 05:33:08,030 --> 05:33:08,990
 Some place.
 
-4997
+4996
 05:33:10,830 --> 05:33:12,030
 Some one of these.
 
-4998
+4997
 05:33:21,570 --> 05:33:22,170
 What?
 
-4999
+4998
 05:33:22,390 --> 05:33:22,670
 Wait.
 
-5000
+4999
 05:33:25,410 --> 05:33:26,010
 Huh.
 
-5001
+5000
 05:33:26,810 --> 05:33:32,770
 Oh, did I turn them all into... I think I turned them all into planks.
 
-5002
+5001
 05:33:33,430 --> 05:33:34,390
 The ones I had.
 
-5003
+5002
 05:33:36,700 --> 05:33:37,940
 Let's just double check that.
 
-5004
+5003
 05:33:42,000 --> 05:33:43,080
 Eh, looks that way.
 
-5005
+5004
 05:33:49,640 --> 05:33:50,340
 That's fine.
 
-5006
+5005
 05:33:55,060 --> 05:33:56,120
 Time to get a bit more.
 
-5007
+5006
 05:34:11,100 --> 05:34:11,580
 Shit.
 
-5008
+5007
 05:34:12,620 --> 05:34:13,800
 I didn't bring my thing.
 
-5009
+5008
 05:34:15,140 --> 05:34:16,040
 Not that it matters.
 
-5010
+5009
 05:34:21,860 --> 05:34:24,800
 I'm so goddamn happy I discovered this technique.
 
-5011
+5010
 05:34:25,660 --> 05:34:30,760
 Just imagine the amount of time I have saved by doing this instead of going birch hunting.
 
-5012
+5011
 05:34:33,540 --> 05:34:37,760
 I am a birch watcher, but I do have my limits, you know?
 
-5013
+5012
 05:34:52,930 --> 05:34:55,770
 Now, I did say I was going to make this house kind of colorful, and I didn't do it.
 
-5014
+5013
 05:34:57,210 --> 05:34:57,790
 But whatever.
 
-5015
+5014
 05:34:58,170 --> 05:34:58,950
 It's made already.
 
-5016
+5015
 05:35:04,830 --> 05:35:05,150
 There.
 
-5017
+5016
 05:35:05,770 --> 05:35:06,970
 I think we're good here.
 
-5018
+5017
 05:35:07,050 --> 05:35:08,690
 Now we're just going to make one more of these.
 
-5019
+5018
 05:35:09,930 --> 05:35:10,850
 Remove the bottom one.
 
-5020
+5019
 05:35:11,810 --> 05:35:13,190
 You need to get away from here, sir.
 
-5021
+5020
 05:35:19,360 --> 05:35:20,240
 Please go away.
 
-5022
+5021
 05:35:20,380 --> 05:35:21,160
 Please go away.
 
-5023
+5022
 05:35:21,380 --> 05:35:22,640
 Oh my god, you're dead!
 
-5024
+5023
 05:35:29,340 --> 05:35:34,480
 Like, of all the places you need to stand... Good night.
 
-5025
+5024
 05:35:49,540 --> 05:35:50,440
 There we go.
 
-5026
+5025
 05:35:52,000 --> 05:35:52,980
 Looking good.
 
-5027
+5026
 05:35:53,460 --> 05:35:54,200
 Looking real good.
 
-5028
+5027
 05:36:11,380 --> 05:36:12,360
 That's good enough.
 
-5029
+5028
 05:36:15,400 --> 05:36:17,100
 Looks like I was using oak there.
 
-5030
+5029
 05:36:22,840 --> 05:36:24,180
 I got slabs.
 
-5031
+5030
 05:36:25,940 --> 05:36:27,400
 Not sure I want to use those.
 
-5032
+5031
 05:36:46,820 --> 05:36:47,440
 Utilities.
 
-5033
+5032
 05:36:51,970 --> 05:36:52,650
 That's fine.
 
-5034
+5033
 05:36:54,070 --> 05:36:55,370
 So this one is here.
 
-5035
+5034
 05:37:10,690 --> 05:37:12,170
 Ice is fine.
 
-5036
+5035
 05:37:12,770 --> 05:37:13,410
 Alright.
 
-5037
+5036
 05:37:14,070 --> 05:37:14,710
 Oak.
 
-5038
+5037
 05:37:16,230 --> 05:37:17,370
 This and that.
 
-5039
+5038
 05:37:17,730 --> 05:37:18,650
 Maybe that's too much.
 
-5040
+5039
 05:37:21,110 --> 05:37:21,750
 Okay.
 
-5041
+5040
 05:37:24,330 --> 05:37:25,970
 This is gonna be a great house.
 
-5042
+5041
 05:37:32,020 --> 05:37:33,180
 Kind of hidden away, too.
 
-5043
+5042
 05:37:34,900 --> 05:37:35,480
 Oh, shit.
 
-5044
+5043
 05:37:37,440 --> 05:37:42,180
 I guess we stop that with one of these for now.
 
-5045
+5044
 05:37:46,700 --> 05:37:47,700
 Yeah, I like that.
 
-5046
+5045
 05:37:54,040 --> 05:37:55,660
 I mean, that looks kind of cool.
 
-5047
+5046
 05:37:59,280 --> 05:38:02,560
 Question is... How do we make it even cooler?
 
-5048
+5047
 05:38:07,280 --> 05:38:08,240
 How about this?
 
-5049
+5048
 05:38:15,880 --> 05:38:22,000
 Wait, can I even... That looks funky.
 
-5050
+5049
 05:38:23,360 --> 05:38:24,460
 That looks really weird.
 
-5051
+5050
 05:38:24,600 --> 05:38:25,220
 I don't like that.
 
-5052
+5051
 05:38:32,070 --> 05:38:33,510
 Maybe the locks, actually.
 
-5053
+5052
 05:38:36,660 --> 05:38:37,800
 Yeah, like that.
 
-5054
+5053
 05:38:39,460 --> 05:38:41,120
 Ah, but then we can't open the chest, right?
 
-5055
+5054
 05:38:42,240 --> 05:38:44,140
 Yeah, the chest... Ah, but do we need to?
 
-5056
+5055
 05:38:45,580 --> 05:38:47,360
 We may not need... Does it still work?
 
-5057
+5056
 05:38:49,600 --> 05:38:50,720
 Oh, yeah, it totally does.
 
-5058
+5057
 05:38:51,680 --> 05:38:52,900
 We don't need to open that.
 
-5059
+5058
 05:38:55,600 --> 05:38:57,720
 I kind of like this look right here.
 
-5060
+5059
 05:38:59,320 --> 05:39:00,120
 Is that crazy?
 
-5061
+5060
 05:39:00,380 --> 05:39:00,960
 And you know what else?
 
-5062
+5061
 05:39:01,140 --> 05:39:03,320
 Maybe we do vertical versions of this.
 
-5063
+5062
 05:39:03,980 --> 05:39:04,640
 Check it out.
 
-5064
+5063
 05:39:10,160 --> 05:39:11,080
 Actually, those are fine.
 
-5065
+5064
 05:39:23,320 --> 05:39:26,220
 Kind of weird looking, but you know, also kind of works.
 
-5066
+5065
 05:39:27,760 --> 05:39:28,540
 Maybe I...
 
-5067
+5066
 05:39:32,020 --> 05:39:33,280
 I want you to look at that.
 
-5068
+5067
 05:39:33,960 --> 05:39:34,960
 That's a bit special.
 
-5069
+5068
 05:39:36,240 --> 05:39:41,620
 Maybe here we're gonna have some of this situation going on.
 
-5070
+5069
 05:39:46,260 --> 05:39:46,960
 I don't know.
 
-5071
+5070
 05:39:47,100 --> 05:39:48,280
 I'm just improvising right now.
 
-5072
+5071
 05:39:50,980 --> 05:39:52,560
 A little work area, perhaps?
 
-5073
+5072
 05:39:52,780 --> 05:39:53,440
 I don't know.
 
-5074
+5073
 05:39:53,660 --> 05:39:54,200
 Probably not.
 
-5075
+5074
 05:40:15,550 --> 05:40:17,310
 These beams are special for some reason.
 
-5076
+5075
 05:40:17,510 --> 05:40:18,950
 Nobody knows why, but they are.
 
-5077
+5076
 05:40:24,350 --> 05:40:25,110
 I like it.
 
-5078
+5077
 05:40:25,570 --> 05:40:31,390
 It's weird, it's wacky, and we're gonna have paintings on the walls, of course, because this guy in here loves paintings.
 
-5079
+5078
 05:40:32,470 --> 05:40:32,910
 Right?
 
-5080
+5079
 05:40:33,290 --> 05:40:34,690
 That's his whole thing.
 
-5081
+5080
 05:40:35,770 --> 05:40:36,650
 Lots of paintings.
 
-5082
+5081
 05:40:36,830 --> 05:40:38,310
 Now, how do I make paintings again?
 
-5083
+5082
 05:40:41,640 --> 05:40:42,220
 Paintings.
 
-5084
+5083
 05:40:42,300 --> 05:40:43,040
 Isn't that with leather?
 
-5085
+5084
 05:40:44,520 --> 05:40:46,440
 No, it's with sticks and wool.
 
-5086
+5085
 05:40:46,620 --> 05:40:46,780
 Wow.
 
-5087
+5086
 05:40:48,200 --> 05:40:48,580
 Okay.
 
-5088
+5087
 05:40:50,340 --> 05:40:53,340
 You know, you would think paper makes more sense here.
 
-5089
+5088
 05:40:55,240 --> 05:40:55,980
 But okay.
 
-5090
+5089
 05:40:57,580 --> 05:40:58,160
 Sure.
 
-5091
+5090
 05:40:59,500 --> 05:41:00,360
 Wool time.
 
-5092
+5091
 05:41:01,940 --> 05:41:02,760
 And sticks.
 
-5093
+5092
 05:41:07,430 --> 05:41:07,790
 Painting.
 
-5094
+5093
 05:41:08,830 --> 05:41:12,370
 Oh, only... Oh, I guess I'm limited by... Ah, that's fine.
 
-5095
+5094
 05:41:12,390 --> 05:41:13,710
 I don't need more than five, I don't think.
 
-5096
+5095
 05:41:16,150 --> 05:41:17,690
 The most artistic house here.
 
-5097
+5096
 05:41:27,070 --> 05:41:28,050
 That's a bit too much.
 
-5098
+5097
 05:41:30,930 --> 05:41:33,350
 Make it vertical, you damn... you bastard.
 
-5099
+5098
 05:41:33,650 --> 05:41:34,010
 Come on.
 
-5100
+5099
 05:41:34,790 --> 05:41:35,650
 Maybe I do here.
 
-5101
+5100
 05:41:41,570 --> 05:41:42,390
 Oh, that's weird.
 
-5102
+5101
 05:41:42,810 --> 05:41:43,730
 Can I put it on the ceiling?
 
-5103
+5102
 05:41:43,810 --> 05:41:44,490
 No, I can't.
 
-5104
+5103
 05:41:55,440 --> 05:41:55,960
 Okay.
 
-5105
+5104
 05:41:56,460 --> 05:41:57,160
 Good start.
 
-5106
+5105
 05:42:02,160 --> 05:42:06,160
 Maybe have a light up here... somewhere.
 
-5107
+5106
 05:42:09,060 --> 05:42:10,420
 I don't want to have it on the wood.
 
-5108
+5107
 05:42:11,280 --> 05:42:12,100
 It's bad.
 
-5109
+5108
 05:42:13,020 --> 05:42:13,820
 On the wood.
 
-5110
+5109
 05:42:18,100 --> 05:42:19,120
 Ah, probably fine.
 
-5111
+5110
 05:42:20,560 --> 05:42:24,100
 We're gonna have some kind of... What's going on over there?
 
-5112
+5111
 05:42:24,220 --> 05:42:25,340
 He can sit there and do things.
 
-5113
+5112
 05:42:26,860 --> 05:42:28,620
 And he can flap around as well.
 
-5114
+5113
 05:42:28,740 --> 05:42:29,720
 How did I do the flap thing?
 
-5115
+5114
 05:42:30,740 --> 05:42:32,240
 I was flapping the other day.
 
-5116
+5115
 05:42:32,840 --> 05:42:34,020
 How did I flap that?
 
-5117
+5116
 05:42:35,020 --> 05:42:37,720
 I had a... Oh, I remember!
 
-5118
+5117
 05:42:39,000 --> 05:42:40,720
 I was using thingies.
 
-5119
+5118
 05:42:44,140 --> 05:42:45,040
 Some of this.
 
-5120
+5119
 05:42:47,400 --> 05:42:47,960
 Right?
 
-5121
+5120
 05:42:48,300 --> 05:42:59,940
 We were doing... Wait.
 
-5122
+5121
 05:43:04,500 --> 05:43:05,520
 How did I do that?
 
-5123
+5122
 05:43:10,880 --> 05:43:12,000
 Oh yeah, like that.
 
-5124
+5123
 05:43:14,920 --> 05:43:16,660
 You can sit there in the corner.
 
-5125
+5124
 05:43:16,860 --> 05:43:18,020
 You can even sit here if you want.
 
-5126
+5125
 05:43:19,940 --> 05:43:20,860
 It's very cool.
 
-5127
+5126
 05:43:22,340 --> 05:43:24,380
 We're even going to have another table over here.
 
-5128
+5127
 05:43:27,260 --> 05:43:28,060
 Like that.
 
-5129
+5128
 05:43:31,890 --> 05:43:33,350
 This is the flap room.
 
-5130
+5129
 05:43:33,710 --> 05:43:35,070
 Everything is flapping in here.
 
-5131
+5130
 05:43:37,190 --> 05:43:38,350
 And we need plants.
 
-5132
+5131
 05:43:38,930 --> 05:43:40,370
 Artistic people need plants, right?
 
-5133
+5132
 05:43:40,450 --> 05:43:40,930
 That's a thing.
 
-5134
+5133
 05:43:42,770 --> 05:43:44,670
 I want to use my remaining seats.
 
-5135
+5134
 05:43:47,930 --> 05:43:49,510
 In fact, maybe this one is the other way.
 
-5136
+5135
 05:43:51,490 --> 05:43:52,510
 It goes like that.
 
-5137
+5136
 05:43:54,250 --> 05:43:55,690
 And there's a seat this way.
 
-5138
+5137
 05:43:58,570 --> 05:43:59,570
 Like that, look at that.
 
-5139
+5138
 05:44:00,510 --> 05:44:01,630
 Isn't that incredible?
 
-5140
+5139
 05:44:03,410 --> 05:44:04,810
 People can sit in here and chat.
 
-5141
+5140
 05:44:05,650 --> 05:44:06,410
 Shoot the shit.
 
-5142
+5141
 05:44:14,070 --> 05:44:15,790
 Maybe we have a music box in there too.
 
-5143
+5142
 05:44:18,560 --> 05:44:23,380
 You can't be painting and doing colored things and artistic things without listening to some Mozart, right?
 
-5144
+5143
 05:44:28,360 --> 05:44:29,340
 Potteries, for sure.
 
-5145
+5144
 05:44:32,400 --> 05:44:33,100
 Ah, you know what?
 
-5146
+5145
 05:44:33,160 --> 05:44:35,460
 Maybe it's time to fill it up with some glass.
 
-5147
+5146
 05:44:36,800 --> 05:44:42,380
 Let's do the functional stuff first, then after that we can start considering... Oh my god, this is so full already.
 
-5148
+5147
 05:44:42,940 --> 05:44:43,260
 Jesus.
 
-5149
+5148
 05:44:46,220 --> 05:44:51,380
 Definitely is going to go to the non-food variety of the granary.
 
-5150
+5149
 05:44:58,640 --> 05:45:03,300
 The rest... oh yeah, ice belongs in the new hut there.
 
-5151
+5150
 05:45:05,040 --> 05:45:06,100
 Pressure plates...
 
-5152
+5151
 05:45:24,010 --> 05:45:24,910
 Ah, leave that in there.
 
-5153
+5152
 05:45:25,050 --> 05:45:25,350
 That's good.
 
-5154
+5153
 05:45:27,370 --> 05:45:28,550
 Okay, so all the glass.
 
-5155
+5154
 05:45:30,290 --> 05:45:31,170
 Glass, glass, glass.
 
-5156
+5155
 05:45:36,150 --> 05:45:39,390
 In fact, maybe we start with one of each color and do the thing where we fill it up first.
 
-5157
+5156
 05:45:48,480 --> 05:45:49,440
 That one's done.
 
-5158
+5157
 05:45:50,140 --> 05:45:51,060
 White is done.
 
-5159
+5158
 05:45:51,200 --> 05:45:52,240
 Red is done.
 
-5160
+5159
 05:45:53,180 --> 05:45:53,560
 Brown.
 
-5161
+5160
 05:45:57,060 --> 05:45:57,960
 What am I missing?
 
-5162
+5161
 05:46:01,780 --> 05:46:03,080
 I think we did the rest.
 
-5163
+5162
 05:46:04,920 --> 05:46:06,180
 Normal glass, of course.
 
-5164
+5163
 05:46:08,020 --> 05:46:08,980
 And the dice.
 
-5165
+5164
 05:46:09,300 --> 05:46:10,040
 We are going to get them on the way.
 
-5166
+5165
 05:46:15,290 --> 05:46:20,570
 And then we can also check immediately if they're gonna go to Peter's Pantone place.
 
-5167
+5166
 05:46:22,630 --> 05:46:23,770
 Or maybe plaza.
 
-5168
+5167
 05:46:23,870 --> 05:46:25,430
 We call it Peter's Pantone Plaza.
 
-5169
+5168
 05:46:25,830 --> 05:46:27,150
 I don't know.
 
-5170
+5169
 05:46:27,770 --> 05:46:29,090
 It sounds so dumb.
 
-5171
+5170
 05:46:29,690 --> 05:46:30,810
 I love it.
 
-5172
+5171
 05:46:32,190 --> 05:46:33,630
 Pains, of course, as well.
 
-5173
+5172
 05:46:36,130 --> 05:46:37,070
 I don't have any.
 
-5174
+5173
 05:46:37,310 --> 05:46:37,470
 Shit.
 
-5175
+5174
 05:46:38,350 --> 05:46:38,910
 I can make some.
 
-5176
+5175
 05:46:40,890 --> 05:46:41,610
 Quick, pain.
 
-5177
+5176
 05:46:44,650 --> 05:46:47,070
 Oh my god, there's also colored paints.
 
-5178
+5177
 05:46:48,430 --> 05:46:49,830
 Do I want to do that?
 
-5179
+5178
 05:46:51,110 --> 05:46:51,550
 Shit.
 
-5180
+5179
 05:46:52,430 --> 05:46:53,130
 Maybe not.
 
-5181
+5180
 05:46:54,030 --> 05:46:54,770
 I don't know.
 
-5182
+5181
 05:46:56,070 --> 05:46:56,930
 Oh, the dice.
 
-5183
+5182
 05:46:57,350 --> 05:46:58,210
 Oh, they're not here.
 
-5184
+5183
 05:46:58,410 --> 05:46:59,330
 Shit, they're back home.
 
-5185
+5184
 05:47:12,530 --> 05:47:20,050
 Now that I'm thinking about it, we can also outsource some of the green stuff to the Garden of Turbulence.
 
-5186
+5185
 05:47:20,270 --> 05:47:22,150
 We want to have most of the stuff here, right?
 
-5187
+5186
 05:47:24,840 --> 05:47:25,240
 Yeah.
 
-5188
+5187
 05:47:25,500 --> 05:47:30,680
 Also, I'm gonna remove these, uh, these... Oh, it was here.
 
-5189
+5188
 05:47:33,320 --> 05:47:33,880
 Wait, what?
 
-5190
+5189
 05:47:36,360 --> 05:47:36,760
 Wait.
 
-5191
+5190
 05:47:38,980 --> 05:47:40,320
 Where did I put that?
 
-5192
+5191
 05:47:41,980 --> 05:47:43,380
 Did I never bring it with me?
 
-5193
+5192
 05:47:45,860 --> 05:47:46,740
 Where are my dice?
 
-5194
+5193
 05:47:50,680 --> 05:47:51,700
 What the frick?
 
-5195
+5194
 05:47:53,740 --> 05:47:54,980
 Is it actually down here?
 
-5196
+5195
 05:47:57,920 --> 05:47:59,460
 That was just pathetic!
 
-5197
+5196
 05:48:02,800 --> 05:48:03,880
 What just happened there?
 
-5198
+5197
 05:48:03,980 --> 05:48:04,640
 That was incredible.
 
-5199
+5198
 05:48:05,420 --> 05:48:06,200
 There it is!
 
-5200
+5199
 05:48:07,540 --> 05:48:08,280
 I got it.
 
-5201
+5200
 05:48:08,740 --> 05:48:09,480
 Okay, let's go.
 
-5202
+5201
 05:48:15,200 --> 05:48:19,480
 Farming... Then we have... Fragile.
 
-5203
+5202
 05:48:20,580 --> 05:48:28,040
 Or we can even... Let's call it... Artistic... Artisan?
 
-5204
+5203
 05:48:28,920 --> 05:48:29,900
 Artisan.
 
-5205
+5204
 05:48:32,520 --> 05:48:34,480
 That's probably a fine word for that.
 
-5206
+5205
 05:48:37,590 --> 05:48:39,590
 So here it... Wait, where is it?
 
-5207
+5206
 05:48:39,730 --> 05:48:40,190
 There it is.
 
-5208
+5207
 05:48:41,130 --> 05:48:41,870
 Falls down here.
 
-5209
+5208
 05:48:41,990 --> 05:48:42,930
 I'm gonna need some grates.
 
-5210
+5209
 05:48:43,310 --> 05:48:43,710
 Shit.
 
-5211
+5210
 05:48:43,910 --> 05:48:44,210
 What's this?
 
-5212
+5211
 05:48:47,390 --> 05:48:47,790
 Oh!
 
-5213
+5212
 05:48:51,130 --> 05:48:51,530
 Huh.
 
-5214
+5213
 05:48:53,870 --> 05:48:54,270
 Orange.
 
-5215
+5214
 05:48:54,650 --> 05:48:54,850
 Nice.
 
-5216
+5215
 05:48:55,990 --> 05:48:56,830
 Thought about that one.
 
-5217
+5216
 05:48:59,150 --> 05:49:00,190
 Actually, I need to go back up.
 
-5218
+5217
 05:49:02,860 --> 05:49:09,420
 This is why we're gonna need to have ways to get up.
 
-5219
+5218
 05:49:11,140 --> 05:49:12,480
 How did that work before?
 
-5220
+5219
 05:49:15,080 --> 05:49:16,080
 Go up here.
 
-5221
+5220
 05:49:17,800 --> 05:49:19,040
 Let's go get some grates.
 
-5222
+5221
 05:49:19,960 --> 05:49:20,700
 It's needed.
 
-5223
+5222
 05:49:22,200 --> 05:49:24,180
 Otherwise these items are gonna go flying everywhere.
 
-5224
+5223
 05:49:37,250 --> 05:49:38,190
 Where's my sword?
 
-5225
+5224
 05:49:44,970 --> 05:49:46,290
 Fuck, where is it?
 
-5226
+5225
 05:49:46,670 --> 05:49:47,330
 Oh no.
 
-5227
+5226
 05:49:49,690 --> 05:49:52,090
 Time to look for the sword for the next two hours.
 
-5228
+5227
 05:49:53,530 --> 05:49:54,050
 Shit.
 
-5229
+5228
 05:49:58,130 --> 05:49:59,890
 What could I have possibly done here?
 
-5230
+5229
 05:50:06,080 --> 05:50:07,380
 I have no clue.
 
-5231
+5230
 05:50:10,680 --> 05:50:11,200
 Welp.
 
-5232
+5231
 05:50:19,280 --> 05:50:20,480
 Is it in here somewhere?
 
-5233
+5232
 05:50:20,660 --> 05:50:21,560
 Did it fall into...
 
-5234
+5233
 05:50:28,250 --> 05:50:29,790
 So I came walking here.
 
-5235
+5234
 05:50:29,930 --> 05:50:31,370
 I think I had everything at that point.
 
-5236
+5235
 05:50:31,510 --> 05:50:37,450
 I decided to do the glass... What the hell did I do?
 
-5237
+5236
 05:50:40,050 --> 05:50:41,470
 I interacted with these.
 
-5238
+5237
 05:50:42,270 --> 05:50:43,190
 Oh, give me that.
 
-5239
+5238
 05:50:50,650 --> 05:50:51,650
 Nothing in these.
 
-5240
+5239
 05:51:07,190 --> 05:51:08,770
 What the actual fuck, man?
 
-5241
+5240
 05:51:30,750 --> 05:51:32,190
 Where is it?
 
-5242
+5241
 05:51:38,920 --> 05:51:40,280
 I can't believe it.
 
-5243
+5242
 05:51:56,360 --> 05:51:57,840
 It's fucking gone.
 
-5244
+5243
 05:52:07,720 --> 05:52:09,120
 Well, my sword is gone.
 
-5245
+5244
 05:52:09,260 --> 05:52:09,560
 Whatever.
 
-5246
+5245
 05:52:09,940 --> 05:52:12,040
 It fucking flew into another dimension.
 
-5247
+5246
 05:52:12,040 --> 05:52:12,960
 It's gone forever.
 
-5248
+5247
 05:52:13,760 --> 05:52:15,380
 Seventh dimension, lost in it.
 
-5249
+5248
 05:52:15,460 --> 05:52:16,520
 I don't fucking know.
 
-5250
+5249
 05:52:16,760 --> 05:52:17,080
 Who cares?
 
-5251
+5250
 05:52:18,040 --> 05:52:20,540
 Alright, well... Damn it.
 
-5252
+5251
 05:52:20,980 --> 05:52:22,540
 I came back for great, didn't I?
 
-5253
+5252
 05:52:26,580 --> 05:52:27,680
 Give me grates.
 
-5254
+5253
 05:52:30,300 --> 05:52:32,000
 Didn't I have more grates than this?
 
-5255
+5254
 05:52:34,180 --> 05:52:35,400
 Everything has just gone missing.
 
-5256
+5255
 05:52:35,540 --> 05:52:36,540
 I don't know what's happening here.
 
-5257
+5256
 05:52:37,760 --> 05:52:38,800
 Everything is missing.
 
-5258
+5257
 05:52:45,340 --> 05:52:46,060
 Make more.
 
-5259
+5258
 05:52:50,600 --> 05:52:53,320
 My... obsidian sword... is gone.
 
-5260
+5259
 05:52:54,660 --> 05:52:55,640
 Never to be seen again.
 
-5261
+5260
 05:52:56,420 --> 05:52:58,740
 It's probably in the weirdest, most obscure place.
 
-5262
+5261
 05:52:59,180 --> 05:53:01,220
 And I'll find it in ten days, you know?
 
-5263
+5262
 05:53:02,700 --> 05:53:03,960
 Did I leave it in one of these?
 
-5264
+5263
 05:53:08,380 --> 05:53:09,080
 In here?
 
-5265
+5264
 05:53:12,020 --> 05:53:14,500
 Did I... What about the shulker over here?
 
-5266
+5265
 05:53:23,070 --> 05:53:26,050
 Nope, I have no idea.
 
-5267
+5266
 05:53:32,270 --> 05:53:33,390
 Jesus Christ.
 
-5268
+5267
 05:53:34,330 --> 05:53:35,090
 Okay.
 
-5269
+5268
 05:53:39,390 --> 05:53:40,490
 There we go.
 
-5270
+5269
 05:53:40,710 --> 05:53:42,870
 So this is the idea.
 
-5271
+5270
 05:53:45,820 --> 05:53:47,060
 It gets covered up like that.
 
-5272
+5271
 05:53:48,880 --> 05:53:49,660
 Remove that one.
 
-5273
+5272
 05:53:51,360 --> 05:53:52,540
 Or maybe that's too much.
 
-5274
+5273
 05:53:52,820 --> 05:53:55,020
 Maybe we flapjack this, actually, on each side.
 
-5275
+5274
 05:53:55,620 --> 05:53:56,680
 Make it look even better.
 
-5276
+5275
 05:53:57,860 --> 05:53:59,240
 Careful not to die here.
 
-5277
+5276
 05:53:59,780 --> 05:54:03,020
 Also, we should fill out this when we get the chance.
 
-5278
+5277
 05:54:08,180 --> 05:54:09,740
 I don't have any flapjacks on me.
 
-5279
+5278
 05:54:10,860 --> 05:54:12,820
 That's... Okay, we'll do greats for now.
 
-5280
+5279
 05:54:15,770 --> 05:54:16,430
 That's fine.
 
-5281
+5280
 05:54:20,770 --> 05:54:21,230
 Yep.
 
-5282
+5281
 05:54:21,770 --> 05:54:22,610
 Now we go up.
 
-5283
+5282
 05:54:27,150 --> 05:54:28,890
 So, which side do we fill out first?
 
-5284
+5283
 05:54:29,030 --> 05:54:29,890
 Probably this side.
 
-5285
+5284
 05:54:31,610 --> 05:54:37,450
 This is reserved for... Wow, I started here?
 
-5286
+5285
 05:54:37,570 --> 05:54:37,730
 Okay.
 
-5287
+5286
 05:54:40,390 --> 05:54:40,850
 Ice.
 
-5288
+5287
 05:54:49,260 --> 05:54:50,500
 They're falling down?
 
-5289
+5288
 05:54:50,620 --> 05:54:50,740
 Good.
 
-5290
+5289
 05:54:59,180 --> 05:55:00,020
 White.
 
-5291
+5290
 05:55:00,440 --> 05:55:01,080
 Red.
 
-5292
+5291
 05:55:01,960 --> 05:55:02,800
 Pink.
 
-5293
+5292
 05:55:04,200 --> 05:55:05,040
 Normal.
 
-5294
+5293
 05:55:07,200 --> 05:55:08,580
 Brown and green.
 
-5295
+5294
 05:55:08,860 --> 05:55:09,120
 Actually...
 
-5296
+5295
 05:55:13,060 --> 05:55:15,680
 I thought I fell down the big hole that made me die.
 
-5297
+5296
 05:55:17,520 --> 05:55:18,880
 This is why we need to cover this up.
 
-5298
+5297
 05:55:20,820 --> 05:55:21,280
 Yeah.
 
-5299
+5298
 05:55:21,780 --> 05:55:23,620
 That's why we're doing this with the ladders.
 
-5300
+5299
 05:55:28,520 --> 05:55:30,560
 And then here we're gonna put tinted glass.
 
-5301
+5300
 05:55:32,080 --> 05:55:33,040
 Yellow, stained.
 
-5302
+5301
 05:55:34,340 --> 05:55:34,800
 Orange.
 
-5303
+5302
 05:55:37,440 --> 05:55:38,180
 Light gray.
 
-5304
+5303
 05:55:41,580 --> 05:55:44,520
 That's it for now, but I have more.
 
-5305
+5304
 05:55:47,140 --> 05:55:48,280
 Now we got dice.
 
-5306
+5305
 05:55:55,980 --> 05:55:56,900
 Blue die.
 
-5307
+5306
 05:56:06,260 --> 05:56:07,020
 Scared me.
 
-5308
+5307
 05:56:14,050 --> 05:56:15,090
 I think that's it.
 
-5309
+5308
 05:56:18,010 --> 05:56:18,590
 For now.
 
-5310
+5309
 05:56:18,730 --> 05:56:22,310
 Maybe we overdid it a little bit with how much space we reserved for this, but that's okay.
 
-5311
+5310
 05:56:22,890 --> 05:56:24,150
 Means we'll have more later.
 
-5312
+5311
 05:56:26,510 --> 05:56:27,370
 Oh, the paints!
 
-5313
+5312
 05:56:33,890 --> 05:56:35,450
 Yeah, and then we have the colored paints.
 
-5314
+5313
 05:56:35,670 --> 05:56:37,190
 I think that may be fine.
 
-5315
+5314
 05:56:37,870 --> 05:56:41,670
 Let's go check the Pantone Plaza.
 
-5316
+5315
 05:56:42,850 --> 05:56:44,970
 See if we actually have things arriving.
 
-5317
+5316
 05:56:49,910 --> 05:56:50,550
 Exciting, huh?
 
-5318
+5317
 05:57:09,040 --> 05:57:09,780
 Come on, baby!
 
-5319
+5318
 05:57:12,140 --> 05:57:13,080
 It's gonna take a while.
 
-5320
+5319
 05:57:13,600 --> 05:57:15,900
 You know, the upflow is a little slow on the uptake.
 
-5321
+5320
 05:57:17,900 --> 05:57:18,280
 What?
 
-5322
+5321
 05:57:19,060 --> 05:57:19,920
 No, no, no, no.
 
-5323
+5322
 05:57:20,800 --> 05:57:22,000
 Oh, there it is!
 
-5324
+5323
 05:57:22,360 --> 05:57:22,760
 Wait, what?
 
-5325
+5324
 05:57:23,080 --> 05:57:24,460
 Didn't I check these already?
 
-5326
+5325
 05:57:28,840 --> 05:57:30,160
 Maybe it went in the flow.
 
-5327
+5326
 05:57:32,060 --> 05:57:36,420
 Maybe I somehow dropped it back at the machine.
 
-5328
+5327
 05:57:36,800 --> 05:57:38,800
 I dropped it down the hole somehow?
 
-5329
+5328
 05:57:39,520 --> 05:57:41,260
 And it went with the flow.
 
-5330
+5329
 05:57:44,780 --> 05:57:46,440
 Yeah, that's what happened.
 
-5331
+5330
 05:57:48,020 --> 05:57:48,960
 Jesus Christ.
 
-5332
+5331
 05:57:51,020 --> 05:57:51,780
 Let's wait.
 
-5333
+5332
 05:57:59,190 --> 05:57:59,550
 Cheers.
 
-5334
+5333
 05:57:59,550 --> 05:58:00,750
 Come on, come on, come on, baby.
 
-5335
+5334
 05:58:02,290 --> 05:58:03,630
 There should be some at this point.
 
-5336
+5335
 05:58:03,810 --> 05:58:04,650
 I have a bad feeling.
 
-5337
+5336
 05:58:06,630 --> 05:58:07,730
 We should be seeing some.
 
-5338
+5337
 05:58:13,970 --> 05:58:14,770
 Okay, fuck it.
 
-5339
+5338
 05:58:15,050 --> 05:58:15,590
 We're going.
 
-5340
+5339
 05:58:16,150 --> 05:58:16,790
 Maintenance activate.
 
-5341
+5340
 05:58:18,510 --> 05:58:20,030
 It should have arrived by now, I'm pretty sure.
 
-5342
+5341
 05:58:22,570 --> 05:58:23,890
 We go into the flow.
 
-5343
+5342
 05:58:29,610 --> 05:58:30,330
 Go, go, go!
 
-5344
+5343
 05:58:30,670 --> 05:58:31,690
 There's an error somewhere.
 
-5345
+5344
 05:58:32,690 --> 05:58:33,690
 I'm sure of it.
 
-5346
+5345
 05:58:43,480 --> 05:58:44,960
 I'm a fucking idiot.
 
-5347
+5346
 05:58:49,720 --> 05:58:53,120
 Oh my god.
 
-5348
+5347
 05:58:53,580 --> 05:58:55,540
 I cannot believe that.
 
-5349
+5348
 05:58:57,280 --> 05:58:59,400
 I forgot I closed it up.
 
-5350
+5349
 05:58:59,760 --> 05:59:01,400
 I totally forgot.
 
-5351
+5350
 05:59:02,300 --> 05:59:03,920
 Holy shit, that's embarrassing.
 
-5352
+5351
 05:59:05,200 --> 05:59:05,800
 Whoops.
 
-5353
+5352
 05:59:06,420 --> 05:59:07,540
 That's on me.
 
-5354
+5353
 05:59:08,320 --> 05:59:10,200
 Now, while we wait for this...
 
-5355
+5354
 05:59:10,860 --> 05:59:16,820
 Let's go grab some more chests, because I want to make a little storage area in here as well.
 
-5356
+5355
 05:59:17,760 --> 05:59:19,040
 Or do I need to, actually?
 
-5357
+5356
 05:59:19,160 --> 05:59:21,320
 Because the chests already function as a storage area.
 
-5358
+5357
 05:59:21,760 --> 05:59:23,080
 We don't need more chests.
 
-5359
+5358
 05:59:24,020 --> 05:59:25,360
 I'm okay with the amount of chests.
 
-5360
+5359
 05:59:26,040 --> 05:59:27,260
 It's three chests, right?
 
-5361
+5360
 05:59:27,940 --> 05:59:32,460
 And this guy up here, we can even make openable if we make a little staircase at the end.
 
-5362
+5361
 05:59:33,000 --> 05:59:34,080
 Maybe I'll do that right now.
 
-5363
+5362
 05:59:34,520 --> 05:59:34,680
 Yeah.
 
-5364
+5363
 05:59:35,200 --> 05:59:35,640
 Seems good.
 
-5365
+5364
 05:59:37,460 --> 05:59:39,140
 Staircase it is...
 
-5366
+5365
 05:59:41,740 --> 05:59:42,840
 Or slabs.
 
-5367
+5366
 05:59:43,300 --> 05:59:44,120
 One or the other.
 
-5368
+5367
 05:59:50,140 --> 05:59:51,440
 Let's try both.
 
-5369
+5368
 05:59:53,680 --> 05:59:58,280
 But how is that going to look together with the stripped spruce?
 
-5370
+5369
 06:00:01,900 --> 06:00:02,840
 Here it comes!
 
-5371
+5370
 06:00:04,000 --> 06:00:05,240
 Yay, it works!
 
-5372
+5371
 06:00:06,900 --> 06:00:08,680
 Look at that beautifulness.
 
-5373
+5372
 06:00:08,940 --> 06:00:09,840
 Okay, nice.
 
-5374
+5373
 06:00:11,340 --> 06:00:12,780
 It's confirmed working.
 
-5375
+5374
 06:00:15,340 --> 06:00:17,340
 Now, we're gonna do this.
 
-5376
+5375
 06:00:19,280 --> 06:00:21,580
 Oh wait, this is gonna probably mess with things.
 
-5377
+5376
 06:00:24,120 --> 06:00:24,680
 Shit.
 
-5378
+5377
 06:00:25,820 --> 06:00:26,480
 Got it.
 
-5379
+5378
 06:00:27,800 --> 06:00:29,180
 Man, that actually looks pretty good.
 
-5380
+5379
 06:00:29,340 --> 06:00:29,480
 I...
 
-5381
+5380
 06:00:30,030 --> 06:00:30,630
 I'm okay with that.
 
-5382
+5381
 06:00:31,690 --> 06:00:32,390
 I like it.
 
-5383
+5382
 06:00:41,370 --> 06:00:43,310
 Yeah, just fill it up with all kinds of things.
 
-5384
+5383
 06:00:53,510 --> 06:00:54,810
 Kind of want to have paintings in there.
 
-5385
+5384
 06:01:01,390 --> 06:01:05,610
 What else do we do in a place like... The studio, it's kind of like a studio, I guess.
 
-5386
+5385
 06:01:10,310 --> 06:01:12,230
 Dude, part of me wants to see the water go up.
 
-5387
+5386
 06:01:12,370 --> 06:01:14,590
 Because it's so beautiful, it's got to be on display.
 
-5388
+5387
 06:01:14,990 --> 06:01:15,930
 So I have an idea.
 
-5389
+5388
 06:01:17,450 --> 06:01:21,170
 We're going to use some flapjacks that are a little more transparent.
 
-5390
+5389
 06:01:21,430 --> 06:01:23,610
 But still, you know, adhering to the wood style.
 
-5391
+5390
 06:01:26,210 --> 06:01:27,010
 Let's see here.
 
-5392
+5391
 06:01:29,030 --> 06:01:29,590
 Strap door.
 
-5393
+5392
 06:01:29,750 --> 06:01:30,470
 Strap door.
 
-5394
+5393
 06:01:31,430 --> 06:01:33,210
 Strap a door to my face.
 
-5395
+5394
 06:01:34,070 --> 06:01:34,630
 Let's see.
 
-5396
+5395
 06:01:40,400 --> 06:01:40,960
 Birch trapdoor?
 
-5397
+5396
 06:01:42,480 --> 06:01:42,760
 Bamboo?
 
-5398
+5397
 06:01:43,520 --> 06:01:43,800
 Interesting.
 
-5399
+5398
 06:01:44,760 --> 06:01:45,920
 I think we are going to go with oak.
 
-5400
+5399
 06:01:48,440 --> 06:01:49,080
 Because I have him.
 
-5401
+5400
 06:01:49,520 --> 06:01:50,600
 I got him already, baby.
 
-5402
+5401
 06:01:59,400 --> 06:02:00,360
 Oh, you know what we need in here?
 
-5403
+5402
 06:02:00,480 --> 06:02:01,260
 We need a loom.
 
-5404
+5403
 06:02:02,220 --> 06:02:03,620
 That's totally fitting, isn't it?
 
-5405
+5404
 06:02:07,820 --> 06:02:09,020
 That stone doesn't belong.
 
-5406
+5405
 06:02:09,240 --> 06:02:09,820
 Neither does that.
 
-5407
+5406
 06:02:11,680 --> 06:02:12,780
 Let's see with these now.
 
-5408
+5407
 06:02:15,580 --> 06:02:16,660
 Where do we want to display?
 
-5409
+5408
 06:02:24,100 --> 06:02:25,180
 No, no, no, no.
 
-5410
+5409
 06:02:27,840 --> 06:02:28,200
 Shit.
 
-5411
+5410
 06:02:30,400 --> 06:02:31,780
 Yo, that actually is sick.
 
-5412
+5411
 06:02:31,920 --> 06:02:32,660
 That looks so good.
 
-5413
+5412
 06:02:32,700 --> 06:02:33,420
 I'm so glad I did this.
 
-5414
+5413
 06:02:43,040 --> 06:02:47,640
 Dude, I wish I could make stairs, but turn them 90 degrees so the stairs go like that.
 
-5415
+5414
 06:02:48,460 --> 06:02:49,980
 This goes out, this goes in.
 
-5416
+5415
 06:02:50,220 --> 06:02:50,540
 You know what I mean?
 
-5417
+5416
 06:02:51,160 --> 06:02:52,060
 Wouldn't that be cool?
 
-5418
+5417
 06:02:55,300 --> 06:02:57,960
 Do I cover every... Oh, let me see here.
 
-5419
+5418
 06:03:01,080 --> 06:03:03,060
 I still have one more.
 
-5420
+5419
 06:03:04,800 --> 06:03:05,940
 Let me do one more.
 
-5421
+5420
 06:03:13,060 --> 06:03:13,660
 Yeah!
 
-5422
+5421
 06:03:14,300 --> 06:03:15,920
 Oh my god, that's fantastic!
 
-5423
+5422
 06:03:16,320 --> 06:03:17,400
 That looks so good!
 
-5424
+5423
 06:03:18,720 --> 06:03:19,320
 Yes!
 
-5425
+5424
 06:03:19,720 --> 06:03:26,580
 And then, maybe we do... I'm not sure.
 
-5426
+5425
 06:03:29,360 --> 06:03:31,560
 Maybe we display this proudly as well.
 
-5427
+5426
 06:03:32,100 --> 06:03:35,280
 The inner mechanism is beautiful and it needs to be on display.
 
-5428
+5427
 06:03:38,800 --> 06:03:41,180
 Or we go nuts with the stairs.
 
-5429
+5428
 06:03:47,580 --> 06:03:48,600
 There's shelves!
 
-5430
+5429
 06:03:53,400 --> 06:03:54,080
 Maybe.
 
-5431
+5430
 06:04:02,660 --> 06:04:04,240
 That's kind of weird looking.
 
-5432
+5431
 06:04:05,280 --> 06:04:06,660
 Maybe we don't do that.
 
-5433
+5432
 06:04:12,960 --> 06:04:14,060
 Let me see here.
 
-5434
+5433
 06:04:16,020 --> 06:04:18,540
 This damn water... damn water is everywhere.
 
-5435
+5434
 06:04:23,680 --> 06:04:25,620
 I kind of like this up here.
 
-5436
+5435
 06:04:29,440 --> 06:04:31,180
 Maybe we do the bottom as well.
 
-5437
+5436
 06:04:31,880 --> 06:04:36,340
 There, and then the middle ones become... flapjacks.
 
-5438
+5437
 06:04:38,140 --> 06:04:39,260
 Or slaps.
 
-5439
+5438
 06:04:42,400 --> 06:04:44,280
 No, I don't like this one down here, actually.
 
-5440
+5439
 06:04:44,940 --> 06:04:45,940
 I like this.
 
-5441
+5440
 06:04:46,720 --> 06:04:48,460
 And then we do a simple flapjack here.
 
-5442
+5441
 06:04:49,500 --> 06:04:50,680
 Uno flapjacko.
 
-5443
+5442
 06:04:53,180 --> 06:04:54,440
 I think that's gonna be good.
 
-5444
+5443
 06:04:56,180 --> 06:04:57,860
 But the other type of flapjack.
 
-5445
+5444
 06:04:59,280 --> 06:05:00,360
 The opaque one.
 
-5446
+5445
 06:05:03,900 --> 06:05:04,420
 Spruce!
 
-5447
+5446
 06:05:22,700 --> 06:05:24,220
 Man, it'd really be thundering, huh?
 
-5448
+5447
 06:05:24,660 --> 06:05:25,500
 I like that.
 
-5449
+5448
 06:05:28,420 --> 06:05:29,800
 Dude, that actually looks sick.
 
-5450
+5449
 06:05:43,620 --> 06:05:44,780
 It's kind of a mess.
 
-5451
+5450
 06:05:45,140 --> 06:05:46,900
 I like displaying this, actually.
 
-5452
+5451
 06:05:47,680 --> 06:05:48,820
 I think it's fancy.
 
-5453
+5452
 06:05:50,120 --> 06:05:52,080
 We could also just do this here again.
 
-5454
+5453
 06:06:00,900 --> 06:06:01,700
 Not bad.
 
-5455
+5454
 06:06:02,840 --> 06:06:03,540
 Not bad.
 
-5456
+5455
 06:06:04,300 --> 06:06:05,300
 Maybe a painting here?
 
-5457
+5456
 06:06:06,340 --> 06:06:07,840
 Yo, that's how we cover it up.
 
-5458
+5457
 06:06:07,960 --> 06:06:08,720
 Haha, paintings!
 
-5459
+5458
 06:06:12,630 --> 06:06:14,630
 Now that's kind of... maybe too much.
 
-5460
+5459
 06:06:14,890 --> 06:06:15,310
 I don't know.
 
-5461
+5460
 06:06:16,510 --> 06:06:18,050
 We don't want paintings on the floor.
 
-5462
+5461
 06:06:18,150 --> 06:06:18,670
 That's nasty.
 
-5463
+5462
 06:06:23,170 --> 06:06:24,270
 I think I like that.
 
-5464
+5463
 06:06:24,830 --> 06:06:25,690
 That's pretty cool.
 
-5465
+5464
 06:06:28,830 --> 06:06:29,790
 Yeah, that's cool.
 
-5466
+5465
 06:06:29,950 --> 06:06:30,230
 I like it.
 
-5467
+5466
 06:06:30,530 --> 06:06:30,990
 Alright.
 
-5468
+5467
 06:06:31,630 --> 06:06:33,310
 But now we can put these paintings somewhere else.
 
-5469
+5468
 06:06:33,590 --> 06:06:34,210
 Like here.
 
-5470
+5469
 06:06:34,930 --> 06:06:35,450
 Here.
 
-5471
+5470
 06:06:35,750 --> 06:06:36,530
 Move that.
 
-5472
+5471
 06:06:37,390 --> 06:06:37,950
 Somewhere.
 
-5473
+5472
 06:06:38,630 --> 06:06:39,170
 Maybe there.
 
-5474
+5473
 06:06:40,770 --> 06:06:41,330
 Yeah.
 
-5475
+5474
 06:06:43,390 --> 06:06:44,770
 And look at all this crap.
 
-5476
+5475
 06:06:45,370 --> 06:06:46,290
 Isn't that beautiful?
 
-5477
+5476
 06:06:47,490 --> 06:06:49,570
 I'm happy with the way this looks.
 
-5478
+5477
 06:06:51,150 --> 06:06:52,430
 Pantone Peter Plaza.
 
-5479
+5478
 06:06:53,810 --> 06:06:55,310
 Actually, uh... yeah.
 
-5480
+5479
 06:06:58,540 --> 06:07:02,760
 In fact, no, no, the set is a little bit like this.
 
-5481
+5480
 06:07:03,740 --> 06:07:06,620
 Peter is a little bit, you know, edgy.
 
-5482
+5481
 06:07:07,480 --> 06:07:09,160
 And he does things like that.
 
-5483
+5482
 06:07:10,220 --> 06:07:11,480
 He's gonna be moving in soon.
 
-5484
+5483
 06:07:12,180 --> 06:07:14,660
 He's on the, you know, he's on the red eye.
 
-5485
+5484
 06:07:15,140 --> 06:07:15,720
 Coming in.
 
-5486
+5485
 06:07:18,800 --> 06:07:21,700
 Meaning we're gonna kidnap him in the middle of the night.
 
-5487
+5486
 06:07:22,620 --> 06:07:24,220
 Surely there's someone out there named Peter.
 
-5488
+5487
 06:07:24,460 --> 06:07:30,740
 I will find them and I will show up when it is darkest and take them from their bed.
 
-5489
+5488
 06:07:33,060 --> 06:07:36,060
 And force them to work with colors and be artistic.
 
-5490
+5489
 06:07:42,010 --> 06:07:45,710
 Uh, glass... Right, we can sort that now!
 
-5491
+5490
 06:07:47,690 --> 06:07:49,150
 Let's just actually do that.
 
-5492
+5491
 06:07:49,710 --> 06:07:50,570
 See how it goes.
 
-5493
+5492
 06:07:52,270 --> 06:07:53,170
 Everything goes in.
 
-5494
+5493
 06:07:54,350 --> 06:07:55,570
 Fuck it, let's see what survives.
 
-5495
+5494
 06:07:57,350 --> 06:07:59,630
 Isn't that exciting, just throwing everything in?
 
-5496
+5495
 06:08:00,990 --> 06:08:02,210
 Makes me really excited.
 
-5497
+5496
 06:08:03,970 --> 06:08:05,110
 See what happens, right?
 
-5498
+5497
 06:08:10,010 --> 06:08:10,890
 Oh, no, not that one.
 
-5499
+5498
 06:08:11,050 --> 06:08:11,530
 Are you crazy?
 
-5500
+5499
 06:08:12,170 --> 06:08:12,930
 No, no, whoa, whoa, whoa.
 
-5501
+5500
 06:08:13,890 --> 06:08:14,510
 There we go.
 
-5502
+5501
 06:08:16,610 --> 06:08:18,310
 This one should also probably work.
 
-5503
+5502
 06:08:19,750 --> 06:08:21,310
 But I am not sure.
 
-5504
+5503
 06:08:24,170 --> 06:08:25,290
 Waxed, oxidized, copper, gray.
 
-5505
+5504
 06:08:25,330 --> 06:08:26,330
 It should go in here if it works.
 
-5506
+5505
 06:08:26,730 --> 06:08:27,750
 If not, it goes up here.
 
-5507
+5506
 06:08:29,410 --> 06:08:30,650
 Why is there gunpowder up here?
 
-5508
+5507
 06:08:31,770 --> 06:08:32,690
 It doesn't make sense.
 
-5509
+5508
 06:08:37,130 --> 06:08:38,770
 That needs to be sorted all, huh?
 
-5510
+5509
 06:08:40,350 --> 06:08:40,730
 Farming.
 
-5511
+5510
 06:08:41,450 --> 06:08:42,030
 Nether.
 
-5512
+5511
 06:08:43,270 --> 06:08:43,850
 Food.
 
-5513
+5512
 06:08:46,550 --> 06:08:47,950
 Put the gunpowder in here.
 
-5514
+5513
 06:08:48,250 --> 06:08:48,890
 Raw chicken too.
 
-5515
+5514
 06:08:50,190 --> 06:08:52,210
 This is definitely stone.
 
-5516
+5515
 06:08:54,730 --> 06:08:56,430
 Let's go do that now.
 
-5517
+5516
 06:08:58,130 --> 06:08:59,530
 Cobblestone for sure gets sorted.
 
-5518
+5517
 06:09:17,260 --> 06:09:18,780
 Yeah, just go straight to it.
 
-5519
+5518
 06:09:19,760 --> 06:09:22,340
 So farming is that one.
 
-5520
+5519
 06:09:27,760 --> 06:09:28,780
 Let's be quick here.
 
-5521
+5520
 06:09:29,840 --> 06:09:30,320
 There.
 
-5522
+5521
 06:09:33,200 --> 06:09:36,400
 And then... food.
 
-5523
+5522
 06:09:37,300 --> 06:09:38,760
 That is being outsourced.
 
-5524
+5523
 06:09:40,000 --> 06:09:41,400
 Did I never write that down?
 
-5525
+5524
 06:09:41,560 --> 06:09:42,160
 Is it this one?
 
-5526
+5525
 06:09:48,400 --> 06:09:49,700
 I gotta go upstairs.
 
-5527
+5526
 06:09:53,680 --> 06:09:55,020
 It may be over here.
 
-5528
+5527
 06:09:59,120 --> 06:10:00,640
 Oh, it should be on the other side then.
 
-5529
+5528
 06:10:03,720 --> 06:10:04,700
 Yeah, that's food.
 
-5530
+5529
 06:10:10,050 --> 06:10:11,050
 Be fast now.
 
-5531
+5530
 06:10:12,430 --> 06:10:12,890
 Nice.
 
-5532
+5531
 06:10:13,450 --> 06:10:14,630
 Nothing managed to fall in.
 
-5533
+5532
 06:10:16,330 --> 06:10:17,230
 Food is done.
 
-5534
+5533
 06:10:17,610 --> 06:10:18,470
 Now the nether stuff.
 
-5535
+5534
 06:10:19,310 --> 06:10:20,810
 The quartz, we never did that one.
 
-5536
+5535
 06:10:29,590 --> 06:10:30,730
 Nether, nether, nether.
 
-5537
+5536
 06:10:38,460 --> 06:10:40,120
 Wow, it's the very last one.
 
-5538
+5537
 06:10:40,260 --> 06:10:40,700
 Incredible.
 
-5539
+5538
 06:10:43,240 --> 06:10:44,140
 Oh, shit.
 
-5540
+5539
 06:10:45,860 --> 06:10:47,100
 No, don't sort me.
 
-5541
+5540
 06:11:00,780 --> 06:11:01,540
 Here we go.
 
-5542
+5541
 06:11:06,190 --> 06:11:06,750
 Nice.
 
-5543
+5542
 06:11:07,970 --> 06:11:13,170
 And then we had... Wasn't there one more?
 
-5544
+5543
 06:11:13,270 --> 06:11:13,490
 Oh, yeah.
 
-5545
+5544
 06:11:14,030 --> 06:11:14,390
 Stone.
 
-5546
+5545
 06:11:16,630 --> 06:11:17,750
 Polished tough slab.
 
-5547
+5546
 06:11:18,990 --> 06:11:20,710
 How sad of an item is that?
 
-5548
+5547
 06:11:22,470 --> 06:11:24,010
 Yeah, made it.
 
-5549
+5548
 06:11:26,550 --> 06:11:27,230
 Oh, no.
 
-5550
+5549
 06:11:27,310 --> 06:11:28,810
 How do I get up here?
 
-5551
+5550
 06:11:29,990 --> 06:11:31,170
 That's really annoying.
 
-5552
+5551
 06:11:36,910 --> 06:11:38,230
 Stone, stone, stone, stone.
 
-5553
+5552
 06:11:39,670 --> 06:11:40,430
 It's over here.
 
-5554
+5553
 06:11:40,670 --> 06:11:41,410
 The last three.
 
-5555
+5554
 06:11:42,650 --> 06:11:43,350
 Stone two.
 
-5556
+5555
 06:11:43,510 --> 06:11:44,810
 Definitely this one's not done, right?
 
-5557
+5556
 06:11:48,730 --> 06:11:50,190
 I will fill them out in order.
 
-5558
+5557
 06:11:50,250 --> 06:11:53,650
 I'm not going to randomly do it, because I need to know where it starts and ends.
 
-5559
+5558
 06:12:06,080 --> 06:12:06,400
 There.
 
-5560
+5559
 06:12:08,960 --> 06:12:09,480
 There we go.
 
-5561
+5560
 06:12:12,060 --> 06:12:12,580
 Very good.
 
-5562
+5561
 06:12:15,200 --> 06:12:17,360
 Let's see if some of the stuff I put in made its way back.
 
-5563
+5562
 06:12:27,760 --> 06:12:29,200
 Why is it so inconsistent?
 
-5564
+5563
 06:12:29,960 --> 06:12:31,660
 It's so tough to thread the needle.
 
-5565
+5564
 06:12:33,380 --> 06:12:34,540
 Nothing came home yet.
 
-5566
+5565
 06:12:40,060 --> 06:12:41,720
 I almost threw in the diorite.
 
-5567
+5566
 06:12:43,340 --> 06:12:44,080
 Scary stuff.
 
-5568
+5567
 06:12:46,580 --> 06:12:48,860
 Oh, right, it's full, so this one is not emptying yet.
 
-5569
+5568
 06:12:49,880 --> 06:12:50,860
 It's backed up!
 
-5570
+5569
 06:12:55,400 --> 06:12:56,900
 Kind of want to throw all this in as well.
 
-5571
+5570
 06:12:58,100 --> 06:13:02,340
 So that would mean it should go to... Let me think.
 
-5572
+5571
 06:13:03,760 --> 06:13:05,440
 Oh, wait a sec, actually.
 
-5573
+5572
 06:13:07,840 --> 06:13:11,180
 Where's the other filter for gunpowder that I have?
 
-5574
+5573
 06:13:11,360 --> 06:13:14,240
 Isn't that already going to the brewing bungalow?
 
-5575
+5574
 06:13:15,060 --> 06:13:17,480
 Yeah, that should go to the brewing bungalow if I throw this in.
 
-5576
+5575
 06:13:18,200 --> 06:13:19,640
 And the rest should work too.
 
-5577
+5576
 06:13:20,140 --> 06:13:20,780
 It should all work.
 
-5578
+5577
 06:13:21,340 --> 06:13:22,560
 Arrow actually doesn't.
 
-5579
+5578
 06:13:23,810 --> 06:13:25,810
 We didn't do arrow, which is a drop now.
 
-5580
+5579
 06:13:26,150 --> 06:13:26,970
 We have determined that.
 
-5581
+5580
 06:13:28,270 --> 06:13:30,430
 Which is a little bit funky, but, you know, it is what it is.
 
-5582
+5581
 06:13:32,330 --> 06:13:37,610
 And the only reason it needs to work like that is because of the Orphan Crusher patch-in that we have.
 
-5583
+5582
 06:13:40,290 --> 06:13:42,850
 So that would be drops, which is over here.
 
-5584
+5583
 06:13:46,760 --> 06:13:48,960
 Drops two, probably drops two.
 
-5585
+5584
 06:13:51,260 --> 06:13:52,700
 Oh, we didn't even make one.
 
-5586
+5585
 06:13:53,600 --> 06:13:54,160
 Huh.
 
-5587
+5586
 06:13:54,800 --> 06:13:55,180
 Okay.
 
-5588
+5587
 06:13:58,340 --> 06:14:03,900
 So in that case, why don't we actually just... do another redstone one?
 
-5589
+5588
 06:14:04,800 --> 06:14:07,520
 And then only have one for drops, maybe?
 
-5590
+5589
 06:14:08,980 --> 06:14:09,780
 Wait, wait, wait.
 
-5591
+5590
 06:14:09,940 --> 06:14:11,840
 This is not... this is mining.
 
-5592
+5591
 06:14:13,180 --> 06:14:14,280
 I did the wrong one.
 
-5593
+5592
 06:14:14,400 --> 06:14:14,860
 Is this drops?
 
-5594
+5593
 06:14:15,820 --> 06:14:16,980
 Wait, what the hell?
 
-5595
+5594
 06:14:18,460 --> 06:14:19,160
 Drops too.
 
-5596
+5595
 06:14:22,740 --> 06:14:23,740
 Ah, this is it.
 
-5597
+5596
 06:14:25,260 --> 06:14:26,160
 A little bit confusing.
 
-5598
+5597
 06:14:28,760 --> 06:14:30,120
 How far along did we get here?
 
-5599
+5598
 06:14:30,260 --> 06:14:31,160
 Okay, only to here.
 
-5600
+5599
 06:14:32,380 --> 06:14:33,640
 Yeah, we have... oh my god, yeah.
 
-5601
+5600
 06:14:33,840 --> 06:14:35,040
 Maybe we do two redstone then.
 
-5602
+5601
 06:14:36,560 --> 06:14:38,100
 Then we don't have to expand the machine.
 
-5603
+5602
 06:14:38,320 --> 06:14:39,760
 That would be fantastic, right?
 
-5604
+5603
 06:14:44,400 --> 06:14:44,760
 Arrows.
 
-5605
+5604
 06:14:45,120 --> 06:14:46,040
 So let's be fast here.
 
-5606
+5605
 06:14:47,080 --> 06:14:48,040
 Put it right underneath.
 
-5607
+5606
 06:14:53,700 --> 06:14:54,360
 Sweet.
 
-5608
+5607
 06:14:56,940 --> 06:14:58,840
 The fastest swab in the west.
 
-5609
+5608
 06:15:11,360 --> 06:15:12,020
 Yeah!
 
-5610
+5609
 06:15:12,940 --> 06:15:14,040
 I love it.
 
-5611
+5610
 06:15:17,380 --> 06:15:18,540
 Let's take this down.
 
-5612
+5611
 06:15:19,660 --> 06:15:20,560
 It's annoying me.
 
-5613
+5612
 06:15:29,630 --> 06:15:30,750
 Now we can throw this in.
 
-5614
+5613
 06:15:33,110 --> 06:15:34,990
 I guess dye as well now.
 
-5615
+5614
 06:15:35,550 --> 06:15:36,550
 Dyes can go in.
 
-5616
+5615
 06:15:37,290 --> 06:15:37,770
 Yeah.
 
-5617
+5616
 06:15:38,410 --> 06:15:40,050
 Okay, so light gray came back.
 
-5618
+5617
 06:15:44,530 --> 06:15:45,610
 Did we not do that one?
 
-5619
+5618
 06:15:46,090 --> 06:15:48,870
 Either that happened, or I... No, no.
 
-5620
+5619
 06:15:49,030 --> 06:15:54,990
 I was about to say I threw in so much at once that they'd all sort of overstacked it, but no, that's not the case, because they do get separated.
 
-5621
+5620
 06:15:54,990 --> 06:15:55,830
 They get spaghettified.
 
-5622
+5621
 06:15:57,010 --> 06:15:57,370
 Spaghettification.
 
-5623
+5622
 06:15:57,450 --> 06:15:58,610
 It's like falling into a black hole.
 
-5624
+5623
 06:15:59,530 --> 06:16:02,310
 You know, the tidal forces just rip you apart atom by atom.
 
-5625
+5624
 06:16:04,850 --> 06:16:09,290
 That's what's happening when it goes through the midlife crisis pooper, and even the early life crisis pooper.
 
-5626
+5625
 06:16:09,910 --> 06:16:12,110
 Even though that's not really a crisis, it's just, you know...
 
-5627
+5626
 06:16:13,440 --> 06:16:14,040
 Okay, let's see.
 
-5628
+5627
 06:16:16,060 --> 06:16:18,520
 Glass is the second here.
 
-5629
+5628
 06:16:23,840 --> 06:16:27,080
 That's a real term, by the way, spaghettification, if you were wondering.
 
-5630
+5629
 06:16:27,880 --> 06:16:31,180
 It's the technical term for what happens to you when you fall into a black hole.
 
-5631
+5630
 06:16:32,720 --> 06:16:33,700
 Okay, so here we go.
 
-5632
+5631
 06:16:33,840 --> 06:16:34,160
 Oh, whoa, whoa!
 
-5633
+5632
 06:16:34,940 --> 06:16:35,740
 Yeah, yeah, this is good.
 
-5634
+5633
 06:16:39,580 --> 06:16:39,880
 Nice!
 
-5635
+5634
 06:16:40,120 --> 06:16:40,620
 That was fast.
 
-5636
+5635
 06:16:43,780 --> 06:16:46,780
 I'm just a little... I'm pretty sure I put light gray in there.
 
-5637
+5636
 06:16:46,900 --> 06:16:47,540
 Let me just double check.
 
-5638
+5637
 06:16:49,100 --> 06:16:50,140
 All the colors.
 
-5639
+5638
 06:16:53,100 --> 06:16:53,900
 Light gray?
 
-5640
+5639
 06:16:54,120 --> 06:16:54,340
 Hey!
 
-5641
+5640
 06:16:55,040 --> 06:16:55,500
 Wait, what?
 
-5642
+5641
 06:16:56,780 --> 06:16:57,580
 Something's wrong here.
 
-5643
+5642
 06:16:57,700 --> 06:16:58,040
 Oh!
 
-5644
+5643
 06:16:58,980 --> 06:17:00,020
 Look at... Okay.
 
-5645
+5644
 06:17:02,580 --> 06:17:04,460
 My memory is insane.
 
-5646
+5645
 06:17:06,740 --> 06:17:08,360
 Would you take a look at that?
 
-5647
+5646
 06:17:10,760 --> 06:17:11,280
 Wow.
 
-5648
+5647
 06:17:12,400 --> 06:17:14,720
 We need... There's a little bit missing here, look at that!
 
-5649
+5648
 06:17:15,500 --> 06:17:16,120
 What the fuck?
 
-5650
+5649
 06:17:19,440 --> 06:17:20,080
 Dang, son.
 
-5651
+5650
 06:17:22,120 --> 06:17:22,800
 Let's go get it.
 
-5652
+5651
 06:17:22,960 --> 06:17:24,060
 Oh, no, they're all in the machine.
 
-5653
+5652
 06:17:24,180 --> 06:17:24,560
 No, they're not.
 
-5654
+5653
 06:17:25,340 --> 06:17:26,640
 I have some at home over here.
 
-5655
+5654
 06:17:27,540 --> 06:17:27,640
 Ow.
 
-5656
+5655
 06:17:35,480 --> 06:17:35,800
 Comparator!
 
-5657
+5656
 06:17:36,040 --> 06:17:37,020
 We just have one perfect.
 
-5658
+5657
 06:17:52,860 --> 06:17:54,640
 Here we freaking go.
 
-5659
+5658
 06:18:02,230 --> 06:18:02,590
 Yeah!
 
-5660
+5659
 06:18:02,590 --> 06:18:03,750
 Get sorted, nerd!
 
-5661
+5660
 06:18:05,450 --> 06:18:10,670
 Look, it's going straight down into Peter's Pantone Plaza.
 
-5662
+5661
 06:18:13,410 --> 06:18:14,150
 Okay, nice.
 
-5663
+5662
 06:18:14,810 --> 06:18:16,330
 In fact, I'm just going to throw the rest in there.
 
-5664
+5663
 06:18:17,050 --> 06:18:17,650
 Nah, I'm not going to do that.
 
-5665
+5664
 06:18:17,730 --> 06:18:17,950
 Fuck that.
 
-5666
+5665
 06:18:18,670 --> 06:18:19,590
 I'll keep them on me.
 
-5667
+5666
 06:18:20,870 --> 06:18:23,530
 Now, all these books and shit.
 
-5668
+5667
 06:18:23,710 --> 06:18:24,490
 What do I... What?
 
-5669
+5668
 06:18:24,750 --> 06:18:25,050
 Huh?
 
-5670
+5669
 06:18:30,660 --> 06:18:32,220
 Yeah, that one goes to the trash.
 
-5671
+5670
 06:18:34,020 --> 06:18:37,140
 I guess I did it early to test whether or not I put everything in.
 
-5672
+5671
 06:18:37,440 --> 06:18:39,180
 How... what a fool I was.
 
-5673
+5672
 06:18:39,860 --> 06:18:41,500
 The current method is so much better.
 
-5674
+5673
 06:18:47,140 --> 06:18:47,880
 Two for two.
 
-5675
+5674
 06:18:49,880 --> 06:18:50,600
 Let's see here.
 
-5676
+5675
 06:18:52,360 --> 06:18:53,280
 Gunpowder came back?
 
-5677
+5676
 06:19:00,430 --> 06:19:00,870
 How?
 
-5678
+5677
 06:19:01,090 --> 06:19:01,290
 Why?
 
-5679
+5678
 06:19:03,350 --> 06:19:04,190
 Something is off.
 
-5680
+5679
 06:19:04,490 --> 06:19:05,830
 That should not come back.
 
-5681
+5680
 06:19:07,290 --> 06:19:08,950
 That really should not come back.
 
-5682
+5681
 06:19:09,450 --> 06:19:10,510
 Like, in any way.
 
-5683
+5682
 06:19:12,270 --> 06:19:15,410
 This has to mean that something is going wrong with the gunpowder.
 
-5684
+5683
 06:19:17,990 --> 06:19:18,430
 Right?
 
-5685
+5684
 06:19:18,710 --> 06:19:19,890
 According to my calculations.
 
-5686
+5685
 06:19:21,050 --> 06:19:21,930
 Brewing is at the end.
 
-5687
+5686
 06:19:22,010 --> 06:19:22,330
 Let's check.
 
-5688
+5687
 06:19:30,970 --> 06:19:32,050
 Brewing at the end.
 
-5689
+5688
 06:19:32,250 --> 06:19:32,970
 It's here.
 
-5690
+5689
 06:19:44,130 --> 06:19:45,630
 Oh, I... Okay.
 
-5691
+5690
 06:19:45,990 --> 06:19:47,450
 I never did sort this.
 
-5692
+5691
 06:19:47,530 --> 06:19:48,210
 That makes sense.
 
-5693
+5692
 06:19:48,630 --> 06:19:51,130
 It actually makes total sense why it came back then.
 
-5694
+5693
 06:19:52,410 --> 06:19:52,970
 Cool.
 
-5695
+5694
 06:19:53,330 --> 06:19:54,350
 Well, now we know.
 
-5696
+5695
 06:19:54,650 --> 06:19:55,210
 Awesome.
 
-5697
+5696
 06:19:59,920 --> 06:20:01,140
 How nice, you know?
 
-5698
+5697
 06:20:02,200 --> 06:20:04,440
 Like, you see something and you think it's a mistake.
 
-5699
+5698
 06:20:04,600 --> 06:20:05,060
 It's actually not.
 
-5700
+5699
 06:20:05,140 --> 06:20:06,780
 The machine is working exactly as it should.
 
-5701
+5700
 06:20:08,940 --> 06:20:10,620
 There's no better feeling than that right now.
 
-5702
+5701
 06:20:10,960 --> 06:20:11,380
 Three for three.
 
-5703
+5702
 06:20:12,500 --> 06:20:13,760
 I should really close this after.
 
-5704
+5703
 06:20:13,920 --> 06:20:14,940
 Oh, it's already closed.
 
-5705
+5704
 06:20:16,840 --> 06:20:17,900
 What a great feeling.
 
-5706
+5705
 06:20:18,700 --> 06:20:18,860
 Look.
 
-5707
+5706
 06:20:19,020 --> 06:20:19,180
 Oh.
 
-5708
+5707
 06:20:20,400 --> 06:20:20,760
 Hmm.
 
-5709
+5708
 06:20:21,060 --> 06:20:23,520
 I guess this already went through before I managed to put it in.
 
-5710
+5709
 06:20:23,660 --> 06:20:23,820
 Yeah.
 
-5711
+5710
 06:20:24,300 --> 06:20:25,040
 This came in late.
 
-5712
+5711
 06:20:25,760 --> 06:20:26,580
 I put it back in.
 
-5713
+5712
 06:20:27,530 --> 06:20:29,750
 Right, yeah, this is... Don't worry about that.
 
-5714
+5713
 06:20:30,030 --> 06:20:31,830
 It's totally... It makes sense.
 
-5715
+5714
 06:20:33,330 --> 06:20:35,310
 Now, item frames, that is construction.
 
-5716
+5715
 06:20:37,290 --> 06:20:38,850
 And so is a lot of other crap here.
 
-5717
+5716
 06:20:38,950 --> 06:20:42,590
 So what we're gonna do, we're just gonna throw a bunch of shit in there and see what sticks, you know?
 
-5718
+5717
 06:20:47,540 --> 06:20:48,680
 Slaps, I think we already did.
 
-5719
+5718
 06:20:48,800 --> 06:20:49,540
 This one, I'm not sure about.
 
-5720
+5719
 06:20:49,720 --> 06:20:50,520
 Cauldrons, for sure not.
 
-5721
+5720
 06:20:50,680 --> 06:20:51,380
 This one, for sure not.
 
-5722
+5721
 06:20:51,480 --> 06:20:52,640
 That one, definitely not.
 
-5723
+5722
 06:20:53,300 --> 06:20:54,340
 But I'm just gonna throw it in.
 
-5724
+5723
 06:20:55,340 --> 06:20:56,040
 Chests, we did.
 
-5725
+5724
 06:20:57,080 --> 06:20:57,400
 Buckets!
 
-5726
+5725
 06:21:00,160 --> 06:21:02,820
 Yeah, let's just throw a bunch of crap inside of here!
 
-5727
+5726
 06:21:10,000 --> 06:21:12,020
 Maybe spruce trapdoor, I'm not sure about that.
 
-5728
+5727
 06:21:13,520 --> 06:21:15,320
 Ladders, this one, that one.
 
-5729
+5728
 06:21:16,320 --> 06:21:16,660
 Oh!
 
-5730
+5729
 06:21:17,180 --> 06:21:17,400
 Oh!
 
-5731
+5730
 06:21:18,100 --> 06:21:18,480
 Woo!
 
-5732
+5731
 06:21:20,120 --> 06:21:21,420
 Uranium almost went in.
 
-5733
+5732
 06:21:22,440 --> 06:21:23,280
 God damn.
 
-5734
+5733
 06:21:25,160 --> 06:21:26,180
 That was scary.
 
-5735
+5734
 06:21:26,980 --> 06:21:29,260
 Bro, I need to figure out a solution to this.
 
-5736
+5735
 06:21:29,460 --> 06:21:30,760
 This can't be the thing.
 
-5737
+5736
 06:21:34,300 --> 06:21:36,620
 Like, what item could I possibly...
 
-5738
+5737
 06:21:36,910 --> 06:21:37,870
 Oh, that looks so nice.
 
-5739
+5738
 06:21:37,970 --> 06:21:39,870
 I need to put candles in the other room as well.
 
-5740
+5739
 06:21:40,430 --> 06:21:42,030
 What about candles or something?
 
-5741
+5740
 06:21:42,670 --> 06:21:44,790
 Or maybe... Dude, how about a stone sword?
 
-5742
+5741
 06:21:46,410 --> 06:21:47,930
 A freaking stone sword.
 
-5743
+5742
 06:21:48,730 --> 06:21:50,670
 Actually... Ah, no, that doesn't work.
 
-5744
+5743
 06:21:50,730 --> 06:21:51,470
 We tested that already.
 
-5745
+5744
 06:21:54,270 --> 06:21:54,670
 Uh...
 
-5746
+5745
 06:22:00,160 --> 06:22:03,900
 Like, even if I found something else, do I really want to go around changing it?
 
-5747
+5746
 06:22:04,340 --> 06:22:05,820
 Oh no, I forgot, I forgot.
 
-5748
+5747
 06:22:06,080 --> 06:22:08,000
 We need to make the thing in the beginning that absorbs it.
 
-5749
+5748
 06:22:08,640 --> 06:22:12,200
 Of course, we suck it out before it reaches its destination.
 
-5750
+5749
 06:22:12,720 --> 06:22:13,560
 Oh my god, yes.
 
-5751
+5750
 06:22:14,420 --> 06:22:15,060
 Of course.
 
-5752
+5751
 06:22:16,300 --> 06:22:16,860
 That's it.
 
-5753
+5752
 06:22:17,260 --> 06:22:17,660
 Obviously.
 
-5754
+5753
 06:22:18,460 --> 06:22:19,720
 Yeah, yeah, yeah, we have no problems.
 
-5755
+5754
 06:22:20,880 --> 06:22:21,820
 We have no problems.
 
-5756
+5755
 06:22:23,160 --> 06:22:24,780
 We gotta do it down here.
 
-5757
+5756
 06:22:25,720 --> 06:22:28,180
 In fact, we gotta do the same construction we did with...
 
-5758
+5757
 06:22:29,230 --> 06:22:30,670
 Inside of the mountain there, right?
 
-5759
+5758
 06:22:32,870 --> 06:22:33,550
 Yo!
 
-5760
+5759
 06:22:34,150 --> 06:22:35,130
 You know what?
 
-5761
+5760
 06:22:35,790 --> 06:22:36,350
 Bro!
 
-5762
+5761
 06:22:36,990 --> 06:22:37,830
 Brother man!
 
-5763
+5762
 06:22:38,450 --> 06:22:39,470
 Hold up a second!
 
-5764
+5763
 06:22:42,670 --> 06:22:43,550
 Completely unrelated.
 
-5765
+5764
 06:22:45,490 --> 06:22:52,750
 But... This is gonna sound out of the blue now, but... Can we somehow, when an item passes by, somehow make a counter?
 
-5766
+5765
 06:22:53,050 --> 06:22:53,850
 That goes up.
 
-5767
+5766
 06:22:53,990 --> 06:22:55,950
 Pluck, pluck, pluck, pluck, like, with a number.
 
-5768
+5767
 06:22:58,570 --> 06:23:01,690
 Because I want to count what passes through a given point.
 
-5769
+5768
 06:23:03,090 --> 06:23:04,230
 Per unit of time.
 
-5770
+5769
 06:23:05,470 --> 06:23:06,790
 Is that a thing I can do?
 
-5771
+5770
 06:23:06,990 --> 06:23:07,450
 Hold on.
 
-5772
+5771
 06:23:08,470 --> 06:23:09,890
 Completely unrelated, but...
 
-5773
+5772
 06:23:09,960 --> 06:23:11,520
 There's a reason for this madness, okay?
 
-5774
+5773
 06:23:18,240 --> 06:23:20,100
 I guess I could count with items.
 
-5775
+5774
 06:23:21,380 --> 06:23:24,140
 Spill an item whenever something else passes through?
 
-5776
+5775
 06:23:24,580 --> 06:23:25,540
 Actually, yeah, that would work.
 
-5777
+5776
 06:23:25,960 --> 06:23:29,000
 So imagine something comes through like a gunpowder, right?
 
-5778
+5777
 06:23:29,820 --> 06:23:32,300
 I would have a thing that detects when that happens.
 
-5779
+5778
 06:23:33,500 --> 06:23:36,800
 And when it happens, it spits an item from one to another.
 
-5780
+5779
 06:23:37,300 --> 06:23:38,080
 That's a counter.
 
-5781
+5780
 06:23:39,540 --> 06:23:40,320
 That's a counter.
 
-5782
+5781
 06:23:43,440 --> 06:23:46,200
 Or we do something else that's smart.
 
-5783
+5782
 06:23:48,680 --> 06:23:50,040
 How else would you count?
 
-5784
+5783
 06:23:57,480 --> 06:24:02,940
 I mean, you would need a lot of dummy items to count like that, right?
 
-5785
+5784
 06:24:03,300 --> 06:24:04,440
 What about the lectern?
 
-5786
+5785
 06:24:09,320 --> 06:24:10,640
 That's related to books, right?
 
-5787
+5786
 06:24:10,740 --> 06:24:14,820
 And if you put a book in there, a signal is made, right?
 
-5788
+5787
 06:24:14,940 --> 06:24:16,000
 Maybe you can do something there?
 
-5789
+5788
 06:24:18,680 --> 06:24:19,340
 Probably not.
 
-5790
+5789
 06:24:19,800 --> 06:24:20,320
 Hold on.
 
-5791
+5790
 06:24:23,860 --> 06:24:25,000
 What's all my lecterns at?
 
-5792
+5791
 06:24:25,080 --> 06:24:25,900
 I guess they're in the machine.
 
-5793
+5792
 06:24:26,080 --> 06:24:26,220
 Shit.
 
-5794
+5793
 06:24:26,660 --> 06:24:28,060
 I gotta make a lot of lecterns.
 
-5795
+5794
 06:24:29,880 --> 06:24:30,200
 Lecterns.
 
-5796
+5795
 06:24:30,280 --> 06:24:30,840
 What do they take?
 
-5797
+5796
 06:24:31,060 --> 06:24:31,560
 Oh, okay.
 
-5798
+5797
 06:24:31,640 --> 06:24:32,140
 I can make that.
 
-5799
+5798
 06:24:37,420 --> 06:24:38,020
 Lectern me.
 
-5800
+5799
 06:24:39,200 --> 06:24:40,680
 I gotta make a lot.
 
-5801
+5800
 06:24:40,900 --> 06:24:41,980
 Yeah, that'll do it.
 
-5802
+5801
 06:24:46,090 --> 06:24:46,990
 More slaps.
 
-5803
+5802
 06:24:48,850 --> 06:24:50,430
 Get rid of all my slaps, finally.
 
-5804
+5803
 06:24:51,830 --> 06:24:53,370
 Oh wait, do they stack to 16 only?
 
-5805
+5804
 06:24:55,470 --> 06:24:57,470
 They may actually only stack to 16.
 
-5806
+5805
 06:24:58,010 --> 06:24:59,070
 No, they go further, okay.
 
-5807
+5806
 06:25:00,310 --> 06:25:02,030
 48, that's a good amount of leg turns.
 
-5808
+5807
 06:25:02,590 --> 06:25:03,670
 Said nobody ever.
 
-5809
+5808
 06:25:05,110 --> 06:25:06,030
 I'm using one.
 
-5810
+5809
 06:25:06,410 --> 06:25:07,370
 The rest goes in.
 
-5811
+5810
 06:25:07,970 --> 06:25:08,750
 Off you go.
 
-5812
+5811
 06:25:10,630 --> 06:25:11,670
 Food, eggs.
 
-5813
+5812
 06:25:13,600 --> 06:25:15,180
 Maybe we send eggs to Nirvana.
 
-5814
+5813
 06:25:15,300 --> 06:25:16,600
 We outsource it to Nirvana.
 
-5815
+5814
 06:25:17,760 --> 06:25:19,140
 Just like old... yeah, hmm.
 
-5816
+5815
 06:25:19,720 --> 06:25:21,380
 Let me think about that later.
 
-5817
+5816
 06:25:22,380 --> 06:25:22,740
 Lectern?
 
-5818
+5817
 06:25:22,860 --> 06:25:26,760
 If I book that... That's too many books.
 
-5819
+5818
 06:25:26,920 --> 06:25:27,440
 Just one book.
 
-5820
+5819
 06:25:28,920 --> 06:25:29,560
 La la la.
 
-5821
+5820
 06:25:29,720 --> 06:25:30,100
 La la la.
 
-5822
+5821
 06:25:30,180 --> 06:25:31,080
 Oh, I can't write it?
 
-5823
+5822
 06:25:34,060 --> 06:25:35,180
 Why can't I write in this book?
 
-5824
+5823
 06:25:41,310 --> 06:25:46,270
 Oh, I... I can't write it while it's... That's weird.
 
-5825
+5824
 06:25:48,430 --> 06:25:49,190
 What?
 
-5826
+5825
 06:25:50,090 --> 06:25:51,070
 Why not?
 
-5827
+5826
 06:25:55,050 --> 06:25:56,350
 Okay, whatever.
 
-5828
+5827
 06:25:58,970 --> 06:26:00,150
 I have no redstone.
 
-5829
+5828
 06:26:01,530 --> 06:26:02,870
 That can't be real.
 
-5830
+5829
 06:26:03,970 --> 06:26:06,030
 Am I gonna go steal from the machine?
 
-5831
+5830
 06:26:08,430 --> 06:26:09,770
 Do I steal again?
 
-5832
+5831
 06:26:10,750 --> 06:26:11,310
 No.
 
-5833
+5832
 06:26:12,490 --> 06:26:13,810
 Oh, wait, I have some, I have some.
 
-5834
+5833
 06:26:14,030 --> 06:26:14,730
 Down here.
 
-5835
+5834
 06:26:17,990 --> 06:26:18,550
 Yeah.
 
-5836
+5835
 06:26:20,190 --> 06:26:20,750
 Nice.
 
-5837
+5836
 06:26:30,780 --> 06:26:32,040
 Wait, I'm so confused.
 
-5838
+5837
 06:26:37,320 --> 06:26:38,040
 Hold on.
 
-5839
+5838
 06:26:41,620 --> 06:26:42,920
 Which book did I just take?
 
-5840
+5839
 06:26:42,960 --> 06:26:43,240
 That one?
 
-5841
+5840
 06:26:44,420 --> 06:26:53,160
 One, two, three... Right, okay, okay.
 
-5842
+5841
 06:26:54,280 --> 06:26:56,140
 When you flip the page...
 
-5843
+5842
 06:27:02,250 --> 06:27:05,430
 But it goes further depending on what page you're on, right?
 
-5844
+5843
 06:27:13,090 --> 06:27:14,570
 Maybe not.
 
-5845
+5844
 06:27:18,550 --> 06:27:20,030
 Anyway, how does this even help me?
 
-5846
+5845
 06:27:20,390 --> 06:27:21,770
 Let me do a comparator on this.
 
-5847
+5846
 06:27:25,550 --> 06:27:26,670
 That's how you measure, right?
 
-5848
+5847
 06:27:27,810 --> 06:27:28,690
 I don't have one.
 
-5849
+5848
 06:27:32,600 --> 06:27:37,540
 Oh wait, it's kind of interesting that... there was a signal anyway.
 
-5850
+5849
 06:27:39,200 --> 06:27:44,140
 So that means when you turn a page... How's that gonna help me?
 
-5851
+5850
 06:27:44,180 --> 06:27:49,280
 I need a signal to go into the book and then... and then have a counter that increments.
 
-5852
+5851
 06:27:51,020 --> 06:27:52,640
 I don't think that works like that.
 
-5853
+5852
 06:27:53,080 --> 06:27:59,120
 I mean... Technically you could make a bunch of... logic, I guess.
 
-5854
+5853
 06:27:59,850 --> 06:28:03,410
 And then, you know, display it in some way.
 
-5855
+5854
 06:28:05,930 --> 06:28:11,570
 Make a bunch... I don't know how to make different... Well, what do you call it?
 
-5856
+5855
 06:28:12,030 --> 06:28:16,150
 You know, and, or, if... Well, not if.
 
-5857
+5856
 06:28:16,470 --> 06:28:17,550
 Well, yeah, I guess.
 
-5858
+5857
 06:28:18,530 --> 06:28:20,910
 And, or, and not.
 
-5859
+5858
 06:28:21,350 --> 06:28:23,730
 Not that one I know.
 
-5860
+5859
 06:28:24,970 --> 06:28:26,330
 How would I do that?
 
-5861
+5860
 06:28:27,890 --> 06:28:28,670
 No, you know what?
 
-5862
+5861
 06:28:28,710 --> 06:28:30,410
 It's probably easier with the original.
 
-5863
+5862
 06:28:30,930 --> 06:28:33,410
 I'm totally overthinking this right now.
 
-5864
+5863
 06:28:35,050 --> 06:28:46,450
 Anyway, the reason I'm thinking about all this is that at this point we have no way of knowing how many orphans are being crushed, right?
 
-5865
+5864
 06:28:47,170 --> 06:28:55,390
 So if I could install a kind of measurement device along the path of all the stuff that falls out of the orphan crusher...
 
-5866
+5865
 06:28:56,120 --> 06:29:00,320
 You know, we would have a way to know how much is being crushed.
 
-5867
+5866
 06:29:01,680 --> 06:29:02,080
 Basically.
 
-5868
+5867
 06:29:03,920 --> 06:29:10,000
 Because right now, all the items from the Orphan Crusher is being flown into different chests all around the city, right?
 
-5869
+5868
 06:29:10,800 --> 06:29:12,080
 And that's gonna make it hard.
 
-5870
+5869
 06:29:12,200 --> 06:29:14,720
 Before, we could sort of count the items that came out and get an estimate.
 
-5871
+5870
 06:29:16,800 --> 06:29:18,480
 But... Now, not so much.
 
-5872
+5871
 06:29:18,600 --> 06:29:19,780
 Unless we use dummy items.
 
-5873
+5872
 06:29:20,500 --> 06:29:21,620
 Which is fine, I mean.
 
-5874
+5873
 06:29:21,920 --> 06:29:23,820
 It's not... We can do that.
 
-5875
+5874
 06:29:25,090 --> 06:29:25,870
 But that's for later.
 
-5876
+5875
 06:29:26,490 --> 06:29:27,470
 Let's write that in the book.
 
-5877
+5876
 06:29:30,490 --> 06:29:32,630
 Let's get the... oh, not that one, that's ugly.
 
-5878
+5877
 06:29:33,010 --> 06:29:36,130
 I need my... goals?
 
-5879
+5878
 06:29:36,510 --> 06:29:37,630
 No, I need sub-goals.
 
-5880
+5879
 06:29:39,770 --> 06:29:40,890
 Book of goals.
 
-5881
+5880
 06:29:43,370 --> 06:29:49,490
 Let's do... make a measurement.
 
-5882
+5881
 06:29:51,750 --> 06:29:56,490
 Make a in between measurement.
 
-5883
+5882
 06:29:58,620 --> 06:30:02,600
 Device for Orphan Crusher.
 
-5884
+5883
 06:30:03,460 --> 06:30:03,900
 Incrementor.
 
-5885
+5884
 06:30:05,320 --> 06:30:05,760
 Incrementor.
 
-5886
+5885
 06:30:07,860 --> 06:30:08,920
 What else do I have in here?
 
-5887
+5886
 06:30:09,960 --> 06:30:11,120
 Grab animals with string.
 
-5888
+5887
 06:30:11,800 --> 06:30:13,640
 I think we're at 18 now.
 
-5889
+5888
 06:30:14,660 --> 06:30:15,620
 Make a highway in hell.
 
-5890
+5889
 06:30:15,740 --> 06:30:16,600
 I think I did that.
 
-5891
+5890
 06:30:16,700 --> 06:30:17,540
 Yeah, 100%.
 
-5892
+5891
 06:30:17,540 --> 06:30:19,900
 Go on crazy exploration trip and find awesome stuff.
 
-5893
+5892
 06:30:20,140 --> 06:30:21,660
 Oh, definitely 40...
 
-5894
+5893
 06:30:23,180 --> 06:30:23,660
 46.
 
-5895
+5894
 06:30:24,560 --> 06:30:28,080
 That one, I think we went down a little bit.
 
-5896
+5895
 06:30:29,180 --> 06:30:31,220
 You know, we just aren't there yet.
 
-5897
+5896
 06:30:32,120 --> 06:30:33,320
 Oh, one thing I want to do.
 
-5898
+5897
 06:30:35,640 --> 06:30:36,120
 Expand.
 
-5899
+5898
 06:30:38,380 --> 06:30:39,340
 Orphan Crusher.
 
-5900
+5899
 06:30:40,980 --> 06:30:41,460
 Vertically.
 
-5901
+5900
 06:30:41,840 --> 06:30:43,100
 We are going to make it into tower.
 
-5902
+5901
 06:30:43,560 --> 06:30:46,060
 Make it into fancy tower.
 
-5903
+5902
 06:30:48,100 --> 06:30:50,240
 The more we expand towards the sky...
 
-5904
+5903
 06:30:50,520 --> 06:30:52,420
 The more enemies are going to die.
 
-5905
+5904
 06:30:52,940 --> 06:30:53,700
 And you know what?
 
-5906
+5905
 06:30:53,820 --> 06:30:54,780
 That's not a lie.
 
-5907
+5906
 06:30:56,060 --> 06:31:02,320
 Because if you go high, the sphere is going to be higher up.
 
-5908
+5907
 06:31:02,540 --> 06:31:05,020
 It's going to move it away from the land down here.
 
-5909
+5908
 06:31:05,700 --> 06:31:09,880
 And the intern will have no option but to put them in the tower.
 
-5910
+5909
 06:31:11,360 --> 06:31:11,880
 So yeah.
 
-5911
+5910
 06:31:12,500 --> 06:31:14,720
 That's going to make the Orphan Crusher way more efficient.
 
-5912
+5911
 06:31:16,000 --> 06:31:17,340
 And we're going to crush way more.
 
-5913
+5912
 06:31:17,760 --> 06:31:18,540
 So that's good.
 
-5914
+5913
 06:31:20,020 --> 06:31:21,140
 Subgoals go back in here.
 
-5915
+5914
 06:31:22,700 --> 06:31:23,140
 Fantastic.
 
-5916
+5915
 06:31:23,500 --> 06:31:24,760
 The wood one can burn.
 
-5917
+5916
 06:31:25,620 --> 06:31:26,480
 I hate it.
 
-5918
+5917
 06:31:26,660 --> 06:31:28,100
 I hate this book so much.
 
-5919
+5918
 06:31:29,120 --> 06:31:30,140
 I will burn it.
 
-5920
+5919
 06:31:31,680 --> 06:31:33,020
 Or just put it in the water.
 
-5921
+5920
 06:31:36,180 --> 06:31:37,100
 The pages are wet.
 
-5922
+5921
 06:31:37,260 --> 06:31:38,880
 Nobody shall ever read that book again.
 
-5923
+5922
 06:31:39,700 --> 06:31:40,760
 Let's see what comes back.
 
-5924
+5923
 06:31:42,540 --> 06:31:42,900
 Why?
 
-5925
+5924
 06:31:43,040 --> 06:31:43,200
 Wait.
 
-5926
+5925
 06:31:44,140 --> 06:31:45,480
 Oh, I guess I did throw a bunch in.
 
-5927
+5926
 06:31:45,680 --> 06:31:46,480
 Yeah, that makes sense.
 
-5928
+5927
 06:31:47,020 --> 06:31:49,080
 So all of these obviously don't work.
 
-5929
+5928
 06:31:50,760 --> 06:31:51,980
 This should be sorted now.
 
-5930
+5929
 06:31:54,180 --> 06:31:57,280
 Cooked chicken, I'm not sure about, but this one for sure is not being sorted.
 
-5931
+5930
 06:31:57,340 --> 06:31:58,680
 Why is cobblestone not being sorted?
 
-5932
+5931
 06:31:58,800 --> 06:31:59,400
 Are you kidding me?
 
-5933
+5932
 06:32:00,920 --> 06:32:03,420
 Did I really not do cobblestone, of all things?
 
-5934
+5933
 06:32:05,460 --> 06:32:07,860
 Maybe it wasn't a cobblestone shortage at the time.
 
-5935
+5934
 06:32:08,180 --> 06:32:08,660
 I don't know.
 
-5936
+5935
 06:32:09,380 --> 06:32:10,120
 That's weird.
 
-5937
+5936
 06:32:12,880 --> 06:32:14,300
 Let me just confirm that.
 
-5938
+5937
 06:32:14,800 --> 06:32:15,460
 Throw those in there.
 
-5939
+5938
 06:32:17,480 --> 06:32:21,020
 But the fact that it's here, right, definitely didn't get sorted.
 
-5940
+5939
 06:32:21,880 --> 06:32:22,760
 Something's going on.
 
-5941
+5940
 06:32:24,280 --> 06:32:26,040
 But all that and more next time.
 
-5942
+5941
 06:32:26,980 --> 06:32:27,900
 I'm stopping here.
 
-5943
+5942
 06:32:38,080 --> 06:32:38,600
 Okay.
 
-5944
+5943
 06:32:44,580 --> 06:32:45,100
 Guys.
 
-5945
+5944
 06:32:45,860 --> 06:32:46,940
 I'm gonna make a vote.
 
-5946
+5945
 06:32:49,260 --> 06:32:50,240
 Here comes the vote.
 
-5947
+5946
 06:32:50,340 --> 06:32:50,660
 Are you ready?
 
-5948
+5947
 06:32:51,380 --> 06:32:52,420
 I mean, a poll.
 
-5949
+5948
 06:32:53,980 --> 06:32:54,780
 New poll.
 
-5950
+5949
 06:33:09,980 --> 06:33:11,740
 Let's say five minutes.
 
-5951
+5950
 06:33:14,500 --> 06:33:16,500
 And... There.
 
-5952
+5951
 06:33:17,200 --> 06:33:20,260
 Guys, is the machine finished, in your opinion, roughly?
 
-5953
+5952
 06:33:23,860 --> 06:33:28,100
 Because I would say there's a good argument for it being roughly finished.
 
-5954
+5953
 06:33:34,810 --> 06:33:36,330
 I feel like I'm getting there.
 
-5955
+5954
 06:33:37,550 --> 06:33:38,970
 It's working right now.
 
-5956
+5955
 06:33:40,730 --> 06:33:41,890
 Think about it like this.
 
-5957
+5956
 06:33:42,150 --> 06:33:45,050
 Right now, my product, as a startup, right?
 
-5958
+5957
 06:33:45,150 --> 06:33:49,050
 I put the product out there, but it's buggy, okay?
 
-5959
+5958
 06:33:49,510 --> 06:33:51,870
 The users are using it, and they're enjoying it.
 
-5960
+5959
 06:33:52,170 --> 06:33:54,670
 But there's some bugs, so we have to have a roadmap.
 
-5961
+5960
 06:33:55,270 --> 06:33:57,290
 We have to install patches as we go along.
 
-5962
+5961
 06:33:57,630 --> 06:33:59,810
 But, you know, the release day was there.
 
-5963
+5962
 06:34:00,030 --> 06:34:00,910
 The game is released.
 
-5964
+5963
 06:34:01,260 --> 06:34:03,180
 Or the machine is released out into the wild.
 
-5965
+5964
 06:34:10,620 --> 06:34:13,220
 Sell the early release and promise a bunch of DLCs.
 
-5966
+5965
 06:34:13,280 --> 06:34:14,600
 Exactly, the DLCs are coming.
 
-5967
+5966
 06:34:16,280 --> 06:34:17,280
 We're getting there.
 
-5968
+5967
 06:34:18,000 --> 06:34:19,600
 But 1.0 is out.
 
-5969
+5968
 06:34:20,720 --> 06:34:21,240
 Right?
 
-5970
+5969
 06:34:24,680 --> 06:34:28,500
 Obviously, we gotta prettify it and put on the chains to make it hanging from the ceiling.
 
-5971
+5970
 06:34:28,820 --> 06:34:33,440
 We gotta put in the lights in the ceiling and make catwalks and all that good stuff.
 
-5972
+5971
 06:34:34,220 --> 06:34:38,100
 But, you know, the core functionality is definitely there.
 
-5973
+5972
 06:34:40,500 --> 06:34:42,220
 Similar launch stability to Cyberpunk.
 
-5974
+5973
 06:34:42,420 --> 06:34:44,460
 Don't worry, I'm gonna No Man's Sky the shit out of this machine.
 
-5975
+5974
 06:34:45,900 --> 06:34:47,680
 I feel so proud making that reference.
 
-5976
+5975
 06:34:55,820 --> 06:34:57,660
 I know they can cause lag, Teffin.
 
-5977
+5976
 06:34:58,280 --> 06:34:58,920
 It's okay.
 
-5978
+5977
 06:34:58,920 --> 06:35:00,120
 I have a very beefy computer.
 
-5979
+5978
 06:35:00,240 --> 06:35:00,740
 It'll be fine.
 
-5980
+5979
 06:35:01,360 --> 06:35:02,840
 I have no problem so far.
 
-5981
+5980
 06:35:05,480 --> 06:35:07,220
 Can we have a Kickstarter for the machine?
 
-5982
+5981
 06:35:07,340 --> 06:35:07,560
 Nah.
 
-5983
+5982
 06:35:08,800 --> 06:35:10,180
 The machine runs on ads.
 
-5984
+5983
 06:35:14,180 --> 06:35:15,020
 What's my spec?
 
-5985
+5984
 06:35:15,260 --> 06:35:19,540
 I have a 7800X3D CPU.
 
-5986
+5985
 06:35:20,640 --> 06:35:21,540
 Water-cooled.
 
-5987
+5986
 06:35:22,480 --> 06:35:23,120
 I think.
 
-5988
+5987
 06:35:23,300 --> 06:35:24,080
 Yeah, yeah, water-cooled.
 
-5989
+5988
 06:35:24,280 --> 06:35:25,400
 And then RTX 4090.
 
-5990
+5989
 06:35:25,820 --> 06:35:29,040
 And 32 gigs of, I think, 3600 MHz.
 
-5991
+5990
 06:35:29,160 --> 06:35:34,040
 I forget the exact... What do you call it?
 
-5992
+5991
 06:35:34,340 --> 06:35:35,160
 Clock on that.
 
-5993
+5992
 06:35:39,060 --> 06:35:41,160
 Yeah, and I installed the water cooler thing myself.
 
-5994
+5993
 06:35:42,100 --> 06:35:43,760
 Well, you know, it wasn't that hard.
 
-5995
+5994
 06:35:43,880 --> 06:35:46,540
 It was just one of those Arctic ones you connect, and it just works.
 
-5996
+5995
 06:35:47,560 --> 06:35:49,680
 I didn't do any tubes or anything like that, okay?
 
-5997
+5996
 06:35:59,780 --> 06:36:02,520
 What's more complex, Oliver, Redstone, or Astrophysics?
 
-5998
+5997
 06:36:02,820 --> 06:36:04,620
 Astrophysics makes sense, at least.
 
-5999
+5998
 06:36:05,380 --> 06:36:07,540
 It follows the physical laws of the universe.
 
-6000
+5999
 06:36:08,180 --> 06:36:09,160
 Redstone doesn't.
 
-6001
+6000
 06:36:09,840 --> 06:36:12,760
 So that way, it's actually kind of difficult at times.
 
-6002
+6001
 06:36:14,860 --> 06:36:18,220
 Minecraft doesn't make a lot of sense, if you really sit down and think about it.
 
-6003
+6002
 06:36:18,800 --> 06:36:19,960
 Did you see the water today?
 
-6004
+6003
 06:36:20,180 --> 06:36:22,200
 The water in the Orphan Crusher broke my brain.
 
-6005
+6004
 06:36:32,830 --> 06:36:34,210
 It kind of is rocket science.
 
-6006
+6005
 06:36:34,330 --> 06:36:35,710
 I'm flying around on rockets all day.
 
-6007
+6006
 06:36:40,890 --> 06:36:41,630
 Yeah, that's true.
 
-6008
+6007
 06:36:41,810 --> 06:36:42,850
 Switch Palace Corner.
 
-6009
+6008
 06:36:43,150 --> 06:36:43,910
 What a name.
 
-6010
+6009
 06:36:49,730 --> 06:36:56,670
 I mean, it does have logic, I guess, because it's a game made in a universe we live in that's based on physical rules.
 
-6011
+6010
 06:36:57,350 --> 06:36:58,590
 So in that way, yeah.
 
-6012
+6011
 06:36:59,410 --> 06:36:59,970
 But, you know.
 
-6013
+6012
 06:37:02,430 --> 06:37:07,410
 Ever since growing up, you know that dropping things in a gravitational field makes them fall towards the ground.
 
-6014
+6013
 06:37:07,710 --> 06:37:10,770
 You know that something hot burns you.
 
-6015
+6014
 06:37:10,930 --> 06:37:12,470
 I learned that recently again, by the way.
 
-6016
+6015
 06:37:13,630 --> 06:37:16,650
 You can't really take a lot of that experience and put it into Minecraft.
 
-6017
+6016
 06:37:18,730 --> 06:37:21,930
 Some of it you can, but a lot of it you have to relearn.
 
-6018
+6017
 06:37:22,450 --> 06:37:22,850
 Right?
 
-6019
+6018
 06:37:24,430 --> 06:37:26,130
 And that's the fun part, don't get me wrong.
 
-6020
+6019
 06:37:26,310 --> 06:37:27,170
 That's fun.
 
-6021
+6020
 06:37:30,610 --> 06:37:31,970
 Hot things burn in Minecraft.
 
-6022
+6021
 06:37:32,150 --> 06:37:32,970
 That's true as well.
 
-6023
+6022
 06:37:33,490 --> 06:37:35,190
 I've had plenty of experience with that.
 
-6024
+6023
 06:37:39,250 --> 06:37:41,950
 Redstone mechanic that is still illogical to your current understanding.
 
-6025
+6024
 06:37:44,450 --> 06:37:52,030
 Yeah, when you put down redstone dust, you can right-click it, and it changes shape, and I have no idea what the fuck that's all about.
 
-6026
+6025
 06:37:52,750 --> 06:37:53,490
 Don't tell me, though.
 
-6027
+6026
 06:37:54,310 --> 06:37:55,430
 I'm sure I'll figure it out.
 
-6028
+6027
 06:38:01,040 --> 06:38:02,580
 What will you do after the machine?
 
-6029
+6028
 06:38:02,760 --> 06:38:05,720
 Well, I'm going to look in my book of goals and do all the other things.
 
-6030
+6029
 06:38:06,040 --> 06:38:06,720
 I have a lot.
 
-6031
+6030
 06:38:07,580 --> 06:38:10,540
 And it's going to be so nice because we can just sort things automatically.
 
-6032
+6031
 06:38:10,820 --> 06:38:12,080
 It's going to be so good.
 
-6033
+6032
 06:38:21,970 --> 06:38:22,970
 That's not illogical.
 
-6034
+6033
 06:38:23,110 --> 06:38:24,450
 Okay, yeah, I guess you're right.
 
-6035
+6034
 06:38:24,710 --> 06:38:26,010
 What would be more illogical?
 
-6036
+6035
 06:38:28,850 --> 06:38:32,290
 Okay, I guess the whole inverter situation is super illogical.
 
-6037
+6036
 06:38:33,010 --> 06:38:34,110
 That, to me, makes no sense.
 
-6038
+6037
 06:38:35,730 --> 06:38:38,290
 Like, I don't know why it is as it is.
 
-6039
+6038
 06:38:38,390 --> 06:38:39,210
 It just is, you know?
 
-6040
+6039
 06:38:39,770 --> 06:38:41,250
 At this point, I've accepted it.
 
-6041
+6040
 06:38:41,350 --> 06:38:42,810
 It's become part of my world.
 
-6042
+6041
 06:38:43,250 --> 06:38:45,050
 World view in Minecraft, but, you know.
 
-6043
+6042
 06:38:47,130 --> 06:38:49,290
 There's many of those examples.
 
-6044
+6043
 06:38:51,130 --> 06:38:56,230
 Like, why does putting a comparator on something suddenly make it... give a signal?
 
-6045
+6044
 06:38:56,310 --> 06:38:57,450
 That makes no fucking sense to me.
 
-6046
+6045
 06:38:58,190 --> 06:39:02,910
 But now I know that's how it works, so it's kind of intuitive for me now that I know how it works.
 
-6047
+6046
 06:39:05,830 --> 06:39:07,330
 Peter Pantone's pantaloons.
 
-6048
+6047
 06:39:07,450 --> 06:39:10,410
 If you make him a leather worker... That's a good one.
 
-6049
+6048
 06:39:10,410 --> 06:39:11,590
 I love pantaloons.
 
-6050
+6049
 06:39:12,530 --> 06:39:13,250
 Great word.
 
-6051
+6050
 06:39:16,490 --> 06:39:17,950
 You like how it looks, G-game?
 
-6052
+6051
 06:39:18,070 --> 06:39:18,530
 That's awesome.
 
-6053
+6052
 06:39:18,710 --> 06:39:19,290
 I like it too.
 
-6054
+6053
 06:39:19,410 --> 06:39:20,210
 I'm really proud of it.
 
-6055
+6054
 06:39:20,630 --> 06:39:24,470
 In fact, I'm proud of the whole outsourcing idea with the machine.
 
-6056
+6055
 06:39:24,890 --> 06:39:27,830
 Where we pluck all the items into different points in the city.
 
-6057
+6056
 06:39:29,630 --> 06:39:31,470
 I think that's gonna make it super special.
 
-6058
+6057
 06:39:42,450 --> 06:39:45,070
 Yeah, I mean, I'm not surprised there's an update coming.
 
-6059
+6058
 06:39:45,330 --> 06:39:45,750
 I'm insane.
 
-6060
+6059
 06:39:46,530 --> 06:39:48,070
 They're coming quite regularly, right?
 
-6061
+6060
 06:39:50,010 --> 06:39:52,070
 I'll make sure to update it when it comes out.
 
-6062
+6061
 06:39:57,140 --> 06:40:00,180
 That's what I was going for, Laxy, with the steampunk stuff.
 
-6063
+6062
 06:40:01,200 --> 06:40:02,920
 You know, the weathered look.
 
-6064
+6063
 06:40:04,360 --> 06:40:06,500
 A little industrial looking, you know.
 
-6065
+6064
 06:40:07,120 --> 06:40:10,120
 A little high-end, but not super high-end because of water.
 
-6066
+6065
 06:40:10,900 --> 06:40:11,540
 But yeah.
 
-6067
+6066
 06:40:18,360 --> 06:40:25,080
 But I gotta say, one of my favorite things I've done is probably the... What do you call it?
 
-6068
+6067
 06:40:26,620 --> 06:40:27,820
 The reverse chimney.
 
-6069
+6068
 06:40:28,800 --> 06:40:30,160
 I think that's so good.
 
-6070
+6069
 06:40:30,740 --> 06:40:32,220
 It looks so freaking cool.
 
-6071
+6070
 06:40:32,740 --> 06:40:33,980
 I love that so much.
 
-6072
+6071
 06:40:37,000 --> 06:40:40,460
 And I have to say, it may have been a little cooler when there was water in there.
 
-6073
+6072
 06:40:41,580 --> 06:40:45,840
 But the sound made it a little annoying, so I'm happy with the hoppers.
 
-6074
+6073
 06:40:48,970 --> 06:40:51,970
 But man, it was actually so cool with the water.
 
-6075
+6074
 06:40:57,630 --> 06:41:06,790
 I mean, I'm already... I gotta say, like, even today, just walking around the machine, you know, adding little things like the ladders and fixing little mistakes here and there.
 
-6076
+6075
 06:41:07,070 --> 06:41:10,830
 It's like, I feel like it's my baby now, you know, and I'm taking care of it.
 
-6077
+6076
 06:41:11,470 --> 06:41:12,830
 I love looking at it.
 
-6078
+6077
 06:41:12,890 --> 06:41:13,650
 I totally get that.
 
-6079
+6078
 06:41:13,770 --> 06:41:14,810
 I understand where you're coming from.
 
-6080
+6079
 06:41:16,450 --> 06:41:17,710
 I love that place now.
 
-6081
+6080
 06:41:18,370 --> 06:41:23,970
 Especially now that it's, like, hashtag... or, like, quotation marks done.
 
-6082
+6081
 06:41:24,860 --> 06:41:26,440
 The core functionality is there.
 
-6083
+6082
 06:41:26,560 --> 06:41:28,180
 Now it's just, you know, embellishments.
 
-6084
+6083
 06:41:28,600 --> 06:41:29,600
 I love that.
 
-6085
+6084
 06:41:35,440 --> 06:41:37,420
 Would you consider Jackie your baby?
 
-6086
+6085
 06:41:38,800 --> 06:41:39,720
 I don't know.
 
-6087
+6086
 06:41:41,260 --> 06:41:42,560
 Definitely a good friend.
 
-6088
+6087
 06:41:43,560 --> 06:41:45,660
 And we enjoy each other's company.
 
-6089
+6088
 06:41:48,300 --> 06:41:49,560
 But yeah, she's my baby.
 
-6090
+6089
 06:41:50,500 --> 06:41:52,020
 I'm definitely her dad.
 
-6091
+6090
 06:41:57,760 --> 06:42:01,220
 The Orphan Crusher connection with the gunpowder diversion is a major W.
 
-6092
+6091
 06:42:01,360 --> 06:42:02,900
 I love the way you just worded that.
 
-6093
+6092
 06:42:03,460 --> 06:42:05,700
 But yes, I think so too.
 
-6094
+6093
 06:42:07,640 --> 06:42:10,800
 It's so weirdly spaghetti, you know?
 
-6095
+6094
 06:42:10,960 --> 06:42:16,840
 But it's so cool knowing that all of that random shit is happening underground where you can't see it.
 
-6096
+6095
 06:42:19,710 --> 06:42:24,530
 The plan is to have a somewhat normal-looking village, right?
 
-6097
+6096
 06:42:24,770 --> 06:42:26,470
 Nothing crazy at first sight.
 
-6098
+6097
 06:42:27,030 --> 06:42:30,630
 But when you take a look under the hood, it's all nuts, right?
 
-6099
+6098
 06:42:31,330 --> 06:42:32,390
 I love that idea.
 
-6100
+6099
 06:42:33,070 --> 06:42:36,730
 But of course, we're gonna display the machine on the other side of the mountain in full glory.
 
-6101
+6100
 06:42:37,550 --> 06:42:38,870
 So it's only from one side.
 
-6102
+6101
 06:42:38,990 --> 06:42:41,090
 From one side, it's, like, very basic.
 
-6103
+6102
 06:42:41,210 --> 06:42:42,590
 From the other side, it's high-end.
 
-6104
+6103
 06:42:44,730 --> 06:42:46,750
 It's so ordered and random at the same time.
 
-6105
+6104
 06:42:46,810 --> 06:42:47,770
 That's a good way of putting it.
 
-6106
+6105
 06:42:49,140 --> 06:42:49,780
 Blueprints today?
 
-6107
+6106
 06:42:49,920 --> 06:42:51,480
 Yeah, there's a big one coming today.
 
-6108
+6107
 06:42:51,940 --> 06:42:52,800
 A long one.
 
-6109
+6108
 06:42:58,440 --> 06:43:01,960
 You should have a big hidden redstone door leading to something underground.
 
-6110
+6109
 06:43:02,020 --> 06:43:03,500
 Maybe your hanging city idea?
 
-6111
+6110
 06:43:04,120 --> 06:43:06,860
 The hanging city... I had a cave in mind for that already.
 
-6112
+6111
 06:43:07,200 --> 06:43:08,520
 It's a little bit further off.
 
-6113
+6112
 06:43:08,660 --> 06:43:11,960
 It was supposed to connect via the... the railway I made.
 
-6114
+6113
 06:43:12,620 --> 06:43:13,540
 Upstairs so far.
 
-6115
+6114
 06:43:14,800 --> 06:43:16,120
 But maybe it's too far away.
 
-6116
+6115
 06:43:16,720 --> 06:43:26,100
 Because I would love to be in range of the machine at all times so that when I start sorting things... You know, I don't want to run off somewhere and then it's just stuck because it doesn't do anything.
 
-6117
+6116
 06:43:30,170 --> 06:43:31,770
 The railway is a work in progress.
 
-6118
+6117
 06:43:31,950 --> 06:43:34,710
 We also have the underwater railway portion that's not done yet.
 
-6119
+6118
 06:43:34,850 --> 06:43:35,710
 I will finish that too.
 
-6120
+6119
 06:43:38,190 --> 06:43:38,910
 Yeah, you're right.
 
-6121
+6120
 06:43:39,050 --> 06:43:41,370
 It's kind of hard to use the railway when you have elytra.
 
-6122
+6121
 06:43:56,060 --> 06:43:57,620
 Last Blueprints episode was crazy?
 
-6123
+6122
 06:43:57,800 --> 06:43:58,320
 I think so, too.
 
-6124
+6123
 06:43:59,220 --> 06:44:00,820
 Wait till you see this one, though.
 
-6125
+6124
 06:44:05,150 --> 06:44:07,870
 Okay, I'm actually just gonna go now, eat some food, and release that.
 
-6126
+6125
 06:44:08,290 --> 06:44:09,910
 So, guys, thank you so much for watching.
 
-6127
+6126
 06:44:09,990 --> 06:44:10,950
 This was an awesome stream.
 
-6128
+6127
 06:44:11,330 --> 06:44:12,250
 I had so much fun.
 
-6129
+6128
 06:44:12,350 --> 06:44:14,070
 I can't wait to work on this machine more.
 
-6130
+6129
 06:44:14,990 --> 06:44:17,810
 Even though at this point, working on it, it's just embellishments, right?
 
-6131
+6130
 06:44:18,050 --> 06:44:19,170
 I'm just enjoying that.
 
-6132
+6131
 06:44:19,890 --> 06:44:20,770
 Thanks for showing up.
 
-6133
+6132
 06:44:21,710 --> 06:44:23,270
 And I wish you a wonderful Tuesday.
 
-6134
+6133
 06:44:23,550 --> 06:44:23,770
 Okay?
 
-6135
+6134
 06:44:23,890 --> 06:44:24,350
 Have a good night.
