@@ -4316,7 +4316,7 @@ Okay.
 
 1080
 01:09:15,550 --> 01:09:17,770
-I'm pretty sure gas tiers are being sorted already.
+I'm pretty sure ghast tears are being sorted already.
 
 1081
 01:09:17,910 --> 01:09:18,890
@@ -4524,7 +4524,7 @@ Throw all this crap in there.
 
 1132
 01:12:42,690 --> 01:12:46,130
-The gas tiers... Pretty sure those are being sorted.
+The ghast tears... Pretty sure those are being sorted.
 
 1133
 01:12:47,410 --> 01:12:48,550
@@ -4632,7 +4632,7 @@ Hold on.
 
 1159
 01:14:14,450 --> 01:14:15,970
-I must have done gas tears.
+I must have done ghast tears.
 
 1160
 01:14:24,100 --> 01:14:24,580

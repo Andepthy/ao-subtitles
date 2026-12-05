@@ -1976,7 +1976,7 @@ Oh, dude, I need to set up a... What's it called?
 
 495
 00:37:05,020 --> 00:37:06,060
-Skulk sensor, right?
+Sculk sensor, right?
 
 496
 00:37:07,020 --> 00:37:08,980
@@ -6748,7 +6748,7 @@ So now I'm thinking... We could use the pressure plates... No, no, it's gotta be
 
 1688
 01:54:34,780 --> 01:54:36,340
-The skulk detector, right?
+The sculk detector, right?
 
 1689
 01:54:37,340 --> 01:54:38,440

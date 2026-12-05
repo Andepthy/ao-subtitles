@@ -2348,7 +2348,7 @@ I gotta go out into the wide world.
 
 588
 00:42:44,330 --> 00:42:46,250
-And find Skulk.
+And find Sculk.
 
 589
 00:42:47,210 --> 00:42:48,710
@@ -3552,7 +3552,7 @@ Eye of Ender, put it in here.
 
 889
 00:57:59,020 --> 00:58:00,800
-Gas tiers can go there.
+Ghast tears can go there.
 
 890
 00:58:02,240 --> 00:58:02,720
@@ -12052,7 +12052,7 @@ No, wait.
 
 3014
 03:00:10,100 --> 03:00:11,280
-Not a skulk sensor.
+Not a sculk sensor.
 
 3015
 03:00:13,580 --> 03:00:14,720
@@ -14324,11 +14324,11 @@ Unless, maybe we do.
 
 3582
 03:33:17,340 --> 03:33:18,960
-If we find Skulk, right?
+If we find Sculk, right?
 
 3583
 03:33:22,630 --> 03:33:25,310
-If we find Skulk... Wait, did I lose a bundle?
+If we find Sculk... Wait, did I lose a bundle?
 
 3584
 03:33:31,550 --> 03:33:34,350

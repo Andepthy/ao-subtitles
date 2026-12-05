@@ -12628,7 +12628,7 @@ Let's peruse the possibilities.
 
 3158
 03:11:51,650 --> 03:11:52,430
-Skulk sensor?
+Sculk sensor?
 
 3159
 03:11:53,850 --> 03:11:55,610

@@ -8136,7 +8136,7 @@ Wait, I remember finding this... Wait, what is that?
 
 2035
 02:28:39,590 --> 02:28:40,230
-Skulk.
+Sculk.
 
 2036
 02:28:43,490 --> 02:28:44,430
@@ -8772,7 +8772,7 @@ So nice.
 
 2194
 02:39:42,340 --> 02:39:43,320
-Skulk of aim.
+Sculk of aim.
 
 2195
 02:39:43,600 --> 02:39:44,360
@@ -9852,7 +9852,7 @@ They leave stuff like...
 
 2464
 03:00:21,820 --> 03:00:27,700
-Hose in these chests to indicate that something can be used here with the hole, you know, like destroying the skulk.
+Hose in these chests to indicate that something can be used here with the hole, you know, like destroying the sculk.
 
 2465
 03:00:29,820 --> 03:00:33,280
@@ -11300,7 +11300,7 @@ Echo shards.
 
 2826
 03:28:06,840 --> 03:28:07,780
-More skulk.
+More sculk.
 
 2827
 03:28:09,060 --> 03:28:09,900
@@ -12112,7 +12112,7 @@ Okay.
 
 3029
 03:46:37,440 --> 03:46:37,900
-Skulkeveen.
+Sculkeveen.
 
 3030
 03:46:40,980 --> 03:46:42,560

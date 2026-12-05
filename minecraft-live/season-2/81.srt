@@ -5520,7 +5520,7 @@ Look at this!
 
 1381
 01:51:36,580 --> 01:51:37,600
-We got Skulk!
+We got Sculk!
 
 1382
 01:51:39,420 --> 01:51:40,460
@@ -5608,7 +5608,7 @@ Easy to destroy, easy to see if there's something hiding there.
 
 1403
 01:53:15,020 --> 01:53:23,100
-Okay, so if this is here... Do we have some kind of... massive skulk lurking nearby?
+Okay, so if this is here... Do we have some kind of... massive sculk lurking nearby?
 
 1404
 01:53:39,500 --> 01:53:40,780
@@ -5644,7 +5644,7 @@ Skullgay?
 
 1412
 01:54:48,590 --> 01:54:49,730
-Wait, that's not skulk.
+Wait, that's not sculk.
 
 1413
 01:54:50,050 --> 01:54:50,710
@@ -5652,11 +5652,11 @@ That's tough.
 
 1414
 01:54:54,870 --> 01:54:56,490
-I have skulk on my brain.
+I have sculk on my brain.
 
 1415
 01:55:04,170 --> 01:55:05,110
-Brain skulk.
+Brain sculk.
 
 1416
 01:55:09,930 --> 01:55:11,810

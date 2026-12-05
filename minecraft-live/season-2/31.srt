@@ -1208,7 +1208,7 @@ Heinrich Schalk.
 
 303
 00:27:39,360 --> 00:27:43,000
-Wait a minute, it's not shulk, it's... Skulk!
+Wait a minute, it's not shulk, it's... Sculk!
 
 304
 00:27:43,680 --> 00:27:44,400
@@ -1368,7 +1368,7 @@ Oh!
 
 343
 00:29:41,940 --> 00:29:42,640
-Skulk!
+Sculk!
 
 344
 00:29:43,040 --> 00:29:43,920
@@ -1752,7 +1752,7 @@ Because in reality, I wanted to be so efficient, I was going to go home and grab
 
 439
 00:34:19,290 --> 00:34:22,250
-To come back there and grab the experience from the skulk.
+To come back there and grab the experience from the sculk.
 
 440
 00:34:23,410 --> 00:34:26,470
@@ -9724,7 +9724,7 @@ What am I seeing down here?
 
 2432
 02:35:01,070 --> 02:35:01,590
-SKULK!
+SCULK!
 
 2433
 02:35:03,330 --> 02:35:04,010
@@ -17484,11 +17484,11 @@ Oh yeah, all of this.
 
 4372
 04:29:08,220 --> 04:29:11,180
-Use silk touch to grab skulk related blocks.
+Use silk touch to grab sculk related blocks.
 
 4373
 04:29:11,340 --> 04:29:13,100
-We know where to find skulk now.
+We know where to find sculk now.
 
 4374
 04:29:13,320 --> 04:29:14,540

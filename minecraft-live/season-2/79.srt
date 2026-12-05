@@ -15748,7 +15748,7 @@ That's fine.
 
 3938
 04:12:53,440 --> 04:12:58,840
-Controls how much the darkness effect pulses when a warden or skulk shrieker gives it to you.
+Controls how much the darkness effect pulses when a warden or sculk shrieker gives it to you.
 
 3939
 04:12:59,060 --> 04:12:59,660

@@ -7516,7 +7516,7 @@ Yo!
 
 1880
 01:46:28,300 --> 01:46:30,160
-We should try and get Skulk and all that stuff!
+We should try and get Sculk and all that stuff!
 
 1881
 01:46:30,860 --> 01:46:33,560

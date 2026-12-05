@@ -2360,11 +2360,11 @@ And, you know, stuff like Shulk.
 
 591
 00:39:46,560 --> 00:39:47,240
-No, Skulk.
+No, Sculk.
 
 592
 00:39:48,300 --> 00:39:49,280
-Shulk and Skulk.
+Shulk and Sculk.
 
 593
 00:39:49,440 --> 00:39:51,120
@@ -2548,7 +2548,7 @@ Ocean.
 
 638
 00:42:17,930 --> 00:42:20,230
-Where did I put all my skulk stuff?
+Where did I put all my sculk stuff?
 
 639
 00:42:20,350 --> 00:42:20,630
@@ -12636,7 +12636,7 @@ That was a mistake putting that in there.
 
 3160
 03:18:59,060 --> 03:18:59,660
-Gas tier.
+Ghast tear.
 
 3161
 03:18:59,880 --> 03:19:00,240

@@ -2884,7 +2884,7 @@ It seems like you can't get them anywhere else.
 
 722
 00:49:56,450 --> 00:49:57,090
-Gas tier?
+Ghast tear?
 
 723
 00:49:57,170 --> 00:49:57,830
@@ -2892,11 +2892,11 @@ What did that one do?
 
 724
 00:49:59,710 --> 00:50:00,370
-Gas tier.
+Ghast tear.
 
 725
 00:50:00,510 --> 00:50:00,970
-Gas tier.
+Ghast tear.
 
 726
 00:50:01,350 --> 00:50:02,230
@@ -3440,7 +3440,7 @@ Now that's done.
 
 861
 00:55:02,180 --> 00:55:03,160
-Now we can check the gas tier.
+Now we can check the ghast tear.
 
 862
 00:55:05,720 --> 00:55:06,640
@@ -3448,7 +3448,7 @@ We need water.
 
 863
 00:55:17,220 --> 00:55:18,780
-Uno gas tier.
+Uno ghast tear.
 
 864
 00:55:23,270 --> 00:55:24,230
@@ -3524,7 +3524,7 @@ What?
 
 882
 00:56:17,780 --> 00:56:20,260
-I was 100% sure the gas tier did something.
+I was 100% sure the ghast tear did something.
 
 883
 00:56:21,480 --> 00:56:22,560
@@ -3700,7 +3700,7 @@ Let me see if I remember this.
 
 926
 00:58:03,720 --> 00:58:05,020
-Gas tier produces...
+Ghast tear produces...
 
 927
 00:58:05,020 --> 00:58:06,420
@@ -3732,7 +3732,7 @@ Awkward with...
 
 934
 00:58:24,040 --> 00:58:25,420
-Gas tier...
+Ghast tear...
 
 935
 00:58:27,120 --> 00:58:27,580
@@ -15172,7 +15172,7 @@ There we go.
 
 3794
 03:32:17,640 --> 03:32:18,400
-Got a gas tier?
+Got a ghast tear?
 
 3795
 03:32:18,800 --> 03:32:21,260

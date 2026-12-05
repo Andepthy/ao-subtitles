@@ -4456,7 +4456,7 @@ Deep dark biome?
 
 1115
 00:54:09,910 --> 00:54:11,590
-Looks to me like a skulk.
+Looks to me like a sculk.
 
 1116
 00:54:13,270 --> 00:54:13,630
@@ -12240,7 +12240,7 @@ What was it called?
 
 3061
 02:17:59,760 --> 02:18:00,920
-The skulk, right?
+The sculk, right?
 
 3062
 02:18:01,300 --> 02:18:03,520
@@ -18904,7 +18904,7 @@ I'm not seeing any, uh...
 
 4727
 03:37:02,490 --> 03:37:03,470
-Skulk at all here.
+Sculk at all here.
 
 4728
 03:37:04,210 --> 03:37:06,130

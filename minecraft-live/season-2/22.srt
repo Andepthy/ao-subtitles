@@ -13004,7 +13004,7 @@ That's the one I need to summon the dragon!
 
 3252
 02:49:42,650 --> 02:49:44,010
-Gas, tear, and glass.
+Ghast tear, and glass.
 
 3253
 02:49:53,010 --> 02:49:54,070
@@ -16496,7 +16496,7 @@ Let's go this way.
 
 4125
 03:31:27,510 --> 03:31:28,790
-I wanna find Skulk!
+I wanna find Sculk!
 
 4126
 03:31:32,540 --> 03:31:35,920

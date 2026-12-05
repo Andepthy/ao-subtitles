@@ -12388,7 +12388,7 @@ I'll take it.
 
 3098
 03:57:18,570 --> 03:57:21,970
-If I find skulk, I can use that on the skulk.
+If I find sculk, I can use that on the sculk.
 
 3099
 03:57:25,940 --> 03:57:29,140

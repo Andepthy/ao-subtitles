@@ -6472,7 +6472,7 @@ Wait, what the hell... Did I make this sculpture over there?
 
 1619
 01:38:45,280 --> 01:38:48,780
-Oh, I need gas tears so bad, by the way.
+Oh, I need ghast tears so bad, by the way.
 
 1620
 01:38:49,060 --> 01:38:50,200
@@ -6480,7 +6480,7 @@ Yeah, yeah, yeah, yeah.
 
 1621
 01:38:50,440 --> 01:38:53,260
-Oh, wait, that's not a gas tear, that's just... aww.
+Oh, wait, that's not a ghast tear, that's just... aww.
 
 1622
 01:38:53,700 --> 01:38:58,260
@@ -10408,7 +10408,7 @@ Okay.
 
 2603
 02:50:52,840 --> 02:50:54,420
-We got two gas tiers.
+We got two ghast tears.
 
 2604
 02:50:55,620 --> 02:50:56,320
@@ -21004,7 +21004,7 @@ Maybe the whole underground shulk thing.
 
 5252
 05:37:28,630 --> 05:37:29,470
-Or skulk.
+Or sculk.
 
 5253
 05:37:29,770 --> 05:37:30,990

@@ -8364,7 +8364,7 @@ Just be safe.
 
 2092
 02:48:26,470 --> 02:48:31,910
-I mean, this is one thing we can do, or we can go back out there and try and find... more Skulk.
+I mean, this is one thing we can do, or we can go back out there and try and find... more Sculk.
 
 2093
 02:48:34,730 --> 02:48:37,850
@@ -9892,7 +9892,7 @@ Stay hydrated.
 
 2474
 03:20:07,480 --> 03:20:09,920
-Place a dried gas block into water?
+Place a dried ghast block into water?
 
 2475
 03:20:10,820 --> 03:20:12,060

@@ -10288,7 +10288,7 @@ Those don't work, so let's just throw those away.
 
 2573
 02:36:25,150 --> 02:36:26,170
-Let's try a gas tier.
+Let's try a ghast tear.
 
 2574
 02:36:28,470 --> 02:36:28,850
@@ -13676,11 +13676,11 @@ Because those are the colors of the shulk.
 
 3420
 03:27:00,330 --> 03:27:01,310
-Or skulk, I mean.
+Or sculk, I mean.
 
 3421
 03:27:01,430 --> 03:27:02,210
-Skulk, not shulk.
+Sculk, not shulk.
 
 3422
 03:27:02,770 --> 03:27:03,790

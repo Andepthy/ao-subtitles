@@ -16736,7 +16736,7 @@ That's not the right bow.
 
 4185
 05:08:50,920 --> 05:08:52,840
-We even have skulk down there.
+We even have sculk down there.
 
 4186
 05:08:53,860 --> 05:08:54,780

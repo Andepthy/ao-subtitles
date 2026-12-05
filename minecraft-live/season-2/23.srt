@@ -472,7 +472,7 @@ Oh!
 
 119
 00:23:38,240 --> 00:23:38,980
-Gas tier.
+Ghast tear.
 
 120
 00:23:40,960 --> 00:23:42,960
@@ -592,7 +592,7 @@ I need...
 
 149
 00:24:48,310 --> 00:24:48,990
-Gas tiers.
+Ghast tears.
 
 150
 00:24:50,970 --> 00:24:51,670
@@ -1316,7 +1316,7 @@ We're gonna need to find...
 
 330
 00:30:00,890 --> 00:30:01,410
-Gas tears.
+Ghast tears.
 
 331
 00:30:02,490 --> 00:30:03,750
@@ -14616,7 +14616,7 @@ We can't leave when the music is playing.
 
 3655
 03:19:54,990 --> 03:19:56,750
-What I really need to find is skulk.
+What I really need to find is sculk.
 
 3656
 03:19:58,150 --> 03:19:59,310
@@ -14676,7 +14676,7 @@ Nice.
 
 3670
 03:21:20,450 --> 03:21:21,150
-Gas tears.
+Ghast tears.
 
 3671
 03:21:21,310 --> 03:21:21,750

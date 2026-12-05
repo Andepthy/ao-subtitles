@@ -5500,11 +5500,11 @@ One, two, three.
 
 1376
 01:28:39,950 --> 01:28:42,230
-Doesn't that sound like Skulk?
+Doesn't that sound like Sculk?
 
 1377
 01:28:43,210 --> 01:28:44,410
-That sounds like Skulk!
+That sounds like Sculk!
 
 1378
 01:28:56,210 --> 01:28:56,950
@@ -5580,7 +5580,7 @@ Good night.
 
 1396
 01:30:04,800 --> 01:30:06,420
-Wait, it sounded like Skulk?
+Wait, it sounded like Sculk?
 
 1397
 01:30:10,630 --> 01:30:11,410

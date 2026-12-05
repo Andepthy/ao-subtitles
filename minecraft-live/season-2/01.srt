@@ -8548,7 +8548,7 @@ There's a use!
 
 2138
 02:04:45,920 --> 02:04:47,120
-Calibrated skulk sensor.
+Calibrated sculk sensor.
 
 2139
 02:04:50,180 --> 02:04:51,100

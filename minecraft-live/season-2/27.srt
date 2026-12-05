@@ -704,7 +704,7 @@ I should sort this.
 
 177
 00:14:09,440 --> 00:14:10,080
-Gas tier?
+Ghast tear?
 
 178
 00:14:10,220 --> 00:14:10,840
@@ -6204,7 +6204,7 @@ I was like, just speed running through the cave, right?
 
 1552
 01:11:09,880 --> 01:11:12,120
-My idea was to try and find some more of that skulk.
+My idea was to try and find some more of that sculk.
 
 1553
 01:11:12,620 --> 01:11:13,800
@@ -16128,7 +16128,7 @@ Pressure plates.
 
 4033
 03:04:02,680 --> 03:04:03,720
-Skulk sensor.
+Sculk sensor.
 
 4034
 03:04:06,340 --> 03:04:06,940
@@ -16180,7 +16180,7 @@ Hmm.
 
 4046
 03:04:42,360 --> 03:04:44,300
-The skulk sensor is interesting as well.
+The sculk sensor is interesting as well.
 
 4047
 03:04:44,940 --> 03:04:47,380
@@ -18892,7 +18892,7 @@ Kind of want to play with the, uh...
 
 4724
 03:40:33,140 --> 03:40:33,880
-Skulk sensor.
+Sculk sensor.
 
 4725
 03:40:34,020 --> 03:40:34,780

@@ -7456,7 +7456,7 @@ What are they called?
 
 1865
 02:07:54,330 --> 02:08:02,090
-Motion sensors, or the skulk sensor, maybe that only works with me and not the villagers.
+Motion sensors, or the sculk sensor, maybe that only works with me and not the villagers.
 
 1866
 02:08:02,530 --> 02:08:07,590

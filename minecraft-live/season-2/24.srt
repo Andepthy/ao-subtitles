@@ -328,7 +328,7 @@ We'll see.
 
 83
 00:23:22,060 --> 00:23:22,740
-Gas tears.
+Ghast tears.
 
 84
 00:23:23,080 --> 00:23:23,300
@@ -348,7 +348,7 @@ In fact, let me put them in drops.
 
 88
 00:23:27,420 --> 00:23:30,140
-We're gonna be using gas tears today, guys.
+We're gonna be using ghast tears today, guys.
 
 89
 00:23:30,420 --> 00:23:31,580
@@ -1540,7 +1540,7 @@ There's also a torch.
 
 386
 00:34:02,400 --> 00:34:03,660
-Oh, and we need gas tears.
+Oh, and we need ghast tears.
 
 387
 00:34:04,540 --> 00:34:05,020
@@ -8540,7 +8540,7 @@ Oh, that reminds me.
 
 2136
 02:07:05,920 --> 02:07:07,900
-I need to get some gas tears on the way home as well.
+I need to get some ghast tears on the way home as well.
 
 2137
 02:07:13,210 --> 02:07:13,950
@@ -10308,7 +10308,7 @@ So I know I was over here.
 
 2578
 02:28:57,550 --> 02:28:58,590
-Also, I need gas tears.
+Also, I need ghast tears.
 
 2579
 02:29:02,240 --> 02:29:03,300
@@ -11824,7 +11824,7 @@ Wait.
 
 2957
 02:47:19,290 --> 02:47:20,990
-No, gas tier is brewing.
+No, ghast tear is brewing.
 
 2958
 02:47:22,270 --> 02:47:23,630

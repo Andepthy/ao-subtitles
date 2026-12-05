@@ -6632,7 +6632,7 @@ Jump!
 
 1659
 01:19:39,140 --> 01:19:40,620
-The skulk is glad to sense you.
+The sculk is glad to sense you.
 
 1660
 01:19:50,120 --> 01:19:50,460
@@ -11996,7 +11996,7 @@ What's that?
 
 3000
 02:25:52,830 --> 02:25:54,190
-Is that Skulk I see?
+Is that Sculk I see?
 
 3001
 02:25:54,370 --> 02:25:54,950

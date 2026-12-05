@@ -7380,7 +7380,7 @@ What'd I get?
 
 1846
 02:07:09,580 --> 02:07:10,760
-Yo, two gas tiers.
+Yo, two ghast tears.
 
 1847
 02:07:10,860 --> 02:07:11,700
@@ -7504,7 +7504,7 @@ Thanks.
 
 1877
 02:08:38,810 --> 02:08:41,190
-Ten gas... like, this is how you get gas tiers now.
+Ten gas... like, this is how you get ghast tears now.
 
 1878
 02:08:42,090 --> 02:08:45,790
@@ -7740,7 +7740,7 @@ I cannot die.
 
 1936
 02:12:49,500 --> 02:12:50,560
-17 gas tears.
+17 ghast tears.
 
 1937
 02:12:50,760 --> 02:12:53,180
@@ -7956,7 +7956,7 @@ Nice.
 
 1990
 02:16:09,300 --> 02:16:10,800
-25 gas tears, baby.
+25 ghast tears, baby.
 
 1991
 02:16:23,920 --> 02:16:25,320
@@ -10920,7 +10920,7 @@ Like, I'm getting all kinds of stuff, like books.
 
 2731
 03:18:07,320 --> 03:18:09,100
-Did I get gas tears from this as well?
+Did I get ghast tears from this as well?
 
 2732
 03:18:10,740 --> 03:18:14,280
@@ -11364,7 +11364,7 @@ Let's put fire in here.
 
 2842
 03:26:25,280 --> 03:26:26,020
-Gas tears.
+Ghast tears.
 
 2843
 03:26:30,660 --> 03:26:32,280
@@ -11404,7 +11404,7 @@ Yeah.
 
 2852
 03:27:22,020 --> 03:27:23,000
-Oh, dried gas.
+Oh, dried ghast.
 
 2853
 03:27:23,180 --> 03:27:24,280

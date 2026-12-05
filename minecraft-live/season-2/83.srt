@@ -17296,7 +17296,7 @@ And we got stuff down there as well.
 
 4325
 05:17:31,820 --> 05:17:33,560
-Why is there so much skulk here?
+Why is there so much sculk here?
 
 4326
 05:17:45,730 --> 05:17:47,750

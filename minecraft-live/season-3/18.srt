@@ -5692,7 +5692,7 @@ I know where.
 
 1424
 01:12:56,020 --> 01:12:58,080
-What about the skulk place?
+What about the sculk place?
 
 1425
 01:12:58,320 --> 01:12:58,680
@@ -5720,7 +5720,7 @@ Actually, even before anything else.
 
 1431
 01:13:10,920 --> 01:13:15,980
-Because finding skulk could maybe affect, uh, things and create, you know?
+Because finding sculk could maybe affect, uh, things and create, you know?
 
 1432
 01:13:16,420 --> 01:13:17,760
@@ -6292,7 +6292,7 @@ And find...
 
 1574
 01:18:14,580 --> 01:18:16,180
-Uh, the skulk situation.
+Uh, the sculk situation.
 
 1575
 01:18:16,860 --> 01:18:17,960

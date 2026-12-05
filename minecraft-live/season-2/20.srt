@@ -5112,7 +5112,7 @@ Adventure?
 
 1279
 01:04:42,780 --> 01:04:46,520
-Sneak near a skulk sensor or warden to prevent it from detecting you.
+Sneak near a sculk sensor or warden to prevent it from detecting you.
 
 1280
 01:04:49,970 --> 01:04:52,530
@@ -5140,7 +5140,7 @@ Oh.
 
 1286
 01:05:07,990 --> 01:05:09,710
-Kill a mob near a skulk catalyst.
+Kill a mob near a sculk catalyst.
 
 1287
 01:05:17,220 --> 01:05:17,720
