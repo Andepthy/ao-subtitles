@@ -8860,7 +8860,7 @@ Day one...
 
 2216
 02:46:33,590 --> 02:46:34,970
-Out of Wilds Watcher.
+Outer Wilds Watcher.
 
 2217
 02:46:35,090 --> 02:46:35,810
