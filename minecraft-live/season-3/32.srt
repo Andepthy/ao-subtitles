@@ -2028,11 +2028,11 @@ Comes in here.
 
 508
 00:39:38,600 --> 00:39:42,380
-And then we designate something here like... Andeside casing.
+And then we designate something here like... Andesite casing.
 
 509
 00:39:44,200 --> 00:39:46,300
-And this will be the andeside casing situation.
+And this will be the andesite casing situation.
 
 510
 00:39:47,280 --> 00:39:51,680
@@ -2180,11 +2180,11 @@ Andesite and the little nuggets.
 
 546
 00:41:53,070 --> 00:41:55,130
-And andeside... Oh, wait, wait, wait, wait.
+And andesite... Oh, wait, wait, wait, wait.
 
 547
 00:41:57,090 --> 00:41:57,970
-Andeside here.
+Andesite here.
 
 548
 00:41:58,910 --> 00:41:59,770
@@ -3836,7 +3836,7 @@ Boom!
 
 960
 01:02:40,390 --> 01:02:42,870
-And now we have andesides in the machine.
+And now we have andesites in the machine.
 
 961
 01:02:45,110 --> 01:02:46,750
@@ -3992,7 +3992,7 @@ I guess we'll have to make another line just for that, you know?
 
 999
 01:05:17,900 --> 01:05:23,660
-If we wanna make Andeside in a different way, we just make it with another mixer next to it.
+If we wanna make Andesite in a different way, we just make it with another mixer next to it.
 
 1000
 01:05:25,180 --> 01:05:30,260
@@ -5900,7 +5900,7 @@ The alloy... What's it called?
 
 1476
 01:34:35,680 --> 01:34:36,600
-Andesides... Casing.
+Andesites... Casing.
 
 1477
 01:34:38,820 --> 01:34:39,520
@@ -9136,7 +9136,7 @@ It doesn't look like there's anything in between, but okay.
 
 2285
 02:29:57,330 --> 02:30:01,410
-Let's call this Andeside Casing?
+Let's call this Andesite Casing?
 
 2286
 02:30:04,150 --> 02:30:05,670
@@ -10064,7 +10064,7 @@ It don't work like that.
 
 2517
 02:52:30,310 --> 02:52:38,210
-We have to do this and call it like andeside casing.
+We have to do this and call it like andesite casing.
 
 2518
 02:52:44,430 --> 02:52:46,150
@@ -10432,7 +10432,7 @@ I wonder.
 
 2609
 03:00:17,350 --> 03:00:23,750
-Also, what if there's, like... What if this one is full of andeside alloy?
+Also, what if there's, like... What if this one is full of andesite alloy?
 
 2610
 03:00:26,970 --> 03:00:27,630

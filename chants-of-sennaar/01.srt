@@ -2260,7 +2260,7 @@ This is most likely the city we're in right now.
 
 566
 00:28:46,200 --> 00:28:47,440
-Maybe this is Cenar.
+Maybe this is Sennaar.
 
 567
 00:28:48,760 --> 00:28:50,040
@@ -2496,7 +2496,7 @@ And they were looking to hide out in the temple.
 
 625
 00:31:30,240 --> 00:31:31,260
-Or in Cenar.
+Or in Sennaar.
 
 626
 00:31:32,600 --> 00:31:33,400
@@ -3080,7 +3080,7 @@ Or city.
 
 771
 00:39:18,430 --> 00:39:19,450
-Or Cenar.
+Or Sennaar.
 
 772
 00:39:23,170 --> 00:39:23,690

@@ -6068,7 +6068,7 @@ Whatchamacallit.
 
 1518
 01:31:00,700 --> 01:31:01,020
-Andeside...
+Andesite...
 
 1519
 01:31:01,500 --> 01:31:01,820
@@ -7268,7 +7268,7 @@ That's the one.
 
 1818
 01:46:25,190 --> 01:46:26,810
-And we needed flint to get andeside.
+And we needed flint to get andesite.
 
 1819
 01:46:30,370 --> 01:46:32,290

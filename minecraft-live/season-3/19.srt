@@ -604,7 +604,7 @@ What block do you like?
 
 152
 00:13:49,560 --> 00:13:50,640
-Andeside or Diorite?
+Andesite or Diorite?
 
 153
 00:13:50,990 --> 00:13:52,040
@@ -612,11 +612,11 @@ Well, it depends.
 
 154
 00:13:53,310 --> 00:13:56,200
-If it's normal Minecraft, definitely andeside.
+If it's normal Minecraft, definitely andesite.
 
 155
 00:13:56,540 --> 00:14:01,120
-But if it's create, then definitely andeside.
+But if it's create, then definitely andesite.
 
 156
 00:14:03,260 --> 00:14:05,160
@@ -13924,7 +13924,7 @@ It's like thicker, right?
 
 3482
 03:08:15,490 --> 03:08:16,530
-Andeside and kelp.
+Andesite and kelp.
 
 3483
 03:08:20,270 --> 03:08:21,910
@@ -13960,7 +13960,7 @@ Let's see what it does.
 
 3491
 03:08:41,070 --> 03:08:43,230
-Andeside tunnels can be used to cover up your belts.
+Andesite tunnels can be used to cover up your belts.
 
 3492
 03:08:44,270 --> 03:08:44,710
@@ -13968,7 +13968,7 @@ Oh!
 
 3493
 03:08:46,610 --> 03:08:49,390
-Whenever an andeside tunnel has connections to the su...
+Whenever an andesite tunnel has connections to the su...
 
 3494
 03:08:50,470 --> 03:08:51,110
@@ -14752,7 +14752,7 @@ Let's see.
 
 3689
 03:18:52,640 --> 03:18:56,100
-Yeah, if we combine that with gravel, we get andeside!
+Yeah, if we combine that with gravel, we get andesite!
 
 3690
 03:18:56,940 --> 03:18:57,340
@@ -14760,7 +14760,7 @@ Whoa!
 
 3691
 03:18:58,640 --> 03:19:02,200
-And with andeside comes all the good things in this life.
+And with andesite comes all the good things in this life.
 
 3692
 03:19:06,790 --> 03:19:07,470

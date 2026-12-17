@@ -9436,7 +9436,7 @@ I don't understand what's going on here.
 
 2360
 03:03:44,730 --> 03:03:45,710
-Give me andeside.
+Give me andesite.
 
 2361
 03:03:49,570 --> 03:03:50,830

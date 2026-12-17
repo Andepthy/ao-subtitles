@@ -440,11 +440,11 @@ I think we got most of that, but I still want to leave it.
 
 111
 00:15:41,890 --> 00:15:42,170
-Andesides.
+Andesites.
 
 112
 00:15:43,190 --> 00:15:44,890
-We gotta find a better way to get andesides.
+We gotta find a better way to get andesites.
 
 113
 00:15:45,930 --> 00:15:46,630
@@ -13236,7 +13236,7 @@ Let's turn these into these.
 
 3310
 03:15:09,910 --> 03:15:12,110
-And then grab some andesides.
+And then grab some andesites.
 
 3311
 03:15:15,010 --> 03:15:17,070

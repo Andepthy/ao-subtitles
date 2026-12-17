@@ -10584,7 +10584,7 @@ Alright.
 
 2647
 02:28:09,950 --> 02:28:11,270
-Now we have a bunch of andeside.
+Now we have a bunch of andesite.
 
 2648
 02:28:11,370 --> 02:28:11,890
@@ -10596,7 +10596,7 @@ I'm gonna alloy the shit out of this.
 
 2650
 02:28:16,090 --> 02:28:17,190
-53 andeside alloys.
+53 andesite alloys.
 
 2651
 02:28:18,550 --> 02:28:19,310
@@ -16224,7 +16224,7 @@ I just want to get some basic ingredients here, like...
 
 4057
 03:34:47,120 --> 03:34:49,280
-some andeside, and...
+some andesite, and...
 
 4058
 03:34:49,280 --> 03:34:50,600

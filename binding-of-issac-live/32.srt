@@ -596,7 +596,7 @@ LoveFromGrease, what's your notes program called?
 
 150
 00:18:26,160 --> 00:18:27,060
-It's called Pure Ref.
+It's called PureRef.
 
 151
 00:18:27,900 --> 00:18:28,760
@@ -612,7 +612,7 @@ Yeah, it's really good for that.
 
 154
 00:18:40,050 --> 00:18:42,170
-It's the one I used for blueprints as well.
+It's the one I used for Blue Prince as well.
 
 155
 00:18:42,630 --> 00:18:43,850

@@ -5280,7 +5280,7 @@ The question is, am I going to need to use a brass, or can I get away with a... 
 
 1321
 01:29:16,330 --> 01:29:17,650
-Like an andeside version.
+Like an andesite version.
 
 1322
 01:29:18,810 --> 01:29:19,170
@@ -9064,7 +9064,7 @@ Let's see what's happening over here.
 
 2267
 02:36:39,730 --> 02:36:40,870
-Why is the parasite not coming out?
+Why is the andesite not coming out?
 
 2268
 02:36:40,890 --> 02:36:41,190
@@ -9400,7 +9400,7 @@ There you go.
 
 2351
 02:46:35,410 --> 02:46:36,010
-Andeside casing.
+Andesite casing.
 
 2352
 02:46:36,730 --> 02:46:38,170
@@ -9424,7 +9424,7 @@ I don't know what you're making.
 
 2357
 02:46:58,250 --> 02:47:01,150
-You're combining... You're definitely making andeside, though.
+You're combining... You're definitely making andesite, though.
 
 2358
 02:47:03,760 --> 02:47:05,140
@@ -9468,11 +9468,11 @@ And fix all of this crap.
 
 2368
 02:47:41,480 --> 02:47:43,360
-This one is making andeside.
+This one is making andesite.
 
 2369
 02:47:44,240 --> 02:47:45,760
-And andeside alloy.
+And andesite alloy.
 
 2370
 02:47:51,360 --> 02:47:52,840
@@ -9664,7 +9664,7 @@ Cobblestone diorite.
 
 2417
 02:52:04,240 --> 02:52:07,300
-So, is it the iron nuggets and andeside?
+So, is it the iron nuggets and andesite?
 
 2418
 02:52:07,900 --> 02:52:09,260
@@ -9676,7 +9676,7 @@ Maybe it's alternating.
 
 2420
 02:52:13,320 --> 02:52:14,560
-So, that's andeside.
+So, that's andesite.
 
 2421
 02:52:14,560 --> 02:52:15,380
@@ -9684,7 +9684,7 @@ What comes out next?
 
 2422
 02:52:18,780 --> 02:52:19,420
-Andeside.
+Andesite.
 
 2423
 02:52:19,600 --> 02:52:19,780
@@ -9692,7 +9692,7 @@ Ooh.
 
 2424
 02:52:24,040 --> 02:52:24,960
-Andeside again.
+Andesite again.
 
 2425
 02:52:29,910 --> 02:52:34,170

@@ -252,7 +252,7 @@ I was about to make a floor in here.
 
 64
 00:13:45,150 --> 00:13:47,510
-But I wanted to make the andeside casing floor.
+But I wanted to make the andesite casing floor.
 
 65
 00:13:48,150 --> 00:13:50,630
@@ -280,7 +280,7 @@ I need to work backwards.
 
 71
 00:14:01,910 --> 00:14:02,630
-Andeside casing.
+Andesite casing.
 
 72
 00:14:03,050 --> 00:14:03,910
@@ -6732,7 +6732,7 @@ X on that.
 
 1684
 01:27:22,450 --> 01:27:22,930
-Andeside.
+Andesite.
 
 1685
 01:27:23,950 --> 01:27:24,470
@@ -6740,7 +6740,7 @@ Oops.
 
 1686
 01:27:26,050 --> 01:27:27,610
-We can get some andeside, I guess.
+We can get some andesite, I guess.
 
 1687
 01:27:28,830 --> 01:27:29,630

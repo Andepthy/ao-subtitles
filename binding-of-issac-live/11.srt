@@ -17152,7 +17152,7 @@ I was using Journal back then.
 
 4289
 04:18:16,120 --> 04:18:17,320
-Now I'm using Pure Ref.
+Now I'm using PureRef.
 
 4290
 04:18:26,370 --> 04:18:27,310

@@ -10892,7 +10892,7 @@ But I already made it.
 
 2724
 02:35:47,030 --> 02:35:50,510
-We can try the andeside propeller, although I think we don't need that for a train.
+We can try the andesite propeller, although I think we don't need that for a train.
 
 2725
 02:35:51,010 --> 02:35:51,450
@@ -11364,7 +11364,7 @@ Because let's say I bring in the wood of a certain stack size, right, that I hav
 
 2842
 02:42:00,320 --> 02:42:04,040
-And yes, I want to use the wood to make andeside casings.
+And yes, I want to use the wood to make andesite casings.
 
 2843
 02:42:05,120 --> 02:42:09,220
@@ -17684,7 +17684,7 @@ Like, create simulate.
 
 4422
 04:03:16,170 --> 04:03:18,130
-And that you had to use Andeside.
+And that you had to use Andesite.
 
 4423
 04:03:18,990 --> 04:03:20,190

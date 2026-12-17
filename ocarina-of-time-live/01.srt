@@ -22832,7 +22832,7 @@ How much about a game do you look up after you finish playing it?
 
 5709
 05:13:39,380 --> 05:13:43,520
-For example, blueprints, tunic, games where there is clearly deep content.
+For example, Blue Prince, tunic, games where there is clearly deep content.
 
 5710
 05:13:43,700 --> 05:13:45,020

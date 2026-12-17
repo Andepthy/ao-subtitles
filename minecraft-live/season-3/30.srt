@@ -1268,11 +1268,11 @@ So how did this work?
 
 318
 00:24:16,560 --> 00:24:24,600
-We needed some nuggets in there, and some andesides, and then... Why does it say zero, though?
+We needed some nuggets in there, and some andesites, and then... Why does it say zero, though?
 
 319
 00:24:25,160 --> 00:24:27,580
-I definitely put in some andesides just now, didn't I?
+I definitely put in some andesites just now, didn't I?
 
 320
 00:24:31,400 --> 00:24:32,420
@@ -9680,7 +9680,7 @@ Okay.
 
 2421
 02:53:41,650 --> 02:53:44,550
-I saw Andeside and... Nug.
+I saw Andesite and... Nug.
 
 2422
 02:53:44,670 --> 02:53:44,870
@@ -10148,7 +10148,7 @@ Like, what was it?
 
 2538
 03:00:31,250 --> 03:00:32,570
-Milling some andeside.
+Milling some andesite.
 
 2539
 03:00:32,870 --> 03:00:33,430
@@ -10160,7 +10160,7 @@ Right?
 
 2541
 03:00:34,210 --> 03:00:36,430
-Or crushing some andeside.
+Or crushing some andesite.
 
 2542
 03:00:36,670 --> 03:00:39,290
@@ -12128,7 +12128,7 @@ Yeah, yeah, yeah.
 
 3033
 03:38:47,080 --> 03:38:49,600
-Is this gonna be andeside machine?
+Is this gonna be andesite machine?
 
 3034
 03:38:58,800 --> 03:39:02,200
@@ -12364,7 +12364,7 @@ Okay, good enough.
 
 3092
 03:44:18,540 --> 03:44:20,260
-Now Andeside, where's that?
+Now Andesite, where's that?
 
 3093
 03:44:20,920 --> 03:44:22,240

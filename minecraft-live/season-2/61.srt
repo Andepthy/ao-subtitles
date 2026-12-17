@@ -1544,7 +1544,7 @@ What am I doing?
 
 387
 00:27:00,060 --> 00:27:00,600
-Andeside.
+Andesite.
 
 388
 00:27:01,500 --> 00:27:02,600
@@ -20828,7 +20828,7 @@ Damn.
 
 5208
 05:12:51,680 --> 05:12:52,960
-Have you played Blueprints?
+Have you played Blue Prince?
 
 5209
 05:12:53,040 --> 05:12:55,060
