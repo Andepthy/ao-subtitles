@@ -3860,7 +3860,7 @@ Does that mean it's now doing the other thing?
 
 966
 01:03:00,610 --> 01:03:02,630
-Oh, no, it's not, because we don't have any sync.
+Oh, no, it's not, because we don't have any zinc.
 
 967
 01:03:04,270 --> 01:03:07,250
@@ -4164,7 +4164,7 @@ But... What if I were to... throw some of... I guess I can't do that one.
 
 1042
 01:08:33,840 --> 01:08:34,640
-It needs to be sink.
+It needs to be zinc.
 
 1043
 01:08:35,340 --> 01:08:35,660
@@ -4172,11 +4172,11 @@ Shit.
 
 1044
 01:08:36,840 --> 01:08:37,640
-Give me some sink.
+Give me some zinc.
 
 1045
 01:08:39,900 --> 01:08:40,400
-Sink me.
+Zinc me.
 
 1046
 01:08:42,320 --> 01:08:42,840
@@ -4296,7 +4296,7 @@ That's all I got, I guess.
 
 1075
 01:10:26,680 --> 01:10:27,380
-Let me see sink.
+Let me see zinc.
 
 1076
 01:10:27,640 --> 01:10:28,400
@@ -4612,7 +4612,7 @@ We could check the order at which things come out, or we check a recipe that con
 
 1154
 01:15:38,640 --> 01:15:41,380
-So that would be, I guess, sink.
+So that would be, I guess, zinc.
 
 1155
 01:15:42,000 --> 01:15:45,400
@@ -10472,7 +10472,7 @@ This is the beauty of it.
 
 2619
 03:00:48,570 --> 03:00:49,770
-Oh, but I don't have any sink.
+Oh, but I don't have any zinc.
 
 2620
 03:00:50,670 --> 03:00:51,070
@@ -10480,11 +10480,11 @@ Shit.
 
 2621
 03:00:57,670 --> 03:00:58,590
-Goddamn sink.
+Goddamn zinc.
 
 2622
 03:01:00,470 --> 03:01:03,650
-We gotta find a way to get more sink or iron or something.
+We gotta find a way to get more zinc or iron or something.
 
 2623
 03:01:08,620 --> 03:01:09,540
@@ -10508,7 +10508,7 @@ Ultimate nogging.
 
 2628
 03:01:27,980 --> 03:01:29,320
-No, it was sink.
+No, it was zinc.
 
 2629
 03:01:31,220 --> 03:01:31,860
@@ -10648,7 +10648,7 @@ There's only one in your hand?
 
 2663
 03:03:33,070 --> 03:03:34,490
-Oh wait, sink needs to go in here.
+Oh wait, zinc needs to go in here.
 
 2664
 03:03:34,810 --> 03:03:37,010
@@ -11216,7 +11216,7 @@ And I dump it all in.
 
 2805
 03:12:35,050 --> 03:12:40,870
-And one of the things I need to dump in is, of course... sink.
+And one of the things I need to dump in is, of course... zinc.
 
 2806
 03:12:42,370 --> 03:12:43,750

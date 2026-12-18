@@ -2524,7 +2524,7 @@ Wow, that actually produces a lot of different crap.
 
 632
 00:48:15,150 --> 00:48:23,750
-So I guess what we really need is like an input that goes along here with a filter that only allows either iron nuggets or sink nuggets.
+So I guess what we really need is like an input that goes along here with a filter that only allows either iron nuggets or zinc nuggets.
 
 633
 00:48:23,950 --> 00:48:26,410
@@ -3576,7 +3576,7 @@ And you know what?
 
 895
 01:05:36,390 --> 01:05:40,290
-I'm even gonna put in... a sink nugget.
+I'm even gonna put in... a zinc nugget.
 
 896
 01:05:44,740 --> 01:05:45,780
@@ -3640,7 +3640,7 @@ Okay, list filter.
 
 911
 01:06:59,320 --> 01:07:00,240
-A sync nugget.
+A zinc nugget.
 
 912
 01:07:02,120 --> 01:07:03,100
@@ -5372,7 +5372,7 @@ Ooh, I did.
 
 1344
 01:33:25,890 --> 01:33:27,130
-And a little bit of sink.
+And a little bit of zinc.
 
 1345
 01:33:28,890 --> 01:33:29,750
@@ -7952,7 +7952,7 @@ And we have limited space on the floor, you know?
 
 1989
 02:18:38,750 --> 02:18:40,010
-Block of raw sync.
+Block of raw zinc.
 
 1990
 02:18:41,810 --> 02:18:42,770
@@ -10964,7 +10964,7 @@ Oh no, I took them all, didn't I?
 
 2742
 03:08:11,520 --> 03:08:13,740
-I guess we can sync nuggets.
+I guess we can zinc nuggets.
 
 2743
 03:08:20,740 --> 03:08:21,220
@@ -10980,7 +10980,7 @@ Target amount in storage.
 
 2746
 03:08:41,110 --> 03:08:43,550
-Ah, okay, because there's no sink in here now.
+Ah, okay, because there's no zinc in here now.
 
 2747
 03:08:43,670 --> 03:08:44,990
@@ -11080,7 +11080,7 @@ Okay, so we've got this here.
 
 2771
 03:11:37,610 --> 03:11:39,790
-Now using SyncNoget to create Antisite Alloy.
+Now using zinc nugget to create Andesite Alloy.
 
 2772
 03:11:39,890 --> 03:11:40,770
@@ -11112,7 +11112,7 @@ Oh!
 
 2779
 03:12:00,410 --> 03:12:02,010
-Expecting Antisite Alloy.
+Expecting Andesite Alloy.
 
 2780
 03:12:04,550 --> 03:12:04,990
@@ -11720,7 +11720,7 @@ Give me like a stack of this.
 
 2931
 03:21:37,260 --> 03:21:38,080
-And we need sink.
+And we need zinc.
 
 2932
 03:21:39,500 --> 03:21:41,320

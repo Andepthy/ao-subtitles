@@ -2988,7 +2988,7 @@ How expensive is it to make a chain?
 
 748
 00:41:16,270 --> 00:41:17,330
-Oh, we can use sync.
+Oh, we can use zinc.
 
 749
 00:41:17,430 --> 00:41:18,150
@@ -3012,7 +3012,7 @@ Uh, it was...
 
 754
 00:41:26,570 --> 00:41:27,890
-It was sync and that, right?
+It was zinc and that, right?
 
 755
 00:41:30,250 --> 00:41:31,310
@@ -3084,7 +3084,7 @@ And that's bad.
 
 772
 00:42:11,280 --> 00:42:12,220
-Sync here as well.
+Zinc here as well.
 
 773
 00:42:12,720 --> 00:42:14,000
@@ -11480,7 +11480,7 @@ Drill...
 
 2871
 02:32:45,210 --> 02:32:47,190
-Antisite alloy and casing.
+Andesite alloy and casing.
 
 2872
 02:32:49,590 --> 02:32:50,470
@@ -14480,7 +14480,7 @@ What the hell is that?
 
 3621
 03:18:11,170 --> 03:18:11,770
-Oh, it's sink.
+Oh, it's zinc.
 
 3622
 03:18:13,350 --> 03:18:15,710

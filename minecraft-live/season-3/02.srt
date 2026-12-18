@@ -7288,7 +7288,7 @@ Especially if we get a better shovel.
 
 1823
 01:46:58,390 --> 01:46:59,130
-More sink!
+More zinc!
 
 1824
 01:47:00,130 --> 01:47:01,630
@@ -7536,7 +7536,7 @@ It wants to make me fall down.
 
 1885
 01:50:48,480 --> 01:50:48,820
-Sink.
+Zinc.
 
 1886
 01:50:51,220 --> 01:50:52,180
@@ -7660,7 +7660,7 @@ Like who knows, maybe there's entirely new blocks when you go deep enough.
 
 1916
 01:53:21,780 --> 01:53:22,540
-That sink.
+That zinc.
 
 1917
 01:53:28,620 --> 01:53:31,000

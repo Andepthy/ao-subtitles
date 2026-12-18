@@ -5832,7 +5832,7 @@ And some of this...
 
 1459
 01:17:31,290 --> 01:17:31,930
-Sink stuff.
+Zinc stuff.
 
 1460
 01:17:32,090 --> 01:17:32,690
@@ -15376,7 +15376,7 @@ Hold on, I need to see.
 
 3845
 03:29:32,550 --> 03:29:35,390
-Oh, it's taking a long time to mine the sink, it seems.
+Oh, it's taking a long time to mine the zinc, it seems.
 
 3846
 03:29:37,090 --> 03:29:38,290
@@ -15688,7 +15688,7 @@ Is that diamond?
 
 3923
 03:36:32,020 --> 03:36:32,860
-No, that's sink.
+No, that's zinc.
 
 3924
 03:36:33,840 --> 03:36:34,040

@@ -756,7 +756,7 @@ The gantry carriage.
 
 190
 00:18:09,220 --> 00:18:11,880
-Block of raw sink.
+Block of raw zinc.
 
 191
 00:18:12,440 --> 00:18:13,940
@@ -12404,7 +12404,7 @@ That's good.
 
 3102
 03:04:11,590 --> 03:04:13,570
-We can also turn these sink nuggets into...
+We can also turn these zinc nuggets into...
 
 3103
 03:04:13,570 --> 03:04:14,250

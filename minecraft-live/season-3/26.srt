@@ -10212,7 +10212,7 @@ Okay.
 
 2554
 02:48:15,330 --> 02:48:16,230
-Sink and copper.
+Zinc and copper.
 
 2555
 02:48:16,930 --> 02:48:18,070
@@ -10360,7 +10360,7 @@ We may not even need water, actually.
 
 2591
 02:50:15,870 --> 02:50:16,570
-Sink and copper.
+Zinc and copper.
 
 2592
 02:50:37,740 --> 02:50:38,200

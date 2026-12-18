@@ -1248,7 +1248,7 @@ I also did need these for something else, but, uh...
 
 313
 00:22:11,650 --> 00:22:13,650
-We can always get that from Sink as well.
+We can always get that from Zinc as well.
 
 314
 00:22:16,210 --> 00:22:17,950
@@ -4792,7 +4792,7 @@ One...
 
 1199
 01:04:26,120 --> 01:04:27,140
-Hey, we even got some sink.
+Hey, we even got some zinc.
 
 1200
 01:04:27,280 --> 01:04:27,880
@@ -5544,7 +5544,7 @@ I think the toolbox is just gonna make things worse.
 
 1387
 01:15:34,180 --> 01:15:35,020
-Okay, we got sink.
+Okay, we got zinc.
 
 1388
 01:15:35,160 --> 01:15:35,420
@@ -5724,7 +5724,7 @@ Right.
 
 1432
 01:17:53,930 --> 01:17:55,570
-All we need is sink and stone.
+All we need is zinc and stone.
 
 1433
 01:17:56,790 --> 01:17:59,330
@@ -5736,7 +5736,7 @@ So we can make a lot right now.
 
 1435
 01:18:02,630 --> 01:18:04,890
-I think I must have, like, at least a stack of sink.
+I think I must have, like, at least a stack of zinc.
 
 1436
 01:18:05,570 --> 01:18:08,290
@@ -5952,7 +5952,7 @@ I guess we can cook this.
 
 1489
 01:21:37,520 --> 01:21:39,640
-Now the sink needs to be...
+Now the zinc needs to be...
 
 1490
 01:21:39,640 --> 01:21:41,780

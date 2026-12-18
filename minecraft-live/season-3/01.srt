@@ -4324,7 +4324,7 @@ Huh?
 
 1082
 01:07:31,580 --> 01:07:32,380
-Raw sink?
+Raw zinc?
 
 1083
 01:07:33,400 --> 01:07:33,800
@@ -4336,7 +4336,7 @@ That's new.
 
 1085
 01:07:40,120 --> 01:07:40,500
-Sink.
+Zinc.
 
 1086
 01:07:46,470 --> 01:07:47,230
@@ -6840,7 +6840,7 @@ Yeah.
 
 1711
 01:36:20,260 --> 01:36:21,780
-I can make a block of raw sink.
+I can make a block of raw zinc.
 
 1712
 01:36:24,280 --> 01:36:25,440
@@ -8580,11 +8580,11 @@ Get away from me!
 
 2146
 02:00:50,960 --> 02:00:53,360
-The question is, should I be investing in sync here?
+The question is, should I be investing in zinc here?
 
 2147
 02:00:55,040 --> 02:00:56,700
-Should I put everything into sync?
+Should I put everything into zinc?
 
 2148
 02:00:59,340 --> 02:01:00,840
@@ -8628,7 +8628,7 @@ Wait!
 
 2158
 02:01:50,770 --> 02:01:52,210
-Maybe I can make sync armor?
+Maybe I can make zinc armor?
 
 2159
 02:01:55,130 --> 02:01:59,050
@@ -8984,7 +8984,7 @@ Let's not go that way.
 
 2247
 02:07:24,280 --> 02:07:26,080
-Dude, I can't wait to get home and try the sink.
+Dude, I can't wait to get home and try the zinc.
 
 2248
 02:07:28,600 --> 02:07:31,920
@@ -9296,7 +9296,7 @@ Okay.
 
 2325
 02:11:17,600 --> 02:11:18,900
-Are you ready for sink?
+Are you ready for zinc?
 
 2326
 02:11:19,920 --> 02:11:21,660
@@ -9444,7 +9444,7 @@ You know what I mean?
 
 2362
 02:13:05,720 --> 02:13:07,280
-Okay, let's, uh, take the sink.
+Okay, let's, uh, take the zinc.
 
 2363
 02:13:11,400 --> 02:13:12,120
@@ -9456,7 +9456,7 @@ Oh, this is gonna be good.
 
 2365
 02:13:21,120 --> 02:13:22,180
-A sink ingot.
+A zinc ingot.
 
 2366
 02:13:22,200 --> 02:13:22,900
@@ -9464,11 +9464,11 @@ Why does it look like that?
 
 2367
 02:13:26,310 --> 02:13:27,030
-Sink flapjacks?
+Zinc flapjacks?
 
 2368
 02:13:28,190 --> 02:13:28,850
-Sink nuggets?
+Zinc nuggets?
 
 2369
 02:13:33,210 --> 02:13:34,310
@@ -9496,7 +9496,7 @@ Okay, now we're cooking, baby!
 
 2375
 02:14:01,620 --> 02:14:03,000
-I knew it was the sink.
+I knew it was the zinc.
 
 2376
 02:14:03,540 --> 02:14:04,240
@@ -9616,7 +9616,7 @@ Excuse me?
 
 2405
 02:15:30,740 --> 02:15:31,960
-Block of sync?
+Block of zinc?
 
 2406
 02:15:32,460 --> 02:15:33,860
@@ -9864,11 +9864,11 @@ Okay, so we need more anticide alloys.
 
 2467
 02:18:45,410 --> 02:18:46,410
-We need sink nuggets.
+We need zinc nuggets.
 
 2468
 02:18:47,650 --> 02:18:49,250
-We need a lot of sink nuggets.
+We need a lot of zinc nuggets.
 
 2469
 02:18:50,790 --> 02:18:51,410
@@ -10232,7 +10232,7 @@ Nice.
 
 2559
 02:23:29,430 --> 02:23:31,350
-I guess we don't need all of these sink nuggets right now.
+I guess we don't need all of these zinc nuggets right now.
 
 2560
 02:23:33,630 --> 02:23:35,030
@@ -15516,7 +15516,7 @@ This was already like...
 
 3880
 03:25:33,200 --> 03:25:40,920
-As soon as I got the sink going, everything just exploded here in my crafting table, right?
+As soon as I got the zinc going, everything just exploded here in my crafting table, right?
 
 3881
 03:25:43,320 --> 03:25:44,200
@@ -16140,7 +16140,7 @@ That's the way to do it.
 
 4036
 03:33:07,230 --> 03:33:08,770
-We have sink ingots...
+We have zinc ingots...
 
 4037
 03:33:08,770 --> 03:33:09,430

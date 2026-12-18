@@ -124,7 +124,7 @@ Strip wood with deployer and axe!
 
 32
 00:10:26,320 --> 00:10:30,040
-Mix andesite and sink iron nuggets for andesite alloy.
+Mix andesite and zinc iron nuggets for andesite alloy.
 
 33
 00:10:30,320 --> 00:10:32,400
@@ -736,7 +736,7 @@ And then we need the little nuggets.
 
 185
 00:16:18,200 --> 00:16:19,020
-Sink nuggets.
+Zinc nuggets.
 
 186
 00:16:19,840 --> 00:16:21,120
@@ -852,7 +852,7 @@ I really gotta go get some...
 
 214
 00:17:22,670 --> 00:17:23,410
-Sink?
+Zinc?
 
 215
 00:17:23,970 --> 00:17:25,610
@@ -868,7 +868,7 @@ Guess I'll go do that.
 
 218
 00:17:33,710 --> 00:17:34,550
-Operation get sink.
+Operation get zinc.
 
 219
 00:17:35,630 --> 00:17:36,030
@@ -912,7 +912,7 @@ It's too much work to set up.
 
 229
 00:17:49,450 --> 00:17:51,170
-I just need some sink real quick, you know?
+I just need some zinc real quick, you know?
 
 230
 00:17:51,250 --> 00:17:51,850
@@ -1020,7 +1020,7 @@ Actually, iron is also good.
 
 256
 00:19:29,560 --> 00:19:30,380
-Sink and iron.
+Zinc and iron.
 
 257
 00:19:42,690 --> 00:19:43,570
@@ -1108,7 +1108,7 @@ Just to be on the safe side.
 
 278
 00:21:46,440 --> 00:21:48,760
-And you get so much sink, actually, from mining this.
+And you get so much zinc, actually, from mining this.
 
 279
 00:21:49,300 --> 00:21:50,180
@@ -1148,7 +1148,7 @@ I was already down there, look.
 
 288
 00:22:20,610 --> 00:22:21,810
-I dropped some sink.
+I dropped some zinc.
 
 289
 00:22:35,040 --> 00:22:37,700
@@ -1704,7 +1704,7 @@ And...
 
 427
 00:28:56,300 --> 00:28:59,400
-Mixing andesite and sink iron nuggets for andesite alloy.
+Mixing andesite and zinc iron nuggets for andesite alloy.
 
 428
 00:28:59,400 --> 00:29:00,720
@@ -1712,7 +1712,7 @@ Oh, wait a minute.
 
 429
 00:29:02,680 --> 00:29:05,960
-Mix andesite and sink for andesite alloy.
+Mix andesite and zinc for andesite alloy.
 
 430
 00:29:11,470 --> 00:29:13,050
@@ -1744,7 +1744,7 @@ Let me see here.
 
 437
 00:29:36,220 --> 00:29:37,680
-Andesite and sink iron...
+Andesite and zinc iron...
 
 438
 00:29:42,120 --> 00:29:43,240
@@ -1792,7 +1792,7 @@ But it doesn't matter.
 
 449
 00:30:13,450 --> 00:30:15,670
-We can use iron nuggets or sink nuggets.
+We can use iron nuggets or zinc nuggets.
 
 450
 00:30:18,890 --> 00:30:21,810
@@ -2904,7 +2904,7 @@ Man, I'm running out of space here.
 
 727
 00:42:59,830 --> 00:43:00,750
-I don't need these sink nuggets.
+I don't need these zinc nuggets.
 
 728
 00:43:04,190 --> 00:43:05,610
@@ -8624,7 +8624,7 @@ No, it needs to be mixed with the...
 
 2157
 02:03:16,220 --> 02:03:17,320
-Sink nuggets.
+Zinc nuggets.
 
 2158
 02:03:18,120 --> 02:03:20,120
@@ -16340,7 +16340,7 @@ It must be, right?
 
 4086
 03:51:51,940 --> 03:52:00,060
-The only problem we have now is how on earth are we gonna automatically get sink ingots?
+The only problem we have now is how on earth are we gonna automatically get zinc ingots?
 
 4087
 03:52:03,630 --> 03:52:11,550
@@ -17084,7 +17084,7 @@ Turns out I don't.
 
 4272
 03:59:43,030 --> 03:59:44,010
-Wait, I have sink nuggets?
+Wait, I have zinc nuggets?
 
 4273
 03:59:45,850 --> 03:59:46,750

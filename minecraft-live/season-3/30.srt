@@ -1364,7 +1364,7 @@ You know what?
 
 342
 00:25:44,470 --> 00:25:45,610
-I may even have some sink.
+I may even have some zinc.
 
 343
 00:25:50,150 --> 00:25:51,850
@@ -1372,7 +1372,7 @@ Or, I guess, iron.
 
 344
 00:25:53,790 --> 00:25:55,130
-But I did put it in sink.
+But I did put it in zinc.
 
 345
 00:25:59,350 --> 00:26:00,870
@@ -1924,7 +1924,7 @@ Add the thing we want here.
 
 482
 00:36:20,830 --> 00:36:22,850
-So that would be... Oh, I don't have any sink.
+So that would be... Oh, I don't have any zinc.
 
 483
 00:36:24,110 --> 00:36:24,470
@@ -1952,7 +1952,7 @@ Let me get rid of this.
 
 489
 00:36:50,710 --> 00:36:52,570
-And add some sync up top.
+And add some zinc up top.
 
 490
 00:36:52,910 --> 00:36:54,590
@@ -1960,7 +1960,7 @@ This is the test we're gonna perform now.
 
 491
 00:36:57,170 --> 00:36:58,810
-I'm gonna add two sync.
+I'm gonna add two zinc.
 
 492
 00:36:59,430 --> 00:37:00,630
@@ -2100,7 +2100,7 @@ Right?
 
 526
 00:39:19,610 --> 00:39:20,770
-Let's put in some sink.
+Let's put in some zinc.
 
 527
 00:39:23,690 --> 00:39:27,030
@@ -2176,7 +2176,7 @@ We're just gonna use iron.
 
 545
 00:40:38,380 --> 00:40:39,660
-Don't care about sink.
+Don't care about zinc.
 
 546
 00:40:40,720 --> 00:40:41,160
@@ -2524,7 +2524,7 @@ I also have a bunch of alloys downstairs.
 
 632
 00:45:08,900 --> 00:45:10,200
-Ooh, and some sink.
+Ooh, and some zinc.
 
 633
 00:45:18,060 --> 00:45:19,460
@@ -8340,11 +8340,11 @@ Maybe I haven't made this.
 
 2086
 02:27:30,130 --> 02:27:31,250
-Need sink and wool.
+Need zinc and wool.
 
 2087
 02:27:36,750 --> 02:27:37,430
-Sink me.
+Zinc me.
 
 2088
 02:27:39,490 --> 02:27:40,250

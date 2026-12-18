@@ -7428,7 +7428,7 @@ Oh, wait.
 
 1858
 01:52:36,640 --> 01:52:37,720
-I get sink out of that.
+I get zinc out of that.
 
 1859
 01:52:39,300 --> 01:52:40,380
@@ -10280,7 +10280,7 @@ Let's make, uh, more.
 
 2571
 02:24:31,360 --> 02:24:32,620
-Sink Nuggets and K-Zing.
+Zinc Nuggets and casing.
 
 2572
 02:24:32,880 --> 02:24:33,280
@@ -12632,7 +12632,7 @@ What was that?
 
 3159
 02:54:09,570 --> 02:54:10,330
-Raw sink?
+Raw zinc?
 
 3160
 02:54:10,510 --> 02:54:10,970
@@ -12732,7 +12732,7 @@ What's the point of this?
 
 3184
 02:55:43,120 --> 02:55:44,400
-Crushed raw sink?
+Crushed raw zinc?
 
 3185
 02:55:51,560 --> 02:55:53,780
@@ -16228,7 +16228,7 @@ That's...
 
 4058
 03:40:12,930 --> 03:40:13,810
-Wait, that's sink ingots.
+Wait, that's zinc ingots.
 
 4059
 03:40:14,850 --> 03:40:15,670

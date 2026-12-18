@@ -8892,7 +8892,7 @@ But so far, this looks like pretty standard just cobblestone.
 
 2224
 02:03:01,940 --> 02:03:04,520
-And, you know, a bit of sink and stuff like that.
+And, you know, a bit of zinc and stuff like that.
 
 2225
 02:03:05,500 --> 02:03:06,640
@@ -13292,7 +13292,7 @@ This is also done soon.
 
 3324
 03:20:51,240 --> 03:20:52,780
-And we can plop in the sink.
+And we can plop in the zinc.
 
 3325
 03:20:55,680 --> 03:20:59,600
@@ -13668,7 +13668,7 @@ Wait.
 
 3418
 03:26:01,380 --> 03:26:02,380
-Uh, sink ingots?
+Uh, zinc ingots?
 
 3419
 03:26:04,840 --> 03:26:08,140
@@ -17440,7 +17440,7 @@ Wait, what the fuck?
 
 4361
 04:33:11,760 --> 04:33:13,080
-Oh, it's sink ingot.
+Oh, it's zinc ingot.
 
 4362
 04:33:14,240 --> 04:33:14,720

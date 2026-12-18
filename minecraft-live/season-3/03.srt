@@ -9344,7 +9344,7 @@ Wait, hold on a minute.
 
 2337
 02:09:50,730 --> 02:09:52,770
-Antisite alloy into six shafts.
+Andesite alloy into six shafts.
 
 2338
 02:09:52,810 --> 02:09:53,410
@@ -9412,7 +9412,7 @@ Block cutting.
 
 2354
 02:10:40,060 --> 02:10:41,260
-Antisite scaffolding.
+Andesite scaffolding.
 
 2355
 02:10:41,560 --> 02:10:42,960
@@ -18828,7 +18828,7 @@ No way.
 
 4708
 04:27:11,430 --> 04:27:13,070
-So, sync wasn't actually...
+So, zinc wasn't actually...
 
 4709
 04:27:15,590 --> 04:27:16,150
