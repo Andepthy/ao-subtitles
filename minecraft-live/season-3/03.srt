@@ -21728,7 +21728,7 @@ Dut, dut, dut.
 
 5433
 04:59:31,140 --> 04:59:32,020
-And the side.
+Andesite.
 
 5434
 04:59:32,520 --> 04:59:33,000
@@ -24268,7 +24268,7 @@ Let me just prepare this properly.
 
 6068
 05:28:58,140 --> 05:28:59,760
-And the side alloy in here.
+Andesite alloy in here.
 
 6069
 05:28:59,960 --> 05:29:00,460

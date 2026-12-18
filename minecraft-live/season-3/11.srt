@@ -2316,7 +2316,7 @@ So this is the first part of the factory.
 
 580
 00:36:52,400 --> 00:36:54,820
-This produces and the side casings.
+This produces Andesite casings.
 
 581
 00:36:55,580 --> 00:36:58,260
@@ -8568,11 +8568,11 @@ So, hold on.
 
 2143
 01:51:43,380 --> 01:51:45,620
-We're making cobblestone and diorite and the side.
+We're making cobblestone and diorite and andesite.
 
 2144
 01:51:45,800 --> 01:51:47,640
-And the and the side is gonna blah, blah, blah here.
+And the andesite is gonna blah, blah, blah here.
 
 2145
 01:51:47,780 --> 01:51:48,520
@@ -12260,7 +12260,7 @@ So pretty.
 
 3066
 02:35:32,860 --> 02:35:34,040
-And the side alloys.
+Andesite alloys.
 
 3067
 02:35:35,000 --> 02:35:36,020

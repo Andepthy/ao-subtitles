@@ -3708,7 +3708,7 @@ Is that it?
 
 928
 01:00:31,670 --> 01:00:32,690
-And the side!
+Andesite!
 
 929
 01:00:32,950 --> 01:00:33,650
@@ -14268,7 +14268,7 @@ Let's make a millstone.
 
 3568
 03:10:01,840 --> 03:10:03,100
-And the side casing.
+Andesite casing.
 
 3569
 03:10:03,720 --> 03:10:05,120
@@ -14308,7 +14308,7 @@ Cobblestone don't work?
 
 3578
 03:10:36,390 --> 03:10:38,450
-And the side casing...
+Andesite casing...
 
 3579
 03:10:39,650 --> 03:10:40,770
@@ -18184,7 +18184,7 @@ I kind of want to try this, though.
 
 4547
 04:01:01,360 --> 04:01:02,060
-Hand the side door.
+Andesite door.
 
 4548
 04:01:02,400 --> 04:01:02,960

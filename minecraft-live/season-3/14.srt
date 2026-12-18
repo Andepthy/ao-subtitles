@@ -11456,7 +11456,7 @@ Now, the factory, uh...
 
 2865
 02:47:07,900 --> 02:47:09,800
-We were producing and the side casings.
+We were producing Andesite casings.
 
 2866
 02:47:11,200 --> 02:47:12,860
@@ -11640,7 +11640,7 @@ I need a funnel.
 
 2911
 02:49:59,000 --> 02:50:00,160
-And the side funnel.
+Andesite funnel.
 
 2912
 02:50:01,820 --> 02:50:06,060

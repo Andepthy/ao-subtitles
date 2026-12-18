@@ -748,7 +748,7 @@ It seems.
 
 188
 00:12:54,660 --> 00:12:55,960
-And the side casings.
+Andesite casings.
 
 189
 00:12:56,140 --> 00:12:56,920
@@ -2500,7 +2500,7 @@ Oh, we have this.
 
 626
 00:32:24,340 --> 00:32:25,560
-And the side casing.
+Andesite casing.
 
 627
 00:32:28,340 --> 00:32:29,420

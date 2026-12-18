@@ -9200,7 +9200,7 @@ uh...
 
 2301
 02:13:51,290 --> 02:13:52,310
-And the side alloys.
+Andesite alloys.
 
 2302
 02:13:53,990 --> 02:13:54,990
@@ -10772,7 +10772,7 @@ Uh, controls...
 
 2694
 02:34:16,710 --> 02:34:18,250
-And the side...
+Andesite...
 
 2695
 02:34:18,250 --> 02:34:19,050
@@ -12460,7 +12460,7 @@ Plausible.
 
 3116
 02:58:33,810 --> 02:58:35,690
-Spring shaft and the side casing.
+Spring shaft and the andesite casing.
 
 3117
 02:58:37,390 --> 02:58:37,870
@@ -12488,7 +12488,7 @@ For some reason, in my mind, they were called rods.
 
 3123
 02:58:48,330 --> 02:58:49,310
-And the side casing.
+Andesite casing.
 
 3124
 02:58:49,390 --> 02:58:49,670
