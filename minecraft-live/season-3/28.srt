@@ -7576,7 +7576,7 @@ Auger... This could be really good.
 
 1895
 02:11:01,080 --> 02:11:01,600
-Nixitube.
+Nixie Tube.
 
 1896
 02:11:04,240 --> 02:11:05,300
