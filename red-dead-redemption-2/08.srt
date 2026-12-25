@@ -1996,7 +1996,7 @@ Come on, get going!
 
 500
 00:19:36,380 --> 00:19:37,240
-Okay, Bodhi!
+Okay, Boadi!
 
 501
 00:19:37,360 --> 00:19:37,700
@@ -2216,7 +2216,7 @@ Okay.
 
 555
 00:21:49,580 --> 00:21:50,160
-Bowdy, stay back.
+Boadi, stay back.
 
 556
 00:21:50,300 --> 00:21:50,480
@@ -2580,7 +2580,7 @@ Maybe we can find a rabbit somewhere.
 
 646
 00:26:52,040 --> 00:26:52,920
-All right, Bodhi!
+All right, Boadi!
 
 647
 00:26:53,100 --> 00:26:53,640
@@ -2676,7 +2676,7 @@ There we go.
 
 670
 00:27:58,540 --> 00:27:59,560
-Oh, that's nice, Bodhi.
+Oh, that's nice, Boadi.
 
 671
 00:27:59,680 --> 00:28:00,660
@@ -2696,7 +2696,7 @@ Isn't it?
 
 675
 00:28:08,260 --> 00:28:09,000
-Slow down, Bodhi.
+Slow down, Boadi.
 
 676
 00:28:10,360 --> 00:28:12,260
@@ -3088,7 +3088,7 @@ Oh yeah.
 
 773
 00:33:07,340 --> 00:33:08,120
-Bodhi, let's go.
+Boadi, let's go.
 
 774
 00:33:08,560 --> 00:33:08,740
@@ -3524,7 +3524,7 @@ A new bounty?
 
 882
 00:37:48,260 --> 00:37:49,700
-What are you about to get us a bounty, Bodie?
+What are you about to get us a bounty, Boadi?
 
 883
 00:37:54,740 --> 00:37:55,720
@@ -4008,7 +4008,7 @@ Wild carrot!
 
 1003
 00:43:15,000 --> 00:43:17,060
-We wanna grab these for Bodhi.
+We wanna grab these for Boadi.
 
 1004
 00:43:17,740 --> 00:43:19,320
@@ -4044,7 +4044,7 @@ Okay.
 
 1012
 00:43:36,380 --> 00:43:36,920
-Alright, Bodhi!
+Alright, Boadi!
 
 1013
 00:43:38,620 --> 00:43:39,500
@@ -5924,7 +5924,7 @@ May have to check the map first, though.
 
 1482
 01:07:20,000 --> 01:07:20,960
-What's up, Bodhi?
+What's up, Boadi?
 
 1483
 01:07:21,540 --> 01:07:22,420
@@ -6240,7 +6240,7 @@ Damn, that's so brutal.
 
 1561
 01:10:50,700 --> 01:10:51,680
-Let's go, Bodhi.
+Let's go, Boadi.
 
 1562
 01:10:52,520 --> 01:10:54,100
@@ -6292,7 +6292,7 @@ Oh, my God.
 
 1574
 01:11:34,440 --> 01:11:35,360
-They shot Bodhi.
+They shot Boadi.
 
 1575
 01:11:35,900 --> 01:11:36,600
@@ -6320,7 +6320,7 @@ Oh, man.
 
 1581
 01:11:46,320 --> 01:11:46,580
-Bodhi.
+Boadi.
 
 1582
 01:11:47,140 --> 01:11:47,860
@@ -6352,7 +6352,7 @@ I can't move.
 
 1589
 01:12:01,420 --> 01:12:01,880
-Bodhi.
+Boadi.
 
 1590
 01:12:03,500 --> 01:12:03,960
@@ -6372,11 +6372,11 @@ Shit.
 
 1594
 01:12:12,660 --> 01:12:15,020
-I'm forced to watch Bodhi die.
+I'm forced to watch Boadi die.
 
 1595
 01:12:17,600 --> 01:12:18,160
-Bodhi.
+Boadi.
 
 1596
 01:12:18,940 --> 01:12:20,360
@@ -6440,7 +6440,7 @@ Oh.
 
 1611
 01:12:51,080 --> 01:12:51,720
-Bodhi, I'm coming.
+Boadi, I'm coming.
 
 1612
 01:12:53,080 --> 01:12:54,000
@@ -6628,7 +6628,7 @@ Thank you.
 
 1658
 01:14:47,020 --> 01:14:47,900
-Let's go, Bodie.
+Let's go, Boadi.
 
 1659
 01:14:48,820 --> 01:14:51,000
@@ -6992,7 +6992,7 @@ There we go.
 
 1749
 01:19:51,280 --> 01:19:52,260
-Let's go, Bodhi.
+Let's go, Boadi.
 
 1750
 01:19:52,760 --> 01:19:53,280

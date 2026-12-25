@@ -1,4 +1,4 @@
-﻿1
+1
 00:00:00,000 --> 00:00:02,560
 Welcome back to Red Dead Redemption 2.
 
@@ -1220,7 +1220,7 @@ Let's go then.
 
 306
 00:12:38,500 --> 00:12:40,680
-So you still ain't replaced Bodicea?
+So you still ain't replaced Boadicea?
 
 307
 00:12:40,880 --> 00:12:41,180
@@ -1304,7 +1304,7 @@ Let's get going.
 
 327
 00:13:26,000 --> 00:13:27,360
-Dude, Bodicea, huh?
+Dude, Boadicea, huh?
 
 328
 00:13:27,720 --> 00:13:28,980
@@ -1852,11 +1852,11 @@ What did he say?
 
 464
 00:18:40,480 --> 00:18:40,800
-Bodicea.
+Boadicea.
 
 465
 00:18:43,720 --> 00:18:44,040
-Bodicea.
+Boadicea.
 
 466
 00:18:44,260 --> 00:18:45,080
@@ -3784,23 +3784,23 @@ Dammit.
 
 947
 00:41:10,580 --> 00:41:11,420
-Sorry, Bodhi.
+Sorry, Boadi.
 
 948
 00:41:11,820 --> 00:41:13,220
-I'm gonna call her Bodhi now.
+I'm gonna call her Boadi now.
 
 949
 00:41:13,560 --> 00:41:14,640
-Like Adrian Bodhi.
+Like Adrian Boadi.
 
 950
 00:41:14,740 --> 00:41:15,840
-Adrian Bodhi.
+Adrian Boadi.
 
 951
 00:41:16,860 --> 00:41:17,340
-Bodhicia.
+Boadicea.
 
 952
 00:41:17,620 --> 00:41:17,900
@@ -4948,7 +4948,7 @@ But I wanna do it again, on my own, you know?
 
 1238
 00:54:22,580 --> 00:54:24,900
-I wonder if Bodicea actually was a girl.
+I wonder if Boadicea actually was a girl.
 
 1239
 00:54:26,700 --> 00:54:27,480
@@ -4976,11 +4976,11 @@ This name's...
 
 1245
 00:54:39,000 --> 00:54:40,640
-Or this horse's name is Bodicea now.
+Or this horse's name is Boadicea now.
 
 1246
 00:54:42,220 --> 00:54:42,980
-Adrian Bodi.
+Adrian Boadi.
 
 1247
 00:54:46,880 --> 00:54:47,440
@@ -5864,7 +5864,7 @@ Like a glove.
 
 1467
 01:05:31,280 --> 01:05:32,620
-Okay, Bodhi, come here.
+Okay, Boadi, come here.
 
 1468
 01:05:33,220 --> 01:05:34,180
@@ -5892,7 +5892,7 @@ Yeah, you better run.
 
 1474
 01:05:51,380 --> 01:05:52,780
-Leave my Bodhi alone.
+Leave my Boadi alone.
 
 1475
 01:05:55,260 --> 01:05:56,240
@@ -6376,11 +6376,11 @@ I just got her.
 
 1595
 01:10:52,560 --> 01:10:53,900
-Her name is Bodicea, by the way.
+Her name is Boadicea, by the way.
 
 1596
 01:10:54,340 --> 01:10:55,760
-Like my old horse, Bodicea.
+Like my old horse, Boadicea.
 
 1597
 01:10:55,820 --> 01:10:56,740
@@ -6752,7 +6752,7 @@ Come on.
 
 1689
 01:15:14,220 --> 01:15:14,940
-Bodhi, Bodhi, let's go.
+Boadi, Boadi, let's go.
 
 1690
 01:15:15,760 --> 01:15:16,200
@@ -7056,7 +7056,7 @@ You know what?
 
 1765
 01:18:34,180 --> 01:18:34,820
-Stay here, Bodhi.
+Stay here, Boadi.
 
 1766
 01:18:35,920 --> 01:18:36,820
@@ -7080,7 +7080,7 @@ Let's see what we got here.
 
 1771
 01:18:51,580 --> 01:18:52,380
-Look, Bodhi.
+Look, Boadi.
 
 1772
 01:18:52,480 --> 01:18:52,920
@@ -7156,7 +7156,7 @@ Yeah.
 
 1790
 01:20:14,060 --> 01:20:15,040
-Good job, Bodhi.
+Good job, Boadi.
 
 1791
 01:20:17,160 --> 01:20:18,980
@@ -7472,7 +7472,7 @@ Let's just get out of here, shall we?
 
 1869
 01:23:49,960 --> 01:23:50,320
-Bodhi!
+Boadi!
 
 1870
 01:23:51,400 --> 01:23:51,880
@@ -7812,7 +7812,7 @@ Nice pooping.
 
 1954
 01:27:49,960 --> 01:27:51,360
-Get it out of your system, Bodhi.
+Get it out of your system, Boadi.
 
 1955
 01:27:55,900 --> 01:27:57,820
@@ -8084,7 +8084,7 @@ Let's really go as fast as we can here for a while.
 
 2022
 01:31:05,360 --> 01:31:06,220
-We're gonna push Bodhi.
+We're gonna push Boadi.
 
 2023
 01:31:06,700 --> 01:31:08,080
@@ -9128,7 +9128,7 @@ I'm in trouble.
 
 2283
 01:42:10,620 --> 01:42:11,460
-Bodhi, come here.
+Boadi, come here.
 
 2284
 01:42:12,860 --> 01:42:13,660

@@ -732,7 +732,7 @@ My new horse...
 
 184
 00:07:19,080 --> 00:07:19,540
-Bodhi!
+Boadi!
 
 185
 00:07:21,250 --> 00:07:22,420
@@ -1148,7 +1148,7 @@ Let's get back on the horse.
 
 288
 00:11:30,560 --> 00:11:31,660
-What's up, Bodicea?
+What's up, Boadicea?
 
 289
 00:11:31,760 --> 00:11:32,360
@@ -1216,7 +1216,7 @@ Uh...
 
 305
 00:12:09,920 --> 00:12:11,180
-Bodie, here, have some food, man.
+Boadi, here, have some food, man.
 
 306
 00:12:11,760 --> 00:12:12,420
@@ -1520,7 +1520,7 @@ Oh!
 
 381
 00:15:33,600 --> 00:15:34,320
-Bodhi loves me.
+Boadi loves me.
 
 382
 00:15:38,500 --> 00:15:39,820
@@ -1568,7 +1568,7 @@ You know?
 
 393
 00:15:56,540 --> 00:15:57,820
-Bodhi, will you please just...
+Boadi, will you please just...
 
 394
 00:15:57,820 --> 00:15:58,380
@@ -5964,7 +5964,7 @@ Oh, I parked it over here.
 
 1492
 01:04:47,980 --> 01:04:48,720
-Come on, Bodhi!
+Come on, Boadi!
 
 1493
 01:04:57,260 --> 01:04:58,200
@@ -6112,7 +6112,7 @@ Okay, girl.
 
 1529
 01:06:27,120 --> 01:06:28,400
-You okay, Bodhi?
+You okay, Boadi?
 
 1530
 01:06:29,120 --> 01:06:29,460
@@ -6704,7 +6704,7 @@ Look at the dripping water.
 
 1677
 01:11:52,760 --> 01:11:53,620
-Uh, Bodhi?
+Uh, Boadi?
 
 1678
 01:11:53,860 --> 01:11:54,380
