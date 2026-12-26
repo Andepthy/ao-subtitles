@@ -9344,7 +9344,7 @@ What else?
 
 2337
 02:36:39,760 --> 02:36:42,480
-The boarhead bearing reverses the direction of rotation.
+The borehead bearing reverses the direction of rotation.
 
 2338
 02:36:46,790 --> 02:36:47,270
@@ -9440,7 +9440,7 @@ Okay.
 
 2361
 02:37:58,160 --> 02:38:00,780
-To remedy this, items can be extracted directly from the boarhead bearing.
+To remedy this, items can be extracted directly from the borehead bearing.
 
 2362
 02:38:00,960 --> 02:38:01,600
@@ -9500,7 +9500,7 @@ Oh my god.
 
 2376
 02:38:51,670 --> 02:38:56,330
-The more blocks a boarhead bearing attempts to break, the slower it will operate.
+The more blocks a borehead bearing attempts to break, the slower it will operate.
 
 2377
 02:39:00,480 --> 02:39:01,320
@@ -9516,7 +9516,7 @@ Whoa, those look really cool.
 
 2380
 02:39:25,120 --> 02:39:27,920
-Using multiple boarhead bearings can offset this.
+Using multiple borehead bearings can offset this.
 
 2381
 02:39:28,100 --> 02:39:28,300

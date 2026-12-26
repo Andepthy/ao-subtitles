@@ -4268,7 +4268,7 @@ What is that they have there?
 
 1068
 01:07:48,800 --> 01:07:49,620
-Boarhead bearing?
+Borehead bearing?
 
 1069
 01:07:51,700 --> 01:07:52,700
@@ -4364,7 +4364,7 @@ Well, I could do that now, but that's not what I really wanted to make.
 
 1092
 01:09:34,960 --> 01:09:38,980
-Boar head... Oh, I guess it needs to be wood.
+Borehead... Oh, I guess it needs to be wood.
 
 1093
 01:09:43,800 --> 01:09:44,800
@@ -14368,7 +14368,7 @@ Really?
 
 3593
 04:38:56,200 --> 04:38:59,840
-From the boarhead bearing, you say?
+From the borehead bearing, you say?
 
 3594
 04:39:07,480 --> 04:39:08,760
@@ -14444,11 +14444,11 @@ Yeah.
 
 3612
 04:41:07,560 --> 04:41:10,620
-See, okay, so you can extract them directly from the boar head.
+See, okay, so you can extract them directly from the borehead.
 
 3613
 04:41:11,720 --> 04:41:18,020
-Okay, but... Maybe we can put them in something else before we extract, so we don't have to extract straight from the boar head.
+Okay, but... Maybe we can put them in something else before we extract, so we don't have to extract straight from the borehead.
 
 3614
 04:41:18,980 --> 04:41:20,480

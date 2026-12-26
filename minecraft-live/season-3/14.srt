@@ -16748,7 +16748,7 @@ Wait, hold on.
 
 4188
 04:03:29,280 --> 04:03:33,240
-When on powered or controller rail, the cards will be held in place until it's powered.
+When on powered or controller rail, the carts will be held in place until it's powered.
 
 4189
 04:03:33,920 --> 04:03:34,520
@@ -16768,7 +16768,7 @@ Oh, that is fantastic.
 
 4193
 04:03:48,940 --> 04:03:51,420
-Other types of mine cards can be used as the anchor.
+Other types of mine carts can be used as the anchor.
 
 4194
 04:03:52,100 --> 04:03:52,500
@@ -16780,7 +16780,7 @@ So, like, with the chest or with this one, I guess.
 
 4196
 04:03:58,660 --> 04:04:05,360
-Furnace cards will keep themselves powered, pulling fuel from any powered hot.
+Furnace carts will keep themselves powered, pulling fuel from any powered hot.
 
 4197
 04:04:05,460 --> 04:04:06,160
@@ -17144,7 +17144,7 @@ How that makes sense somehow, but also it's not very intuitive.
 
 4287
 04:09:43,310 --> 04:09:47,230
-I didn't even realize there were that many pages to the, uh, card assembler.
+I didn't even realize there were that many pages to the, uh, cart assembler.
 
 4288
 04:09:48,150 --> 04:09:48,630

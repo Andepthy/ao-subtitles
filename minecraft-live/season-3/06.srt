@@ -14068,7 +14068,7 @@ Ah, there's an achievement for that.
 
 3518
 03:27:03,530 --> 03:27:04,910
-Self-driving card.
+Self-driving cart.
 
 3519
 03:27:05,970 --> 03:27:08,390
@@ -14096,7 +14096,7 @@ Oh, oh.
 
 3525
 03:27:20,720 --> 03:27:23,580
-Create a mine card contraption that places tracks in...
+Create a mine cart contraption that places tracks in...
 
 3526
 03:27:23,580 --> 03:27:23,920
@@ -15776,7 +15776,7 @@ You know, so...
 
 3945
 03:48:21,800 --> 03:48:23,380
-Place your card assembly...
+Place your cart assembly...
 
 3946
 03:48:23,380 --> 03:48:23,520

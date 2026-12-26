@@ -12060,7 +12060,7 @@ But I'm glad there's some kind of way to do it without the...
 
 3016
 02:29:50,880 --> 02:29:52,000
-card assembly every time.
+cart assembly every time.
 
 3017
 02:29:53,500 --> 02:29:55,760
@@ -14960,7 +14960,7 @@ We got thirteen deployers.
 
 3741
 03:08:28,000 --> 03:08:29,340
-We got the card assembler.
+We got the cart assembler.
 
 3742
 03:08:29,460 --> 03:08:30,080
