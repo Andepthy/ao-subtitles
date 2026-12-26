@@ -9,7 +9,6 @@ This is an archive of some self-made subtitles for [About Oliver](https://www.yo
 | `NN.srt` | English subtitles transcribed with tools such as `faster-whisper` |
 | `NN-zh.srt` | Chinese subtitles translated from the English subtitles above |
 | `NN-zh-outdated.srt` | Older Chinese subtitles, translated from YouTube auto-captions; timing and wording are inaccurate |
-| `info.txt` | Contains useful information about the corresponding playlist videos |
 
 `NN` is the episode number.
 
