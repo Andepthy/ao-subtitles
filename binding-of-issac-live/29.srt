@@ -687,7 +687,7 @@ Heal for half a red heart whenever Isaac unlocks something.
 Converts half a red heart drops into a hole.
 
 173
-00:18:25,100 --> 00:18:25,100
+00:18:24,950 --> 00:18:25,250
 Ooh.
 
 174
@@ -1011,7 +1011,7 @@ Yeah, why not?
 This is a very weird character.
 
 254
-00:23:12,080 --> 00:23:12,080
+00:23:11,930 --> 00:23:12,230
 Characters.
 
 255
@@ -1091,7 +1091,7 @@ Launch.
 Oh, that's actually pretty good.
 
 274
-00:24:18,600 --> 00:24:18,600
+00:24:18,450 --> 00:24:18,750
 PhD.
 
 275
@@ -1119,7 +1119,7 @@ Five coins for that.
 Let me destroy this.
 
 281
-00:24:37,380 --> 00:24:37,380
+00:24:37,230 --> 00:24:37,530
 Sick.
 
 282
@@ -1131,7 +1131,7 @@ We configure.
 Actually, I should be doing that in every room like this.
 
 284
-00:24:53,300 --> 00:24:53,300
+00:24:53,150 --> 00:24:53,450
 Okay.
 
 285
@@ -1155,7 +1155,7 @@ Reconfigure.
 Honestly, going pretty well.
 
 290
-00:25:38,510 --> 00:25:38,510
+00:25:38,360 --> 00:25:38,660
 Oh,
 
 291
@@ -1547,7 +1547,7 @@ It's also Jacob.
 There you go, buddy.
 
 388
-00:31:34,480 --> 00:31:34,480
+00:31:34,330 --> 00:31:34,630
 Nice.
 
 389
@@ -1815,7 +1815,7 @@ There we go.
 Re-stack.
 
 455
-00:35:24,570 --> 00:35:24,570
+00:35:24,420 --> 00:35:24,720
 Good.
 
 456
@@ -1927,7 +1927,7 @@ Get the little guy.
 There we go.
 
 483
-00:36:59,100 --> 00:36:59,100
+00:36:58,950 --> 00:36:59,250
 Huge.
 
 484
@@ -1939,7 +1939,7 @@ Yeah, no problem.
 Hey, another demon deal.
 
 486
-00:37:15,650 --> 00:37:15,650
+00:37:15,500 --> 00:37:15,800
 Ah.
 
 487
@@ -2035,7 +2035,7 @@ We get our speed back.
 I think Isao needs to be a little smaller.
 
 510
-00:38:23,470 --> 00:38:23,470
+00:38:23,320 --> 00:38:23,620
 Hey.
 
 511
@@ -2647,7 +2647,7 @@ I mean, these items are not that cool, I will say.
 I think I'm actually gonna take this and then I just go, if I click space, that uses that, right?
 
 663
-00:47:03,920 --> 00:47:03,920
+00:47:03,770 --> 00:47:04,070
 Yeah.
 
 664
@@ -2943,7 +2943,7 @@ Um, don't accidentally buy things, careful.
 Consolation price?
 
 737
-00:52:07,240 --> 00:52:07,240
+00:52:07,090 --> 00:52:07,390
 Nah.
 
 738
@@ -3403,7 +3403,7 @@ I'm understanding that... Oh, I'm fucked here.
 There's no way I can survive.
 
 852
-00:58:22,450 --> 00:58:22,450
+00:58:22,300 --> 00:58:22,600
 Yeah.
 
 853
@@ -3679,7 +3679,7 @@ Do we have any tinted rocks?
 Oh, we do!
 
 921
-01:02:29,060 --> 01:02:29,060
+01:02:28,910 --> 01:02:29,210
 Oh.
 
 922
@@ -5355,7 +5355,7 @@ Maybe here.
 No!
 
 1340
-01:28:45,240 --> 01:28:45,240
+01:28:45,090 --> 01:28:45,390
 What?
 
 1341
@@ -6983,7 +6983,7 @@ You're not gonna change direction, are you?
 You are.
 
 1747
-01:54:19,810 --> 01:54:19,810
+01:54:19,660 --> 01:54:19,960
 Wow.
 
 1748
@@ -7111,7 +7111,7 @@ Wait, is this technically the shot?
 No, this is a secret room, right?
 
 1779
-01:56:04,570 --> 01:56:04,570
+01:56:04,420 --> 01:56:04,720
 Yeah.
 
 1780
@@ -8319,7 +8319,7 @@ I really thought I was oppressing their attack when you keep attacking them.
 The guy in the bottom right, I kept attacking for, like, five seconds and he didn't do anything to me.
 
 2081
-02:15:09,040 --> 02:15:09,040
+02:15:08,890 --> 02:15:09,190
 Yay!
 
 2082
@@ -8487,7 +8487,7 @@ I don't mind some actives, actually, if they're good, you know?
 Oh, this is my end.
 
 2123
-02:17:58,890 --> 02:17:58,890
+02:17:58,740 --> 02:17:59,040
 Yeah.
 
 2124
@@ -8731,7 +8731,7 @@ Come here.
 Oh, he walked into the...
 
 2184
-02:21:04,820 --> 02:21:04,820
+02:21:04,820 --> 02:21:04,970
 Okay.
 
 2185
@@ -12007,7 +12007,7 @@ Very nice.
 I'm gonna take a bit more money here.
 
 3003
-03:17:50,240 --> 03:17:50,240
+03:17:50,090 --> 03:17:50,390
 Give
 
 3004
@@ -12603,7 +12603,7 @@ Ooh, a dice room.
 Three.
 
 3152
-03:28:09,070 --> 03:28:09,070
+03:28:08,920 --> 03:28:09,220
 Wait!
 
 3153
@@ -12631,7 +12631,7 @@ Uh, alright.
 Keys, money, stats...
 
 3159
-03:28:25,290 --> 03:28:25,290
+03:28:25,290 --> 03:28:25,440
 Go.
 
 3160
@@ -12787,7 +12787,7 @@ They both open a strange door, apparently.
 Let's see.
 
 3198
-03:30:45,470 --> 03:30:45,470
+03:30:45,320 --> 03:30:45,620
 Oh,
 
 3199
@@ -12987,7 +12987,7 @@ Where are you?
 Oh, you're dead.
 
 3248
-03:33:36,070 --> 03:33:36,070
+03:33:35,920 --> 03:33:36,220
 Okay.
 
 3249
@@ -13771,7 +13771,7 @@ We're never gonna come back to this place.
 Wait, there's a small drawing underneath.
 
 3444
-03:49:08,660 --> 03:49:08,660
+03:49:08,510 --> 03:49:08,810
 Look.
 
 3445
@@ -14007,7 +14007,7 @@ There's a red outline there.
 Oh, wait, it's an active.
 
 3503
-03:52:04,760 --> 03:52:04,760
+03:52:04,610 --> 03:52:04,910
 Oh!
 
 3504
@@ -14039,7 +14039,7 @@ Last bomb, we're gonna use it.
 Fuck.
 
 3511
-03:52:40,340 --> 03:52:40,340
+03:52:40,190 --> 03:52:40,490
 Okay.
 
 3512
@@ -14251,7 +14251,7 @@ Just unbelievable luck, you know?
 Next up, we're gonna get Bramestone again.
 
 3564
-03:56:03,470 --> 03:56:03,470
+03:56:03,320 --> 03:56:03,620
 Watch.
 
 3565
@@ -15123,7 +15123,7 @@ Fire slowing tears.
 More slow.
 
 3782
-04:10:20,890 --> 04:10:20,890
+04:10:20,740 --> 04:10:21,040
 Oh,
 
 3783
@@ -17463,7 +17463,7 @@ Battery!
 Only two...
 
 4367
-04:49:52,700 --> 04:49:52,700
+04:49:52,700 --> 04:49:52,850
 okay.
 
 4368
@@ -19233,10 +19233,6 @@ What's that?
 4809
 05:18:44,650 --> 05:18:45,050
 Aewoss?
-
-4810
-05:18:45,250 --> 05:18:45,250
-Aewoss!
 
 4811
 05:18:45,750 --> 05:18:46,150

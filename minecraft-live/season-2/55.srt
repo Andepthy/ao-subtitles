@@ -5583,7 +5583,7 @@ Boom.
 Yeah, it goes to 18 and leaves... Oh, yeah, there's one here, it seems.
 
 1397
-01:32:51,380 --> 01:32:51,380
+01:32:51,230 --> 01:32:51,530
 Okay.
 
 1398

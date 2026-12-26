@@ -5483,7 +5483,7 @@ Time to eat some bread.
 Alright.
 
 1372
-01:18:31,550 --> 01:18:31,550
+01:18:31,410 --> 01:18:31,700
 Time to eat some bread.
 
 1373

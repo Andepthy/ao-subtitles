@@ -699,7 +699,7 @@ Then there's nothing to set a flame, right?
 Oh, I'm drunk already just by being in it?
 
 176
-00:08:48,850 --> 00:08:48,850
+00:08:48,700 --> 00:08:49,000
 Hmm.
 
 177
@@ -807,7 +807,7 @@ Did I just destroy that?
 Crap.
 
 203
-00:10:27,660 --> 00:10:27,660
+00:10:27,510 --> 00:10:27,810
 Damn!
 
 204
@@ -851,7 +851,7 @@ Thank you.
 What's that?
 
 214
-00:10:53,760 --> 00:10:53,760
+00:10:53,610 --> 00:10:53,910
 Shiny?
 
 215
@@ -1351,7 +1351,7 @@ This is turning into a comedy.
 Can I just... Yeah, there we go.
 
 339
-00:17:49,630 --> 00:17:49,630
+00:17:49,480 --> 00:17:49,780
 Beautiful.
 
 340
@@ -1955,7 +1955,7 @@ Um, saw blade through wood.
 It's gotta work, right?
 
 490
-00:25:46,300 --> 00:25:46,300
+00:25:46,150 --> 00:25:46,450
 No?
 
 491
@@ -2007,7 +2007,7 @@ What do I have?
 Pheromone potion and worm pheromone.
 
 503
-00:26:35,210 --> 00:26:35,210
+00:26:35,060 --> 00:26:35,360
 Hmm.
 
 504
@@ -2767,7 +2767,7 @@ There we go.
 Interestingly that it shoots... oh, the spread is being increased.
 
 693
-00:37:32,170 --> 00:37:32,170
+00:37:32,020 --> 00:37:32,320
 Okay.
 
 694
@@ -2999,7 +2999,7 @@ Yeah look at that.
 Amazing.
 
 751
-00:40:45,880 --> 00:40:45,880
+00:40:45,730 --> 00:40:46,030
 Okay.
 
 752
@@ -3519,7 +3519,7 @@ That was quick.
 That's the portal right there.
 
 881
-00:48:33,490 --> 00:48:33,490
+00:48:33,340 --> 00:48:33,640
 Hey.
 
 882
@@ -3607,11 +3607,11 @@ Thank you.
 Oh man there's a bunch of gold up there.
 
 903
-00:50:13,170 --> 00:50:13,170
+00:50:13,020 --> 00:50:13,320
 Nice.
 
 904
-00:50:17,080 --> 00:50:17,080
+00:50:16,930 --> 00:50:17,230
 Hello.
 
 905
@@ -3727,7 +3727,7 @@ Didn't even pay attention.
 I was looking over here didn't even see that I was on fire.
 
 933
-00:52:35,110 --> 00:52:35,110
+00:52:34,960 --> 00:52:35,260
 Classic.
 
 934
@@ -3771,7 +3771,7 @@ Maybe I can chainsaw mix.
 Chainsaw mix?
 
 944
-00:53:30,150 --> 00:53:30,150
+00:53:30,000 --> 00:53:30,300
 Okay.
 
 945
@@ -3791,7 +3791,7 @@ That's much safer now.
 Hazard has been cleared.
 
 949
-00:53:40,680 --> 00:53:40,680
+00:53:40,530 --> 00:53:40,830
 Oops.
 
 950
@@ -4055,7 +4055,7 @@ Let's fuck this place up.
 The airfield is extremely humid.
 
 1015
-00:57:29,540 --> 00:57:29,540
+00:57:29,390 --> 00:57:29,690
 Oh.
 
 1016
@@ -4407,7 +4407,7 @@ A mage!
 Nice.
 
 1103
-01:01:54,350 --> 01:01:54,350
+01:01:54,200 --> 01:01:54,500
 Sweet.
 
 1104
@@ -4611,7 +4611,7 @@ It's funny how you can physically mix because everything is simulated.
 Okay.
 
 1154
-01:04:44,760 --> 01:04:44,760
+01:04:44,610 --> 01:04:44,910
 Goodbye.
 
 1155
@@ -4727,7 +4727,7 @@ I honestly don't know if that's intended.
 Where did that wand go?
 
 1183
-01:06:28,860 --> 01:06:28,860
+01:06:28,710 --> 01:06:29,010
 Oh.
 
 1184
@@ -5159,7 +5159,7 @@ Ooh.
 Six damage and explode.
 
 1291
-01:12:46,340 --> 01:12:46,340
+01:12:46,190 --> 01:12:46,490
 Oh.
 
 1292
@@ -5675,7 +5675,7 @@ Oh wait, man is also an issue?
 Yeah, it is.
 
 1420
-01:19:22,160 --> 01:19:22,160
+01:19:22,010 --> 01:19:22,310
 Okay.
 
 1421
@@ -6963,7 +6963,7 @@ Yep.
 What's that?
 
 1742
-01:35:58,160 --> 01:35:58,160
+01:35:58,010 --> 01:35:58,310
 Brass!
 
 1743
@@ -7039,7 +7039,7 @@ What the fuck?
 That did 4,000 damage.
 
 1761
-01:37:01,580 --> 01:37:01,580
+01:37:01,430 --> 01:37:01,730
 Dude.
 
 1762
@@ -7323,7 +7323,7 @@ I think that's my rock.
 3,000.
 
 1832
-01:40:54,960 --> 01:40:54,960
+01:40:54,810 --> 01:40:55,110
 Jesus.
 
 1833
@@ -7431,7 +7431,7 @@ Bastards.
 I can even kick the rocks into action.
 
 1859
-01:42:42,280 --> 01:42:42,280
+01:42:42,130 --> 01:42:42,430
 Go.
 
 1860
@@ -9743,7 +9743,7 @@ So it shoots double damage or like damage on the chainsaw.
 And then it goes triple...
 
 2437
-02:13:45,420 --> 02:13:45,420
+02:13:45,420 --> 02:13:45,570
 that.
 
 2438
@@ -10317,10 +10317,6 @@ I guess because it releases...
 2580
 02:20:40,760 --> 02:20:41,380
 Oh, wait, what?
-
-2581
-02:20:41,720 --> 02:20:41,720
-What?
 
 2582
 02:20:43,120 --> 02:20:43,720
@@ -17395,7 +17391,7 @@ Whoa.
 Nice.
 
 4350
-03:57:12,760 --> 03:57:12,760
+03:57:12,610 --> 03:57:12,910
 Sweet.
 
 4351

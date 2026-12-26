@@ -10736,11 +10736,7 @@ Very underwhelming.
 
 2685
 02:55:31,070 --> 02:55:33,450
-Another bzzz-ing in
-
-2686
-02:55:40,070 --> 02:55:40,070
-here.
+Another bzzz-ing in here.
 
 2687
 02:55:40,070 --> 02:55:40,550

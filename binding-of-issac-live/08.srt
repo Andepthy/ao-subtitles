@@ -463,7 +463,7 @@ I haven't reached act 20 of Silksong yet.
 You're right.
 
 117
-00:16:22,540 --> 00:16:22,540
+00:16:22,390 --> 00:16:22,690
 Damn.
 
 118
@@ -751,7 +751,7 @@ Wait, we have a demon baby now though?
 I didn't use my box.
 
 189
-00:19:26,840 --> 00:19:26,840
+00:19:26,690 --> 00:19:26,990
 Weird.
 
 190
@@ -1191,7 +1191,7 @@ No problem.
 Nice.
 
 299
-00:25:10,050 --> 00:25:10,050
+00:25:09,900 --> 00:25:10,200
 Oh,
 
 300
@@ -2179,7 +2179,7 @@ Uh, let's see here.
 The pill.
 
 546
-00:40:44,070 --> 00:40:44,070
+00:40:43,920 --> 00:40:44,220
 Retro.
 
 547
@@ -2295,7 +2295,7 @@ I feel like I'm not finding that many, uh, poops.
 I'm gonna bet on finding some kind of item that will give me a random chance on attack.
 
 575
-00:42:05,340 --> 00:42:05,340
+00:42:05,190 --> 00:42:05,490
 Yeah.
 
 576
@@ -2787,7 +2787,7 @@ Following Familia that drops a pill?
 Every seven rooms!
 
 698
-00:49:46,220 --> 00:49:46,220
+00:49:46,070 --> 00:49:46,370
 Yeah!
 
 699
@@ -3255,7 +3255,7 @@ Number one thing we need to do on this character is find more HP.
 That is the main thing.
 
 815
-00:56:43,230 --> 00:56:43,230
+00:56:43,080 --> 00:56:43,380
 Nice.
 
 816
@@ -4211,7 +4211,7 @@ I'm gonna use this here.
 This is gonna be a troublesome room.
 
 1054
-01:14:00,680 --> 01:14:00,680
+01:14:00,530 --> 01:14:00,830
 Nice.
 
 1055
@@ -4223,7 +4223,7 @@ Beautiful.
 The bra temporarily petrifies.
 
 1057
-01:14:07,960 --> 01:14:07,960
+01:14:07,810 --> 01:14:08,110
 Um,
 
 1058
@@ -4471,7 +4471,7 @@ Yeah, we're going going here.
 Whoa, that's a new one.
 
 1119
-01:18:22,570 --> 01:18:22,570
+01:18:22,420 --> 01:18:22,720
 Spider.
 
 1120
@@ -8335,7 +8335,7 @@ Oh, that's gonna be annoying to listen to.
 We do have some HP we can grab.
 
 2085
-02:21:26,780 --> 02:21:26,780
+02:21:26,630 --> 02:21:26,930
 Give
 
 2086

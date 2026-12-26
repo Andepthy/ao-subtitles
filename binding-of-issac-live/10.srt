@@ -171,7 +171,7 @@ But if they're saying it while I'm looking at the chat, then maybe.
 I just... let me figure it out, you know?
 
 44
-00:10:07,270 --> 00:10:07,270
+00:10:07,120 --> 00:10:07,420
 Yeah.
 
 45
@@ -535,7 +535,7 @@ Okay, that was lucky.
 He's gonna jump over here.
 
 135
-00:14:53,110 --> 00:14:53,110
+00:14:52,960 --> 00:14:53,260
 Nice.
 
 136
@@ -915,7 +915,7 @@ Brother man.
 Something good.
 
 230
-00:19:28,870 --> 00:19:28,870
+00:19:28,720 --> 00:19:29,020
 Man!
 
 231
@@ -1223,7 +1223,7 @@ Okay, this guy is really blue.
 High contrast.
 
 307
-00:23:45,460 --> 00:23:45,460
+00:23:45,310 --> 00:23:45,610
 Bomb.
 
 308
@@ -1259,7 +1259,7 @@ Oi, dude.
 Got him.
 
 316
-00:24:34,520 --> 00:24:34,520
+00:24:34,370 --> 00:24:34,670
 No.
 
 317
@@ -1511,7 +1511,7 @@ Come here.
 I know you want to come here.
 
 379
-00:27:20,800 --> 00:27:20,800
+00:27:20,650 --> 00:27:20,950
 Good.
 
 380
@@ -1571,7 +1571,7 @@ Okay, no money.
 Oh, it's the same room.
 
 394
-00:27:59,940 --> 00:27:59,940
+00:27:59,790 --> 00:28:00,090
 Okay.
 
 395
@@ -2139,7 +2139,7 @@ Gopi's color.
 Chance to be revived.
 
 536
-00:36:48,070 --> 00:36:48,070
+00:36:47,920 --> 00:36:48,220
 Ooh!
 
 537
@@ -3027,7 +3027,7 @@ It is just almost a guaranteed loss, if that happens.
 Yeah, it is two black hearts again.
 
 758
-00:49:50,860 --> 00:49:50,860
+00:49:50,710 --> 00:49:51,010
 Fuck!
 
 759
@@ -3515,7 +3515,7 @@ What am I...
 Oh, it's the fucking stuff on the floor, I guess.
 
 880
-00:57:50,740 --> 00:57:50,740
+00:57:50,590 --> 00:57:50,890
 Great.
 
 881
@@ -3847,7 +3847,7 @@ What is that one?
 The deck of cards?
 
 963
-01:03:00,800 --> 01:03:00,800
+01:03:00,650 --> 01:03:00,950
 Nah.
 
 964
@@ -4067,7 +4067,7 @@ Damage is good.
 Very good, very good.
 
 1018
-01:06:40,760 --> 01:06:40,760
+01:06:40,610 --> 01:06:40,910
 Solid.
 
 1019
@@ -4099,7 +4099,7 @@ I thought it was the thing for a second.
 What is that one?
 
 1026
-01:06:57,560 --> 01:06:57,560
+01:06:57,410 --> 01:06:57,710
 Monster?
 
 1027
@@ -5431,7 +5431,7 @@ I'm not sure.
 Oh, that dealt damage to me.
 
 1359
-01:29:54,980 --> 01:29:54,980
+01:29:54,830 --> 01:29:55,130
 Okay.
 
 1360
@@ -5791,7 +5791,7 @@ Oh, it's not a...
 I thought it was a...
 
 1449
-01:35:18,160 --> 01:35:18,160
+01:35:18,160 --> 01:35:18,310
 card.
 
 1450
@@ -6479,7 +6479,7 @@ Uh, this one is the mark.
 God damn, I'm starting to remember!
 
 1621
-01:46:21,250 --> 01:46:21,250
+01:46:21,100 --> 01:46:21,400
 What?
 
 1622
@@ -6747,7 +6747,7 @@ Oh wait, we're not gonna take damage, so don't worry about it.
 It's gotta be an X in one of these rooms.
 
 1688
-01:49:52,890 --> 01:49:52,890
+01:49:52,740 --> 01:49:53,010
 Ah!
 
 1689
@@ -7399,7 +7399,7 @@ It's gonna be easy with this character.
 More speed!
 
 1851
-01:59:33,800 --> 01:59:33,800
+01:59:33,650 --> 01:59:33,950
 Fantastic.
 
 1852
@@ -7447,7 +7447,7 @@ That is frickin' insanity.
 Double Isaac's keys.
 
 1863
-02:00:14,960 --> 02:00:14,960
+02:00:14,810 --> 02:00:15,110
 Oh!
 
 1864
@@ -10607,7 +10607,7 @@ Why isn't that revealed?
 Uh...
 
 2653
-02:56:38,060 --> 02:56:38,060
+02:56:38,060 --> 02:56:38,210
 Weird?
 
 2654
@@ -11211,7 +11211,7 @@ I have the frickin' matchstick and everything.
 I'm getting no bombs.
 
 2804
-03:08:21,090 --> 03:08:21,090
+03:08:20,940 --> 03:08:21,240
 Dude!
 
 2805
@@ -12027,7 +12027,7 @@ I feel like it's the same order, too.
 You got a coin?
 
 3008
-03:20:50,070 --> 03:20:50,070
+03:20:49,920 --> 03:20:50,220
 Nothing?
 
 3009
@@ -12103,7 +12103,7 @@ I'm gonna go grab the hearts back here.
 Actually, I could just click, tap, and then have...
 
 3027
-03:21:57,630 --> 03:21:57,630
+03:21:57,630 --> 03:21:57,780
 yeah.
 
 3028
@@ -13879,7 +13879,7 @@ I can't lose.
 Show me the animation.
 
 3471
-03:47:23,230 --> 03:47:23,230
+03:47:23,080 --> 03:47:23,380
 Nice.
 
 3472
@@ -14123,7 +14123,7 @@ Oh my god, I couldn't see where I was.
 Keep him in the blue fly!
 
 3532
-03:50:41,200 --> 03:50:41,200
+03:50:41,050 --> 03:50:41,350
 Yeah!
 
 3533
@@ -14219,7 +14219,7 @@ Okay.
 And something's wrong.
 
 3556
-03:52:20,270 --> 03:52:20,270
+03:52:20,120 --> 03:52:20,420
 Alright.
 
 3557
@@ -15275,7 +15275,7 @@ Let's see here.
 Money equals power.
 
 3820
-04:10:19,420 --> 04:10:19,420
+04:10:19,270 --> 04:10:19,570
 Ooh!
 
 3821
@@ -16443,7 +16443,7 @@ How dare you predict a lose 80% of you when you saw me one shot all the other ch
 That is some...
 
 4112
-04:29:51,130 --> 04:29:51,130
+04:29:51,130 --> 04:29:51,280
 man.
 
 4113
@@ -16467,7 +16467,7 @@ What can we say?
 Okay, okay, okay, fine.
 
 4118
-04:30:06,830 --> 04:30:06,830
+04:30:06,680 --> 04:30:06,980
 Fair.
 
 4119

@@ -359,7 +359,7 @@ Probably not seek.
 Not... want...
 
 91
-00:04:36,340 --> 00:04:36,340
+00:04:36,340 --> 00:04:36,490
 death.
 
 92
@@ -799,7 +799,7 @@ Oh, God.
 Where was death?
 
 201
-00:10:15,360 --> 00:10:15,360
+00:10:15,210 --> 00:10:15,510
 There.
 
 202
@@ -1363,7 +1363,7 @@ I want to see what's happening inside the church.
 Are they allowing foreigners inside their holy grounds?
 
 342
-00:16:45,070 --> 00:16:45,070
+00:16:44,920 --> 00:16:45,220
 Brothers!
 
 343
@@ -3555,7 +3555,7 @@ So why is this crossed out?
 What does that mean?
 
 890
-00:49:26,160 --> 00:49:26,160
+00:49:26,010 --> 00:49:26,310
 Not?
 
 891
@@ -4083,7 +4083,7 @@ Oh yeah, because we have nothing here.
 Yep.
 
 1022
-00:57:10,590 --> 00:57:10,590
+00:57:10,440 --> 00:57:10,740
 Amazing.
 
 1023
@@ -4135,7 +4135,7 @@ Did I come from here?
 I did.
 
 1035
-00:57:46,570 --> 00:57:46,570
+00:57:46,420 --> 00:57:46,720
 Okay.
 
 1036

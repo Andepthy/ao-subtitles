@@ -90,10 +90,6 @@ I do very little angel, and I've been burned by the demons lately.
 00:10:17,880 --> 00:10:19,140
 Every time I touch them, it's like, ah!
 
-24
-00:10:19,620 --> 00:10:19,620
-Ah!
-
 25
 00:10:20,140 --> 00:10:21,020
 That's hot, you know?
@@ -835,7 +831,7 @@ You'll see.
 It's gonna be good.
 
 210
-00:20:41,380 --> 00:20:41,380
+00:20:41,230 --> 00:20:41,530
 Yeah!
 
 211
@@ -1479,7 +1475,7 @@ It's breakfast.
 Oh, it's more range.
 
 371
-00:31:15,440 --> 00:31:15,440
+00:31:15,290 --> 00:31:15,590
 No.
 
 372
@@ -1507,7 +1503,7 @@ The only way I'm going to hit enemies now is to hit them straight on, you know?
 Why is that not blowing up?
 
 378
-00:32:03,000 --> 00:32:03,000
+00:32:02,850 --> 00:32:03,150
 What?
 
 379
@@ -1599,7 +1595,7 @@ So bad.
 Where are the secrets?
 
 401
-00:33:12,510 --> 00:33:12,510
+00:33:12,510 --> 00:33:12,660
 It
 
 402
@@ -2243,7 +2239,7 @@ Ohoy!
 Spawns a friendly spider for each enemy in the room?
 
 562
-00:44:06,520 --> 00:44:06,520
+00:44:06,370 --> 00:44:06,670
 Okay.
 
 563
@@ -2307,7 +2303,7 @@ No, the ones that go flailing all around.
 Scary stuff.
 
 578
-00:45:07,660 --> 00:45:07,660
+00:45:07,510 --> 00:45:07,810
 Secret.
 
 579
@@ -2587,7 +2583,7 @@ Kamikaze?
 Explode.
 
 648
-00:50:02,170 --> 00:50:02,170
+00:50:02,020 --> 00:50:02,320
 Warning.
 
 649
@@ -2651,7 +2647,7 @@ Yep.
 Yep.
 
 664
-00:51:07,410 --> 00:51:07,410
+00:51:07,260 --> 00:51:07,560
 Nope.
 
 665
@@ -2943,7 +2939,7 @@ Oh, nice.
 Okay, there it is.
 
 737
-00:55:50,800 --> 00:55:50,800
+00:55:50,650 --> 00:55:50,950
 Lucky.
 
 738
@@ -3123,7 +3119,7 @@ Wait, that's bad for me.
 I don't want any of that.
 
 782
-00:58:59,820 --> 00:58:59,820
+00:58:59,670 --> 00:58:59,970
 Oh,
 
 783
@@ -3883,7 +3879,7 @@ Look for decoration.
 Not in here.
 
 972
-01:11:51,405 --> 01:11:51,405
+01:11:51,255 --> 01:11:51,555
 Treasure?
 
 973
@@ -6307,7 +6303,7 @@ Donate more!
 It broke!
 
 1578
-01:50:51,475 --> 01:50:51,475
+01:50:51,325 --> 01:50:51,625
 Good.
 
 1579
@@ -6787,7 +6783,7 @@ These tear effects look insane.
 Dude, it's almost like the game is telling me I should be giving this guy hearts, with all the hearts around.
 
 1698
-01:57:49,510 --> 01:57:49,510
+01:57:49,360 --> 01:57:49,660
 Haha.
 
 1699
@@ -6959,7 +6955,7 @@ Fine.
 Wasn't there a blue heart somewhere?
 
 1741
-02:00:36,560 --> 02:00:36,560
+02:00:36,410 --> 02:00:36,710
 Nah.
 
 1742
@@ -7287,7 +7283,7 @@ I mean, I appreciate the... Wait, what's this?
 The lovers.
 
 1823
-02:05:57,190 --> 02:05:57,190
+02:05:57,040 --> 02:05:57,340
 No.
 
 1824
@@ -7351,7 +7347,7 @@ Can't you hear how you sound?
 Fuck!
 
 1839
-02:06:48,910 --> 02:06:48,910
+02:06:48,760 --> 02:06:49,060
 What?
 
 1840
@@ -7691,7 +7687,7 @@ Dessert!
 Hey, not bad!
 
 1924
-02:12:36,460 --> 02:12:36,460
+02:12:36,310 --> 02:12:36,610
 Awesome!
 
 1925
@@ -7723,7 +7719,7 @@ The animation is lying to me.
 The hangman?
 
 1932
-02:13:29,210 --> 02:13:29,210
+02:13:29,060 --> 02:13:29,360
 Dude,
 
 1933
@@ -7799,7 +7795,7 @@ to try and blow up this TV every time.
 One of these times is going to work.
 
 1951
-02:14:59,200 --> 02:14:59,200
+02:14:59,050 --> 02:14:59,350
 Trust.
 
 1952
@@ -8451,7 +8447,7 @@ I guess that's cool.
 I'm not sure what to think about that.
 
 2114
-02:25:58,100 --> 02:25:58,100
+02:25:57,950 --> 02:25:58,250
 Dude!
 
 2115
@@ -10383,7 +10379,7 @@ No, wait, we're not done here.
 We're not done here anyway.
 
 2597
-03:00:31,330 --> 03:00:31,330
+03:00:31,180 --> 03:00:31,480
 Fuck!
 
 2598
@@ -10715,7 +10711,7 @@ I can't see anything because of the text.
 Okay, let's go to the boss.
 
 2680
-03:06:58,090 --> 03:06:58,090
+03:06:57,940 --> 03:06:58,240
 Wow.
 
 2681
@@ -10887,7 +10883,7 @@ That's like the ultimate oh shit button now.
 What's this?
 
 2723
-03:09:40,880 --> 03:09:40,880
+03:09:40,730 --> 03:09:41,030
 Oops.
 
 2724
@@ -11051,7 +11047,7 @@ Shit.
 Where's my health up?
 
 2764
-03:12:34,770 --> 03:12:34,770
+03:12:34,620 --> 03:12:34,920
 Pill.
 
 2765
@@ -11135,7 +11131,7 @@ You've never seen something like this before in your life.
 We're going down, baby.
 
 2785
-03:14:10,660 --> 03:14:10,660
+03:14:10,510 --> 03:14:10,810
 Down.
 
 2786
@@ -11527,7 +11523,7 @@ He took my heart.
 I God.
 
 2883
-03:20:41,670 --> 03:20:41,670
+03:20:41,520 --> 03:20:41,820
 Okay.
 
 2884

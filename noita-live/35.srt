@@ -503,7 +503,7 @@ Incredible.
 You're doing good?
 
 127
-00:17:07,280 --> 00:17:07,280
+00:17:07,130 --> 00:17:07,430
 Nice.
 
 128
@@ -1127,7 +1127,7 @@ And I have... what do I have here?
 I have unstable teleportation, blood potion.
 
 283
-00:24:27,510 --> 00:24:27,510
+00:24:27,360 --> 00:24:27,660
 Oops.
 
 284
@@ -1139,7 +1139,7 @@ Am I fire immune?
 I'm not.
 
 286
-00:24:30,130 --> 00:24:30,130
+00:24:29,980 --> 00:24:30,280
 Okay.
 
 287
@@ -1423,7 +1423,7 @@ This could be an issue.
 Hmm.
 
 357
-00:28:29,130 --> 00:28:29,130
+00:28:28,980 --> 00:28:29,280
 Damn.
 
 358
@@ -2883,7 +2883,7 @@ I ate something.
 I shouldn't have.
 
 722
-00:51:22,490 --> 00:51:22,490
+00:51:22,340 --> 00:51:22,640
 Shit.
 
 723
@@ -3011,7 +3011,7 @@ Let's go.
 Love rotten meat.
 
 754
-00:53:24,500 --> 00:53:24,500
+00:53:24,350 --> 00:53:24,650
 This
 
 755
@@ -3067,7 +3067,7 @@ Any more corpses here?
 Can I eat here?
 
 768
-00:54:23,830 --> 00:54:23,830
+00:54:23,680 --> 00:54:23,980
 Nice.
 
 769
@@ -3279,7 +3279,7 @@ Not that scary, actually.
 Come to me.
 
 821
-00:57:36,210 --> 00:57:36,210
+00:57:36,060 --> 00:57:36,360
 Beautiful.
 
 822
@@ -3623,7 +3623,7 @@ Actually huge.
 Nice.
 
 907
-01:02:32,260 --> 01:02:32,260
+01:02:32,110 --> 01:02:32,410
 More.
 
 908
@@ -3635,7 +3635,7 @@ Is that all meat?
 No, it's rusted steel.
 
 910
-01:02:38,020 --> 01:02:38,020
+01:02:37,870 --> 01:02:38,170
 Okay.
 
 911
@@ -3699,7 +3699,7 @@ Yeah, yeah, yeah.
 He died from the electricity.
 
 926
-01:04:01,370 --> 01:04:01,370
+01:04:01,220 --> 01:04:01,520
 Amazing.
 
 927
@@ -5215,7 +5215,7 @@ Is this the Hamis container?
 Oh, the green one is the curse.
 
 1305
-01:24:19,290 --> 01:24:19,290
+01:24:19,140 --> 01:24:19,440
 Okay.
 
 1306
@@ -5647,7 +5647,7 @@ Oh wait, I should be immune to that.
 That should count as melee, no?
 
 1413
-01:30:57,440 --> 01:30:57,440
+01:30:57,290 --> 01:30:57,590
 Arrows?
 
 1414
@@ -8043,7 +8043,7 @@ Everything's fine.
 The only thing I don't like about my current black hole one is that it shoots two at a time.
 
 2012
-02:11:16,730 --> 02:11:16,730
+02:11:16,580 --> 02:11:16,880
 Yeah.
 
 2013
@@ -8475,7 +8475,7 @@ There's something I needed to experiment with in the tower.
 And there's a little region here with something.
 
 2120
-02:17:47,830 --> 02:17:47,830
+02:17:47,680 --> 02:17:47,980
 Remember?
 
 2121
@@ -8895,7 +8895,7 @@ I just...
 I'm gonna make a hole.
 
 2225
-02:27:42,960 --> 02:27:42,960
+02:27:42,810 --> 02:27:43,110
 Come
 
 2226
@@ -9795,7 +9795,7 @@ I wonder how much I'll need if it is gold.
 I mean worst case, if it doesn't work, I'll just get rich.
 
 2450
-02:40:30,270 --> 02:40:30,270
+02:40:30,120 --> 02:40:30,420
 Yeah.
 
 2451
@@ -10215,7 +10215,7 @@ No, sir.
 Is that pheromone?
 
 2555
-02:46:14,210 --> 02:46:14,210
+02:46:14,060 --> 02:46:14,360
 Okay.
 
 2556
@@ -11095,7 +11095,7 @@ And I was not invited!
 I mean, I probably would have declined anyway, but you know, I have to get the invitation.
 
 2775
-02:58:24,930 --> 02:58:24,930
+02:58:24,780 --> 02:58:25,080
 Interesting.
 
 2776
@@ -12243,7 +12243,7 @@ Ah, dude.
 I wish I had Tinken with wands.
 
 3062
-03:15:42,600 --> 03:15:42,600
+03:15:42,450 --> 03:15:42,750
 Fuck.
 
 3063
@@ -13303,7 +13303,7 @@ Unless we of course find unlimited spells.
 Is that gold?
 
 3327
-03:33:03,260 --> 03:33:03,260
+03:33:03,110 --> 03:33:03,410
 Damn.
 
 3328
@@ -13743,7 +13743,7 @@ I'll take that.
 Random damage.
 
 3437
-03:40:37,870 --> 03:40:37,870
+03:40:37,720 --> 03:40:38,020
 No.
 
 3438
@@ -14447,7 +14447,7 @@ Secrets of undeath have been unlocked to you.
 Wait, hold on.
 
 3613
-03:52:55,760 --> 03:52:55,760
+03:52:55,610 --> 03:52:55,910
 What?
 
 3614
@@ -14823,7 +14823,7 @@ And gold, too.
 Actually, it's on because of the electricity.
 
 3707
-03:59:17,910 --> 03:59:17,910
+03:59:17,760 --> 03:59:18,060
 Look.
 
 3708
@@ -14987,7 +14987,7 @@ Uh, god, I hate that I'm so slippery.
 Can we please not stand here?
 
 3748
-04:02:53,250 --> 04:02:53,250
+04:02:53,100 --> 04:02:53,400
 Okay.
 
 3749
@@ -15095,7 +15095,7 @@ I mean, it's totally fine, I guess.
 Like, if I can machine gun this, the net is still healed, you know?
 
 3775
-04:04:53,720 --> 04:04:53,720
+04:04:53,570 --> 04:04:53,870
 Look.
 
 3776
@@ -16835,7 +16835,7 @@ Thank you, man.
 I'm gonna rate someone and let's, I'm gonna send a message.
 
 4210
-04:29:48,200 --> 04:29:48,200
+04:29:48,050 --> 04:29:48,350
 Okay.
 
 4211

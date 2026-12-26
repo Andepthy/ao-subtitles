@@ -1439,7 +1439,7 @@ So we currently have one blue, one red.
 Money.
 
 361
-00:26:18,320 --> 00:26:18,320
+00:26:18,170 --> 00:26:18,470
 Nice.
 
 362
@@ -1599,7 +1599,7 @@ Why is it showing me?
 Ah, fuck.
 
 401
-00:28:56,130 --> 00:28:56,130
+00:28:55,980 --> 00:28:56,280
 Okay.
 
 402
@@ -2143,7 +2143,7 @@ That was interesting.
 Now the flies are gone.
 
 537
-00:36:01,240 --> 00:36:01,240
+00:36:01,090 --> 00:36:01,390
 Oh,
 
 538
@@ -2987,7 +2987,7 @@ Oh no, this stuff.
 Go!
 
 748
-00:49:20,310 --> 00:49:20,310
+00:49:20,160 --> 00:49:20,460
 Wow.
 
 749
@@ -3171,7 +3171,7 @@ Don't take my demon chance.
 Don't take my demon chance!
 
 794
-00:52:01,020 --> 00:52:01,020
+00:52:00,870 --> 00:52:01,170
 No!
 
 795
@@ -3375,7 +3375,7 @@ Let's see what we got here.
 What the hell is that?
 
 845
-00:54:16,990 --> 00:54:16,990
+00:54:16,840 --> 00:54:17,140
 Equality.
 
 846
@@ -4483,7 +4483,7 @@ Let's wait.
 We can potentially do two re-rolls here, if we play it right.
 
 1122
-01:11:29,400 --> 01:11:29,400
+01:11:29,250 --> 01:11:29,550
 Ha!
 
 1123
@@ -7423,7 +7423,7 @@ It's not quite as good as homing tears, but it's like almost.
 That's good, you know?
 
 1857
-01:55:39,330 --> 01:55:39,330
+01:55:39,330 --> 01:55:39,480
 Oh,
 
 1858
@@ -7879,7 +7879,7 @@ It's too much of a longshot what I'm doing here.
 Let's try here.
 
 1971
-02:03:41,150 --> 02:03:41,150
+02:03:41,000 --> 02:03:41,300
 No.
 
 1972
@@ -7915,7 +7915,7 @@ No.
 Oh, this is... No!
 
 1980
-02:04:10,240 --> 02:04:10,240
+02:04:10,090 --> 02:04:10,390
 Boring.
 
 1981
@@ -8174,13 +8174,9 @@ No, it's not worth
 02:07:29,830 --> 02:07:51,630
 it.
 
-2045
-02:07:51,630 --> 02:07:51,630
-Come on, one more.
-
 2046
 02:07:51,630 --> 02:07:52,810
-Sure, that's fine.
+Come on, one more. Sure, that's fine.
 
 2047
 02:07:54,210 --> 02:07:58,090
@@ -8635,7 +8631,7 @@ Don't be greedy.
 Sci-fly.
 
 2160
-02:17:45,890 --> 02:17:45,890
+02:17:45,740 --> 02:17:46,040
 Nice.
 
 2161
@@ -8703,7 +8699,7 @@ Come on.
 Basement two.
 
 2177
-02:19:07,410 --> 02:19:07,410
+02:19:07,260 --> 02:19:07,560
 Reverse.
 
 2178
@@ -8735,7 +8731,7 @@ Not seeing any.
 Battery.
 
 2185
-02:19:44,100 --> 02:19:44,100
+02:19:43,950 --> 02:19:44,250
 I
 
 2186
@@ -8795,7 +8791,7 @@ This is... Now we go on caves one.
 No, basement one.
 
 2200
-02:21:39,760 --> 02:21:39,760
+02:21:39,610 --> 02:21:39,910
 Okay.
 
 2201
@@ -8803,7 +8799,7 @@ Okay.
 So I think this is... I can still use my hourglass here.
 
 2202
-02:21:48,960 --> 02:21:48,960
+02:21:48,810 --> 02:21:49,110
 Wow.
 
 2203
@@ -8927,7 +8923,7 @@ Okay, let's get out.
 I think it was over here-ish, no?
 
 2233
-02:24:59,650 --> 02:24:59,650
+02:24:59,500 --> 02:24:59,800
 Shit.
 
 2234
@@ -8963,7 +8959,7 @@ I should have let him pick up the key.
 That was bad.
 
 2242
-02:25:45,470 --> 02:25:45,470
+02:25:45,320 --> 02:25:45,620
 Yeah.
 
 2243
@@ -9535,7 +9531,7 @@ Flap them wings, bitch!
 Oh my god.
 
 2385
-02:34:34,310 --> 02:34:34,310
+02:34:34,160 --> 02:34:34,460
 Up.
 
 2386
@@ -9763,7 +9759,7 @@ I forgot what character I was playing.
 Oh yeah, I was playing Eden.
 
 2442
-02:39:15,500 --> 02:39:15,500
+02:39:15,350 --> 02:39:15,650
 Yeah.
 
 2443
@@ -9823,7 +9819,7 @@ Yeah, maybe don't imagine that, you're right.
 Mostly pissing, actually.
 
 2457
-02:40:18,830 --> 02:40:18,830
+02:40:18,680 --> 02:40:18,980
 Okay.
 
 2458
@@ -10155,7 +10151,7 @@ How would I do that?
 Sounds like some kind of move.
 
 2540
-02:44:45,350 --> 02:44:45,350
+02:44:45,200 --> 02:44:45,500
 Lilith.
 
 2541
@@ -10527,7 +10523,7 @@ It's Damn from GoldenEye.
 It's actually the first level in GoldenEye.
 
 2633
-02:49:38,110 --> 02:49:38,110
+02:49:37,960 --> 02:49:38,260
 Damn.
 
 2634

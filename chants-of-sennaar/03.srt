@@ -159,7 +159,7 @@ What did you say here?
 Yeah, you follow me.
 
 41
-00:02:24,730 --> 00:02:24,730
+00:02:24,580 --> 00:02:24,880
 Good.
 
 42
@@ -387,7 +387,7 @@ That makes sense.
 Go slash pass.
 
 98
-00:05:40,640 --> 00:05:40,640
+00:05:40,490 --> 00:05:40,790
 OK.
 
 99
@@ -407,7 +407,7 @@ Find.
 Yeah, good.
 
 103
-00:05:48,580 --> 00:05:48,580
+00:05:48,430 --> 00:05:48,730
 Wonderful.
 
 104
@@ -439,7 +439,7 @@ Got it.
 Seek slash want.
 
 111
-00:06:04,800 --> 00:06:04,800
+00:06:04,650 --> 00:06:04,950
 Interesting.
 
 112
@@ -767,7 +767,7 @@ And then from here, I want to quickly speak to this guy.
 So now that I have all this knowledge, you're gonna say the preacher...
 
 193
-00:11:42,900 --> 00:11:42,900
+00:11:42,750 --> 00:11:43,050
 Hmm.
 
 194
@@ -927,7 +927,7 @@ Get this guy out of the way.
 Ah, but then I can't put the other guy back.
 
 233
-00:14:16,850 --> 00:14:16,850
+00:14:16,700 --> 00:14:17,000
 Damn.
 
 234
@@ -1147,7 +1147,7 @@ Now we know who to give the coin to.
 Musical instruments.
 
 288
-00:17:37,280 --> 00:17:37,280
+00:17:37,130 --> 00:17:37,430
 Yo!
 
 289
@@ -1499,7 +1499,7 @@ You love... you like...
 um...
 
 376
-00:21:57,500 --> 00:21:57,500
+00:21:57,500 --> 00:21:57,650
 melodies?
 
 377
@@ -1599,7 +1599,7 @@ I like you too.
 You, human, temple city?
 
 401
-00:23:23,080 --> 00:23:23,080
+00:23:22,930 --> 00:23:23,230
 What?
 
 402
@@ -1803,7 +1803,7 @@ Yeah, yeah.
 How is that not a small one?
 
 452
-00:26:29,260 --> 00:26:29,260
+00:26:29,110 --> 00:26:29,410
 Hmm.
 
 453
@@ -1987,7 +1987,7 @@ This is like a... something with look or see.
 This looks like a lens.
 
 498
-00:29:02,900 --> 00:29:02,900
+00:29:02,750 --> 00:29:03,050
 Telescope?
 
 499
@@ -2121,10 +2121,6 @@ Potion.
 531
 00:31:10,460 --> 00:31:11,440
 Where's my potion?
-
-532
-00:31:12,440 --> 00:31:12,440
-Potion.
 
 533
 00:31:13,900 --> 00:31:14,300
@@ -2771,7 +2767,7 @@ I mean, we only have a couple left here, it seems.
 Oh, I get it.
 
 694
-00:42:24,750 --> 00:42:24,750
+00:42:24,600 --> 00:42:24,900
 Selling.
 
 695
@@ -2887,7 +2883,7 @@ Escape!
 Hmm.
 
 723
-00:44:34,580 --> 00:44:34,580
+00:44:34,430 --> 00:44:34,730
 Uh,
 
 724
@@ -2895,7 +2891,7 @@ Uh,
 let's just get caught here.
 
 725
-00:44:41,850 --> 00:44:41,850
+00:44:41,700 --> 00:44:42,000
 Hello!
 
 726
@@ -2927,7 +2923,7 @@ I want to see this conversation again down here.
 And you said... Oh, you found me.
 
 733
-00:45:02,580 --> 00:45:02,580
+00:45:02,430 --> 00:45:02,730
 Right.
 
 734
@@ -3851,7 +3847,7 @@ I work.
 I want plants...
 
 964
-01:00:42,010 --> 01:00:42,010
+01:00:41,860 --> 01:00:42,160
 dead.
 
 965

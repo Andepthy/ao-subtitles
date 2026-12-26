@@ -107,7 +107,7 @@ Nice.
 We gotta find a key.
 
 28
-00:09:30,300 --> 00:09:30,300
+00:09:30,150 --> 00:09:30,450
 Evil.
 
 29
@@ -263,7 +263,7 @@ Oh, even fire.
 I see.
 
 67
-00:11:12,490 --> 00:11:12,490
+00:11:12,340 --> 00:11:12,640
 Nice.
 
 68
@@ -311,7 +311,7 @@ Get him out of the equation.
 There we go.
 
 79
-00:11:37,330 --> 00:11:37,330
+00:11:37,180 --> 00:11:37,480
 Wonderful.
 
 80
@@ -451,7 +451,7 @@ Chance to fire exact... Yeah, we don't use tears, so it's useless for me.
 I could go in there, but since I accidentally used my full, I shouldn't go in there.
 
 114
-00:13:40,240 --> 00:13:40,240
+00:13:40,090 --> 00:13:40,390
 Damn.
 
 115
@@ -3467,7 +3467,7 @@ I'll use one bomb.
 Nice healing.
 
 868
-00:54:09,160 --> 00:54:09,160
+00:54:09,010 --> 00:54:09,310
 Huge.
 
 869
@@ -3843,7 +3843,7 @@ Okay, we got a bar of soap.
 The poop.
 
 962
-00:59:02,370 --> 00:59:02,370
+00:59:02,220 --> 00:59:02,520
 Okay.
 
 963
@@ -6627,7 +6627,7 @@ Not that we need it.
 Retrovision spawns a Blackheart.
 
 1658
-01:37:47,940 --> 01:37:47,940
+01:37:47,790 --> 01:37:48,090
 Nice.
 
 1659
@@ -6911,7 +6911,7 @@ Spawns a slippery...
 ...splippery...
 
 1729
-01:41:04,960 --> 01:41:04,960
+01:41:04,960 --> 01:41:05,110
 creep.
 
 1730
@@ -6983,7 +6983,7 @@ That I could use to my advantage.
 Terrible.
 
 1747
-01:42:05,840 --> 01:42:05,840
+01:42:05,690 --> 01:42:05,990
 Locked?
 
 1748
@@ -8111,7 +8111,7 @@ Let's go here.
 Okay, actually...
 
 2029
-01:59:45,030 --> 01:59:45,030
+01:59:45,030 --> 01:59:45,180
 watch.
 
 2030
@@ -11615,7 +11615,7 @@ This one did what exactly?
 Feels instant damage...
 
 2905
-02:50:42,300 --> 02:50:42,300
+02:50:42,300 --> 02:50:42,450
 okay.
 
 2906
@@ -11767,7 +11767,7 @@ Uh, what's this?
 The fool?
 
 2943
-02:52:31,510 --> 02:52:31,510
+02:52:31,360 --> 02:52:31,660
 Okay.
 
 2944
@@ -17159,7 +17159,7 @@ Now I'm using PureRef.
 How much do I think I've seen?
 
 4291
-04:18:27,730 --> 04:18:27,730
+04:18:27,580 --> 04:18:27,880
 Oh!
 
 4292

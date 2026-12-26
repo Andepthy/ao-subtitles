@@ -387,7 +387,7 @@ It was actually called channel related channel on Discord.
 Something there.
 
 98
-00:19:04,020 --> 00:19:04,020
+00:19:03,870 --> 00:19:04,170
 Yeah.
 
 99
@@ -427,7 +427,7 @@ Let me see if my thing is working.
 It's working.
 
 108
-00:19:33,800 --> 00:19:33,800
+00:19:33,650 --> 00:19:33,950
 Fantastic.
 
 109
@@ -675,7 +675,7 @@ Careful.
 Hmm.
 
 170
-00:22:43,480 --> 00:22:43,480
+00:22:43,330 --> 00:22:43,630
 Explosion.
 
 171
@@ -983,7 +983,7 @@ Look how safe I'm playing.
 I'll take that.
 
 247
-00:27:28,120 --> 00:27:28,120
+00:27:27,970 --> 00:27:28,270
 Thanks.
 
 248
@@ -1475,7 +1475,7 @@ This is energy sphere.
 It's not energy orb.
 
 370
-00:34:12,810 --> 00:34:12,810
+00:34:12,660 --> 00:34:12,960
 Right.
 
 371
@@ -2171,7 +2171,7 @@ Yeah.
 And then also perks I took.
 
 544
-00:42:38,340 --> 00:42:38,340
+00:42:38,190 --> 00:42:38,490
 Good.
 
 545
@@ -4979,7 +4979,7 @@ And that is more damage, I think.
 I broke the statue.
 
 1246
-01:22:55,940 --> 01:22:55,940
+01:22:55,790 --> 01:22:56,090
 Great.
 
 1247
@@ -5579,7 +5579,7 @@ That's a digging wand, but I don't like that there's a timer on it.
 That is so expensive.
 
 1396
-01:32:58,670 --> 01:32:58,670
+01:32:58,520 --> 01:32:58,820
 50.
 
 1397
@@ -10999,7 +10999,7 @@ Is that what I had before?
 I don't remember.
 
 2751
-02:55:30,760 --> 02:55:30,760
+02:55:30,610 --> 02:55:30,910
 Fuck.
 
 2752
@@ -12663,7 +12663,7 @@ Wait, what did I replace?
 That one, right?
 
 3167
-03:20:22,250 --> 03:20:22,250
+03:20:22,100 --> 03:20:22,400
 Yeah.
 
 3168
@@ -13087,7 +13087,7 @@ This one right here is kind of nuts.
 I do actually need this.
 
 3273
-03:25:49,320 --> 03:25:49,320
+03:25:49,170 --> 03:25:49,470
 I
 
 3274

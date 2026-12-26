@@ -2814,10 +2814,6 @@ Hold up, hold up, hold up.
 00:51:39,970 --> 00:51:40,690
 Hold up,
 
-705
-00:51:48,240 --> 00:51:48,240
-hold up.
-
 706
 00:51:48,680 --> 00:51:50,960
 It depends on the surface it's on!

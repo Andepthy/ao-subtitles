@@ -11,7 +11,7 @@ How you doing, huh?
 Love the potatoes.
 
 4
-00:24:16,560 --> 00:24:16,560
+00:24:16,410 --> 00:24:16,710
 Saturn.
 
 5
@@ -267,7 +267,7 @@ You're gone.
 Just like that.
 
 68
-00:26:55,680 --> 00:26:55,680
+00:26:55,530 --> 00:26:55,830
 Magic.
 
 69
@@ -1195,7 +1195,7 @@ That's also something I want to do.
 Miscellaneous Box, can you please open?
 
 300
-00:38:24,700 --> 00:38:24,700
+00:38:24,550 --> 00:38:24,850
 Nice.
 
 301
@@ -1687,7 +1687,7 @@ Let's go to the MLOD.
 One of them pop.
 
 423
-00:44:25,830 --> 00:44:25,830
+00:44:25,680 --> 00:44:25,980
 Oh,
 
 424
@@ -2183,7 +2183,7 @@ Fashion statement.
 Equip armor or vanity clothing in all three social slots.
 
 547
-00:50:46,470 --> 00:50:46,470
+00:50:46,320 --> 00:50:46,620
 Cool.
 
 548
@@ -2887,7 +2887,7 @@ The bee nades.
 There's bees everywhere.
 
 723
-00:58:55,500 --> 00:58:55,500
+00:58:55,350 --> 00:58:55,650
 Peace!
 
 724
@@ -3115,7 +3115,7 @@ That's fine.
 I'm gonna go back anyway.
 
 780
-01:01:41,190 --> 01:01:41,190
+01:01:41,040 --> 01:01:41,340
 Whatever.
 
 781
@@ -3511,7 +3511,7 @@ Hold on, let's do the trick again.
 Do that and then... OK, so I don't have any more here.
 
 879
-01:06:58,350 --> 01:06:58,350
+01:06:58,200 --> 01:06:58,500
 Perfect.
 
 880
@@ -3583,7 +3583,7 @@ Yo!
 There.
 
 897
-01:07:46,010 --> 01:07:46,010
+01:07:45,860 --> 01:07:46,160
 Beautiful.
 
 898
@@ -3807,7 +3807,7 @@ It is what it is.
 Did I bring my fishing rod at all?
 
 953
-01:10:25,510 --> 01:10:25,510
+01:10:25,360 --> 01:10:25,660
 Fuck!
 
 954
@@ -3923,7 +3923,7 @@ Gah!
 Wait, what did it say again?
 
 982
-01:11:44,330 --> 01:11:44,330
+01:11:44,180 --> 01:11:44,480
 Wait.
 
 983
@@ -3955,7 +3955,7 @@ And it's whenever you strike a foe.
 Okay.
 
 990
-01:12:01,130 --> 01:12:01,130
+01:12:00,980 --> 01:12:01,280
 Interesting.
 
 991
@@ -3983,7 +3983,7 @@ To glory and success.
 Come here!
 
 997
-01:12:13,170 --> 01:12:13,170
+01:12:13,020 --> 01:12:13,320
 Hey!
 
 998
@@ -4147,7 +4147,7 @@ I need to find a key or some kind of object that fits in that hole that I can th
 Okay, so I can't get in there yet.
 
 1038
-01:14:04,400 --> 01:14:04,400
+01:14:04,250 --> 01:14:04,550
 Fuck!
 
 1039
@@ -4539,7 +4539,7 @@ Make two of them.
 Thank you.
 
 1136
-01:18:32,890 --> 01:18:32,890
+01:18:32,740 --> 01:18:33,040
 Next.
 
 1137
@@ -4547,7 +4547,7 @@ Next.
 Show me what else I can do with this bottle of water.
 
 1138
-01:18:39,040 --> 01:18:39,040
+01:18:38,890 --> 01:18:39,190
 Secrets.
 
 1139
@@ -4603,7 +4603,7 @@ Let's actually go fill up empty bottles here.
 Where's my empty bottles?
 
 1152
-01:19:15,690 --> 01:19:15,690
+01:19:15,540 --> 01:19:15,840
 Mission.
 
 1153
@@ -4639,11 +4639,11 @@ I probably did.
 Fuck.
 
 1161
-01:19:35,540 --> 01:19:35,540
+01:19:35,390 --> 01:19:35,690
 Well.
 
 1162
-01:19:38,100 --> 01:19:38,100
+01:19:37,950 --> 01:19:38,250
 Glass.
 
 1163
@@ -4655,7 +4655,7 @@ Remind me how to make those again.
 Empty bottles.
 
 1165
-01:19:42,260 --> 01:19:42,260
+01:19:42,110 --> 01:19:42,410
 Bradley.
 
 1166
@@ -4667,7 +4667,7 @@ Glass.
 Oh, there.
 
 1168
-01:19:46,920 --> 01:19:46,920
+01:19:46,770 --> 01:19:47,070
 Bottle.
 
 1169
@@ -4675,7 +4675,7 @@ Bottle.
 Furnace.
 
 1170
-01:19:48,960 --> 01:19:48,960
+01:19:48,810 --> 01:19:48,960
 Right.
 
 1171
@@ -4987,7 +4987,7 @@ No, it's not.
 There it is.
 
 1248
-01:23:18,010 --> 01:23:18,010
+01:23:17,860 --> 01:23:18,160
 Nice.
 
 1249
@@ -5255,7 +5255,7 @@ By the way, speaking of summons here, can I do both?
 No, it replaces.
 
 1315
-01:26:50,470 --> 01:26:50,470
+01:26:50,320 --> 01:26:50,620
 Fuck!
 
 1316
@@ -5323,7 +5323,7 @@ Man, these things are numerous.
 Gingerbeard!
 
 1332
-01:27:41,530 --> 01:27:41,530
+01:27:41,380 --> 01:27:41,680
 Huh?
 
 1333
@@ -5735,7 +5735,7 @@ Wow, I took a shit ton of damage there.
 You don't want to be in melee when he does that attack.
 
 1435
-01:34:30,700 --> 01:34:30,700
+01:34:30,550 --> 01:34:30,850
 Wow.
 
 1436
@@ -6803,7 +6803,7 @@ Deer tops has awoken.
 The fuck is a deer top?
 
 1702
-01:47:13,320 --> 01:47:13,320
+01:47:13,170 --> 01:47:13,470
 Sir?
 
 1703
@@ -6859,7 +6859,7 @@ Am I doing any damage here?
 It seems like I'm not doing very much.
 
 1716
-01:47:58,190 --> 01:47:58,190
+01:47:58,040 --> 01:47:58,340
 Oh!
 
 1717
@@ -7039,7 +7039,7 @@ Oh, that was sick.
 Come on, get out of there.
 
 1761
-01:50:15,490 --> 01:50:15,490
+01:50:15,340 --> 01:50:15,640
 Dodge.
 
 1762
@@ -7695,7 +7695,7 @@ Slap.
 I don't know, I don't know.
 
 1925
-01:58:12,350 --> 01:58:12,350
+01:58:12,200 --> 01:58:12,500
 Probably.
 
 1926
@@ -8967,7 +8967,7 @@ I think it was from the underworld, but I'm honestly not sure.
 Yeah, it's definitely faster on these things.
 
 2243
-02:14:23,250 --> 02:14:23,250
+02:14:23,100 --> 02:14:23,400
 Jesus.
 
 2244
@@ -10727,7 +10727,7 @@ Ah!
 I could...
 
 2683
-02:37:31,960 --> 02:37:31,960
+02:37:31,960 --> 02:37:32,110
 nah.
 
 2684
@@ -12063,7 +12063,7 @@ Terraria is honestly a weird game if you think about it.
 It's so...
 
 3017
-02:55:42,640 --> 02:55:42,640
+02:55:42,640 --> 02:55:42,790
 unique.
 
 3018

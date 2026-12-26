@@ -467,7 +467,7 @@ I can I can maybe cook something up like that.
 Yeah, and the rest.
 
 118
-00:21:07,640 --> 00:21:07,640
+00:21:07,490 --> 00:21:07,790
 Exactly.
 
 119
@@ -599,7 +599,7 @@ Ah, OK, yeah, yeah.
 Oh, yeah, I see that actually on the preview.
 
 151
-00:22:56,810 --> 00:22:56,810
+00:22:56,660 --> 00:22:56,960
 OK.
 
 152
@@ -1555,7 +1555,7 @@ I wonder why that worm went.
 It went like for a little joyride here and then out again.
 
 390
-00:36:57,140 --> 00:36:57,140
+00:36:56,990 --> 00:36:57,290
 Look.
 
 391
@@ -4395,7 +4395,7 @@ That's just so much better.
 Don't put it there.
 
 1100
-01:16:16,540 --> 01:16:16,540
+01:16:16,390 --> 01:16:16,690
 Shit.
 
 1101
@@ -4723,7 +4723,7 @@ I forgot about the sawblades.
 Yeah, let's...
 
 1182
-01:21:43,420 --> 01:21:43,420
+01:21:43,420 --> 01:21:43,570
 no.
 
 1183
@@ -7699,7 +7699,7 @@ I do wonder what is the difference between unstable teleportation and teleportat
 I don't think I've actually thought about that...
 
 1926
-02:01:08,380 --> 02:01:08,380
+02:01:08,380 --> 02:01:08,530
 ever.
 
 1927
@@ -8154,10 +8154,6 @@ Did we actually do it?
 02:08:52,910 --> 02:08:53,530
 Oh, where is the steam?
 
-2040
-02:08:54,390 --> 02:08:54,390
-Steam.
-
 2041
 02:08:54,830 --> 02:08:54,970
 Right.
@@ -8183,7 +8179,7 @@ Can I get rid of the steam with...
 Yo, is that lighting up the area?
 
 2047
-02:09:17,650 --> 02:09:17,650
+02:09:17,500 --> 02:09:17,800
 Oh!
 
 2048
@@ -8779,7 +8775,7 @@ I don't think I've seen this before.
 What the... almost looked like...
 
 2196
-02:17:52,620 --> 02:17:52,620
+02:17:52,620 --> 02:17:52,770
 temple.
 
 2197
@@ -9539,7 +9535,7 @@ This is kind of a disaster right now.
 Oh, wait, I have this.
 
 2386
-02:29:29,820 --> 02:29:29,820
+02:29:29,670 --> 02:29:29,970
 Oh!
 
 2387
@@ -10939,7 +10935,7 @@ That means healing!
 Mana...
 
 2736
-02:51:05,600 --> 02:51:05,600
+02:51:05,600 --> 02:51:05,750
 Hey!
 
 2737
@@ -11427,7 +11423,7 @@ Also, for some reason, I am leaking today.
 I gotta take a piss again.
 
 2858
-02:56:58,060 --> 02:56:58,060
+02:56:57,910 --> 02:56:58,210
 All
 
 2859
@@ -12051,7 +12047,7 @@ What?
 Oh no, I have oil in there.
 
 3014
-03:08:14,280 --> 03:08:14,280
+03:08:14,130 --> 03:08:14,430
 Okay.
 
 3015
@@ -12419,7 +12415,7 @@ Home bringer, burning trail...
 What is that one?
 
 3106
-03:14:06,520 --> 03:14:06,520
+03:14:06,370 --> 03:14:06,670
 Vertical?
 
 3107
@@ -15891,7 +15887,7 @@ Three, six, nine.
 Plus...
 
 3974
-04:04:55,050 --> 04:04:55,050
+04:04:55,050 --> 04:04:55,200
 thirty.
 
 3975
@@ -19859,7 +19855,7 @@ Let's do it here.
 All right, that heals.
 
 4966
-05:00:24,440 --> 05:00:24,440
+05:00:24,290 --> 05:00:24,590
 Nice.
 
 4967
@@ -21435,7 +21431,7 @@ Honestly, when my black holes have run out, I may just replace the wand.
 I know I can spell refresh it, but...
 
 5360
-05:23:15,210 --> 05:23:15,210
+05:23:15,210 --> 05:23:15,360
 eh.
 
 5361
@@ -22687,7 +22683,7 @@ Shit.
 All right, I guess I gotta scrounge up some food...
 
 5673
-05:38:01,690 --> 05:38:01,690
+05:38:01,690 --> 05:38:01,840
 somewhere.
 
 5674
@@ -22919,7 +22915,7 @@ I can check steam.
 Six...
 
 5731
-05:40:25,510 --> 05:40:25,510
+05:40:25,510 --> 05:40:25,660
 69!
 
 5732
@@ -23299,7 +23295,7 @@ Did we get a new episode of Prey today?
 Oh yes, you do.
 
 5826
-05:44:46,790 --> 05:44:46,790
+05:44:46,640 --> 05:44:46,940
 Definitely.
 
 5827
@@ -23883,7 +23879,7 @@ Have you watched the ritual?
 Hold on.
 
 5972
-05:51:43,890 --> 05:51:43,890
+05:51:43,740 --> 05:51:44,040
 Maybe.
 
 5973
@@ -24111,7 +24107,7 @@ Revenge of the Titans, I think, or something.
 Attack on Titan, thank you.
 
 6029
-05:55:08,730 --> 05:55:08,730
+05:55:08,580 --> 05:55:08,880
 Yes.
 
 6030
@@ -24479,7 +24475,7 @@ Let's try and rate the...
 What was his name?
 
 6121
-06:00:13,890 --> 06:00:13,890
+06:00:13,740 --> 06:00:14,040
 Fury.
 
 6122

@@ -447,7 +447,7 @@ Right?
 Music?
 
 113
-00:08:39,070 --> 00:08:39,070
+00:08:38,920 --> 00:08:39,220
 No?
 
 114
@@ -815,7 +815,7 @@ So that one doesn't really count.
 So it's pointing to this specifically.
 
 205
-00:14:57,630 --> 00:14:57,630
+00:14:57,480 --> 00:14:57,780
 Sound.
 
 206
@@ -1019,7 +1019,7 @@ Jesus.
 The instrument creates the music.
 
 256
-00:17:51,140 --> 00:17:51,140
+00:17:50,990 --> 00:17:51,290
 Exactly.
 
 257
@@ -1075,7 +1075,7 @@ Warriors don't pass.
 And this is a dot, I guess.
 
 270
-00:18:38,530 --> 00:18:38,530
+00:18:38,380 --> 00:18:38,680
 Okay.
 
 271
@@ -1227,7 +1227,7 @@ Except this middle one, which now means warrior, instead of chosen one.
 That's neat.
 
 308
-00:20:43,580 --> 00:20:43,580
+00:20:43,430 --> 00:20:43,730
 Okay.
 
 309
@@ -1243,7 +1243,7 @@ Those two lines?
 I guess it is not.
 
 312
-00:20:58,140 --> 00:20:58,140
+00:20:57,990 --> 00:20:58,290
 Pass.
 
 313
@@ -1411,7 +1411,7 @@ Because I could see both of these being the thing.
 Let's try that.
 
 354
-00:23:01,780 --> 00:23:01,780
+00:23:01,630 --> 00:23:01,930
 No.
 
 355
@@ -1579,7 +1579,7 @@ Oh, wait, wait, wait.
 What am I doing?
 
 396
-00:25:51,360 --> 00:25:51,360
+00:25:51,210 --> 00:25:51,510
 Warrior.
 
 397
@@ -1647,7 +1647,7 @@ Do do.
 They read it backwards.
 
 413
-00:26:30,040 --> 00:26:30,040
+00:26:29,890 --> 00:26:30,190
 Incredible.
 
 414
@@ -3011,7 +3011,7 @@ Greetings, ma'am.
 Okay, you're saying a lot of stuff.
 
 754
-00:47:00,030 --> 00:47:00,030
+00:46:59,880 --> 00:47:00,180
 Question.
 
 755
@@ -3031,7 +3031,7 @@ How does that make sense?
 Oh, actually, are humans...
 
 759
-00:47:16,570 --> 00:47:16,570
+00:47:16,570 --> 00:47:16,720
 bad?
 
 760
@@ -3287,7 +3287,7 @@ Let's just write expression with 1S.
 Let's remove that actually.
 
 823
-00:50:59,250 --> 00:50:59,250
+00:50:59,100 --> 00:50:59,400
 Mask.
 
 824
@@ -3343,7 +3343,7 @@ An ant?
 Either that or a...
 
 837
-00:51:35,110 --> 00:51:35,110
+00:51:35,110 --> 00:51:35,260
 balloon.
 
 838
@@ -3359,7 +3359,7 @@ Okay, so now that I think that means...
 um...
 
 841
-00:51:46,460 --> 00:51:46,460
+00:51:46,460 --> 00:51:46,610
 mirror.
 
 842
@@ -3819,7 +3819,7 @@ Come on.
 Pour it in my mouth.
 
 956
-00:58:55,760 --> 00:58:55,760
+00:58:55,610 --> 00:58:55,910
 Okay.
 
 957

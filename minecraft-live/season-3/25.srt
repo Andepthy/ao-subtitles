@@ -2195,7 +2195,7 @@ I think I need to attach something first, so let's say I do that, right?
 Uh, maybe I need to have no...
 
 550
-00:39:28,440 --> 00:39:28,440
+00:39:28,440 --> 00:39:28,590
 nothing?
 
 551

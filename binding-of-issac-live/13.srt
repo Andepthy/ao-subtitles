@@ -319,7 +319,7 @@ Okay, that's no problem.
 Killing fast.
 
 81
-00:09:43,610 --> 00:09:43,610
+00:09:43,460 --> 00:09:43,760
 Good.
 
 82
@@ -455,7 +455,7 @@ Damon's tail or demon.
 All heart drops become black hearts.
 
 115
-00:11:41,870 --> 00:11:41,870
+00:11:41,720 --> 00:11:42,020
 Ha!
 
 116
@@ -555,7 +555,7 @@ There's a tinted rock!
 I'm gonna put it here in case we find a secret as well.
 
 140
-00:13:13,640 --> 00:13:13,640
+00:13:13,490 --> 00:13:13,790
 Watch.
 
 141
@@ -739,11 +739,11 @@ on.
 Get some damage in.
 
 186
-00:15:23,930 --> 00:15:23,930
+00:15:23,780 --> 00:15:24,080
 Better.
 
 187
-00:15:33,580 --> 00:15:33,580
+00:15:33,430 --> 00:15:33,730
 Nice!
 
 188
@@ -1047,7 +1047,7 @@ There's too many jump over enemies.
 It's confirmed.
 
 263
-00:19:11,700 --> 00:19:11,700
+00:19:11,550 --> 00:19:11,850
 Nice.
 
 264
@@ -1543,7 +1543,7 @@ Yeah, now this one we can move, right?
 Yeah, I'm gonna move it up here.
 
 387
-00:26:48,150 --> 00:26:48,150
+00:26:48,000 --> 00:26:48,300
 Ish.
 
 388
@@ -1651,7 +1651,7 @@ Oh, I thought they were gonna run into the fire.
 Boink!
 
 414
-00:28:28,880 --> 00:28:28,880
+00:28:28,730 --> 00:28:29,030
 Haha!
 
 415
@@ -2387,7 +2387,7 @@ Too many actives.
 Oi, oi, oi.
 
 598
-00:38:46,790 --> 00:38:46,790
+00:38:46,640 --> 00:38:46,940
 Come
 
 599
@@ -2443,7 +2443,7 @@ That's the question.
 Yes, I can.
 
 612
-00:39:42,730 --> 00:39:42,730
+00:39:42,580 --> 00:39:42,880
 Nice.
 
 613
@@ -5599,7 +5599,7 @@ Lose them anyway.
 To something.
 
 1401
-01:35:21,920 --> 01:35:21,920
+01:35:21,770 --> 01:35:22,070
 Come
 
 1402
@@ -7319,7 +7319,7 @@ Now this guy, he's on a timer.
 He's going to come out anytime now.
 
 1831
-02:05:26,730 --> 02:05:26,730
+02:05:26,580 --> 02:05:26,880
 Okay,
 
 1832
@@ -7939,7 +7939,7 @@ Was that the last?
 That was the last.
 
 1986
-02:16:46,640 --> 02:16:46,640
+02:16:46,490 --> 02:16:46,790
 Okay.
 
 1987
@@ -8227,7 +8227,7 @@ Go, go, go!
 The boss has to be here.
 
 2058
-02:22:05,600 --> 02:22:05,600
+02:22:05,450 --> 02:22:05,750
 Yep.
 
 2059
@@ -8395,11 +8395,11 @@ We're husking!
 Keep freezing the enemies.
 
 2100
-02:24:54,870 --> 02:24:54,870
+02:24:54,720 --> 02:24:55,020
 Yes!
 
 2101
-02:24:55,730 --> 02:24:55,730
+02:24:55,580 --> 02:24:55,880
 Massive.
 
 2102
@@ -11799,7 +11799,7 @@ I think I also had a strength card somewhere, maybe down here.
 Honestly, I don't think it's gonna matter right now.
 
 2951
-03:20:42,140 --> 03:20:42,140
+03:20:41,990 --> 03:20:42,290
 All
 
 2952

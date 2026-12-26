@@ -1175,7 +1175,7 @@ That's just, that's rusted steel.
 Can't get through that.
 
 295
-00:29:16,200 --> 00:29:16,200
+00:29:16,050 --> 00:29:16,350
 Hmm.
 
 296
@@ -1263,7 +1263,7 @@ Looks like one of those enemies, but like inactive.
 Nice, I made it.
 
 317
-00:30:13,860 --> 00:30:13,860
+00:30:13,710 --> 00:30:14,010
 Yo!
 
 318
@@ -1451,7 +1451,7 @@ I keep wanting to press E to open my inventory.
 If I now save this here, I can actually... Let's throw out of these.
 
 364
-00:33:08,060 --> 00:33:08,060
+00:33:07,910 --> 00:33:08,060
 Ah!
 
 365
@@ -2007,7 +2007,7 @@ Dun, dun.
 What is this?
 
 503
-00:39:18,250 --> 00:39:18,250
+00:39:18,100 --> 00:39:18,400
 Gamble?
 
 504
@@ -2219,7 +2219,7 @@ Was it the art?
 I didn't pay attention when I entered.
 
 556
-00:42:09,920 --> 00:42:09,920
+00:42:09,770 --> 00:42:10,070
 Hey!
 
 557
@@ -2751,7 +2751,7 @@ What did I get?
 A bunch of money, I think?
 
 689
-00:49:32,200 --> 00:49:32,200
+00:49:32,050 --> 00:49:32,350
 Sick.
 
 690
@@ -3307,7 +3307,7 @@ The fucked up thing is that the rocks actually follow the ghosts, but they can't
 So they just sort of orbit around them.
 
 828
-00:57:46,980 --> 00:57:46,980
+00:57:46,830 --> 00:57:47,130
 Yo.
 
 829
@@ -3523,7 +3523,7 @@ Why am I so... Oh, okay.
 What do we have here?
 
 882
-01:01:04,630 --> 01:01:04,630
+01:01:04,480 --> 01:01:04,780
 Well,
 
 883
@@ -3635,7 +3635,7 @@ I haven't been here.
 What's that?
 
 910
-01:02:42,960 --> 01:02:42,960
+01:02:42,810 --> 01:02:43,110
 Slime.
 
 911
@@ -4451,7 +4451,7 @@ What can we put it on?
 What if we put it on... No, this is a projectile in itself, right?
 
 1114
-01:12:47,380 --> 01:12:47,380
+01:12:47,230 --> 01:12:47,530
 Watch.
 
 1115
@@ -4491,7 +4491,7 @@ It does not heal me.
 Fuck me.
 
 1124
-01:13:19,530 --> 01:13:19,530
+01:13:19,380 --> 01:13:19,680
 Okay.
 
 1125
@@ -4575,7 +4575,7 @@ Let me see if this is still working as expected.
 It is.
 
 1145
-01:14:15,020 --> 01:14:15,020
+01:14:14,870 --> 01:14:15,170
 Okay.
 
 1146
@@ -4711,7 +4711,7 @@ But it is what it is.
 That is that.
 
 1179
-01:15:40,780 --> 01:15:40,780
+01:15:40,630 --> 01:15:40,930
 Okay.
 
 1180
@@ -6559,7 +6559,7 @@ Oh my God.
 This thing is wild.
 
 1641
-01:38:00,130 --> 01:38:00,130
+01:37:59,980 --> 01:38:00,280
 Wow.
 
 1642
@@ -6739,7 +6739,7 @@ Another rock.
 No.
 
 1686
-01:39:50,970 --> 01:39:50,970
+01:39:50,820 --> 01:39:51,120
 Arrow.
 
 1687
@@ -6823,7 +6823,7 @@ I'm scared of it.
 Go that way.
 
 1707
-01:40:41,210 --> 01:40:41,210
+01:40:41,210 --> 01:40:41,360
 Okay.
 
 1708
@@ -6967,7 +6967,7 @@ Very good.
 Wait, what's going on here?
 
 1743
-01:42:50,180 --> 01:42:50,180
+01:42:50,030 --> 01:42:50,330
 Enemies?
 
 1744
@@ -7223,7 +7223,7 @@ What I've got.
 Um, can I get through there?
 
 1807
-01:46:09,300 --> 01:46:09,300
+01:46:09,150 --> 01:46:09,450
 Probably.
 
 1808
@@ -7719,7 +7719,7 @@ Good, good.
 This is a great way of digging.
 
 1931
-01:53:54,590 --> 01:53:54,590
+01:53:54,440 --> 01:53:54,740
 Hello.
 
 1932
@@ -11211,7 +11211,7 @@ Hmm.
 What if I...
 
 2804
-02:46:39,040 --> 02:46:39,040
+02:46:39,040 --> 02:46:39,190
 Dude.
 
 2805
@@ -12399,7 +12399,7 @@ In fact, I'm doing really well so far.
 It's actually wild.
 
 3101
-03:01:33,170 --> 03:01:33,170
+03:01:33,020 --> 03:01:33,320
 Why
 
 3102

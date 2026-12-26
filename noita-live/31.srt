@@ -239,7 +239,7 @@ You gotta value your health first.
 Unless you're actually fine to keep going.
 
 61
-00:16:57,220 --> 00:16:57,220
+00:16:57,070 --> 00:16:57,370
 Hmm.
 
 62
@@ -415,7 +415,7 @@ I gotta try some new things.
 I'm gonna keep it on here for now because there's definitely something going on.
 
 105
-00:18:52,880 --> 00:18:52,880
+00:18:52,730 --> 00:18:53,030
 Right?
 
 106
@@ -603,7 +603,7 @@ Oh, that's metal.
 Shit.
 
 152
-00:21:34,360 --> 00:21:34,360
+00:21:34,210 --> 00:21:34,510
 Okay.
 
 153
@@ -887,7 +887,7 @@ Oh, don't kill me.
 Don't kill me.
 
 223
-00:26:04,950 --> 00:26:04,950
+00:26:04,800 --> 00:26:05,100
 Shit.
 
 224
@@ -1103,7 +1103,7 @@ Or is this peat?
 No, that's swamp.
 
 277
-00:29:05,110 --> 00:29:05,110
+00:29:04,960 --> 00:29:05,260
 Okay.
 
 278
@@ -1951,7 +1951,7 @@ It's just awesome.
 And then we have the B, which is an O.
 
 489
-00:40:47,470 --> 00:40:47,470
+00:40:47,320 --> 00:40:47,620
 Yeah.
 
 490
@@ -2223,7 +2223,7 @@ If I run out of mana here.
 No!
 
 557
-00:44:13,860 --> 00:44:13,860
+00:44:13,710 --> 00:44:14,010
 Nah!
 
 558
@@ -2375,7 +2375,7 @@ Whoops.
 Wait, what's hiding up here?
 
 595
-00:47:21,670 --> 00:47:21,670
+00:47:21,520 --> 00:47:21,820
 Nothing.
 
 596
@@ -2539,7 +2539,7 @@ He did a Houdini.
 I need some more water.
 
 636
-00:50:02,900 --> 00:50:02,900
+00:50:02,750 --> 00:50:03,050
 Okay.
 
 637
@@ -2803,7 +2803,7 @@ Did that say ethereal meat?
 Huh.
 
 702
-00:54:36,160 --> 00:54:36,160
+00:54:36,010 --> 00:54:36,310
 Weird.
 
 703
@@ -3187,7 +3187,7 @@ Where's my wand?
 Wait, is it here?
 
 798
-01:00:26,440 --> 01:00:26,440
+01:00:26,290 --> 01:00:26,590
 Somewhere?
 
 799
@@ -4423,7 +4423,7 @@ Hold up.
 So there's slime in here now.
 
 1107
-01:22:26,720 --> 01:22:26,720
+01:22:26,570 --> 01:22:26,870
 Watch.
 
 1108
@@ -4471,7 +4471,7 @@ It's like a very important substance.
 He's on fire and he died.
 
 1119
-01:23:41,810 --> 01:23:41,810
+01:23:41,660 --> 01:23:41,960
 Nice.
 
 1120
@@ -5879,7 +5879,7 @@ That is pheromone, right?
 It is.
 
 1471
-01:46:23,960 --> 01:46:23,960
+01:46:23,810 --> 01:46:24,110
 Go.
 
 1472
@@ -6391,7 +6391,7 @@ Especially now that I have all division in the world, maybe I'll see something t
 I doubt it though.
 
 1599
-01:55:56,660 --> 01:55:56,660
+01:55:56,520 --> 01:55:56,810
 Let
 
 1600
@@ -7023,7 +7023,7 @@ Oh, Hamis.
 I love that thing.
 
 1757
-02:06:35,620 --> 02:06:35,620
+02:06:35,470 --> 02:06:35,770
 What?
 
 1758
@@ -7895,7 +7895,7 @@ What is this?
 Circle of unstable metamorphosis.
 
 1975
-02:21:14,120 --> 02:21:14,120
+02:21:13,970 --> 02:21:14,270
 Hmm.
 
 1976
@@ -8287,7 +8287,7 @@ What is it?
 It's just called bouncing burst.
 
 2073
-02:27:47,040 --> 02:27:47,040
+02:27:46,890 --> 02:27:47,190
 Yeah.
 
 2074
@@ -9111,7 +9111,7 @@ I'm gonna...
 Okay.
 
 2279
-02:43:22,420 --> 02:43:22,420
+02:43:22,270 --> 02:43:22,570
 Let
 
 2280
@@ -9819,7 +9819,7 @@ Not bad.
 It's better than this one, I think.
 
 2456
-02:54:58,560 --> 02:54:58,560
+02:54:58,410 --> 02:54:58,710
 Yeah.
 
 2457
@@ -10487,7 +10487,7 @@ Oh, wait a minute.
 It's the Berserkium that makes the freezing bigger.
 
 2623
-03:06:35,720 --> 03:06:35,720
+03:06:35,570 --> 03:06:35,870
 Look.
 
 2624
@@ -10667,7 +10667,7 @@ Hey, that's big.
 Gimme.
 
 2668
-03:09:31,000 --> 03:09:31,000
+03:09:30,850 --> 03:09:31,150
 Yes.
 
 2669
@@ -11439,7 +11439,7 @@ Oh!
 What?
 
 2861
-03:22:37,250 --> 03:22:37,250
+03:22:37,100 --> 03:22:37,400
 Wow!
 
 2862
@@ -11535,7 +11535,7 @@ I will drink a bit of this and kill him.
 With that!
 
 2885
-03:23:58,190 --> 03:23:58,190
+03:23:58,040 --> 03:23:58,340
 Oh!
 
 2886
@@ -11615,7 +11615,7 @@ Do it.
 Hey!
 
 2905
-03:25:13,190 --> 03:25:13,190
+03:25:13,040 --> 03:25:13,340
 Okay.
 
 2906
@@ -12407,7 +12407,7 @@ Much better, much better, much better, much better.
 And then we can throw this wand away, because it's shuffled, nobody likes it.
 
 3103
-03:37:21,560 --> 03:37:21,560
+03:37:21,410 --> 03:37:21,710
 Boo!
 
 3104
@@ -14483,7 +14483,7 @@ It's about the same.
 But you know what dude?
 
 3622
-04:10:44,580 --> 04:10:44,580
+04:10:44,430 --> 04:10:44,730
 Double.
 
 3623
@@ -14515,7 +14515,7 @@ Hold on.
 There's no double dip there.
 
 3630
-04:11:11,690 --> 04:11:11,690
+04:11:11,540 --> 04:11:11,840
 One.
 
 3631

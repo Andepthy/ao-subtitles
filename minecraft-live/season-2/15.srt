@@ -11114,10 +11114,6 @@ Oh, but wait, there's two.
 02:37:48,430 --> 02:37:51,190
 Ooh, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait,
 
-2780
-02:37:59,540 --> 02:37:59,540
-wait.
-
 2781
 02:38:00,140 --> 02:38:00,860
 Wait a minute.

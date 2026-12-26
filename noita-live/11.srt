@@ -87,7 +87,7 @@ You're not addicted.
 You can stop at any moment you want to.
 
 23
-00:15:11,720 --> 00:15:11,720
+00:15:11,570 --> 00:15:11,870
 Honest.
 
 24
@@ -331,7 +331,7 @@ Okay.
 Oh, we can do a daily run sometime, for sure.
 
 84
-00:17:52,560 --> 00:17:52,560
+00:17:52,410 --> 00:17:52,710
 Definitely.
 
 85
@@ -1159,7 +1159,7 @@ Damn, sick crit.
 What do we got?
 
 291
-00:27:32,130 --> 00:27:32,130
+00:27:31,980 --> 00:27:32,280
 Arrows!
 
 292
@@ -1419,7 +1419,7 @@ That works.
 Come on, sir.
 
 356
-00:30:24,040 --> 00:30:24,040
+00:30:23,890 --> 00:30:24,190
 Nice!
 
 357
@@ -2767,7 +2767,7 @@ I bet he good.
 Ho!
 
 693
-00:45:41,760 --> 00:45:41,760
+00:45:41,610 --> 00:45:41,910
 Barney!
 
 694
@@ -6571,7 +6571,7 @@ Maybe that will work with the barrel I found.
 Oh, here's another one.
 
 1644
-01:30:38,400 --> 01:30:38,400
+01:30:38,250 --> 01:30:38,550
 Oh!
 
 1645
@@ -6699,7 +6699,7 @@ That does not cut through.
 That does not cut through.
 
 1676
-01:32:16,000 --> 01:32:16,000
+01:32:15,850 --> 01:32:16,150
 Hmm.
 
 1677
@@ -9395,7 +9395,7 @@ You see, it actually, it's hard to say, but in between there's like a little.
 It does shoot a bouncing, it's hard to see, but it totally is there.
 
 2350
-02:04:01,010 --> 02:04:01,010
+02:04:00,860 --> 02:04:01,160
 Look.
 
 2351
@@ -11275,7 +11275,7 @@ What do I have?
 I have bombs.
 
 2820
-02:26:53,740 --> 02:26:53,740
+02:26:53,590 --> 02:26:53,890
 Okay.
 
 2821
@@ -11415,7 +11415,7 @@ Oh, nice.
 A heart.
 
 2855
-02:28:20,720 --> 02:28:20,720
+02:28:20,570 --> 02:28:20,870
 Beautiful.
 
 2856
@@ -14011,7 +14011,7 @@ It's only gonna be a positive thing.
 If I happen to be under 25% HP, I do more damage.
 
 3504
-03:01:18,930 --> 03:01:18,930
+03:01:18,780 --> 03:01:19,080
 Bam.
 
 3505
@@ -14247,7 +14247,7 @@ This one there... Do I have enough mana for this?
 Is cast 25?
 
 3563
-03:03:45,580 --> 03:03:45,580
+03:03:45,430 --> 03:03:45,730
 Okay.
 
 3564
@@ -16043,7 +16043,7 @@ But I think it's just getting discolored.
 No digging is actually taking place there.
 
 4012
-03:23:11,150 --> 03:23:11,150
+03:23:11,000 --> 03:23:11,300
 Magical?
 
 4013
@@ -16891,7 +16891,7 @@ If we do this... Isn't that just gonna... OH!
 Fuck!
 
 4224
-03:33:15,760 --> 03:33:15,760
+03:33:15,610 --> 03:33:15,910
 Again?
 
 4225
@@ -17187,7 +17187,7 @@ There's still tiny pieces that need to be removed.
 Is that enough?
 
 4298
-03:37:19,200 --> 03:37:19,200
+03:37:19,050 --> 03:37:19,350
 Almost.
 
 4299
@@ -17263,7 +17263,7 @@ The way they fucking fly around.
 One of my worst nightmares.
 
 4317
-03:38:11,310 --> 03:38:11,310
+03:38:11,160 --> 03:38:11,460
 Hello.
 
 4318
@@ -19583,7 +19583,7 @@ There's just no way.
 Especially when this doesn't even damage these.
 
 4897
-04:10:20,460 --> 04:10:20,460
+04:10:20,310 --> 04:10:20,610
 Look.
 
 4898
@@ -21751,7 +21751,7 @@ Hey, you there.
 You like this?
 
 5439
-04:37:04,380 --> 04:37:04,380
+04:37:04,230 --> 04:37:04,530
 Ah!
 
 5440
@@ -23431,7 +23431,7 @@ I mean, not that it matters.
 It only has one slot, but...
 
 5859
-04:59:38,200 --> 04:59:38,200
+04:59:38,200 --> 04:59:38,350
 Damn!
 
 5860
@@ -23679,7 +23679,7 @@ Let's see.
 I don't think making the enemies drunk will help very much.
 
 5921
-05:02:23,050 --> 05:02:23,050
+05:02:22,900 --> 05:02:23,200
 Am
 
 5922
@@ -24863,7 +24863,7 @@ I don't have a good enough wand.
 Let me just pass right through you.
 
 6217
-05:18:53,910 --> 05:18:53,910
+05:18:53,760 --> 05:18:54,060
 Wand.
 
 6218
@@ -26295,7 +26295,7 @@ There's got to be something that's not explained in the written text there.
 You know, some hidden...
 
 6575
-05:36:17,720 --> 05:36:17,720
+05:36:17,720 --> 05:36:17,870
 something.
 
 6576
@@ -26375,7 +26375,7 @@ Even though you may not get anywhere.
 It's just like, you get that, oh man, let me just start another run.
 
 6595
-05:37:04,380 --> 05:37:04,380
+05:37:04,230 --> 05:37:04,530
 Feeling.
 
 6596
@@ -26571,7 +26571,7 @@ When I finally figured out some, there were some I never figured out, but the on
 That feeling was unbelievably nice.
 
 6644
-05:40:09,440 --> 05:40:09,440
+05:40:09,290 --> 05:40:09,590
 Hold
 
 6645
@@ -26655,7 +26655,7 @@ Oh, you found the secret.
 Nobody has been able to solve it yet.
 
 6665
-05:41:35,420 --> 05:41:35,420
+05:41:35,270 --> 05:41:35,570
 Oh.
 
 6666

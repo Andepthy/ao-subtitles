@@ -271,7 +271,7 @@ Oh well.
 Boom!
 
 69
-00:06:25,760 --> 00:06:25,760
+00:06:25,610 --> 00:06:25,910
 Wow!
 
 70
@@ -694,10 +694,6 @@ Whoops.
 00:11:56,810 --> 00:11:58,090
 Oh, what?
 
-175
-00:12:02,520 --> 00:12:02,520
-What?
-
 176
 00:12:03,040 --> 00:12:03,900
 Exquisite me?
@@ -827,7 +823,7 @@ We're done.
 There's no way.
 
 208
-00:14:38,530 --> 00:14:38,530
+00:14:38,380 --> 00:14:38,680
 Yep.
 
 209
@@ -1543,7 +1539,7 @@ And hit you.
 Oh, we have spiders already.
 
 387
-00:24:43,260 --> 00:24:43,260
+00:24:43,110 --> 00:24:43,410
 Poison.
 
 388
@@ -1555,7 +1551,7 @@ What's that?
 That is water.
 
 390
-00:24:46,420 --> 00:24:46,420
+00:24:46,270 --> 00:24:46,570
 Okay.
 
 391
@@ -1823,7 +1819,7 @@ Oh, I thought that was a long-distance cast.
 It wasn't.
 
 457
-00:28:19,160 --> 00:28:19,160
+00:28:19,010 --> 00:28:19,310
 Okay.
 
 458
@@ -1899,7 +1895,7 @@ Oh, that must have been a spider.
 And blood potion.
 
 476
-00:29:05,830 --> 00:29:05,830
+00:29:05,680 --> 00:29:05,980
 Awesome.
 
 477
@@ -2715,7 +2711,7 @@ That could come in handy.
 Maybe.
 
 680
-00:39:42,380 --> 00:39:42,380
+00:39:42,230 --> 00:39:42,530
 Nah.
 
 681
@@ -2807,7 +2803,7 @@ And we have pollen.
 Pretty decent wand too.
 
 703
-00:40:28,970 --> 00:40:28,970
+00:40:28,820 --> 00:40:29,120
 Wow.
 
 704
@@ -3527,7 +3523,7 @@ Something where I can reliably saw them up from far away.
 You know, saw it from orbit.
 
 883
-00:49:53,400 --> 00:49:53,400
+00:49:53,250 --> 00:49:53,550
 I have
 
 884
@@ -4319,7 +4315,7 @@ I know where there were ones to the right, but let me just explore while I'm goi
 Wow, what a shot!
 
 1081
-01:02:51,970 --> 01:02:51,970
+01:02:51,820 --> 01:02:52,120
 Incredible!
 
 1082
@@ -4467,7 +4463,7 @@ That's fantastic.
 What's this?
 
 1118
-01:04:52,450 --> 01:04:52,450
+01:04:52,300 --> 01:04:52,600
 Gamble.
 
 1119
@@ -4779,7 +4775,7 @@ Isn't that just better?
 Hold on.
 
 1196
-01:09:09,230 --> 01:09:09,230
+01:09:09,080 --> 01:09:09,380
 Definitely.
 
 1197
@@ -5767,7 +5763,7 @@ is that?
 0.75 projectile speed.
 
 1443
-01:22:37,120 --> 01:22:37,120
+01:22:36,970 --> 01:22:37,270
 Damn.
 
 1444
@@ -5871,7 +5867,7 @@ What if I destroy that?
 I'm just gonna pop up with a bunch of freezing vapor here.
 
 1469
-01:23:54,540 --> 01:23:54,540
+01:23:54,390 --> 01:23:54,690
 Yeah.
 
 1470
@@ -5947,7 +5943,7 @@ Okay, I will leave it here and I'm gonna make a note so I don't forget because t
 Let's leave it right here and I'm gonna write my notes.
 
 1488
-01:25:00,360 --> 01:25:00,360
+01:25:00,210 --> 01:25:00,510
 Uh,
 
 1489
@@ -6159,7 +6155,7 @@ That word is just in my nightmares lately.
 Oh, hold on a second here.
 
 1541
-01:28:28,660 --> 01:28:28,660
+01:28:28,510 --> 01:28:28,810
 Blood!
 
 1542
@@ -6211,7 +6207,7 @@ It's a good thing.
 I thought I just uncovered a spider, but it was my friend though.
 
 1554
-01:29:20,340 --> 01:29:20,340
+01:29:20,190 --> 01:29:20,490
 Okay.
 
 1555
@@ -6491,7 +6487,7 @@ Oh, you didn't even die.
 Where's the laser?
 
 1624
-01:33:53,110 --> 01:33:53,110
+01:33:52,960 --> 01:33:53,260
 There.
 
 1625
@@ -9367,7 +9363,7 @@ Oh wait, there's actually a lot here.
 Yes!
 
 2343
-02:21:19,650 --> 02:21:19,650
+02:21:19,500 --> 02:21:19,800
 Beautiful.
 
 2344
@@ -12127,7 +12123,7 @@ Oh, I'm neutralized!
 Run!
 
 3033
-03:00:42,130 --> 03:00:42,130
+03:00:41,980 --> 03:00:42,280
 Third?
 
 3034
@@ -15623,7 +15619,7 @@ Oh wait, I have this.
 Oh yeah, much better.
 
 3907
-03:51:46,890 --> 03:51:46,890
+03:51:46,740 --> 03:51:47,040
 Beautiful.
 
 3908
@@ -15807,7 +15803,7 @@ No, don't grow that shit.
 Thank you.
 
 3953
-03:55:02,630 --> 03:55:02,630
+03:55:02,480 --> 03:55:02,780
 209.
 
 3954
@@ -15823,7 +15819,7 @@ Let's get that guy trapped with the plants.
 And now I'm trapped.
 
 3957
-03:55:25,830 --> 03:55:25,830
+03:55:25,680 --> 03:55:25,980
 Wow.
 
 3958
@@ -19023,7 +19019,7 @@ A double.
 What does this mana cost?
 
 4757
-04:42:13,920 --> 04:42:13,920
+04:42:13,770 --> 04:42:14,070
 60?
 
 4758
@@ -19031,7 +19027,7 @@ What does this mana cost?
 What if I were to do... hold on.
 
 4759
-04:42:19,500 --> 04:42:19,500
+04:42:19,350 --> 04:42:19,650
 400?
 
 4760
@@ -23283,7 +23279,7 @@ Is
 that actually...
 
 5822
-05:44:17,100 --> 05:44:17,100
+05:44:17,100 --> 05:44:17,250
 wow.
 
 5823
@@ -23835,7 +23831,7 @@ We are sworn to secrecy by heaven and earth and hell.
 By the four elements, by the height and depth, by Hermes, by Anubis, and by the howlings of Cercoras.
 
 5960
-05:54:04,540 --> 05:54:04,540
+05:54:04,390 --> 05:54:04,690
 Oh,
 
 5961

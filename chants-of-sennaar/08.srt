@@ -875,7 +875,7 @@ What?
 Bard's love music.
 
 220
-00:11:27,540 --> 00:11:27,540
+00:11:27,390 --> 00:11:27,690
 Yeah.
 
 221
@@ -927,7 +927,7 @@ Am I blind?
 Oh, of course, that one.
 
 233
-00:12:05,060 --> 00:12:05,060
+00:12:04,910 --> 00:12:05,210
 Carrie.
 
 234
@@ -2447,7 +2447,7 @@ I am not scientific.
 That could work in this context, you know?
 
 613
-00:32:00,510 --> 00:32:00,510
+00:32:00,360 --> 00:32:00,660
 Scientific?
 
 614
@@ -2807,7 +2807,7 @@ This one is for sure...
 Right, I think.
 
 703
-00:36:12,900 --> 00:36:12,900
+00:36:12,750 --> 00:36:13,050
 Instrument.
 
 704
@@ -3243,7 +3243,7 @@ But I guess it's closely related to emotion, right?
 What did I guess before?
 
 812
-00:42:09,930 --> 00:42:09,930
+00:42:09,780 --> 00:42:10,080
 Mask?
 
 813
@@ -4167,7 +4167,7 @@ Now he's going to ask for another tool.
 You can go.
 
 1043
-00:54:15,900 --> 00:54:15,900
+00:54:15,750 --> 00:54:16,050
 Okay.
 
 1044

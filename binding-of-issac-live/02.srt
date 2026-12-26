@@ -971,7 +971,7 @@ Look at that.
 Precision shooting.
 
 244
-00:19:10,330 --> 00:19:10,330
+00:19:10,180 --> 00:19:10,480
 Wow.
 
 245
@@ -1123,7 +1123,7 @@ Watch your back.
 Now, if I go in here, that's going to say the exact same thing.
 
 282
-00:21:11,630 --> 00:21:11,630
+00:21:11,480 --> 00:21:11,780
 Okay.
 
 283
@@ -1267,7 +1267,7 @@ Whoa.
 It's just faster versions of the same flies as before.
 
 318
-00:22:59,130 --> 00:22:59,130
+00:22:58,980 --> 00:22:59,280
 Okay.
 
 319
@@ -1531,7 +1531,7 @@ I fucked up.
 Mama's watching TV and I'm some kind of semen?
 
 384
-00:25:46,010 --> 00:25:46,010
+00:25:45,860 --> 00:25:46,160
 Huh?
 
 385
@@ -2275,7 +2275,7 @@ This was worth it.
 Absolutely worth.
 
 570
-00:35:38,500 --> 00:35:38,500
+00:35:38,350 --> 00:35:38,650
 Absolutely.
 
 571
@@ -2351,7 +2351,7 @@ Come here, guys.
 I need to die.
 
 589
-00:36:26,440 --> 00:36:26,440
+00:36:26,290 --> 00:36:26,590
 Okay.
 
 590
@@ -2443,7 +2443,7 @@ He's down.
 He's down.
 
 612
-00:37:35,750 --> 00:37:35,750
+00:37:35,600 --> 00:37:35,900
 No!
 
 613
@@ -2647,7 +2647,7 @@ It's not too bad actually.
 We got him.
 
 663
-00:40:17,650 --> 00:40:17,650
+00:40:17,500 --> 00:40:17,800
 Pill.
 
 664
@@ -3431,7 +3431,7 @@ Let's keep it going, huh?
 Cellar two.
 
 859
-00:50:14,700 --> 00:50:14,700
+00:50:14,550 --> 00:50:14,850
 Okay.
 
 860
@@ -3663,7 +3663,7 @@ I can't handle spiders.
 It's too much.
 
 917
-00:53:31,540 --> 00:53:31,540
+00:53:31,390 --> 00:53:31,690
 Oh.
 
 918
@@ -3827,7 +3827,7 @@ Oh, no.
 Oh, God.
 
 958
-00:55:31,240 --> 00:55:31,240
+00:55:31,090 --> 00:55:31,390
 Wow.
 
 959
@@ -3859,7 +3859,7 @@ Okay, we're dealing some damage here.
 Wow.
 
 966
-00:56:05,680 --> 00:56:05,680
+00:56:05,530 --> 00:56:05,830
 Jesus.
 
 967
@@ -3895,7 +3895,7 @@ Kill them.
 Absolutely not.
 
 975
-00:56:26,740 --> 00:56:26,740
+00:56:26,590 --> 00:56:26,890
 Wow.
 
 976
@@ -4455,7 +4455,7 @@ This is not great.
 I'm so low on HP, you know, like, okay, I get more items, but I'm probably going to die now because of it.
 
 1115
-01:02:54,210 --> 01:02:54,210
+01:02:54,060 --> 01:02:54,360
 Ah!
 
 1116
@@ -4811,7 +4811,7 @@ So I'm assuming there's no secrets here because my x-ray glasses are not doing a
 Oh my god!
 
 1204
-01:07:30,740 --> 01:07:30,740
+01:07:30,590 --> 01:07:30,890
 I
 
 1205
@@ -5783,7 +5783,7 @@ Nice!
 So we just start with a pillow?
 
 1447
-01:19:21,270 --> 01:19:21,270
+01:19:21,120 --> 01:19:21,410
 What?
 
 1448
@@ -8159,7 +8159,7 @@ You're a big guy!
 You're gonna jump?
 
 2041
-01:48:48,300 --> 01:48:48,300
+01:48:48,150 --> 01:48:48,450
 Okay.
 
 2042
@@ -8823,7 +8823,7 @@ What happened?
 Did I get some kind of item?
 
 2207
-01:56:59,300 --> 01:56:59,300
+01:56:59,150 --> 01:56:59,450
 No.
 
 2208
@@ -8955,7 +8955,7 @@ Dude, there's no way I'm going to survive this.
 Okay, ads are gone.
 
 2240
-01:58:51,600 --> 01:58:51,600
+01:58:51,450 --> 01:58:51,750
 Almost.
 
 2241
@@ -9651,7 +9651,7 @@ Oh, stay in the water, stay in the water.
 I'ma wait, they can shoot, so...
 
 2414
-02:08:01,420 --> 02:08:01,420
+02:08:01,420 --> 02:08:01,570
 okay.
 
 2415
@@ -10663,7 +10663,7 @@ Range plus lock up.
 Yo, that's cool.
 
 2667
-02:25:36,880 --> 02:25:36,880
+02:25:36,730 --> 02:25:37,030
 Range.
 
 2668
@@ -10915,7 +10915,7 @@ What's that?
 Latch key.
 
 2730
-02:28:54,860 --> 02:28:54,860
+02:28:54,710 --> 02:28:55,010
 Lock.
 
 2731
@@ -11231,7 +11231,7 @@ I don't know.
 Look at the little bow we have in our hair.
 
 2809
-02:32:33,820 --> 02:32:33,820
+02:32:33,670 --> 02:32:33,970
 Beautiful.
 
 2810
@@ -13151,7 +13151,7 @@ He is the best.
 And...
 
 3289
-02:55:45,130 --> 02:55:45,130
+02:55:45,130 --> 02:55:45,280
 go!
 
 3290
@@ -14087,7 +14087,7 @@ I'm buying this.
 Battery pack?
 
 3523
-03:06:25,240 --> 03:06:25,240
+03:06:25,090 --> 03:06:25,390
 Instant?
 
 3524
@@ -16623,7 +16623,7 @@ Tear blasts?
 Bombs fire ten shots outward when exploding.
 
 4157
-03:39:35,660 --> 03:39:35,660
+03:39:35,510 --> 03:39:35,810
 Let
 
 4158
@@ -19883,7 +19883,7 @@ Something's gonna happen now.
 Store upgrade!
 
 4972
-04:16:55,740 --> 04:16:55,740
+04:16:55,590 --> 04:16:55,890
 Yeah!
 
 4973
@@ -20083,7 +20083,7 @@ Jump in the cellar.
 And die.
 
 5022
-04:19:15,270 --> 04:19:15,270
+04:19:15,120 --> 04:19:15,420
 Wow.
 
 5023
@@ -20127,7 +20127,7 @@ Alright.
 Let me get ready with some attacks here.
 
 5033
-04:19:43,030 --> 04:19:43,030
+04:19:42,880 --> 04:19:43,180
 Okay.
 
 5034

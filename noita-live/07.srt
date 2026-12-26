@@ -283,7 +283,7 @@ No offense.
 And then I'm gonna head straight in.
 
 72
-00:23:23,160 --> 00:23:23,160
+00:23:23,010 --> 00:23:23,310
 What?
 
 73
@@ -903,7 +903,7 @@ I've been using a lot of dynamite.
 It's not the most... Oh, I could have just walked down here.
 
 227
-00:31:02,430 --> 00:31:02,430
+00:31:02,280 --> 00:31:02,580
 Great.
 
 228
@@ -1263,7 +1263,7 @@ Watch this.
 Come here.
 
 317
-00:35:42,090 --> 00:35:42,090
+00:35:41,940 --> 00:35:42,240
 Yes.
 
 318
@@ -1355,7 +1355,7 @@ It doesn't have enough mana, I guess.
 Holy crap.
 
 340
-00:36:41,510 --> 00:36:41,510
+00:36:41,360 --> 00:36:41,660
 Wow.
 
 341
@@ -1367,7 +1367,7 @@ Okay, it does shoot, huh?
 Yeah, there's one part it doesn't shoot.
 
 343
-00:36:55,530 --> 00:36:55,530
+00:36:55,380 --> 00:36:55,680
 Yeah.
 
 344
@@ -1583,7 +1583,7 @@ Look at the low recharge time and cast a leg.
 Wait, isn't that kind of sick?
 
 397
-00:39:26,240 --> 00:39:26,240
+00:39:26,090 --> 00:39:26,390
 Point.
 
 398
@@ -2091,7 +2091,7 @@ I could also jump in here again.
 That would be fun.
 
 524
-00:45:08,680 --> 00:45:08,680
+00:45:08,530 --> 00:45:08,830
 Later.
 
 525
@@ -2339,7 +2339,7 @@ This is insanity.
 Oh my god.
 
 586
-00:48:59,990 --> 00:48:59,990
+00:48:59,840 --> 00:49:00,140
 Hey,
 
 587
@@ -2931,7 +2931,7 @@ They're just being casualty right now.
 Yeah, blow yourself up.
 
 734
-00:57:06,820 --> 00:57:06,820
+00:57:06,670 --> 00:57:06,970
 Full.
 
 735
@@ -3843,7 +3843,7 @@ So all... This should... Why is that not a brrr?
 Like an infinitely fast...
 
 962
-01:08:37,830 --> 01:08:37,830
+01:08:37,830 --> 01:08:37,980
 want?
 
 963
@@ -4099,7 +4099,7 @@ Fuck.
 Meatballs.
 
 1026
-01:12:08,620 --> 01:12:08,620
+01:12:08,470 --> 01:12:08,770
 Hmm.
 
 1027
@@ -4902,10 +4902,6 @@ Wait, why is that?
 01:23:38,360 --> 01:23:38,720
 Oh, okay.
 
-1227
-01:23:38,960 --> 01:23:38,960
-Okay.
-
 1228
 01:23:39,440 --> 01:23:43,180
 So if you're not entirely resting, it doesn't recharge as much the levitation.
@@ -5371,7 +5367,7 @@ Maybe I will...
 Hmm.
 
 1344
-01:31:40,150 --> 01:31:40,150
+01:31:40,000 --> 01:31:40,300
 Okay.
 
 1345
@@ -6839,7 +6835,7 @@ Yeah, I want that one.
 What's this?
 
 1711
-01:51:05,940 --> 01:51:05,940
+01:51:05,790 --> 01:51:06,090
 Nothing.
 
 1712
@@ -7619,7 +7615,7 @@ I'm gonna grab some of these energy spheres.
 Oh, I didn't mean to take that.
 
 1906
-02:02:08,240 --> 02:02:08,240
+02:02:08,090 --> 02:02:08,390
 Fuck.
 
 1907
@@ -7823,7 +7819,7 @@ So if I add this here...
 This is being added every time.
 
 1957
-02:04:51,380 --> 02:04:51,380
+02:04:51,230 --> 02:04:51,530
 Nice.
 
 1958
@@ -7971,7 +7967,7 @@ What a minute.
 Something happening there in between.
 
 1994
-02:06:48,180 --> 02:06:48,180
+02:06:48,030 --> 02:06:48,330
 Look.
 
 1995
@@ -8035,7 +8031,7 @@ It's so brief.
 But then the next sequence actually starts with the spark bolt there.
 
 2010
-02:07:37,040 --> 02:07:37,040
+02:07:36,890 --> 02:07:37,190
 Yeah.
 
 2011
@@ -8075,7 +8071,7 @@ I'm confusing myself right now.
 Wait, I also have this one.
 
 2020
-02:08:13,800 --> 02:08:13,800
+02:08:13,650 --> 02:08:13,950
 Dude.
 
 2021
@@ -9139,7 +9135,7 @@ It's Barney.
 Actually, it's not.
 
 2286
-02:22:49,150 --> 02:22:49,150
+02:22:49,000 --> 02:22:49,300
 Oh!
 
 2287
@@ -9651,7 +9647,7 @@ No, oh, it's only two slots though.
 That sucks.
 
 2414
-02:29:49,110 --> 02:29:49,110
+02:29:48,960 --> 02:29:49,260
 Nah.
 
 2415
@@ -9791,7 +9787,7 @@ It's that simple.
 You just hit them with a bit of a spark and poof, they go organs everywhere.
 
 2449
-02:31:46,860 --> 02:31:46,860
+02:31:46,710 --> 02:31:47,010
 Lovely.
 
 2450
@@ -10043,7 +10039,7 @@ Blood, blood, blood.
 Fuck these fish.
 
 2512
-02:35:31,890 --> 02:35:31,890
+02:35:31,740 --> 02:35:32,040
 Secrets?
 
 2513
@@ -11275,7 +11271,7 @@ Absolutely love the kick and shoot combo.
 That is flammoxium.
 
 2820
-02:52:18,070 --> 02:52:18,070
+02:52:17,920 --> 02:52:18,220
 Okay.
 
 2821
@@ -11375,7 +11371,7 @@ I think it was snowy depths.
 Uh, come here.
 
 2845
-02:53:39,510 --> 02:53:39,510
+02:53:39,360 --> 02:53:39,660
 Oops.
 
 2846
@@ -12107,7 +12103,7 @@ This is costing a lot of mana.
 Okay, that's why.
 
 3028
-03:03:12,280 --> 03:03:12,280
+03:03:12,130 --> 03:03:12,430
 Shit.
 
 3029
@@ -12523,7 +12519,7 @@ This run is going to be no Giga Death Cross, whatever that is.
 I don't like this one either, I don't think.
 
 3132
-03:08:41,080 --> 03:08:41,080
+03:08:40,930 --> 03:08:41,230
 Um,
 
 3133
@@ -13743,7 +13739,7 @@ I also do it with my mouth.
 That's another story.
 
 3437
-03:26:39,370 --> 03:26:39,370
+03:26:39,220 --> 03:26:39,520
 Damn.
 
 3438
@@ -16531,7 +16527,7 @@ In fact, I'm just gonna take it instead of this wand.
 0.10 spells cast wand is looking good.
 
 4134
-04:04:00,180 --> 04:04:00,180
+04:04:00,030 --> 04:04:00,330
 Yes.
 
 4135
@@ -16847,7 +16843,7 @@ Okay, what's this?
 Vault rock.
 
 4213
-04:08:39,630 --> 04:08:39,630
+04:08:39,480 --> 04:08:39,780
 Interesting.
 
 4214
@@ -17127,7 +17123,7 @@ This is actually so good.
 What's that?
 
 4283
-04:14:16,970 --> 04:14:16,970
+04:14:16,820 --> 04:14:17,120
 Glass.
 
 4284
@@ -17147,7 +17143,7 @@ Get rid of that.
 Is that blood potion?
 
 4288
-04:14:37,700 --> 04:14:37,700
+04:14:37,550 --> 04:14:37,850
 Okay.
 
 4289
@@ -17779,7 +17775,7 @@ I'm going to try and stand here.
 Don't kill me.
 
 4446
-04:24:04,980 --> 04:24:04,980
+04:24:04,830 --> 04:24:05,130
 Nice.
 
 4447
@@ -17955,7 +17951,7 @@ That also sounds great.
 Fuck.
 
 4490
-04:26:21,560 --> 04:26:21,560
+04:26:21,410 --> 04:26:21,710
 Ah.
 
 4491
@@ -18063,7 +18059,7 @@ All right.
 Well, you can shoot the projectiles, of course.
 
 4517
-04:27:52,100 --> 04:27:52,100
+04:27:51,950 --> 04:27:52,250
 Okay.
 
 4518
@@ -18135,7 +18131,7 @@ Okay, it's not actually that cool.
 Fortune?
 
 4535
-04:29:21,710 --> 04:29:21,710
+04:29:21,560 --> 04:29:21,860
 Nah.
 
 4536
@@ -18407,7 +18403,7 @@ That... it has to be the thing that's doing it.
 Ah, here we are, here we are.
 
 4603
-04:33:47,380 --> 04:33:47,380
+04:33:47,230 --> 04:33:47,530
 Perfect.
 
 4604
@@ -18795,7 +18791,7 @@ Whoops.
 I'm just hiding in my little hidey hole.
 
 4700
-04:40:39,020 --> 04:40:39,020
+04:40:38,870 --> 04:40:39,170
 Wand.
 
 4701
@@ -18875,7 +18871,7 @@ I feel like I've been here.
 A chest.
 
 4720
-04:42:37,440 --> 04:42:37,440
+04:42:37,290 --> 04:42:37,590
 Oops.
 
 4721
@@ -19231,7 +19227,7 @@ What the hell?
 Lava to blood.
 
 4809
-04:49:28,600 --> 04:49:28,600
+04:49:28,450 --> 04:49:28,750
 Oh.
 
 4810
@@ -20027,7 +20023,7 @@ I love saying it.
 How about them apples is real?
 
 5008
-05:00:14,940 --> 05:00:14,940
+05:00:14,790 --> 05:00:15,090
 Yeah.
 
 5009

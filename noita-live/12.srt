@@ -415,7 +415,7 @@ Ah, never mind.
 I thought there was something in the earth.
 
 105
-00:21:35,740 --> 00:21:35,740
+00:21:35,590 --> 00:21:35,890
 Weird.
 
 106
@@ -831,7 +831,7 @@ Why will this not stop?
 Stop!
 
 209
-00:26:19,970 --> 00:26:19,970
+00:26:19,820 --> 00:26:20,120
 Jesus!
 
 210
@@ -895,7 +895,7 @@ Oh, oh no.
 Oh, he died quick.
 
 225
-00:26:53,690 --> 00:26:53,690
+00:26:53,540 --> 00:26:53,840
 Weird.
 
 226
@@ -1027,7 +1027,7 @@ Oh, is that because of the ghost?
 That makes sense to me.
 
 258
-00:28:38,350 --> 00:28:38,350
+00:28:38,200 --> 00:28:38,500
 Bombs!
 
 259
@@ -1415,7 +1415,7 @@ Wow, sick shot!
 Another Barney?
 
 355
-00:33:58,620 --> 00:33:58,620
+00:33:58,470 --> 00:33:58,770
 Copper.
 
 356
@@ -1483,7 +1483,7 @@ Nah.
 I'm still not entirely trusting of this flammable gas, you know?
 
 372
-00:34:54,840 --> 00:34:54,840
+00:34:54,690 --> 00:34:54,990
 Exactly.
 
 373
@@ -2091,7 +2091,7 @@ That's what I'm thinking.
 Oh, I could've... I could've gone up here.
 
 524
-00:42:25,480 --> 00:42:25,480
+00:42:25,330 --> 00:42:25,630
 Okay.
 
 525
@@ -4911,7 +4911,7 @@ Great.
 I'm not going to take the refresh...
 
 1229
-01:17:22,980 --> 01:17:22,980
+01:17:22,980 --> 01:17:23,130
 yet.
 
 1230
@@ -4985,10 +4985,6 @@ Who's shooting who?
 1247
 01:18:13,800 --> 01:18:14,880
 Oh shit, okay, okay, I see,
-
-1248
-01:18:17,940 --> 01:18:17,940
-I see.
 
 1249
 01:18:18,140 --> 01:18:18,540
@@ -12431,7 +12427,7 @@ But this one is 140.
 At least this was like, what is that?
 
 3109
-02:58:32,940 --> 02:58:32,940
+02:58:32,790 --> 02:58:33,090
 108.
 
 3110

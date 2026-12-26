@@ -531,7 +531,7 @@ Which isn't the worst, I guess, since I don't really interact with chat, but yea
 YouTube definitely has some advantages for sure.
 
 134
-00:30:15,100 --> 00:30:15,100
+00:30:14,950 --> 00:30:15,250
 Definitely.
 
 135
@@ -975,7 +975,7 @@ Is he going to get in here?
 Okay, we're fine.
 
 245
-00:35:08,460 --> 00:35:08,460
+00:35:08,310 --> 00:35:08,610
 Blocks.
 
 246
@@ -1391,7 +1391,7 @@ I want to test the golden shower on him.
 If anything has armor, it's probably the thing called possessed armor.
 
 349
-00:40:03,990 --> 00:40:03,990
+00:40:03,840 --> 00:40:04,140
 Right?
 
 350
@@ -1727,7 +1727,7 @@ Slime.
 King Slime.
 
 433
-00:44:09,370 --> 00:44:09,370
+00:44:09,220 --> 00:44:09,520
 Surface.
 
 434
@@ -2959,7 +2959,7 @@ There's so many small things everywhere!
 I don't know, I don't know what's damaging me!
 
 741
-01:00:39,060 --> 01:00:39,060
+01:00:38,910 --> 01:00:39,210
 Fuck!
 
 742
@@ -3243,7 +3243,7 @@ I feel like I need an enemy that I can actually beat.
 And I'm not talking about the I.F.
 
 812
-01:03:52,930 --> 01:03:52,930
+01:03:52,780 --> 01:03:53,080
 Cthulhu.
 
 813
@@ -3459,7 +3459,7 @@ No, she's dead!
 Never mind.
 
 866
-01:05:47,940 --> 01:05:47,940
+01:05:47,790 --> 01:05:48,090
 Fuck.
 
 867
@@ -4075,7 +4075,7 @@ I feel blessed that this fucking pirate ship isn't going after me.
 I have a feeling it's going to do more than a little bit of damage.
 
 1020
-01:13:24,450 --> 01:13:24,450
+01:13:24,300 --> 01:13:24,600
 Hey!
 
 1021
@@ -4099,7 +4099,7 @@ I need to close some doors.
 There.
 
 1026
-01:13:38,430 --> 01:13:38,430
+01:13:38,280 --> 01:13:38,580
 Closed.
 
 1027
@@ -8199,7 +8199,7 @@ I have come to purify you.
 Could I be looking down here at all?
 
 2051
-02:06:06,710 --> 02:06:06,710
+02:06:06,560 --> 02:06:06,860
 No.
 
 2052
@@ -12675,7 +12675,7 @@ Wait, Captain Bullywort?
 Are you an enemy or are you...
 
 3170
-03:12:24,560 --> 03:12:24,560
+03:12:24,560 --> 03:12:24,710
 real?
 
 3171
@@ -13351,7 +13351,7 @@ Speaking of shells, there was something I could make with the tortoise shell, an
 I gotta try that.
 
 3339
-03:23:27,070 --> 03:23:27,070
+03:23:26,920 --> 03:23:27,220
 Oops.
 
 3340
@@ -14811,7 +14811,7 @@ That's awesome.
 And he's just up here golfing.
 
 3704
-03:46:51,040 --> 03:46:51,040
+03:46:50,890 --> 03:46:51,190
 Huh?
 
 3705
@@ -16819,7 +16819,7 @@ Right.
 Okay, so why...
 
 4206
-04:14:41,310 --> 04:14:41,310
+04:14:41,310 --> 04:14:41,460
 Okay.
 
 4207
@@ -18571,7 +18571,7 @@ Is that what you mean?
 To answer your question, I'm from England.
 
 4644
-04:42:28,000 --> 04:42:28,000
+04:42:27,850 --> 04:42:28,150
 Ah!
 
 4645
@@ -18631,7 +18631,7 @@ There's always things to improve, right?
 More experience, what to do to have a high chance to win?
 
 4659
-04:42:56,680 --> 04:42:56,680
+04:42:56,530 --> 04:42:56,830
 Yeah.
 
 4660
@@ -19311,7 +19311,7 @@ There used to be a glitch involving grabbing the sun slash moon where it allowed
 No way!
 
 4829
-04:52:04,020 --> 04:52:04,020
+04:52:03,870 --> 04:52:04,170
 What?
 
 4830
@@ -19783,7 +19783,7 @@ It's kind of a meme.
 It's so good.
 
 4947
-04:57:12,340 --> 04:57:12,340
+04:57:12,190 --> 04:57:12,490
 Okay.
 
 4948
@@ -20375,7 +20375,7 @@ Because you imagine the funniest situation in any given moment.
 Disco Elysium is incredible.
 
 5095
-05:05:16,860 --> 05:05:16,860
+05:05:16,710 --> 05:05:17,010
 Yeah.
 
 5096

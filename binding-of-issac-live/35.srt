@@ -1155,7 +1155,7 @@ Immunity to negative effects from certain items and... I mean, I like this one, 
 That means my curse is gone now.
 
 290
-00:24:10,690 --> 00:24:10,690
+00:24:10,540 --> 00:24:10,840
 Nice.
 
 291
@@ -1347,7 +1347,7 @@ We're gonna get in the chest.
 We're probably gonna find a bomb in the chest.
 
 338
-00:26:27,880 --> 00:26:27,880
+00:26:27,730 --> 00:26:28,030
 Watch.
 
 339
@@ -4239,7 +4239,7 @@ Other than that, I don't really want to do anything else in that room.
 Batteries.
 
 1061
-01:11:00,990 --> 01:11:00,990
+01:11:00,840 --> 01:11:01,140
 Ooh.
 
 1062
@@ -5127,7 +5127,7 @@ Fortune cookie!
 Chance to drop a soul heart.
 
 1283
-01:25:16,880 --> 01:25:16,880
+01:25:16,730 --> 01:25:17,030
 Okay.
 
 1284
@@ -5471,7 +5471,7 @@ Okay, that's not too great, actually.
 Maybe I'll take cards.
 
 1369
-01:30:22,620 --> 01:30:22,620
+01:30:22,470 --> 01:30:22,770
 Judgment?
 
 1370
@@ -5595,7 +5595,7 @@ It hurts.
 Dude, destroying skulls is kinda...
 
 1400
-01:32:00,150 --> 01:32:00,150
+01:32:00,150 --> 01:32:00,300
 good.
 
 1401
@@ -5975,7 +5975,7 @@ Here?
 There we go.
 
 1495
-01:39:21,750 --> 01:39:21,750
+01:39:21,600 --> 01:39:21,900
 Finally.
 
 1496
@@ -6251,7 +6251,7 @@ Wait, I still can't...
 Unless I'm smart about this.
 
 1564
-01:44:00,910 --> 01:44:00,910
+01:44:00,760 --> 01:44:01,060
 Watch.
 
 1565
@@ -7671,7 +7671,7 @@ You can't do anything against like you can't do anything.
 I am just fucked by RNG twice with bombs in that run.
 
 1919
-02:18:04,210 --> 02:18:04,210
+02:18:04,060 --> 02:18:04,360
 Great.
 
 1920
@@ -8815,7 +8815,7 @@ Oh, man.
 I want that.
 
 2205
-02:40:27,030 --> 02:40:27,030
+02:40:26,880 --> 02:40:27,180
 No.
 
 2206
@@ -10043,7 +10043,7 @@ Maybe we get an item later that we want to use instead.
 I doubt it though, but you know.
 
 2512
-03:02:56,070 --> 03:02:56,070
+03:02:55,920 --> 03:02:56,220
 Hmm.
 
 2513
@@ -10223,7 +10223,7 @@ This is pretty much anti-me right now.
 But as long as I can stay up high, then maybe...
 
 2557
-03:05:59,730 --> 03:05:59,730
+03:05:59,730 --> 03:05:59,880
 Okay.
 
 2558
@@ -10575,7 +10575,7 @@ Mom's coin purse.
 Random pills are going to be cards though, right?
 
 2645
-03:12:15,110 --> 03:12:15,110
+03:12:14,960 --> 03:12:15,260
 Yeah.
 
 2646
@@ -10691,7 +10691,7 @@ Not a big fan of that one.
 Somehow I didn't lose any of my wisps there.
 
 2674
-03:15:15,870 --> 03:15:15,870
+03:15:15,720 --> 03:15:16,020
 Okay.
 
 2675
@@ -10935,7 +10935,7 @@ This one was what?
 Recharges?
 
 2735
-03:19:28,650 --> 03:19:28,650
+03:19:28,500 --> 03:19:28,800
 Nah.
 
 2736
@@ -10975,7 +10975,7 @@ What's that one?
 The Hankman?
 
 2745
-03:19:56,470 --> 03:19:56,470
+03:19:56,320 --> 03:19:56,620
 Boo.
 
 2746
@@ -11043,7 +11043,7 @@ This is Ipikak version two.
 Reveals the map.
 
 2762
-03:21:12,810 --> 03:21:12,810
+03:21:12,660 --> 03:21:12,960
 No.
 
 2763
@@ -11199,7 +11199,7 @@ No, that doesn't matter, actually.
 Teleport to the boss room.
 
 2801
-03:24:11,720 --> 03:24:11,720
+03:24:11,570 --> 03:24:11,870
 Boo.
 
 2802
@@ -11207,7 +11207,7 @@ Boo.
 This one's also teleport, right?
 
 2803
-03:24:13,600 --> 03:24:13,600
+03:24:13,450 --> 03:24:13,750
 Yeah.
 
 2804
@@ -11691,7 +11691,7 @@ I kind of want to find another active.
 We got 54 coins for the shop.
 
 2924
-03:34:34,490 --> 03:34:34,490
+03:34:34,340 --> 03:34:34,640
 Nice.
 
 2925
@@ -11935,7 +11935,7 @@ Spiders.
 Flies.
 
 2985
-03:38:38,240 --> 03:38:38,240
+03:38:38,090 --> 03:38:38,390
 Okay.
 
 2986

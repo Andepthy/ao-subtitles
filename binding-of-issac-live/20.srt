@@ -371,7 +371,7 @@ I'm using IGDB through Twitch.
 Is this what you vibed between streams pretty much?
 
 94
-00:13:02,900 --> 00:13:02,900
+00:13:02,750 --> 00:13:03,050
 Yeah.
 
 95
@@ -1131,7 +1131,7 @@ Maybe it... Oh, the small ones don't blow up things, it seems.
 Oh, look at this here.
 
 284
-00:24:51,880 --> 00:24:51,880
+00:24:51,730 --> 00:24:52,030
 Oh!
 
 285
@@ -1679,7 +1679,7 @@ Give me that.
 I know this is not very good for speed run.
 
 421
-00:32:32,220 --> 00:32:32,220
+00:32:32,070 --> 00:32:32,370
 No!
 
 422
@@ -1871,7 +1871,7 @@ I can't believe that.
 I should have just gone for the bomb immediately.
 
 469
-00:35:41,540 --> 00:35:41,540
+00:35:41,390 --> 00:35:41,690
 Good.
 
 470
@@ -2247,7 +2247,7 @@ I'll eat that.
 Oh, that was not great.
 
 563
-00:42:37,470 --> 00:42:37,470
+00:42:37,320 --> 00:42:37,620
 Fuck.
 
 564
@@ -2371,7 +2371,7 @@ Wait, this opened now.
 I don't know why, but it did.
 
 594
-00:45:09,760 --> 00:45:09,760
+00:45:09,610 --> 00:45:09,910
 Okay.
 
 595
@@ -3191,7 +3191,7 @@ That was so satisfying.
 Oh yeah.
 
 799
-00:56:52,950 --> 00:56:52,950
+00:56:52,800 --> 00:56:53,100
 Oh!
 
 800
@@ -4347,7 +4347,7 @@ Let's go find out.
 Dude, this character is actually kind of sick.
 
 1088
-01:28:19,770 --> 01:28:19,770
+01:28:19,620 --> 01:28:19,920
 Good.
 
 1089
@@ -4411,7 +4411,7 @@ I guess it would be a little crazy, right?
 If it was for every floor.
 
 1104
-01:29:13,770 --> 01:29:13,770
+01:29:13,620 --> 01:29:13,920
 Okay.
 
 1105
@@ -5207,7 +5207,7 @@ Oh, no, this is gonna be really tough.
 He's gonna see me now, and then I go in.
 
 1303
-01:40:56,140 --> 01:40:56,140
+01:40:55,990 --> 01:40:56,290
 Nice.
 
 1304
@@ -5299,7 +5299,7 @@ I'm in trouble.
 Do I want this?
 
 1326
-01:42:41,230 --> 01:42:41,230
+01:42:41,080 --> 01:42:41,380
 Maybe.
 
 1327
@@ -5747,7 +5747,7 @@ Kill him.
 Yeah.
 
 1438
-01:48:36,300 --> 01:48:36,300
+01:48:36,150 --> 01:48:36,450
 Huge.
 
 1439
@@ -6535,7 +6535,7 @@ What is that?
 Oh, that's massive!
 
 1635
-02:01:25,130 --> 02:01:25,130
+02:01:24,980 --> 02:01:25,280
 Survival!
 
 1636
@@ -6663,7 +6663,7 @@ I got 14 coins.
 I can definitely go on a spending spree.
 
 1667
-02:03:44,210 --> 02:03:44,210
+02:03:44,060 --> 02:03:44,360
 Wow.
 
 1668
@@ -6929,10 +6929,6 @@ How did that hit me, man?
 1733
 02:07:47,380 --> 02:07:48,300
 I thought I got out of there.
-
-1734
-02:07:49,400 --> 02:07:49,400
-There.
 
 1735
 02:07:58,210 --> 02:07:58,850
@@ -7319,7 +7315,7 @@ Oh, thanks buddies.
 Here we go.
 
 1831
-02:14:40,350 --> 02:14:40,350
+02:14:40,200 --> 02:14:40,500
 Loki!
 
 1832
@@ -7815,7 +7811,7 @@ In my favor, somehow.
 I can see forever.
 
 1955
-02:32:05,250 --> 02:32:05,250
+02:32:05,100 --> 02:32:05,400
 Sick.
 
 1956
@@ -10103,7 +10099,7 @@ I couldn't even imagine something like that.
 But that stuff exists in real life.
 
 2527
-03:14:51,250 --> 03:14:51,250
+03:14:51,100 --> 03:14:51,400
 Yeah.
 
 2528
@@ -10115,7 +10111,7 @@ Oh, yeah.
 Unlocked a new ending with that.
 
 2530
-03:14:54,730 --> 03:14:54,730
+03:14:54,580 --> 03:14:54,880
 True.
 
 2531
@@ -10747,7 +10743,7 @@ That was definitely on me.
 I think I was a little tilted from playing with the solar system, and that led over into Yulith a little bit.
 
 2688
-03:24:24,970 --> 03:24:24,970
+03:24:24,820 --> 03:24:25,120
 Now,
 
 2689
@@ -11083,7 +11079,7 @@ That is so nice.
 Your dog is out there having better birthdays than some people out there, you know?
 
 2772
-03:28:46,240 --> 03:28:46,240
+03:28:46,090 --> 03:28:46,390
 Amazing.
 
 2773

@@ -771,7 +771,7 @@ Let me see.
 It's like... there's like a little opening leading to a triangle.
 
 194
-00:17:21,180 --> 00:17:21,180
+00:17:21,030 --> 00:17:21,330
 Okay.
 
 195
@@ -1187,7 +1187,7 @@ I should drink the rest from the floor.
 Okay.
 
 298
-00:22:36,380 --> 00:22:36,380
+00:22:36,230 --> 00:22:36,530
 Hello.
 
 299
@@ -1719,7 +1719,7 @@ Curse?
 It is.
 
 431
-00:29:39,290 --> 00:29:39,290
+00:29:39,140 --> 00:29:39,440
 Okay.
 
 432
@@ -2435,7 +2435,7 @@ What do we got?
 Uh, spells per cast nine.
 
 610
-00:40:16,780 --> 00:40:16,780
+00:40:16,630 --> 00:40:16,930
 Damn.
 
 611
@@ -2911,7 +2911,7 @@ Let me just write it out.
 And dig...
 
 729
-00:46:15,740 --> 00:46:15,740
+00:46:15,740 --> 00:46:15,890
 forever.
 
 730
@@ -3643,7 +3643,7 @@ Like, look at this.
 How is this not the hemisphere?
 
 912
-00:56:22,480 --> 00:56:22,480
+00:56:22,330 --> 00:56:22,630
 Enemies.
 
 913
@@ -3715,7 +3715,7 @@ Look at that.
 I made a mountain of rock because he was bleeding lava while there was water in the air.
 
 930
-00:57:30,020 --> 00:57:30,020
+00:57:29,870 --> 00:57:30,170
 Hold
 
 931
@@ -4635,7 +4635,7 @@ Like, you can only hit their face and they take super little damage.
 Wait, what is that?
 
 1160
-01:12:19,540 --> 01:12:19,540
+01:12:19,390 --> 01:12:19,690
 Steel?
 
 1161
@@ -5331,7 +5331,7 @@ Oh, that's weird.
 What's that?
 
 1334
-01:21:34,220 --> 01:21:34,220
+01:21:34,070 --> 01:21:34,370
 Gold?
 
 1335
@@ -10015,7 +10015,7 @@ We have a mage there.
 Oh!
 
 2505
-02:27:12,260 --> 02:27:12,260
+02:27:12,110 --> 02:27:12,410
 Surface!
 
 2506
@@ -17711,7 +17711,7 @@ Let's not just accidentally die here.
 Oh, I have full blood.
 
 4429
-04:18:21,610 --> 04:18:21,610
+04:18:21,460 --> 04:18:21,760
 Nice.
 
 4430
@@ -19063,7 +19063,7 @@ It's a little gruesome, but it works.
 How do I get in, though?
 
 4767
-04:36:17,130 --> 04:36:17,130
+04:36:16,980 --> 04:36:17,280
 Oh,
 
 4768
@@ -20011,7 +20011,7 @@ It's bullets.
 My only weakness.
 
 5004
-04:51:32,570 --> 04:51:32,570
+04:51:32,420 --> 04:51:32,720
 Come
 
 5005
@@ -21559,7 +21559,7 @@ But it wasn't just reverse because I put that put it in reverse and I also switc
 You can click on them and see which channel is from.
 
 5391
-05:10:50,040 --> 05:10:50,040
+05:10:49,890 --> 05:10:50,190
 Oh.
 
 5392

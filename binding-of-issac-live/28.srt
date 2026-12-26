@@ -455,7 +455,7 @@ I need to focus.
 This guy's gonna jump at me?
 
 115
-00:15:25,080 --> 00:15:25,080
+00:15:24,930 --> 00:15:25,230
 Yep.
 
 116
@@ -723,7 +723,7 @@ Also, what did this penny do for me again?
 50% chance to gain one additional cent each time you pick up a coin.
 
 182
-00:19:44,020 --> 00:19:44,020
+00:19:43,870 --> 00:19:44,170
 Okay.
 
 183
@@ -1031,7 +1031,7 @@ It could be in here.
 Okay, it's not in there.
 
 259
-00:24:19,900 --> 00:24:19,900
+00:24:19,750 --> 00:24:20,050
 Damn.
 
 260
@@ -3047,7 +3047,7 @@ Curse of the Unknown.
 That is the one where we can't see the HP.
 
 763
-00:55:23,400 --> 00:55:23,400
+00:55:23,250 --> 00:55:23,550
 Yeah.
 
 764
@@ -3735,7 +3735,7 @@ Okay.
 Oh, we only have one red heart.
 
 935
-01:12:47,410 --> 01:12:47,410
+01:12:47,260 --> 01:12:47,560
 Oh.
 
 936
@@ -4555,7 +4555,7 @@ Massively increases tear damage and decreases fire rate.
 Tears that destroy an enemy continue traveling on with their remaining damage.
 
 1140
-01:24:15,260 --> 01:24:15,260
+01:24:15,110 --> 01:24:15,410
 Wow!
 
 1141
@@ -5059,7 +5059,7 @@ I love just staying where they can't hit me as a sasal.
 There's a certain feeling about that.
 
 1266
-01:31:09,590 --> 01:31:09,590
+01:31:09,440 --> 01:31:09,740
 Pin!
 
 1267
@@ -6103,7 +6103,7 @@ I'm scared as shit.
 At least I'm flying right...
 
 1527
-01:45:08,830 --> 01:45:08,830
+01:45:08,830 --> 01:45:08,980
 Oh no.
 
 1528
@@ -6687,7 +6687,7 @@ So this is actually fine.
 You don't care.
 
 1673
-01:52:42,670 --> 01:52:42,670
+01:52:42,520 --> 01:52:42,820
 Nice.
 
 1674
@@ -6739,7 +6739,7 @@ What's the point of that then?
 That's like the most useless item.
 
 1686
-01:53:26,980 --> 01:53:26,980
+01:53:26,830 --> 01:53:27,130
 Ah!
 
 1687
@@ -7307,7 +7307,7 @@ I'm gonna donate the rest.
 Oh wait, it's broken.
 
 1828
-02:01:28,240 --> 02:01:28,240
+02:01:28,090 --> 02:01:28,390
 Fuck.
 
 1829
@@ -7423,7 +7423,7 @@ What the fuck is this?
 Not...
 
 1857
-02:03:13,780 --> 02:03:13,780
+02:03:13,780 --> 02:03:13,930
 oh.
 
 1858
@@ -7759,7 +7759,7 @@ Mossel, Leon?
 I got...
 
 1941
-02:07:35,900 --> 02:07:35,900
+02:07:35,900 --> 02:07:36,050
 aww.
 
 1942
@@ -8303,7 +8303,7 @@ And then just all the way left.
 Wait, wait, wait.
 
 2077
-02:13:51,510 --> 02:13:51,510
+02:13:51,360 --> 02:13:51,660
 Actually.
 
 2078
@@ -11003,7 +11003,7 @@ We can make it.
 Coupon.
 
 2752
-02:59:33,220 --> 02:59:33,220
+02:59:33,070 --> 02:59:33,370
 Yo.
 
 2753
@@ -11996,11 +11996,7 @@ I'm just going to turn into a son of a gun in a second here, and I'm going to ha
 
 3000
 03:17:03,090 --> 03:17:05,270
-Come on,
-
-3001
-03:17:11,420 --> 03:17:11,420
-flowers.
+Come on, flowers.
 
 3002
 03:17:12,840 --> 03:17:13,380

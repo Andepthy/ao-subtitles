@@ -1015,7 +1015,7 @@ I'm gonna have to take out all the fires.
 Yeah, look at that.
 
 255
-00:20:38,400 --> 00:20:38,400
+00:20:38,250 --> 00:20:38,550
 Beautiful.
 
 256
@@ -4859,7 +4859,7 @@ Kill the small guys.
 Wow, he died for the poison!
 
 1216
-01:10:46,450 --> 01:10:46,450
+01:10:46,300 --> 01:10:46,600
 Oh!
 
 1217
@@ -4915,12 +4915,8 @@ I feel like that's what I'm lacking right now.
 Oh, they all died.
 
 1230
-01:11:30,160 --> 01:11:30,160
-Oh.
-
-1231
-01:11:31,160 --> 01:11:31,160
-Okay.
+01:11:30,010 --> 01:11:30,310
+Oh. Okay.
 
 1232
 01:11:37,230 --> 01:11:38,270
@@ -5263,7 +5259,7 @@ Say what?
 Ah, that doesn't sound good at all.
 
 1317
-01:15:45,410 --> 01:15:45,410
+01:15:45,260 --> 01:15:45,560
 Hello.
 
 1318
@@ -5651,7 +5647,7 @@ I didn't notice what just happened.
 Okay, whatever.
 
 1414
-01:20:17,810 --> 01:20:17,810
+01:20:17,660 --> 01:20:17,960
 Hey!
 
 1415
@@ -7411,7 +7407,7 @@ Nice.
 I do wish I didn't use all my...
 
 1854
-01:42:14,530 --> 01:42:14,530
+01:42:14,530 --> 01:42:14,680
 bombs.
 
 1855
@@ -8767,7 +8763,7 @@ Now, what is that symbol that is all the way up here?
 Oh, chest.
 
 2193
-02:00:24,080 --> 02:00:24,080
+02:00:23,930 --> 02:00:24,230
 Okay.
 
 2194
@@ -11187,7 +11183,7 @@ Is that good, though?
 Wait, I already have one eye shot.
 
 2798
-02:36:26,450 --> 02:36:26,450
+02:36:26,300 --> 02:36:26,600
 Wait.
 
 2799
@@ -13147,7 +13143,7 @@ For the current room.
 That orbits Isaac.
 
 3288
-03:04:50,280 --> 03:04:50,280
+03:04:50,130 --> 03:04:50,430
 Okay.
 
 3289
@@ -13231,7 +13227,7 @@ Oh, no, there's a horde.
 I can't take it.
 
 3309
-03:06:05,540 --> 03:06:05,540
+03:06:05,390 --> 03:06:05,690
 No.
 
 3310
@@ -13299,7 +13295,7 @@ Money bags.
 Hey, I needed those.
 
 3326
-03:07:04,810 --> 03:07:04,810
+03:07:04,660 --> 03:07:04,960
 Bombs.
 
 3327
@@ -13467,7 +13463,7 @@ I know that reference!
 Uh...
 
 3368
-03:09:21,890 --> 03:09:21,890
+03:09:21,890 --> 03:09:22,040
 Mario.
 
 3369
@@ -13495,7 +13491,7 @@ Sun rays on your little finger?
 Trust no one.
 
 3375
-03:09:37,720 --> 03:09:37,720
+03:09:37,570 --> 03:09:37,870
 True!
 
 3376
@@ -17095,7 +17091,7 @@ Motherfucker ate my...
 Okay, that's actually okay.
 
 4275
-03:58:47,440 --> 03:58:47,440
+03:58:47,290 --> 03:58:47,590
 Thanks.
 
 4276
@@ -19939,7 +19935,7 @@ I appreciate that.
 Can you guess the lore of this game?
 
 4986
-04:39:04,680 --> 04:39:04,680
+04:39:04,530 --> 04:39:04,830
 Yeah.
 
 4987
@@ -20159,7 +20155,7 @@ I'm not kidding.
 I'm leaving.
 
 5041
-04:41:47,680 --> 04:41:47,680
+04:41:47,530 --> 04:41:47,830
 Goodbye.
 
 5042

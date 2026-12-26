@@ -235,7 +235,7 @@ Chance to, for tears to apply fear effect?
 Chance increases with luck.
 
 60
-00:13:11,550 --> 00:13:11,550
+00:13:11,400 --> 00:13:11,700
 Okay.
 
 61
@@ -259,7 +259,7 @@ Sacrificial dagger.
 Orbital knife familiar that deals heavy contact damage and blocks enemy shots.
 
 66
-00:13:26,330 --> 00:13:26,330
+00:13:26,180 --> 00:13:26,480
 Okay.
 
 67
@@ -411,7 +411,7 @@ Okay, this way.
 I don't want to accidentally hit space bar now.
 
 104
-00:15:07,620 --> 00:15:07,620
+00:15:07,470 --> 00:15:07,770
 Imagine.
 
 105
@@ -507,7 +507,7 @@ No, not this guy.
 I'm going to die.
 
 128
-00:16:09,550 --> 00:16:09,550
+00:16:09,400 --> 00:16:09,700
 Maybe.
 
 129
@@ -715,7 +715,7 @@ I'm a fake referenceer.
 I make it up.
 
 180
-00:18:25,920 --> 00:18:25,920
+00:18:25,770 --> 00:18:26,070
 Okay.
 
 181
@@ -2203,7 +2203,7 @@ So many hearts and I can't use them.
 Feels bad, yo.
 
 552
-00:38:11,200 --> 00:38:11,200
+00:38:11,050 --> 00:38:11,350
 Nice.
 
 553
@@ -2243,7 +2243,7 @@ We got a key.
 We got a key.
 
 562
-00:38:35,620 --> 00:38:35,620
+00:38:35,470 --> 00:38:35,770
 Huge.
 
 563
@@ -2287,7 +2287,7 @@ Member card.
 All shops contain a trap door, right?
 
 573
-00:39:07,420 --> 00:39:07,420
+00:39:07,270 --> 00:39:07,570
 Okay.
 
 574
@@ -7427,7 +7427,7 @@ Wait, what happened?
 Oh, we spawned the battery.
 
 1858
-01:39:33,410 --> 01:39:33,410
+01:39:33,260 --> 01:39:33,560
 Okay.
 
 1859
@@ -13431,7 +13431,7 @@ Come on, please be good.
 Haha.
 
 3359
-03:05:32,490 --> 03:05:32,490
+03:05:32,340 --> 03:05:32,640
 Nice.
 
 3360
@@ -13571,7 +13571,7 @@ Now this is... So we're gonna drag them into the corner so I can run.
 No, this guy's... Yeah, we made it.
 
 3394
-03:07:45,390 --> 03:07:45,390
+03:07:45,240 --> 03:07:45,540
 Okay.
 
 3395
@@ -13703,7 +13703,7 @@ Not going in there.
 Dude, I have a feeling right here.
 
 3427
-03:10:35,830 --> 03:10:35,830
+03:10:35,680 --> 03:10:35,980
 Yes.
 
 3428
@@ -13831,7 +13831,7 @@ Don't mess it up now.
 This is easy.
 
 3459
-03:12:45,680 --> 03:12:45,680
+03:12:45,530 --> 03:12:45,830
 Good.
 
 3460
@@ -13915,7 +13915,7 @@ Not bad.
 And I'm just gonna move on, I think.
 
 3480
-03:13:57,360 --> 03:13:57,360
+03:13:57,210 --> 03:13:57,510
 Yeah.
 
 3481
@@ -13970,13 +13970,9 @@ I'm gonna be out in the yard having barbecue.
 03:15:24,520 --> 03:15:24,560
 We're gonna have a fast internet connection.
 
-3494
-03:15:24,560 --> 03:15:24,560
-He's gonna have a mustache, I hope.
-
 3495
 03:15:24,560 --> 03:15:25,080
-That really is terrible.
+He's gonna have a mustache, I hope. That really is terrible.
 
 3496
 03:15:31,840 --> 03:15:35,600
@@ -14195,7 +14191,7 @@ Piggy bank.
 Oh, I don't have enough for that.
 
 3550
-03:20:09,430 --> 03:20:09,430
+03:20:09,280 --> 03:20:09,580
 I
 
 3551
@@ -14211,7 +14207,7 @@ I'm not gonna give you coins.
 I'm saving them for a special and rainy day.
 
 3554
-03:20:35,900 --> 03:20:35,900
+03:20:35,750 --> 03:20:36,050
 Okay.
 
 3555
@@ -14235,7 +14231,7 @@ Why is it every time I get this freaking item that gives me insane amount of tea
 It's never damage I find afterwards, you know?
 
 3560
-03:21:00,720 --> 03:21:00,720
+03:21:00,570 --> 03:21:00,870
 Never.
 
 3561
@@ -14363,7 +14359,7 @@ Okay, that's cool.
 I haven't had her in a while.
 
 3592
-03:23:24,390 --> 03:23:24,390
+03:23:24,240 --> 03:23:24,540
 Nice.
 
 3593
@@ -14951,7 +14947,7 @@ Lots of poop.
 Oh, wait, we have a pill.
 
 3739
-03:32:54,160 --> 03:32:54,160
+03:32:54,010 --> 03:32:54,310
 Oh!
 
 3740
@@ -15211,7 +15207,7 @@ Oh god.
 These guys are going to speed up.
 
 3804
-03:37:20,270 --> 03:37:20,270
+03:37:20,120 --> 03:37:20,420
 No!
 
 3805
@@ -15379,7 +15375,7 @@ Yeah, that's massive.
 Let's go, man.
 
 3846
-03:40:22,200 --> 03:40:22,200
+03:40:22,050 --> 03:40:22,350
 Huge.
 
 3847
@@ -16451,7 +16447,7 @@ I'll be right back.
 There we go.
 
 4114
-03:57:46,450 --> 03:57:46,450
+03:57:46,300 --> 03:57:46,600
 Sorry.
 
 4115
@@ -17371,7 +17367,7 @@ All these batteries.
 And wake up!
 
 4344
-04:13:38,520 --> 04:13:38,520
+04:13:38,370 --> 04:13:38,670
 Nice.
 
 4345

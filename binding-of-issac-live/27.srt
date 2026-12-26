@@ -1031,7 +1031,7 @@ This is pretty much essential, but that's gonna replace my active.
 I can't do that.
 
 259
-00:21:22,470 --> 00:21:22,470
+00:21:22,320 --> 00:21:22,620
 No.
 
 260
@@ -1467,7 +1467,7 @@ Capricorn!
 That's definitely taking that one.
 
 368
-00:28:19,320 --> 00:28:19,320
+00:28:19,170 --> 00:28:19,470
 Definitely.
 
 369
@@ -1663,7 +1663,7 @@ A mushroom boy.
 A blue one.
 
 417
-00:31:25,010 --> 00:31:25,010
+00:31:24,860 --> 00:31:25,160
 No.
 
 418
@@ -2027,7 +2027,7 @@ Get poison nerds.
 Got to remember to poop everywhere we go.
 
 508
-00:37:30,730 --> 00:37:30,730
+00:37:30,580 --> 00:37:30,850
 Nice!
 
 509
@@ -2071,7 +2071,7 @@ No, no, no, no, no, no, no.
 I got hit by that bullshit.
 
 519
-00:38:22,870 --> 00:38:22,870
+00:38:22,720 --> 00:38:23,020
 No!
 
 520
@@ -2187,7 +2187,7 @@ What is this?
 Forever alone?
 
 548
-00:40:01,910 --> 00:40:01,910
+00:40:01,760 --> 00:40:02,060
 Uh,
 
 549
@@ -2351,7 +2351,7 @@ Uh, if I destroy this, can I still...
 I can still get the fly.
 
 589
-00:42:28,040 --> 00:42:28,040
+00:42:27,890 --> 00:42:28,190
 Nice.
 
 590
@@ -2447,7 +2447,7 @@ That means we're going to get a lot of money going now.
 You're going to be doing that.
 
 613
-00:43:49,450 --> 00:43:49,450
+00:43:49,300 --> 00:43:49,600
 Yeah.
 
 614
@@ -3179,7 +3179,7 @@ You're gonna throw bombs at me.
 Dude, he's taking so much damage from this laser.
 
 796
-00:54:16,380 --> 00:54:16,380
+00:54:16,230 --> 00:54:16,530
 Wow.
 
 797
@@ -3383,7 +3383,7 @@ I don't want to be in here.
 I forgot to look at the timer, by the way.
 
 847
-00:57:30,430 --> 00:57:30,430
+00:57:30,280 --> 00:57:30,580
 Okay.
 
 848
@@ -3463,7 +3463,7 @@ The other one is gray.
 Okay.
 
 867
-00:58:35,520 --> 00:58:35,520
+00:58:35,520 --> 00:58:35,670
 Why?
 
 868
@@ -3883,7 +3883,7 @@ Jump down to hatch.
 And no curse.
 
 972
-01:05:22,390 --> 01:05:22,390
+01:05:22,240 --> 01:05:22,540
 Lovely.
 
 973
@@ -4119,7 +4119,7 @@ Eternal heart.
 It's a risk we have to take.
 
 1031
-01:08:55,820 --> 01:08:55,820
+01:08:55,670 --> 01:08:55,970
 Give
 
 1032
@@ -4527,7 +4527,7 @@ Ah.
 How does that even happen?
 
 1133
-01:15:31,600 --> 01:15:31,600
+01:15:31,450 --> 01:15:31,750
 Yo.
 
 1134
@@ -4595,7 +4595,7 @@ It's okay.
 Oh, it's probably north, actually, between the...
 
 1150
-01:16:39,710 --> 01:16:39,710
+01:16:39,710 --> 01:16:39,860
 Yeah.
 
 1151
@@ -4639,7 +4639,7 @@ God, it feels good to have this item.
 Oh, you're dead.
 
 1161
-01:17:26,320 --> 01:17:26,320
+01:17:26,170 --> 01:17:26,470
 Okay.
 
 1162
@@ -4879,7 +4879,7 @@ I smell poop.
 Teleport to the...
 
 1221
-01:21:43,790 --> 01:21:43,790
+01:21:43,790 --> 01:21:43,940
 oh.
 
 1222
@@ -6663,7 +6663,7 @@ Range is kind of... I was about to say no treasure room, but we're doing a chall
 So, yeah, there are no treasure rooms.
 
 1667
-01:54:35,220 --> 01:54:35,220
+01:54:35,070 --> 01:54:35,370
 Okay.
 
 1668
@@ -7079,7 +7079,7 @@ Oh, there's one.
 You're dead.
 
 1771
-02:02:49,980 --> 02:02:49,980
+02:02:49,830 --> 02:02:50,130
 Yeah.
 
 1772
@@ -10747,7 +10747,7 @@ Being rich.
 Can you play R.L.
 
 2688
-03:01:39,620 --> 03:01:39,620
+03:01:39,470 --> 03:01:39,770
 Craft?
 
 2689

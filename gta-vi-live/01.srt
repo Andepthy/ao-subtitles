@@ -2099,7 +2099,7 @@ I tried to rob a car.
 Yeah, I mean...
 
 526
-00:33:23,208 --> 00:33:23,208
+00:33:23,058 --> 00:33:23,208
 I had to.
 
 527
@@ -27511,7 +27511,7 @@ So everybody kind of knows each other, I guess.
 I've never lived in a place like that in real life where people just know each other.
 
 6879
-06:53:36,142 --> 06:53:36,142
+06:53:35,992 --> 06:53:36,142
 Hey, what the. oh God. what are you doing? Just relax, okay,
 
 6880
@@ -28411,7 +28411,7 @@ But she's just...
 got so comfortable wheeling herself around in that thing.
 
 7104
-07:07:03,058 --> 07:07:03,058
+07:07:02,908 --> 07:07:03,208
 And I mean we're the same age, but look at me, Jason,
 
 7105

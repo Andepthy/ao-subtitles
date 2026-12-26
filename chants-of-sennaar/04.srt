@@ -3643,7 +3643,7 @@ Grab small box.
 He got the small box.
 
 912
-00:52:55,600 --> 00:52:55,600
+00:52:55,450 --> 00:52:55,750
 Wonderful.
 
 913
@@ -3731,7 +3731,7 @@ I have a feeling it's going to be the same.
 Which one was it?
 
 934
-00:54:09,160 --> 00:54:09,160
+00:54:09,010 --> 00:54:09,310
 Damn.
 
 935

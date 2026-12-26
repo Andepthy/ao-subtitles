@@ -59,7 +59,7 @@ Frank.
 Hamadude, how are you?
 
 16
-00:14:51,320 --> 00:14:51,320
+00:14:51,170 --> 00:14:51,470
 Diego!
 
 17
@@ -119,7 +119,7 @@ There we go.
 And go to here.
 
 31
-00:15:47,980 --> 00:15:47,980
+00:15:47,830 --> 00:15:48,130
 What?
 
 32
@@ -2343,7 +2343,7 @@ Here we can get through easily.
 Boop!
 
 587
-00:45:15,510 --> 00:45:15,510
+00:45:15,360 --> 00:45:15,660
 So wait,
 
 588
@@ -3363,7 +3363,7 @@ Hello?
 We're sort of back at the top, right?
 
 842
-01:01:03,260 --> 01:01:03,260
+01:01:03,110 --> 01:01:03,410
 Almost.
 
 843
@@ -3887,7 +3887,7 @@ Oh, wait.
 Oh, the portal is right there.
 
 973
-01:08:10,880 --> 01:08:10,880
+01:08:10,730 --> 01:08:11,030
 Okay.
 
 974
@@ -8131,7 +8131,7 @@ Ah, nice.
 Get rid of the water!
 
 2034
-02:03:40,810 --> 02:03:40,810
+02:03:40,660 --> 02:03:40,960
 Nice!
 
 2035
@@ -9491,7 +9491,7 @@ What is that?
 Almost.
 
 2374
-02:19:37,500 --> 02:19:37,500
+02:19:37,350 --> 02:19:37,650
 Right?
 
 2375
@@ -9579,7 +9579,7 @@ Why is that machine gunning?
 I cast...
 
 2396
-02:20:43,630 --> 02:20:43,630
+02:20:43,630 --> 02:20:43,780
 double.
 
 2397
@@ -10843,7 +10843,7 @@ No, no, I'm gonna...
 Oh wait, this guy's gonna come up first?
 
 2712
-02:37:25,040 --> 02:37:25,040
+02:37:24,890 --> 02:37:25,190
 Okay.
 
 2713
@@ -18003,11 +18003,11 @@ I want to shoot that thing so bad.
 Come on.
 
 4502
-04:20:18,620 --> 04:20:18,620
+04:20:18,470 --> 04:20:18,770
 Once.
 
 4503
-04:20:19,020 --> 04:20:19,020
+04:20:18,870 --> 04:20:19,170
 Spells.
 
 4504
@@ -19519,7 +19519,7 @@ Okay.
 Gotcha.
 
 4881
-04:40:39,250 --> 04:40:39,250
+04:40:39,100 --> 04:40:39,400
 Okay.
 
 4882
@@ -20047,7 +20047,7 @@ I was so relieved that I figured that out.
 Oh yeah, good thing I had explosion immunity.
 
 5013
-04:46:59,460 --> 04:46:59,460
+04:46:59,310 --> 04:46:59,610
 Yeah.
 
 5014
@@ -20174,13 +20174,9 @@ I have that exact same feeling now that I had in Rainworld.
 04:48:50,780 --> 04:48:51,800
 When I...
 
-5045
-04:48:51,800 --> 04:48:51,800
-Okay.
-
 5046
 04:48:51,800 --> 04:48:54,200
-Quick spoiler here in case you haven't played the game.
+Okay. Quick spoiler here in case you haven't played the game.
 
 5047
 04:48:54,540 --> 04:48:56,320

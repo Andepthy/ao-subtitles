@@ -251,7 +251,7 @@ Take me into the universe of Isaac.
 Let's see here.
 
 64
-00:10:07,040 --> 00:10:07,040
+00:10:06,890 --> 00:10:07,190
 Stats.
 
 65
@@ -439,7 +439,7 @@ Oh, wait, that's new!
 I don't think I've been able to play her before.
 
 111
-00:13:05,410 --> 00:13:05,410
+00:13:05,260 --> 00:13:05,560
 Cain?
 
 112
@@ -2779,7 +2779,7 @@ Hold on.
 Coin me.
 
 696
-00:42:34,030 --> 00:42:34,030
+00:42:33,880 --> 00:42:34,180
 No.
 
 697
@@ -2943,7 +2943,7 @@ What's that?
 Mysterious candy?
 
 737
-00:45:13,350 --> 00:45:13,350
+00:45:13,200 --> 00:45:13,500
 Okay.
 
 738
@@ -2967,7 +2967,7 @@ Uh, come to me.
 Let's see.
 
 743
-00:45:32,670 --> 00:45:32,670
+00:45:32,520 --> 00:45:32,820
 Beautiful.
 
 744
@@ -3347,7 +3347,7 @@ Here's for sure, right?
 Let me try and teleport again.
 
 838
-00:50:17,600 --> 00:50:17,600
+00:50:17,450 --> 00:50:17,750
 Mom!
 
 839
@@ -5679,7 +5679,7 @@ What is this?
 Why are you...
 
 1421
-01:22:29,000 --> 01:22:29,000
+01:22:29,000 --> 01:22:29,150
 blue?
 
 1422
@@ -5731,7 +5731,7 @@ Holy water?
 Yeah, it is!
 
 1434
-01:22:59,010 --> 01:22:59,010
+01:22:58,860 --> 01:22:59,160
 Haha!
 
 1435
@@ -5759,7 +5759,7 @@ Wait a minute.
 Shatters upon hitting an enemy, dealing damage, and spawning a pool...
 
 1441
-01:23:15,210 --> 01:23:15,210
+01:23:15,210 --> 01:23:15,360
 Okay.
 
 1442
@@ -6819,7 +6819,7 @@ Okay, time to get out of there.
 Okay, let's just keep moving around.
 
 1706
-01:38:52,170 --> 01:38:52,170
+01:38:52,020 --> 01:38:52,320
 Good.
 
 1707
@@ -6839,7 +6839,7 @@ Doesn't get more beautiful than that, ladies and gentlemen.
 And we got speed.
 
 1711
-01:39:06,500 --> 01:39:06,500
+01:39:06,350 --> 01:39:06,650
 Haha!
 
 1712
@@ -10315,7 +10315,7 @@ I can say that.
 Oh, I don't see the map, huh?
 
 2580
-02:34:28,840 --> 02:34:28,840
+02:34:28,690 --> 02:34:28,990
 Okay.
 
 2581
@@ -10331,7 +10331,7 @@ Now I just need some keys.
 Can I move these?
 
 2584
-02:34:42,510 --> 02:34:42,510
+02:34:42,360 --> 02:34:42,660
 No.
 
 2585
@@ -10855,7 +10855,7 @@ Another battery.
 Closed.
 
 2715
-02:43:46,250 --> 02:43:46,250
+02:43:46,100 --> 02:43:46,400
 Alright.
 
 2716
@@ -10927,7 +10927,7 @@ Tractor beam.
 Control...
 
 2733
-02:44:42,560 --> 02:44:42,560
+02:44:42,560 --> 02:44:42,710
 tiers?
 
 2734
@@ -11479,7 +11479,7 @@ Should I... I'm going to blow it up.
 The D4 has appeared in the basement.
 
 2871
-02:55:49,190 --> 02:55:49,190
+02:55:49,040 --> 02:55:49,340
 Okay.
 
 2872
@@ -11547,7 +11547,7 @@ So what now?
 Curse of the maze.
 
 2888
-02:56:38,040 --> 02:56:38,040
+02:56:37,890 --> 02:56:38,190
 Okay.
 
 2889
@@ -11787,7 +11787,7 @@ Pills are good now.
 Speed up.
 
 2948
-02:59:55,430 --> 02:59:55,430
+02:59:55,280 --> 02:59:55,580
 Wonderful.
 
 2949
@@ -13239,7 +13239,7 @@ That'll be so cool.
 I doubt it though.
 
 3311
-03:24:09,520 --> 03:24:09,520
+03:24:09,370 --> 03:24:09,640
 Nice.
 
 3312
@@ -13331,7 +13331,7 @@ Actually, yeah, that's only two bombs, it seems.
 And I should be immune to this, right?
 
 3334
-03:25:18,000 --> 03:25:18,000
+03:25:17,850 --> 03:25:18,150
 Yeah.
 
 3335
@@ -13767,7 +13767,7 @@ Maybe there's a key I can get to while flying.
 Somewhere?
 
 3443
-03:34:20,730 --> 03:34:20,730
+03:34:20,580 --> 03:34:20,880
 Shit!
 
 3444
@@ -14427,7 +14427,7 @@ Good.
 Is it worth destroying this?
 
 3608
-03:48:03,210 --> 03:48:03,210
+03:48:03,060 --> 03:48:03,360
 Nah.
 
 3609

@@ -387,7 +387,7 @@ I'm using a program called Special K so that I can launch Noiter in a mode where
 Because if I have to switch to the overlay with the map drawing, it would be kind of annoying to have the game pause all the time, basically.
 
 98
-00:16:14,100 --> 00:16:14,100
+00:16:13,950 --> 00:16:14,250
 Right?
 
 99
@@ -415,7 +415,7 @@ It's weird.
 Yeah, Special K, like the Kellogg's.
 
 105
-00:16:36,460 --> 00:16:36,460
+00:16:36,310 --> 00:16:36,610
 Yeah.
 
 106
@@ -811,7 +811,7 @@ I kind of forgot what was inside there, but we got to go there as well at some p
 We have to map out everything.
 
 204
-00:21:39,890 --> 00:21:39,890
+00:21:39,740 --> 00:21:40,040
 Hmm.
 
 205
@@ -1095,7 +1095,7 @@ I have to remember, I do have my laser that I can use to dig with if I need to.
 What's that up there?
 
 275
-00:24:41,990 --> 00:24:41,990
+00:24:41,840 --> 00:24:42,140
 On.
 
 276
@@ -1631,7 +1631,7 @@ He's on fire now.
 What's that?
 
 409
-00:30:51,620 --> 00:30:51,620
+00:30:51,470 --> 00:30:51,770
 Damage?
 
 410
@@ -1775,7 +1775,7 @@ It's not very precise with the mouth.
 Oh, it is pheromone.
 
 445
-00:32:52,380 --> 00:32:52,380
+00:32:52,230 --> 00:32:52,530
 Okay.
 
 446
@@ -2203,7 +2203,7 @@ Let me see.
 Yeah, okay, nice.
 
 552
-00:38:28,620 --> 00:38:28,620
+00:38:28,470 --> 00:38:28,770
 375.
 
 553
@@ -3371,7 +3371,7 @@ I'm not liking this.
 Maybe it is the chainsaw that... no, wait.
 
 844
-00:54:46,550 --> 00:54:46,550
+00:54:46,400 --> 00:54:46,700
 Hmm.
 
 845
@@ -5703,7 +5703,7 @@ Yeah, barely.
 Nice.
 
 1427
-01:24:27,050 --> 01:24:27,050
+01:24:26,900 --> 01:24:27,200
 Sweet.
 
 1428
@@ -5827,7 +5827,7 @@ You greedy fuck.
 Oh, wait, I don't have water.
 
 1458
-01:26:12,630 --> 01:26:12,630
+01:26:12,480 --> 01:26:12,780
 Hmm.
 
 1459
@@ -6023,7 +6023,7 @@ Oh, hello.
 Neat.
 
 1507
-01:29:49,590 --> 01:29:49,590
+01:29:49,440 --> 01:29:49,740
 I
 
 1508
@@ -6111,7 +6111,7 @@ If I kill him with water, he will also not drop a bunch of lava.
 Look at that.
 
 1529
-01:31:11,720 --> 01:31:11,720
+01:31:11,570 --> 01:31:11,870
 Clean.
 
 1530
@@ -6403,7 +6403,7 @@ Chaotic water.
 You know what?
 
 1602
-01:35:11,140 --> 01:35:11,140
+01:35:10,990 --> 01:35:11,290
 Water.
 
 1603
@@ -8887,7 +8887,7 @@ Oh no, that's not gonna work.
 Yeah, chainsaw.
 
 2223
-02:09:15,720 --> 02:09:15,720
+02:09:15,570 --> 02:09:15,870
 Coal?
 
 2224
@@ -10151,7 +10151,7 @@ That cost 110 mana.
 Wow.
 
 2539
-02:22:52,620 --> 02:22:52,620
+02:22:52,470 --> 02:22:52,770
 Okay.
 
 2540
@@ -14983,7 +14983,7 @@ The damage from that when you kick certain things, you know?
 It's pretty good.
 
 3747
-03:36:04,630 --> 03:36:04,630
+03:36:04,480 --> 03:36:04,780
 Ah!
 
 3748
@@ -20415,7 +20415,7 @@ I already fucked up, I think.
 But if I just keep...
 
 5105
-04:47:59,030 --> 04:47:59,030
+04:47:59,030 --> 04:47:59,180
 damn.
 
 5106

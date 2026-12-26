@@ -8275,7 +8275,7 @@ Should I... Do it, uh, the efficient way or the nice way?
 I think I'll take the nice way.
 
 2070
-02:01:27,420 --> 02:01:27,420
+02:01:27,420 --> 02:01:27,570
 Okay.
 
 2071
@@ -8311,7 +8311,7 @@ Lock it.
 Lock it.
 
 2079
-02:01:49,330 --> 02:01:49,330
+02:01:49,330 --> 02:01:49,480
 Oh!
 
 2080

@@ -187,7 +187,7 @@ And I don't know if I want to do that.
 So let's just do that now.
 
 48
-00:26:28,850 --> 00:26:28,850
+00:26:28,700 --> 00:26:29,000
 Armor.
 
 49
@@ -591,7 +591,7 @@ Hold on.
 I actually need to ask you about something here.
 
 149
-00:31:36,340 --> 00:31:36,340
+00:31:36,190 --> 00:31:36,490
 Materials.
 
 150
@@ -1931,7 +1931,7 @@ I also want to predify it a little bit.
 Honestly, predifying structures is kind of fun, you know?
 
 484
-00:49:07,860 --> 00:49:07,860
+00:49:07,710 --> 00:49:08,010
 Building.
 
 485
@@ -1983,7 +1983,7 @@ See what's going on down there now.
 So these would be in the miscellaneous one.
 
 497
-00:49:48,300 --> 00:49:48,300
+00:49:48,150 --> 00:49:48,450
 Yes.
 
 498
@@ -2307,7 +2307,7 @@ What about these guys?
 They also burn.
 
 578
-00:54:08,810 --> 00:54:08,810
+00:54:08,660 --> 00:54:08,960
 Perfect.
 
 579
@@ -4344,11 +4344,7 @@ I'm a fan.
 
 1087
 01:21:43,720 --> 01:21:44,080
-Oh,
-
-1088
-01:21:47,420 --> 01:21:47,420
-no.
+Oh, no.
 
 1089
 01:21:49,220 --> 01:21:49,880
@@ -9083,7 +9079,7 @@ I didn't put that anywhere, did I?
 Where would I put that?
 
 2272
-02:34:40,410 --> 02:34:40,410
+02:34:40,260 --> 02:34:40,560
 Materials?
 
 2273
@@ -9923,7 +9919,7 @@ Septimus the Great.
 Man, this fucking area is all fucked up again.
 
 2482
-02:45:03,890 --> 02:45:03,890
+02:45:03,740 --> 02:45:04,040
 Look.
 
 2483
@@ -10875,7 +10871,7 @@ Treasure bag.
 Ninja...
 
 2720
-03:01:12,740 --> 03:01:12,740
+03:01:12,740 --> 03:01:12,890
 wait.
 
 2721

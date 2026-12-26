@@ -287,7 +287,7 @@ Uh, my dude?
 Asher?
 
 73
-00:27:42,270 --> 00:27:42,270
+00:27:42,120 --> 00:27:42,420
 Crafting.
 
 74
@@ -415,7 +415,7 @@ I seem to remember and then I tried to dig it and I failed because like... There
 You can mouse over.
 
 105
-00:29:17,430 --> 00:29:17,430
+00:29:17,280 --> 00:29:17,580
 Incredible.
 
 106
@@ -555,11 +555,11 @@ So what would that be?
 Maybe the harp.
 
 140
-00:31:06,330 --> 00:31:06,330
+00:31:06,180 --> 00:31:06,480
 Nah.
 
 141
-00:31:07,130 --> 00:31:07,130
+00:31:06,980 --> 00:31:07,280
 Hmm.
 
 142
@@ -1423,7 +1423,7 @@ Everyone is dead.
 And there is nothing I could do about that.
 
 357
-00:46:44,280 --> 00:46:44,280
+00:46:44,130 --> 00:46:44,430
 Nothing.
 
 358
@@ -2031,7 +2031,7 @@ It's a big sword.
 Big sword, indeed.
 
 509
-00:54:57,790 --> 00:54:57,790
+00:54:57,640 --> 00:54:57,940
 Okay.
 
 510
@@ -2467,7 +2467,7 @@ I need to uninstall.
 Where did I die?
 
 618
-01:01:59,650 --> 01:01:59,650
+01:01:59,500 --> 01:01:59,800
 There.
 
 619
@@ -2547,7 +2547,7 @@ Go down this way.
 This is where I went, right?
 
 638
-01:03:12,010 --> 01:03:12,010
+01:03:11,860 --> 01:03:12,160
 Yeah.
 
 639
@@ -2827,7 +2827,7 @@ A skeleton archer.
 What's that?
 
 708
-01:07:37,550 --> 01:07:37,550
+01:07:37,400 --> 01:07:37,700
 Tin.
 
 709
@@ -2887,7 +2887,7 @@ Okay.
 Let's throw that down somewhere.
 
 723
-01:08:37,000 --> 01:08:37,000
+01:08:36,850 --> 01:08:37,150
 Ah!
 
 724
@@ -12479,7 +12479,7 @@ The extractinator.
 I would never put that here.
 
 3121
-03:32:30,400 --> 03:32:30,400
+03:32:30,250 --> 03:32:30,550
 Ah,
 
 3122
@@ -12587,7 +12587,7 @@ Hold on.
 Fine, I'll put it...
 
 3148
-03:34:03,930 --> 03:34:03,930
+03:34:03,930 --> 03:34:04,080
 torch.
 
 3149
@@ -12919,7 +12919,7 @@ It's gonna help me immensely next time and onwards.
 I think this is a turning point for the organizational part of the game.
 
 3231
-03:38:29,110 --> 03:38:29,110
+03:38:28,960 --> 03:38:29,260
 Hopefully.
 
 3232

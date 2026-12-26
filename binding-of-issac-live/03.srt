@@ -247,7 +247,7 @@ Lazarus.
 Why is that?
 
 63
-00:10:44,300 --> 00:10:44,300
+00:10:44,150 --> 00:10:44,450
 Huh?
 
 64
@@ -571,7 +571,7 @@ There's no explanation for that.
 Also, we can scroll like this now.
 
 144
-00:14:13,920 --> 00:14:13,920
+00:14:13,770 --> 00:14:14,070
 Nice.
 
 145
@@ -699,7 +699,7 @@ Oh, there is a chest down there.
 I can get it.
 
 176
-00:16:00,240 --> 00:16:00,240
+00:16:00,090 --> 00:16:00,390
 Beautiful.
 
 177
@@ -1243,7 +1243,7 @@ I can't believe that.
 There's gotta be something going on here.
 
 312
-00:23:37,440 --> 00:23:37,440
+00:23:37,290 --> 00:23:37,590
 Weird.
 
 313
@@ -1299,7 +1299,7 @@ Okay, here we go.
 Spiders gone.
 
 326
-00:24:16,060 --> 00:24:16,060
+00:24:15,910 --> 00:24:16,210
 Nice.
 
 327
@@ -1451,7 +1451,7 @@ This is like insanely difficult.
 I got one.
 
 364
-00:26:24,470 --> 00:26:24,470
+00:26:24,320 --> 00:26:24,620
 Okay.
 
 365
@@ -1631,7 +1631,7 @@ The fists!
 Like the sound effects on that.
 
 409
-00:28:40,240 --> 00:28:40,240
+00:28:40,090 --> 00:28:40,390
 Amazing.
 
 410
@@ -1891,7 +1891,7 @@ Maybe there's hidden stuff in there.
 No hidden stuff in the poop.
 
 474
-00:32:16,890 --> 00:32:16,890
+00:32:16,740 --> 00:32:17,040
 Okay.
 
 475
@@ -2115,7 +2115,7 @@ It's a die.
 I see.
 
 530
-00:35:24,710 --> 00:35:24,710
+00:35:24,560 --> 00:35:24,860
 Okay.
 
 531
@@ -2279,7 +2279,7 @@ Not gonna do this one, though.
 I will blow it up.
 
 571
-00:37:17,800 --> 00:37:17,800
+00:37:17,650 --> 00:37:17,950
 Fantastic.
 
 572
@@ -2379,7 +2379,7 @@ Hold on,
 I gotta I guess I got a heart.
 
 596
-00:38:38,150 --> 00:38:38,150
+00:38:38,000 --> 00:38:38,300
 Fantastic.
 
 597
@@ -2559,7 +2559,7 @@ Okay, so he shoots those.
 He shoots only horizontal, though.
 
 641
-00:40:56,170 --> 00:40:56,170
+00:40:56,020 --> 00:40:56,320
 Oh!
 
 642
@@ -2727,7 +2727,7 @@ Oh, that's an enemy.
 What a weird room.
 
 683
-00:42:58,080 --> 00:42:58,080
+00:42:57,930 --> 00:42:58,230
 Okay.
 
 684
@@ -2951,7 +2951,7 @@ Thanks.
 Man, this item is really paying for itself.
 
 739
-00:45:40,270 --> 00:45:40,270
+00:45:40,120 --> 00:45:40,420
 Wow.
 
 740
@@ -3071,7 +3071,7 @@ I should use it more.
 And I think I'm gonna use this item now.
 
 769
-00:46:54,670 --> 00:46:54,670
+00:46:54,520 --> 00:46:54,820
 Watch.
 
 770
@@ -3159,7 +3159,7 @@ I'm gonna try and destroy this.
 Nothing.
 
 791
-00:47:54,870 --> 00:47:54,870
+00:47:54,720 --> 00:47:55,020
 Okay.
 
 792
@@ -3273,10 +3273,6 @@ Uh-oh.
 819
 00:49:14,200 --> 00:49:18,140
 And then he dies, okay?
-
-820
-00:49:19,160 --> 00:49:19,160
-Okay.
 
 821
 00:49:20,300 --> 00:49:21,220
@@ -3395,7 +3391,7 @@ Oi, oi, oi.
 Look at me aiming.
 
 850
-00:51:07,640 --> 00:51:07,640
+00:51:07,490 --> 00:51:07,790
 Ha!
 
 851
@@ -3419,7 +3415,7 @@ But wait, we don't have an entrance.
 Maybe it's from the downstairs area.
 
 856
-00:51:22,480 --> 00:51:22,480
+00:51:22,330 --> 00:51:22,630
 Yeah.
 
 857
@@ -3631,7 +3627,7 @@ Very nice.
 Man, that's a lot of HP.
 
 909
-00:54:01,920 --> 00:54:01,920
+00:54:01,770 --> 00:54:02,070
 Damn!
 
 910
@@ -3943,7 +3939,7 @@ Not yet.
 I'm scared of those long hallways.
 
 987
-00:58:44,180 --> 00:58:44,180
+00:58:44,030 --> 00:58:44,330
 Jesus.
 
 988
@@ -4043,7 +4039,7 @@ Lead pencil.
 Every 15 shots fire a burst of bloody tears.
 
 1012
-01:00:09,050 --> 01:00:09,050
+01:00:08,900 --> 01:00:09,200
 Cool.
 
 1013
@@ -4075,7 +4071,7 @@ Not worth it.
 We have so many keys.
 
 1020
-01:00:36,110 --> 01:00:36,110
+01:00:35,960 --> 01:00:36,260
 Wow.
 
 1021
@@ -4123,7 +4119,7 @@ Load that up.
 What's that?
 
 1032
-01:01:28,430 --> 01:01:28,430
+01:01:28,280 --> 01:01:28,580
 Chaos!
 
 1033
@@ -4271,7 +4267,7 @@ Yo, wait a minute.
 Could I not simply maximize this?
 
 1069
-01:03:11,490 --> 01:03:11,490
+01:03:11,340 --> 01:03:11,640
 Watch.
 
 1070
@@ -4451,11 +4447,11 @@ Hold on, I need to take a sip here.
 Wow.
 
 1114
-01:05:47,170 --> 01:05:47,170
+01:05:47,020 --> 01:05:47,320
 Okay.
 
 1115
-01:05:47,870 --> 01:05:47,870
+01:05:47,720 --> 01:05:48,020
 Ah!
 
 1116
@@ -4467,7 +4463,7 @@ Shit!
 Immediately into it, huh?
 
 1118
-01:05:51,910 --> 01:05:51,910
+01:05:51,760 --> 01:05:52,060
 Okay.
 
 1119
@@ -4479,7 +4475,7 @@ Wait, I soon have a big one coming.
 There it is.
 
 1121
-01:05:56,110 --> 01:05:56,110
+01:05:55,960 --> 01:05:56,260
 Yeah.
 
 1122
@@ -4659,7 +4655,7 @@ No, I want to take this pill.
 One makes you small.
 
 1166
-01:08:13,730 --> 01:08:13,730
+01:08:13,580 --> 01:08:13,880
 Okay.
 
 1167
@@ -5091,7 +5087,7 @@ Come on.
 Good.
 
 1274
-01:13:51,160 --> 01:13:51,160
+01:13:51,010 --> 01:13:51,310
 Nice!
 
 1275
@@ -5247,7 +5243,7 @@ It feels so weird when I'm so small.
 I like it though.
 
 1313
-01:16:27,990 --> 01:16:27,990
+01:16:27,840 --> 01:16:28,140
 Wow!
 
 1314
@@ -5467,7 +5463,7 @@ Ah, too close.
 Too close.
 
 1368
-01:19:31,060 --> 01:19:31,060
+01:19:30,910 --> 01:19:31,210
 Oh.
 
 1369
@@ -5887,7 +5883,7 @@ All right, watch this, watch this.
 Come on!
 
 1473
-01:26:08,180 --> 01:26:08,180
+01:26:08,030 --> 01:26:08,330
 Yeah!
 
 1474
@@ -5903,7 +5899,7 @@ Nice!
 No coins from any of these.
 
 1477
-01:26:32,270 --> 01:26:32,270
+01:26:32,120 --> 01:26:32,420
 Wow.
 
 1478
@@ -6131,7 +6127,7 @@ What is that?
 Okay, we're gonna blow everything up.
 
 1534
-01:30:28,610 --> 01:30:28,610
+01:30:28,460 --> 01:30:28,760
 Boom!
 
 1535
@@ -6203,7 +6199,7 @@ Oh, that's the one where I can't take damage?
 Getting hit with an explosion heals you!
 
 1552
-01:31:21,080 --> 01:31:21,080
+01:31:20,930 --> 01:31:21,230
 Yeah!
 
 1553
@@ -6383,7 +6379,7 @@ It's insane.
 Heal this guy.
 
 1597
-01:34:29,180 --> 01:34:29,180
+01:34:29,030 --> 01:34:29,330
 Nice.
 
 1598
@@ -6815,7 +6811,7 @@ The laser, it counts as a shot, I guess.
 Let me stand over here.
 
 1705
-01:40:53,320 --> 01:40:53,320
+01:40:53,170 --> 01:40:53,470
 Oh!
 
 1706
@@ -7007,7 +7003,7 @@ Friends till the end!
 Places a decoy that draws enemies to it and explodes.
 
 1753
-01:44:35,170 --> 01:44:35,170
+01:44:35,020 --> 01:44:35,320
 Ooh.
 
 1754
@@ -7039,7 +7035,7 @@ Man, I need to collect more bombs.
 That was weirdly easy.
 
 1761
-01:45:03,150 --> 01:45:03,150
+01:45:03,000 --> 01:45:03,300
 No.
 
 1762
@@ -7115,7 +7111,7 @@ Things got really dark in here.
 Let's put all the effects.
 
 1780
-01:46:36,670 --> 01:46:36,670
+01:46:36,520 --> 01:46:36,820
 Okay.
 
 1781
@@ -7333,10 +7329,6 @@ X marks the spot.
 1834
 01:49:56,560 --> 01:49:57,280
 Ah, imagine.
-
-1835
-01:49:59,040 --> 01:49:59,040
-Imagine.
 
 1836
 01:50:03,560 --> 01:50:03,900
@@ -11123,7 +11115,7 @@ Because we're about to die.
 Oh!
 
 2782
-02:49:04,500 --> 02:49:04,500
+02:49:04,350 --> 02:49:04,650
 You
 
 2783
@@ -11247,7 +11239,7 @@ That one is the one that spawns a random thing, right?
 No, that's a damage nullifying shield.
 
 2813
-02:51:01,390 --> 02:51:01,390
+02:51:01,240 --> 02:51:01,540
 Okay.
 
 2814
@@ -12959,7 +12951,7 @@ I want to spend some money here.
 I'm here.
 
 3241
-03:16:39,010 --> 03:16:39,010
+03:16:38,860 --> 03:16:39,160
 Also,
 
 3242

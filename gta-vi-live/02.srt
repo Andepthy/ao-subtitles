@@ -2063,7 +2063,7 @@ That's bullshit, I didn't not shut up.
 You broke my nose, isn't it?
 
 517
-00:30:26,920 --> 00:30:26,920
+00:30:26,770 --> 00:30:27,070
 Exactly.
 
 518
@@ -3331,7 +3331,7 @@ Be chill.
 I'm not allowed to fight you anymore.
 
 834
-00:41:43,580 --> 00:41:43,580
+00:41:43,430 --> 00:41:43,730
 Miss.
 
 835
@@ -9919,7 +9919,7 @@ I guess we can start by doing that.
 Ah, but then we're not gonna get the rest, right?
 
 2481
-01:41:42,600 --> 01:41:42,600
+01:41:42,600 --> 01:41:42,750
 Alright.
 
 2482
@@ -17975,7 +17975,7 @@ Over here!
 What's up?
 
 4495
-03:05:54,510 --> 03:05:54,510
+03:05:54,360 --> 03:05:54,610
 Yeah, yeah!
 
 4496

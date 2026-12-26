@@ -27,7 +27,7 @@ And then after I lose or win, we're gonna vote again.
 Isn't that a good plan?
 
 8
-00:09:01,620 --> 00:09:01,620
+00:09:01,470 --> 00:09:01,770
 Oh,
 
 9
@@ -199,7 +199,7 @@ Here we go.
 I'm gonna actually turn this off.
 
 51
-00:11:55,130 --> 00:11:55,130
+00:11:54,980 --> 00:11:55,280
 Yeah.
 
 52
@@ -207,7 +207,7 @@ Yeah.
 And boom.
 
 53
-00:12:03,740 --> 00:12:03,740
+00:12:03,590 --> 00:12:03,890
 Nice.
 
 54
@@ -307,7 +307,7 @@ The gym is active, guys.
 I forgot I did that.
 
 78
-00:13:09,820 --> 00:13:09,820
+00:13:09,670 --> 00:13:09,970
 Nice.
 
 79
@@ -643,7 +643,7 @@ Insanity.
 Wait, was that a tilted rock?
 
 162
-00:17:21,400 --> 00:17:21,400
+00:17:21,250 --> 00:17:21,550
 No.
 
 163
@@ -677,10 +677,6 @@ Also, did that holy water damage?
 170
 00:17:40,740 --> 00:17:44,140
 Uh, dealing damage and spawning a pool of creep that petrifies, right?
-
-171
-00:17:44,560 --> 00:17:44,560
-Right.
 
 172
 00:17:46,120 --> 00:17:46,800
@@ -1043,7 +1039,7 @@ There's a key.
 I'm in a coin.
 
 262
-00:22:14,100 --> 00:22:14,100
+00:22:13,950 --> 00:22:14,250
 Thanks.
 
 263
@@ -2083,7 +2079,7 @@ Like, if you get back into a corner, you fart.
 And then everything is right with the world again.
 
 522
-00:38:48,670 --> 00:38:48,670
+00:38:48,520 --> 00:38:48,770
 Nice.
 
 523
@@ -2347,7 +2343,7 @@ Count of a penny!
 Chance to gain an I command now to leave me alone!
 
 588
-00:42:55,450 --> 00:42:55,450
+00:42:55,300 --> 00:42:55,600
 Nice.
 
 589
@@ -2359,7 +2355,7 @@ Okay, I'm not happy about losing that half blue heart, though.
 Eraser?
 
 591
-00:43:07,810 --> 00:43:07,810
+00:43:07,660 --> 00:43:07,960
 Yeah.
 
 592
@@ -2403,7 +2399,7 @@ We do have a heart.
 Become more rich.
 
 602
-00:43:55,040 --> 00:43:55,040
+00:43:54,890 --> 00:43:55,190
 Oh!
 
 603
@@ -2631,7 +2627,7 @@ Okay, diagonals.
 Go blow him up!
 
 659
-00:47:21,660 --> 00:47:21,660
+00:47:21,510 --> 00:47:21,810
 Haha!
 
 660
@@ -3283,7 +3279,7 @@ Did I already get that?
 Oh, that was last run.
 
 822
-00:59:15,360 --> 00:59:15,360
+00:59:15,210 --> 00:59:15,510
 Okay.
 
 823
@@ -3315,7 +3311,7 @@ Oh, really?
 Two and a half percent chance to convert red hearts into its...
 
 830
-00:59:32,180 --> 00:59:32,180
+00:59:32,180 --> 00:59:32,330
 Oh!
 
 831
@@ -3559,7 +3555,7 @@ No.
 Can I actually affect items?
 
 891
-01:02:37,640 --> 01:02:37,640
+01:02:37,490 --> 01:02:37,790
 Okay.
 
 892
@@ -3659,7 +3655,7 @@ Right here.
 Damn.
 
 916
-01:03:32,160 --> 01:03:32,160
+01:03:32,010 --> 01:03:32,310
 Okay.
 
 917
@@ -3683,7 +3679,7 @@ Buy that bomb.
 Holy shit.
 
 922
-01:03:41,840 --> 01:03:41,840
+01:03:41,690 --> 01:03:41,990
 Hey.
 
 923
@@ -5159,7 +5155,7 @@ Oh, these assholes are actually annoying.
 Do you mind dying?
 
 1291
-01:24:56,680 --> 01:24:56,680
+01:24:56,530 --> 01:24:56,830
 Perhaps?
 
 1292
@@ -5167,7 +5163,7 @@ Perhaps?
 Open up!
 
 1293
-01:25:06,350 --> 01:25:06,350
+01:25:06,200 --> 01:25:06,500
 Jesus.
 
 1294
@@ -5371,7 +5367,7 @@ We cannot go in there.
 We're gonna lose a full HP upon entering.
 
 1344
-01:28:13,650 --> 01:28:13,650
+01:28:13,500 --> 01:28:13,800
 Remember.
 
 1345
@@ -5415,7 +5411,7 @@ With all these... Oh.
 Yeah!
 
 1355
-01:28:44,210 --> 01:28:44,210
+01:28:44,060 --> 01:28:44,360
 Nice!
 
 1356
@@ -6155,7 +6151,7 @@ We're okay.
 Dude, there's the hardest balls of all time.
 
 1540
-01:38:50,650 --> 01:38:50,650
+01:38:50,500 --> 01:38:50,800
 Apparently.
 
 1541
@@ -6391,7 +6387,7 @@ Uh, oh, wait.
 If I do this here, it's going to open up and we're going to be cool.
 
 1599
-01:43:00,740 --> 01:43:00,740
+01:43:00,590 --> 01:43:00,890
 Beautiful.
 
 1600
@@ -6493,10 +6489,6 @@ That's a new one.
 1624
 01:45:32,170 --> 01:45:33,810
 Uh, he was all, wow.
-
-1625
-01:45:34,710 --> 01:45:34,710
-Wow.
 
 1626
 01:45:35,930 --> 01:45:36,790
@@ -7539,7 +7531,7 @@ Uh, that's good.
 Taking that?
 
 1886
-02:03:07,860 --> 02:03:07,860
+02:03:07,710 --> 02:03:08,010
 Absolutely.
 
 1887
@@ -7619,7 +7611,7 @@ Oh, man.
 Not bad.
 
 1906
-02:04:48,640 --> 02:04:48,640
+02:04:48,490 --> 02:04:48,790
 Jackie!
 
 1907
@@ -7683,7 +7675,7 @@ Oh, that's a nice coincidence.
 Oh, what the...
 
 1922
-02:05:46,890 --> 02:05:46,890
+02:05:46,890 --> 02:05:47,040
 disco!
 
 1923
@@ -7939,7 +7931,7 @@ The scared dog in that TV show.
 Wait, I should have done that in the boss room.
 
 1986
-02:09:36,660 --> 02:09:36,660
+02:09:36,510 --> 02:09:36,810
 Fuck.
 
 1987
@@ -8255,7 +8247,7 @@ Another item.
 Placebo, pill mimic.
 
 2065
-02:15:43,410 --> 02:15:43,410
+02:15:43,260 --> 02:15:43,560
 Uh,
 
 2066
@@ -8284,11 +8276,7 @@ I think we're hopelessly behind, though, unfortunately.
 
 2072
 02:16:09,910 --> 02:16:10,150
-Oh,
-
-2073
-02:16:21,640 --> 02:16:21,640
-okay.
+Oh, okay.
 
 2074
 02:16:26,040 --> 02:16:26,700
@@ -8599,7 +8587,7 @@ I actually killed him with that.
 Fear is really good against these guys because they turn around, you know.
 
 2151
-02:21:11,310 --> 02:21:11,310
+02:21:11,160 --> 02:21:11,460
 Nice.
 
 2152
@@ -8691,7 +8679,7 @@ Maximum damage.
 Nice.
 
 2174
-02:23:24,590 --> 02:23:24,590
+02:23:24,440 --> 02:23:24,740
 Speed.
 
 2175
@@ -9207,7 +9195,7 @@ Dude, I can't afford this.
 What is it?
 
 2303
-02:33:05,100 --> 02:33:05,100
+02:33:04,950 --> 02:33:05,250
 Death?
 
 2304
@@ -9623,7 +9611,7 @@ Another blue heart.
 Let's go.
 
 2407
-02:40:20,290 --> 02:40:20,290
+02:40:20,140 --> 02:40:20,440
 Speed!
 
 2408
@@ -9747,7 +9735,7 @@ That opened now.
 Okay, let's just go for it then.
 
 2438
-02:42:07,620 --> 02:42:07,620
+02:42:07,620 --> 02:42:07,770
 Okay,
 
 2439

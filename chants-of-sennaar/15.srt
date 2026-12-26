@@ -615,7 +615,7 @@ Wait.
 Plural.
 
 155
-00:08:57,020 --> 00:08:57,020
+00:08:56,870 --> 00:08:57,170
 Alright.
 
 156
@@ -667,7 +667,7 @@ Let's check out this terminal.
 Ooh, yeah, we need some kind of special mold for that one.
 
 168
-00:09:46,210 --> 00:09:46,210
+00:09:46,060 --> 00:09:46,310
 Power?
 
 169
@@ -2171,7 +2171,7 @@ Why would they have that on the doors?
 Maybe people used to live in those quarters, and now they're gone, so, you know...
 
 544
-00:30:20,240 --> 00:30:20,240
+00:30:20,240 --> 00:30:20,390
 Exile?
 
 545
@@ -3119,7 +3119,7 @@ There's got to be a different way to continue down here.
 What about here?
 
 781
-00:47:19,050 --> 00:47:19,050
+00:47:18,900 --> 00:47:19,200
 Yeah.
 
 782
@@ -5199,7 +5199,7 @@ Let's say that.
 Idiot here?
 
 1301
-01:19:16,680 --> 01:19:16,680
+01:19:16,530 --> 01:19:16,830
 Good.
 
 1302

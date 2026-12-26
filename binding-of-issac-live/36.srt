@@ -279,7 +279,7 @@ Huge.
 A lucky penny as well on top of it all.
 
 71
-00:12:03,630 --> 00:12:03,630
+00:12:03,480 --> 00:12:03,780
 Nice.
 
 72
@@ -431,7 +431,7 @@ Do I have homing?
 No, it was just a random effect.
 
 109
-00:14:00,520 --> 00:14:00,520
+00:14:00,370 --> 00:14:00,670
 Okay.
 
 110
@@ -467,7 +467,7 @@ So we're gonna have demons.
 I guess we'll see.
 
 118
-00:14:25,400 --> 00:14:25,400
+00:14:25,250 --> 00:14:25,550
 Widow.
 
 119
@@ -923,7 +923,7 @@ Yeah, I have no idea.
 No clue.
 
 232
-00:21:27,050 --> 00:21:27,050
+00:21:26,900 --> 00:21:27,200
 Weird.
 
 233
@@ -1527,7 +1527,7 @@ Okay.
 Black candle, curse immunity, and evil option.
 
 383
-00:31:27,150 --> 00:31:27,150
+00:31:27,000 --> 00:31:27,300
 Nice.
 
 384
@@ -3315,7 +3315,7 @@ How did I get hit by that?
 Pull yourself together, man.
 
 830
-01:00:38,200 --> 01:00:38,200
+01:00:38,050 --> 01:00:38,350
 What?
 
 831
@@ -3367,7 +3367,7 @@ I keep thinking I can fly.
 Wait, I have holy water.
 
 843
-01:01:36,390 --> 01:01:36,390
+01:01:36,240 --> 01:01:36,540
 Secrets!
 
 844
@@ -3867,7 +3867,7 @@ I don't know what kind of effect I have going right now, but I like it.
 E.
 
 968
-01:10:17,880 --> 01:10:17,880
+01:10:17,730 --> 01:10:18,030
 coli.
 
 969
@@ -4951,7 +4951,7 @@ This is a nice, empty room.
 HEABOW Maximumei Holy shi-i-i-i-i-it...
 
 1239
-01:26:21,000 --> 01:26:21,000
+01:26:21,000 --> 01:26:21,150
 bro.
 
 1240
@@ -5083,7 +5083,7 @@ One up.
 Ranch one.
 
 1272
-01:27:42,100 --> 01:27:42,100
+01:27:41,950 --> 01:27:42,250
 Oh!
 
 1273
@@ -5579,7 +5579,7 @@ Holy light!
 Chance to fire holy tears to summon a damaging beam of light.
 
 1396
-01:34:17,040 --> 01:34:17,040
+01:34:16,890 --> 01:34:17,190
 Okay.
 
 1397
@@ -5651,7 +5651,7 @@ What was this card?
 Troll bombs.
 
 1414
-01:35:14,550 --> 01:35:14,550
+01:35:14,400 --> 01:35:14,700
 Eh.
 
 1415
@@ -6507,7 +6507,7 @@ Judgment.
 Okay, don't take my heart.
 
 1628
-01:50:09,520 --> 01:50:09,520
+01:50:09,370 --> 01:50:09,670
 Judgment.
 
 1629
@@ -6567,7 +6567,7 @@ Get blasted, nerd.
 And again, it's kind of a big blast that we're making with it, so maybe it's okay.
 
 1643
-01:51:08,320 --> 01:51:08,320
+01:51:08,170 --> 01:51:08,470
 I feel
 
 1644
@@ -6623,7 +6623,7 @@ Stop shooting him.
 Okay, so I'm gonna go right.
 
 1657
-01:52:08,800 --> 01:52:08,800
+01:52:08,650 --> 01:52:08,950
 Loki.
 
 1658
@@ -6947,7 +6947,7 @@ There's attack buttons to swing it.
 And break rocks and damage enemies, but as limited users before.
 
 1738
-01:57:01,860 --> 01:57:01,860
+01:57:01,710 --> 01:57:02,010
 Okay.
 
 1739
@@ -7023,7 +7023,7 @@ Okay.
 Jesus.
 
 1757
-01:58:19,050 --> 01:58:19,050
+01:58:18,900 --> 01:58:19,200
 Oh.
 
 1758
@@ -7155,7 +7155,7 @@ I'm getting pretty good at the early stages.
 Another red heart.
 
 1790
-02:00:53,760 --> 02:00:53,760
+02:00:53,610 --> 02:00:53,910
 Damn.
 
 1791
@@ -7447,7 +7447,7 @@ We don't have any health at all.
 At least we have this conjoined thing.
 
 1863
-02:05:11,160 --> 02:05:11,160
+02:05:11,010 --> 02:05:11,310
 Unidentified.
 
 1864
@@ -7631,7 +7631,7 @@ Gilded enemies drop coins when killed.
 Chance for spawn poops to be golden.
 
 1909
-02:08:13,120 --> 02:08:13,120
+02:08:12,970 --> 02:08:13,270
 Okay.
 
 1910
@@ -9271,7 +9271,7 @@ Firing for four seconds releases a small fart cloud.
 The cloud increases in size and decreases in damage.
 
 2319
-02:32:55,410 --> 02:32:55,410
+02:32:55,260 --> 02:32:55,560
 Okay.
 
 2320
@@ -9947,7 +9947,7 @@ A little too late, though.
 Another one.
 
 2488
-02:43:14,530 --> 02:43:14,530
+02:43:14,380 --> 02:43:14,680
 Wow.
 
 2489
@@ -10592,11 +10592,7 @@ We're totally back.
 
 2649
 02:55:11,110 --> 02:55:11,710
-It's
-
-2650
-02:55:17,790 --> 02:55:17,790
-okay.
+It's okay.
 
 2651
 02:55:22,860 --> 02:55:23,460
@@ -11035,7 +11031,7 @@ No, what about health?
 Blow him up.
 
 2760
-03:04:01,120 --> 03:04:01,120
+03:04:00,970 --> 03:04:01,270
 Okay.
 
 2761
@@ -11255,7 +11251,7 @@ We're back in business.
 It was so over, but now we're so back.
 
 2815
-03:07:54,960 --> 03:07:54,960
+03:07:54,810 --> 03:07:55,110
 Amazing.
 
 2816
@@ -11289,10 +11285,6 @@ That's huge.
 2823
 03:08:31,050 --> 03:08:32,910
 Yeah, yeah, yeah, yeah.
-
-2824
-03:08:33,770 --> 03:08:33,770
-Yeah!
 
 2825
 03:08:40,790 --> 03:08:42,070
@@ -11655,7 +11647,7 @@ have so many bombs.
 Oh, this one.
 
 2915
-03:15:05,490 --> 03:15:05,490
+03:15:05,340 --> 03:15:05,640
 Hello,
 
 2916
@@ -12635,7 +12627,7 @@ Whenever I rerolled, I never checked my items after that.
 Oh, it shows them on the side.
 
 3160
-03:30:45,480 --> 03:30:45,480
+03:30:45,330 --> 03:30:45,630
 Oh!
 
 3161

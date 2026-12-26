@@ -1375,7 +1375,7 @@ Did I hear something?
 Wait, I hear something.
 
 345
-00:36:17,050 --> 00:36:17,050
+00:36:16,900 --> 00:36:17,200
 Oh!
 
 346
@@ -1443,7 +1443,7 @@ is this place?
 I am so confused.
 
 362
-00:37:38,670 --> 00:37:38,670
+00:37:38,520 --> 00:37:38,820
 Hey.
 
 363
@@ -1691,7 +1691,7 @@ It actually kind of makes sense.
 There's also a green one, which got to be... What is green?
 
 424
-00:42:12,830 --> 00:42:12,830
+00:42:12,680 --> 00:42:12,980
 Acid?
 
 425
@@ -2455,7 +2455,7 @@ Like, mousing over it.
 It won't say.
 
 615
-00:54:00,130 --> 00:54:00,130
+00:53:59,980 --> 00:54:00,280
 Whatever.
 
 616
@@ -4863,7 +4863,7 @@ Hey, this is actually kind of neat.
 This will give you protection while I teleport, I guess.
 
 1217
-01:30:38,740 --> 01:30:38,740
+01:30:38,590 --> 01:30:38,890
 Right?
 
 1218
@@ -5843,7 +5843,7 @@ We're just gonna do this?
 Not quite.
 
 1462
-01:46:01,230 --> 01:46:01,230
+01:46:01,080 --> 01:46:01,380
 Wait.
 
 1463
@@ -5983,7 +5983,7 @@ The hell, man?
 Because if we're double dipping, we're not.
 
 1497
-01:47:47,710 --> 01:47:47,710
+01:47:47,560 --> 01:47:47,860
 Okay.
 
 1498
@@ -6395,7 +6395,7 @@ Boink.
 Also, I'm rocking the energy run.
 
 1600
-01:52:43,200 --> 01:52:43,200
+01:52:43,050 --> 01:52:43,350
 Yeah.
 
 1601
@@ -9727,7 +9727,7 @@ But if I just start from one side and go to the other, it should be okay.
 I think the one we saw just there is the...
 
 2433
-02:47:52,420 --> 02:47:52,420
+02:47:52,420 --> 02:47:52,570
 yeah.
 
 2434
@@ -10783,7 +10783,7 @@ Let's say you find something interesting.
 Either something nearby is going to be straight up, right, down or left.
 
 2697
-03:05:15,060 --> 03:05:15,060
+03:05:14,910 --> 03:05:15,210
 Right?
 
 2698
@@ -12143,7 +12143,7 @@ Meanwhile, I'm collecting more money.
 It's actually not the worst.
 
 3037
-03:25:11,520 --> 03:25:11,520
+03:25:11,370 --> 03:25:11,670
 I
 
 3038
@@ -13875,7 +13875,7 @@ There's something wrong with my...
 Oh, this one's missing.
 
 3470
-03:50:01,620 --> 03:50:01,620
+03:50:01,470 --> 03:50:01,770
 Right.
 
 3471
@@ -16447,7 +16447,7 @@ Guys?
 Round the corner.
 
 4113
-04:28:15,800 --> 04:28:15,800
+04:28:15,650 --> 04:28:15,950
 What
 
 4114
@@ -17355,7 +17355,7 @@ Oh, really?
 A couple places don't spawn if you have mods.
 
 4340
-04:42:57,010 --> 04:42:57,010
+04:42:56,860 --> 04:42:57,160
 Oh.
 
 4341
@@ -17851,7 +17851,7 @@ How many hours do I have in this game now?
 124 hours.
 
 4464
-04:50:05,200 --> 04:50:05,200
+04:50:05,050 --> 04:50:05,350
 124.
 
 4465
@@ -17879,7 +17879,7 @@ I'm way behind on Voss.
 Just came back for a chat.
 
 4471
-04:50:23,420 --> 04:50:23,420
+04:50:23,270 --> 04:50:23,570
 Neither?
 
 4472

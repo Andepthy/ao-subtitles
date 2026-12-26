@@ -299,7 +299,7 @@ Everyone has asses, okay?
 Who cares?
 
 76
-00:09:13,160 --> 00:09:13,160
+00:09:13,010 --> 00:09:13,310
 Isaac?
 
 77
@@ -495,7 +495,7 @@ I was like, wait a minute, is that...
 Is that gym?
 
 125
-00:11:22,430 --> 00:11:22,430
+00:11:22,280 --> 00:11:22,580
 Amazing.
 
 126
@@ -1031,7 +1031,7 @@ Oh, they throw bones.
 Okay, yeah, they keep spawning the money.
 
 259
-00:17:49,130 --> 00:17:49,130
+00:17:48,980 --> 00:17:49,280
 Good.
 
 260
@@ -1503,7 +1503,7 @@ What are you doing?
 What are you doing?
 
 377
-00:25:02,420 --> 00:25:02,420
+00:25:02,270 --> 00:25:02,570
 Okay.
 
 378
@@ -1751,7 +1751,7 @@ Was there a bomb in here?
 There's no bomb.
 
 439
-00:28:11,340 --> 00:28:11,340
+00:28:11,190 --> 00:28:11,490
 Shit.
 
 440
@@ -1791,7 +1791,7 @@ I don't know.
 It's the womb.
 
 449
-00:28:37,090 --> 00:28:37,090
+00:28:36,940 --> 00:28:37,240
 Okay.
 
 450
@@ -1907,7 +1907,7 @@ Double Isaac's red hearts.
 We don't need that now.
 
 478
-00:29:40,050 --> 00:29:40,050
+00:29:39,900 --> 00:29:40,200
 Justice.
 
 479
@@ -1919,7 +1919,7 @@ One heart.
 Oh, that's nice as well.
 
 481
-00:29:43,390 --> 00:29:43,390
+00:29:43,240 --> 00:29:43,540
 Justice.
 
 482
@@ -2019,7 +2019,7 @@ Let's try this.
 Item martyr.
 
 506
-00:31:08,720 --> 00:31:08,720
+00:31:08,570 --> 00:31:08,870
 Okay.
 
 507
@@ -2191,7 +2191,7 @@ I'm gonna go play normal.
 Actually, let's try the challenge thing.
 
 549
-00:33:25,410 --> 00:33:25,410
+00:33:25,260 --> 00:33:25,560
 Challenges.
 
 550
@@ -2259,7 +2259,7 @@ Grant's flight.
 Well, at least we can fly.
 
 566
-00:34:04,170 --> 00:34:04,170
+00:34:04,020 --> 00:34:04,320
 Alright.
 
 567
@@ -2499,7 +2499,7 @@ This is the foreskin man.
 Just gotta avoid and hope for the best.
 
 626
-00:37:01,410 --> 00:37:01,410
+00:37:01,260 --> 00:37:01,560
 Nice.
 
 627
@@ -2703,7 +2703,7 @@ The moon, teleport to the secret room!
 Yes, please.
 
 677
-00:40:00,320 --> 00:40:00,320
+00:40:00,170 --> 00:40:00,470
 Cool.
 
 678
@@ -3063,7 +3063,7 @@ Wow, look at all these extra rooms.
 Easy.
 
 767
-00:44:24,820 --> 00:44:24,820
+00:44:24,670 --> 00:44:24,970
 Gym.
 
 768
@@ -3471,7 +3471,7 @@ Okay.
 That was an interesting room.
 
 869
-00:49:19,010 --> 00:49:19,010
+00:49:18,860 --> 00:49:19,160
 Strength!
 
 870
@@ -3583,7 +3583,7 @@ Got it.
 Got it.
 
 897
-00:50:39,300 --> 00:50:39,300
+00:50:39,150 --> 00:50:39,450
 Wow!
 
 898
@@ -4279,7 +4279,7 @@ Destroys all pickups in the ground in the current room and picked up.
 Grants one blue spider or fly for each one destroyed.
 
 1071
-01:02:07,610 --> 01:02:07,610
+01:02:07,460 --> 01:02:07,760
 OK.
 
 1072
@@ -5331,7 +5331,7 @@ Can I walk in this?
 It's mine, right?
 
 1334
-01:20:37,280 --> 01:20:37,280
+01:20:37,130 --> 01:20:37,430
 Okay.
 
 1335
@@ -9671,7 +9671,7 @@ The high priestess.
 Oh, wait, I should use this stuff.
 
 2419
-02:31:54,510 --> 02:31:54,510
+02:31:54,370 --> 02:31:54,660
 Look.
 
 2420
@@ -10355,7 +10355,7 @@ I'm not getting my money, but this is good.
 Load that up.
 
 2590
-02:43:19,820 --> 02:43:19,820
+02:43:19,670 --> 02:43:19,970
 Epic.
 
 2591
@@ -13271,7 +13271,7 @@ I will take a pill.
 Luck.
 
 3319
-03:36:04,060 --> 03:36:04,060
+03:36:03,910 --> 03:36:04,210
 Fantastic.
 
 3320
@@ -14407,7 +14407,7 @@ Maybe get, what do you call it, knocked down or something.
 What's this?
 
 3603
-03:56:12,920 --> 03:56:12,920
+03:56:12,770 --> 03:56:13,070
 Chaos.
 
 3604
@@ -14559,7 +14559,7 @@ Uh oh.
 I mean, that's, yep.
 
 3641
-03:58:41,560 --> 03:58:41,560
+03:58:41,410 --> 03:58:41,710
 Candle!
 
 3642
@@ -15811,7 +15811,7 @@ Wait, what?
 Oh, it's like...
 
 3954
-04:17:27,840 --> 04:17:27,840
+04:17:27,840 --> 04:17:27,990
 oh.
 
 3955
@@ -16043,7 +16043,7 @@ Hold on a minute.
 I need to see something.
 
 4012
-04:20:56,740 --> 04:20:56,740
+04:20:56,590 --> 04:20:56,890
 Stats?
 
 4013
@@ -16619,7 +16619,7 @@ Satan was easy.
 Like, come on, what is this even?
 
 4156
-04:29:28,730 --> 04:29:28,730
+04:29:28,580 --> 04:29:28,880
 Yeah.
 
 4157
@@ -17845,10 +17845,6 @@ No, I'm an interstellar lover.
 4462
 04:47:20,050 --> 04:47:20,650
 I love that game.
-
-4463
-04:47:21,710 --> 04:47:21,710
-Game.
 
 4464
 04:47:22,170 --> 04:47:22,230

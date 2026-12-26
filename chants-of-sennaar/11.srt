@@ -1063,7 +1063,7 @@ Let's try and see what these two rooms are first.
 That is a map.
 
 267
-00:15:49,590 --> 00:15:49,590
+00:15:49,440 --> 00:15:49,740
 Incredible.
 
 268
@@ -1251,7 +1251,7 @@ Get up here.
 Look at all the pipes.
 
 314
-00:18:43,090 --> 00:18:43,090
+00:18:42,940 --> 00:18:43,240
 Library?
 
 315
@@ -1285,10 +1285,6 @@ Maybe this means water because it goes in a pipe or oil, some kind of liquid.
 322
 00:19:27,890 --> 00:19:29,050
 No, no, this is a verb.
-
-323
-00:19:31,550 --> 00:19:31,550
-Verb.
 
 324
 00:19:34,970 --> 00:19:35,450
@@ -1387,7 +1383,7 @@ You seek slash want.
 What do I seek slash want?
 
 348
-00:20:54,480 --> 00:20:54,480
+00:20:54,330 --> 00:20:54,630
 Knowledge?
 
 349
@@ -1714,10 +1710,6 @@ Fire creator?
 00:25:42,360 --> 00:25:43,200
 Oh, wait, that's a verb.
 
-430
-00:25:44,820 --> 00:25:44,820
-Verb.
-
 431
 00:25:51,300 --> 00:25:52,540
 Oh, wait, wait, wait, wait, wait.
@@ -1731,7 +1723,7 @@ Okay, this has to mean create fire.
 Watch me be right on this.
 
 434
-00:26:05,730 --> 00:26:05,730
+00:26:05,580 --> 00:26:05,880
 Fire.
 
 435
@@ -1795,7 +1787,7 @@ It's just books.
 Where's that?
 
 450
-00:27:00,990 --> 00:27:00,990
+00:27:00,840 --> 00:27:01,140
 Simple.
 
 451
@@ -1923,7 +1915,7 @@ Directly south of the library.
 Actually not quite directly south.
 
 482
-00:29:17,070 --> 00:29:17,070
+00:29:16,920 --> 00:29:17,220
 Southwest.
 
 483
@@ -3307,7 +3299,7 @@ Angel magician...
 makes...
 
 828
-00:50:13,360 --> 00:50:13,360
+00:50:13,360 --> 00:50:13,510
 that.
 
 829
@@ -3971,7 +3963,7 @@ What does that mean?
 Could be you?
 
 994
-00:59:46,040 --> 00:59:46,040
+00:59:45,890 --> 00:59:46,190
 No.
 
 995

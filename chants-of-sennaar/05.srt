@@ -187,7 +187,7 @@ Investigate, investigate.
 Go!
 
 48
-00:01:47,360 --> 00:01:47,360
+00:01:47,210 --> 00:01:47,510
 Quick!
 
 49
@@ -275,7 +275,7 @@ And even though there are no real repercussions for getting caught, I'm still af
 Thank God they can't hear my footsteps.
 
 70
-00:02:59,180 --> 00:02:59,180
+00:02:59,030 --> 00:02:59,330
 Yo!
 
 71
@@ -2743,7 +2743,7 @@ Something something.
 This is the same word in all of these.
 
 687
-00:35:16,780 --> 00:35:16,780
+00:35:16,630 --> 00:35:16,930
 Look.
 
 688
@@ -2799,7 +2799,7 @@ What else is related to that?
 Stop.
 
 701
-00:35:47,570 --> 00:35:47,570
+00:35:47,420 --> 00:35:47,720
 March.
 
 702
@@ -3863,7 +3863,7 @@ Lay the crate.
 And then they walk over there.
 
 967
-00:50:47,610 --> 00:50:47,610
+00:50:47,460 --> 00:50:47,760
 Okay.
 
 968
@@ -4107,7 +4107,7 @@ Fortification.
 Right?
 
 1028
-00:53:58,470 --> 00:53:58,470
+00:53:58,320 --> 00:53:58,620
 Demon.
 
 1029

@@ -1135,7 +1135,7 @@ Maybe I did distract him just now with that.
 I'm not sure.
 
 285
-00:13:21,210 --> 00:13:21,210
+00:13:21,210 --> 00:13:21,360
 There.
 
 286
@@ -1799,7 +1799,7 @@ I don't know what was happening, but I guess the Germans were just shooting at m
 Okay.
 
 451
-00:22:58,400 --> 00:22:58,400
+00:22:58,400 --> 00:22:58,550
 Oh.
 
 452

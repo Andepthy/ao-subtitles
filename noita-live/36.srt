@@ -91,7 +91,7 @@ Hey,
 can you tell us how many episodes of stania left?
 
 24
-00:15:45,340 --> 00:15:45,340
+00:15:45,190 --> 00:15:45,490
 Infinite.
 
 25
@@ -251,7 +251,7 @@ I've been chugging water and coke.
 Well, not chugging coke, but mostly water.
 
 64
-00:18:02,230 --> 00:18:02,230
+00:18:02,080 --> 00:18:02,380
 Yeah.
 
 65
@@ -679,7 +679,7 @@ I would just copy it.
 I wouldn't move it.
 
 171
-00:23:46,460 --> 00:23:46,460
+00:23:46,310 --> 00:23:46,610
 Yeah.
 
 172
@@ -1391,7 +1391,7 @@ It is actually really annoying not having teleport, but it's the sacrifice we go
 So where am I now?
 
 349
-00:33:52,020 --> 00:33:52,020
+00:33:51,870 --> 00:33:52,170
 Exactly.
 
 350
@@ -1795,7 +1795,7 @@ And then comes... No, we need this one first.
 So wait.
 
 450
-00:40:52,650 --> 00:40:52,650
+00:40:52,500 --> 00:40:52,800
 Oh.
 
 451
@@ -1999,7 +1999,7 @@ Wait a minute.
 Hold on.
 
 501
-00:43:07,040 --> 00:43:07,040
+00:43:06,890 --> 00:43:07,190
 A.
 
 502
@@ -2959,7 +2959,7 @@ I don't need that specific want.
 Another health.
 
 741
-00:57:29,220 --> 00:57:29,220
+00:57:29,070 --> 00:57:29,370
 Wow.
 
 742
@@ -3743,7 +3743,7 @@ That's something else.
 Farther.
 
 937
-01:08:41,660 --> 01:08:41,660
+01:08:41,510 --> 01:08:41,810
 Okay.
 
 938
@@ -3763,7 +3763,7 @@ Farther is physical distance.
 Okay.
 
 942
-01:08:48,700 --> 01:08:48,700
+01:08:48,550 --> 01:08:48,850
 Thanks.
 
 943
@@ -4207,7 +4207,7 @@ I mean, I'll find it.
 Gotta keep... Oh, that's the east.
 
 1053
-01:14:55,730 --> 01:14:55,730
+01:14:55,580 --> 01:14:55,880
 Okay.
 
 1054
@@ -7855,7 +7855,7 @@ Or is it only the damage?
 Hmm.
 
 1965
-02:08:09,350 --> 02:08:09,350
+02:08:09,200 --> 02:08:09,500
 Interesting.
 
 1966
@@ -7895,7 +7895,7 @@ Okay, okay.
 Everything's good.
 
 1975
-02:08:56,580 --> 02:08:56,580
+02:08:56,430 --> 02:08:56,730
 Invisible.
 
 1976
@@ -7903,7 +7903,7 @@ Invisible.
 Two wands here?
 
 1977
-02:08:59,460 --> 02:08:59,460
+02:08:59,310 --> 02:08:59,610
 Wow.
 
 1978
@@ -8703,7 +8703,7 @@ Is it actually just repeating?
 There's... wait.
 
 2177
-02:25:09,320 --> 02:25:09,320
+02:25:09,170 --> 02:25:09,470
 Infinite?
 
 2178
@@ -9071,7 +9071,7 @@ Why not?
 Hell, what's happening?
 
 2269
-02:31:11,110 --> 02:31:11,110
+02:31:10,960 --> 02:31:11,260
 Why?
 
 2270
@@ -9443,7 +9443,7 @@ What is that?
 Circle of displacement.
 
 2362
-02:37:03,140 --> 02:37:03,140
+02:37:02,990 --> 02:37:03,290
 Oh.
 
 2363
@@ -9643,7 +9643,7 @@ Come on, gold.
 Oh, I thought they would follow me forever.
 
 2412
-02:41:34,810 --> 02:41:34,810
+02:41:34,660 --> 02:41:34,960
 Okay.
 
 2413
@@ -9671,7 +9671,7 @@ Heavy, heavy shot.
 Plus 44 damage.
 
 2419
-02:42:03,530 --> 02:42:03,530
+02:42:03,380 --> 02:42:03,680
 Damn.
 
 2420
@@ -10031,7 +10031,7 @@ It stopped.
 Why am I checking these ones?
 
 2509
-02:50:10,300 --> 02:50:10,300
+02:50:10,150 --> 02:50:10,450
 Slow
 
 2510
@@ -10599,7 +10599,7 @@ That is bad.
 The gods look the other way.
 
 2651
-02:58:27,820 --> 02:58:27,820
+02:58:27,670 --> 02:58:27,970
 Good.
 
 2652
@@ -12691,7 +12691,7 @@ Watch this.
 Uh...
 
 3174
-03:36:42,280 --> 03:36:42,280
+03:36:42,280 --> 03:36:42,430
 Yo,
 
 3175
@@ -14059,7 +14059,7 @@ We have this little area.
 Shaped like that.
 
 3516
-03:58:04,110 --> 03:58:04,110
+03:58:03,960 --> 03:58:04,260
 Okay.
 
 3517
@@ -14075,7 +14075,7 @@ Make it a little bit smaller.
 Something like that, you know.
 
 3520
-03:58:16,510 --> 03:58:16,510
+03:58:16,360 --> 03:58:16,660
 Oh.
 
 3521

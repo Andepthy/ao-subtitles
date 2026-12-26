@@ -291,7 +291,7 @@ Okay, let's play some Isaac.
 One second.
 
 74
-00:13:09,090 --> 00:13:09,090
+00:13:08,940 --> 00:13:09,240
 Okay.
 
 75
@@ -2083,7 +2083,7 @@ When you walk into it, something crazy happens.
 Oh, I don't have any bombs left.
 
 522
-00:39:25,270 --> 00:39:25,270
+00:39:25,120 --> 00:39:25,420
 Fuck.
 
 523
@@ -12879,7 +12879,7 @@ I forgot.
 Yeah, it was a vote.
 
 3221
-03:37:14,740 --> 03:37:14,740
+03:37:14,590 --> 03:37:14,890
 Okay.
 
 3222

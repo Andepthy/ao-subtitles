@@ -311,7 +311,7 @@ I don't see anything here.
 This is where I was at some point and then I didn't go further.
 
 79
-00:24:57,070 --> 00:24:57,070
+00:24:56,920 --> 00:24:57,190
 Blink?
 
 80
@@ -335,7 +335,7 @@ I was about to say lumen flower, but that's... that's the wrong game.
 What's that?
 
 85
-00:25:07,150 --> 00:25:07,150
+00:25:07,000 --> 00:25:07,300
 Platinum.
 
 86
@@ -583,7 +583,7 @@ Actually, I'm gonna keep going down over there.
 Here.
 
 147
-00:28:40,670 --> 00:28:40,670
+00:28:40,520 --> 00:28:40,820
 Hey!
 
 148
@@ -663,7 +663,7 @@ Not bad.
 Not bad at all.
 
 167
-00:29:41,910 --> 00:29:41,910
+00:29:41,760 --> 00:29:42,060
 Hey!
 
 168
@@ -735,7 +735,7 @@ And again, aha!
 So the further away you are, then the spark will go through.
 
 185
-00:31:15,740 --> 00:31:15,740
+00:31:15,590 --> 00:31:15,890
 Alright.
 
 186
@@ -1131,7 +1131,7 @@ Yeah, I think that's... Hold on, I can see it on the map, no?
 Lead.
 
 284
-00:36:34,250 --> 00:36:34,250
+00:36:34,100 --> 00:36:34,400
 Okay.
 
 285
@@ -1623,7 +1623,7 @@ Gotcha.
 Moon glow and blink root.
 
 407
-00:43:02,070 --> 00:43:02,070
+00:43:01,920 --> 00:43:02,220
 Okay.
 
 408
@@ -1687,7 +1687,7 @@ In you go.
 Because I can actually use that to craft certain things.
 
 423
-00:43:45,510 --> 00:43:45,510
+00:43:45,360 --> 00:43:45,660
 Arrows.
 
 424
@@ -1703,7 +1703,7 @@ So there.
 Actually, I already have some.
 
 427
-00:43:50,990 --> 00:43:50,990
+00:43:50,840 --> 00:43:51,140
 Nice.
 
 428
@@ -2023,11 +2023,11 @@ Destroy it!
 More Orichalcum.
 
 507
-00:48:15,850 --> 00:48:15,850
+00:48:15,700 --> 00:48:16,000
 Lovely.
 
 508
-00:48:17,750 --> 00:48:17,750
+00:48:17,600 --> 00:48:17,900
 Oops.
 
 509
@@ -5331,7 +5331,7 @@ Fuck that place, that's way too hard.
 Clean it!
 
 1334
-01:34:01,440 --> 01:34:01,440
+01:34:01,290 --> 01:34:01,590
 Lance!
 
 1335
@@ -5999,7 +5999,7 @@ That's what happened.
 The timing on that, though.
 
 1501
-01:45:28,180 --> 01:45:28,180
+01:45:28,030 --> 01:45:28,330
 Wow.
 
 1502
@@ -7907,7 +7907,7 @@ It was around 390 before.
 It's almost 500 now.
 
 1978
-02:10:49,760 --> 02:10:49,760
+02:10:49,610 --> 02:10:49,910
 450.
 
 1979
@@ -9165,10 +9165,6 @@ Wait.
 2292
 02:29:07,390 --> 02:29:08,010
 Wait, where?
-
-2293
-02:29:08,490 --> 02:29:08,490
-Where?
 
 2294
 02:29:08,770 --> 02:29:08,810
@@ -11687,7 +11683,7 @@ It's like...
 Melee damage.
 
 2923
-03:08:02,530 --> 03:08:02,530
+03:08:02,380 --> 03:08:02,680
 Okay.
 
 2924

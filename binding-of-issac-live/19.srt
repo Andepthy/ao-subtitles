@@ -1067,7 +1067,7 @@ Changing direction instantly relocates.
 Right.
 
 268
-00:22:32,580 --> 00:22:32,580
+00:22:32,430 --> 00:22:32,730
 Nice.
 
 269
@@ -1943,7 +1943,7 @@ No, I didn't.
 Or maybe I removed it.
 
 487
-00:35:17,710 --> 00:35:17,710
+00:35:17,560 --> 00:35:17,860
 Fuck.
 
 488
@@ -2195,7 +2195,7 @@ Shit!
 Okay, but here though, we're gonna gain access into the treasure room from here.
 
 550
-00:38:33,830 --> 00:38:33,830
+00:38:33,680 --> 00:38:33,980
 Trust!
 
 551
@@ -2635,7 +2635,7 @@ That's gonna safeguard my exit.
 Money's there to be used, right?
 
 660
-00:44:27,550 --> 00:44:27,550
+00:44:27,400 --> 00:44:27,700
 Shit.
 
 661
@@ -3464,11 +3464,7 @@ Oh my goodness.
 
 867
 00:57:13,130 --> 00:57:22,690
-Dude, okay, calm down, calm down, calm down, calm
-
-868
-00:57:28,250 --> 00:57:28,250
-down.
+Dude, okay, calm down, calm down, calm down, calm down.
 
 869
 00:57:29,110 --> 00:57:29,690
@@ -4235,7 +4231,7 @@ Sick.
 Oh, make it blow up the wall.
 
 1060
-01:08:12,140 --> 01:08:12,140
+01:08:11,990 --> 01:08:12,290
 Okay.
 
 1061
@@ -4379,7 +4375,7 @@ I'm actually gonna come back.
 I need more health.
 
 1096
-01:10:01,440 --> 01:10:01,440
+01:10:01,290 --> 01:10:01,590
 Definitely.
 
 1097
@@ -4387,7 +4383,7 @@ Definitely.
 I could also go in there.
 
 1098
-01:10:04,100 --> 01:10:04,100
+01:10:03,950 --> 01:10:04,250
 No.
 
 1099
@@ -4779,7 +4775,7 @@ Okay, no problem.
 No problem, baby.
 
 1196
-01:15:42,830 --> 01:15:42,830
+01:15:42,680 --> 01:15:42,980
 Easy.
 
 1197
@@ -5127,7 +5123,7 @@ Kill him.
 Why are you stuck?
 
 1283
-01:20:53,050 --> 01:20:53,050
+01:20:52,900 --> 01:20:53,200
 Okay.
 
 1284
@@ -5315,7 +5311,7 @@ All right, Leech, go for it.
 Oh, we're full health.
 
 1330
-01:23:27,660 --> 01:23:27,660
+01:23:27,510 --> 01:23:27,810
 Okay.
 
 1331
@@ -5439,7 +5435,7 @@ I was gonna say we can go step and then grab the blue hearts after, right?
 Have you seen the exit?
 
 1361
-01:25:04,240 --> 01:25:04,240
+01:25:04,090 --> 01:25:04,390
 No.
 
 1362
@@ -5451,7 +5447,7 @@ Rebirth got cancelled.
 Wake up.
 
 1364
-01:25:11,190 --> 01:25:11,190
+01:25:11,040 --> 01:25:11,340
 Lies.
 
 1365
@@ -5651,7 +5647,7 @@ Oh, wait.
 We're not done yet.
 
 1414
-01:27:24,140 --> 01:27:24,140
+01:27:23,990 --> 01:27:24,290
 Okay.
 
 1415
@@ -5983,7 +5979,7 @@ I need it.
 I want it.
 
 1497
-01:31:28,150 --> 01:31:28,150
+01:31:28,000 --> 01:31:28,300
 No.
 
 1498
@@ -6271,7 +6267,7 @@ Yeah, there we go.
 He needed a little nudge there at the end.
 
 1569
-01:35:43,610 --> 01:35:43,610
+01:35:43,460 --> 01:35:43,760
 Nice!
 
 1570
@@ -7359,7 +7355,7 @@ That's a lot.
 You guys gonna throw a bomb?
 
 1841
-01:54:52,880 --> 01:54:52,880
+01:54:52,730 --> 01:54:53,030
 Yeah.
 
 1842
@@ -7459,7 +7455,7 @@ I'm not gonna take damage on purpose, but we gotta see what's going on.
 Come here.
 
 1866
-01:56:25,490 --> 01:56:25,490
+01:56:25,340 --> 01:56:25,640
 Nice.
 
 1867
@@ -8055,7 +8051,7 @@ More bombs, huge.
 Oh, yeah, I can eat everything.
 
 2015
-02:06:42,350 --> 02:06:42,350
+02:06:42,200 --> 02:06:42,500
 Man,
 
 2016
@@ -8603,7 +8599,7 @@ Unless it is here.
 Oh, it is here.
 
 2152
-02:14:58,860 --> 02:14:58,860
+02:14:58,710 --> 02:14:59,010
 Okay.
 
 2153
@@ -8699,7 +8695,7 @@ Stop with your erratic walking.
 Growth hormones!
 
 2176
-02:17:47,870 --> 02:17:47,870
+02:17:47,720 --> 02:17:48,020
 Nice.
 
 2177
@@ -9227,7 +9223,7 @@ We can go back as well.
 Door stop.
 
 2308
-02:26:33,030 --> 02:26:33,030
+02:26:32,880 --> 02:26:33,180
 Hey.
 
 2309
@@ -9567,7 +9563,7 @@ Enjoy.
 Nice.
 
 2393
-02:31:39,850 --> 02:31:39,850
+02:31:39,700 --> 02:31:40,000
 Solid.
 
 2394
@@ -10131,7 +10127,7 @@ Bastard.
 Oh, at least we got one of these.
 
 2534
-02:41:35,010 --> 02:41:35,010
+02:41:34,860 --> 02:41:35,160
 Sick.
 
 2535
@@ -10451,7 +10447,7 @@ What is that?
 That's bombs, right?
 
 2614
-02:47:06,390 --> 02:47:06,390
+02:47:06,240 --> 02:47:06,450
 Yeah.
 
 2615
@@ -10487,12 +10483,8 @@ We can also give this guy some stuff.
 Let's try not to die to this guy, huh?
 
 2623
-02:48:06,130 --> 02:48:06,130
-Uh,
-
-2624
-02:48:09,550 --> 02:48:09,550
-oh.
+02:48:06,130 --> 02:48:06,280
+Uh, oh.
 
 2625
 02:48:10,830 --> 02:48:11,230
@@ -10523,7 +10515,7 @@ We have one heart up north, so we can do a little bit more.
 Damn.
 
 2632
-02:48:41,260 --> 02:48:41,260
+02:48:41,110 --> 02:48:41,410
 Nothing.
 
 2633
@@ -11123,7 +11115,7 @@ Oi, yoi, yoi.
 He's going to spawn another one of these.
 
 2782
-02:59:34,020 --> 02:59:34,020
+02:59:33,870 --> 02:59:34,170
 Yeah.
 
 2783
@@ -11135,7 +11127,7 @@ I'm scared.
 That's for you.
 
 2785
-02:59:46,360 --> 02:59:46,360
+02:59:46,210 --> 02:59:46,510
 Huge.
 
 2786
@@ -11191,7 +11183,7 @@ Okay, good.
 Oh, no, he's not going to...
 
 2799
-03:00:18,010 --> 03:00:18,010
+03:00:18,010 --> 03:00:18,160
 Okay.
 
 2800
@@ -11251,7 +11243,7 @@ Can I get across somehow?
 I don't think so.
 
 2814
-03:01:11,790 --> 03:01:11,790
+03:01:11,640 --> 03:01:11,940
 Nah.
 
 2815
@@ -11315,7 +11307,7 @@ Items with a one room recharge become an automatic timed recharge.
 Wait, what does that mean?
 
 2830
-03:01:53,290 --> 03:01:53,290
+03:01:53,140 --> 03:01:53,440
 Items.
 
 2831
@@ -11543,7 +11535,7 @@ Look at the HP.
 I'm eating good tonight.
 
 2887
-03:05:33,090 --> 03:05:33,090
+03:05:32,940 --> 03:05:33,240
 Literally.
 
 2888
@@ -11727,7 +11719,7 @@ It's good to be protected.
 Oh, there we go.
 
 2933
-03:08:48,560 --> 03:08:48,560
+03:08:48,410 --> 03:08:48,710
 Flight.
 
 2934
@@ -11823,7 +11815,7 @@ I am the master of labyrinths.
 Solid.
 
 2957
-03:10:53,620 --> 03:10:53,620
+03:10:53,470 --> 03:10:53,770
 Okay.
 
 2958
@@ -12027,7 +12019,7 @@ Um,
 no problem.
 
 3008
-03:13:59,850 --> 03:13:59,850
+03:13:59,700 --> 03:14:00,000
 No,
 
 3009
@@ -12091,7 +12083,7 @@ Uh, definitely take that.
 Second hand?
 
 3024
-03:15:11,890 --> 03:15:11,890
+03:15:11,740 --> 03:15:12,040
 Nah.
 
 3025
@@ -12531,7 +12523,7 @@ Okay.
 This guy can take damage, right?
 
 3134
-03:22:04,250 --> 03:22:04,250
+03:22:04,100 --> 03:22:04,400
 Yeah.
 
 3135
@@ -12727,7 +12719,7 @@ Okay, let's use that.
 Homing shots against mom.
 
 3183
-03:26:02,450 --> 03:26:02,450
+03:26:02,300 --> 03:26:02,600
 Clean.
 
 3184

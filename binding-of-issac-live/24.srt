@@ -79,7 +79,7 @@ I'm not healthy right now.
 That's the point.
 
 21
-00:13:00,200 --> 00:13:00,200
+00:13:00,050 --> 00:13:00,350
 Wow.
 
 22
@@ -707,7 +707,7 @@ This guy's gonna die now.
 And there we have the boss.
 
 178
-00:21:32,360 --> 00:21:32,360
+00:21:32,210 --> 00:21:32,510
 Go!
 
 179

@@ -27,7 +27,7 @@ It is God.
 Oh wait, I had to I had the thing off.
 
 8
-00:10:52,460 --> 00:10:52,460
+00:10:52,310 --> 00:10:52,610
 Shit.
 
 9
@@ -283,7 +283,7 @@ Thank you for raiding.
 Thank you for that.
 
 72
-00:14:18,980 --> 00:14:18,980
+00:14:18,830 --> 00:14:19,130
 Rust.
 
 73
@@ -743,7 +743,7 @@ Essentially, you're a hit man in this game.
 You get paid to murder all these creatures.
 
 187
-00:20:06,910 --> 00:20:06,910
+00:20:06,760 --> 00:20:07,060
 Ah!
 
 188
@@ -863,7 +863,7 @@ Wait, he didn't die from that.
 Wow.
 
 217
-00:22:13,370 --> 00:22:13,370
+00:22:13,220 --> 00:22:13,520
 You.
 
 218
@@ -903,7 +903,7 @@ Getting good amount of money here.
 We are paying for it though with some HP.
 
 227
-00:22:55,440 --> 00:22:55,440
+00:22:55,290 --> 00:22:55,590
 Shit.
 
 228
@@ -11439,7 +11439,7 @@ Q.
 R.
 
 2861
-02:49:20,310 --> 02:49:20,310
+02:49:20,160 --> 02:49:20,460
 S.
 
 2862
@@ -11495,7 +11495,7 @@ Hold on, let me double check that I removed the...
 I did.
 
 2875
-02:49:57,690 --> 02:49:57,690
+02:49:57,540 --> 02:49:57,840
 Yeah.
 
 2876
@@ -11547,7 +11547,7 @@ Firebolt.
 Right.
 
 2888
-02:50:27,550 --> 02:50:27,550
+02:50:27,400 --> 02:50:27,700
 Okay.
 
 2889

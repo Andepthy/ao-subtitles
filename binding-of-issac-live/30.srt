@@ -3,7 +3,7 @@
 Hi!
 
 2
-00:09:13,090 --> 00:09:13,090
+00:09:12,940 --> 00:09:13,240
 Hello?
 
 3
@@ -1327,7 +1327,7 @@ Like you want to walk in like this.
 Oh, there's no enemies.
 
 333
-00:27:12,230 --> 00:27:12,230
+00:27:12,080 --> 00:27:12,380
 Okay.
 
 334
@@ -5863,7 +5863,7 @@ This room has been obliterated.
 Let's look for secrets all around here.
 
 1467
-01:40:25,970 --> 01:40:25,970
+01:40:25,820 --> 01:40:26,120
 Ah!
 
 1468
@@ -6451,7 +6451,7 @@ Whatever that is.
 Doesn't matter for me, I think.
 
 1614
-01:49:06,750 --> 01:49:06,750
+01:49:06,600 --> 01:49:06,900
 Speed.
 
 1615
@@ -7607,7 +7607,7 @@ We got goat heads.
 Okay, we have no issue.
 
 1903
-02:04:45,720 --> 02:04:45,720
+02:04:45,570 --> 02:04:45,870
 Go!
 
 1904
@@ -8667,7 +8667,7 @@ But it does help with dodging projectiles, assuming I can see my character.
 The knife is bigger than I am!
 
 2168
-02:21:28,680 --> 02:21:28,680
+02:21:28,530 --> 02:21:28,830
 Nice!
 
 2169
@@ -9027,7 +9027,7 @@ Holy shit.
 I freaking nailed her.
 
 2258
-02:28:25,000 --> 02:28:25,000
+02:28:24,850 --> 02:28:25,150
 Wow.
 
 2259
@@ -9087,7 +9087,7 @@ This way.
 And we're gonna get some battery going.
 
 2273
-02:29:22,310 --> 02:29:22,310
+02:29:22,160 --> 02:29:22,460
 Lovely.
 
 2274
@@ -9335,7 +9335,7 @@ Oh, don't take my stuff.
 Less damage.
 
 2335
-02:32:24,360 --> 02:32:24,360
+02:32:24,210 --> 02:32:24,510
 Fuck.
 
 2336
@@ -9471,7 +9471,7 @@ Look at it.
 It looks like a double, actually.
 
 2369
-02:33:58,220 --> 02:33:58,220
+02:33:58,070 --> 02:33:58,370
 Yeah.
 
 2370
@@ -9543,7 +9543,7 @@ I'm almost tempted to do it.
 Um, ghost?
 
 2387
-02:35:19,220 --> 02:35:19,220
+02:35:19,070 --> 02:35:19,370
 Yeah.
 
 2388
@@ -9671,7 +9671,7 @@ I did not mean to destroy that.
 That was a pure frickin' accident.
 
 2419
-02:37:39,780 --> 02:37:39,780
+02:37:39,630 --> 02:37:39,930
 Damn.
 
 2420
@@ -9935,7 +9935,7 @@ He has to fire tears that are piercing and spectral.
 Increase with luck?
 
 2485
-02:41:31,360 --> 02:41:31,360
+02:41:31,210 --> 02:41:31,510
 Yeah.
 
 2486
@@ -10223,7 +10223,7 @@ Can we get one more?
 It could be the difference, you know.
 
 2557
-02:47:42,240 --> 02:47:42,240
+02:47:42,090 --> 02:47:42,240
 Shit.
 
 2558
@@ -10243,7 +10243,7 @@ Yeah, let's blow him up.
 There we go.
 
 2562
-02:48:02,310 --> 02:48:02,310
+02:48:02,160 --> 02:48:02,460
 Thanks.
 
 2563
@@ -11523,7 +11523,7 @@ Oh, right, Mother.
 Sorry.
 
 2882
-03:07:59,760 --> 03:07:59,760
+03:07:59,610 --> 03:07:59,910
 Yes.
 
 2883

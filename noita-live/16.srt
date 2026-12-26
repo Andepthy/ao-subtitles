@@ -415,7 +415,7 @@ That guy is nuts.
 Whoever that is.
 
 105
-00:15:10,910 --> 00:15:10,910
+00:15:10,910 --> 00:15:11,060
 Thanks.
 
 106
@@ -1483,7 +1483,7 @@ That one.
 That's why it shoots both.
 
 372
-00:28:02,110 --> 00:28:02,110
+00:28:01,960 --> 00:28:02,260
 See?
 
 373
@@ -1511,7 +1511,7 @@ But if I add mana like this...
 No, definitely not.
 
 379
-00:28:20,030 --> 00:28:20,030
+00:28:19,880 --> 00:28:20,180
 Okay.
 
 380
@@ -1991,7 +1991,7 @@ How about we get in there?
 What's that?
 
 499
-00:34:03,550 --> 00:34:03,550
+00:34:03,400 --> 00:34:03,700
 Metal?
 
 500
@@ -2031,7 +2031,7 @@ Kill that dude.
 And now we heal.
 
 509
-00:34:29,790 --> 00:34:29,790
+00:34:29,640 --> 00:34:29,940
 Okay.
 
 510
@@ -3435,7 +3435,7 @@ Change this around.
 There we go.
 
 860
-00:53:45,010 --> 00:53:45,010
+00:53:44,860 --> 00:53:45,160
 Yes.
 
 861
@@ -3867,7 +3867,7 @@ Let's just quickly double check.
 Yeah, I am.
 
 968
-00:59:58,980 --> 00:59:58,980
+00:59:58,830 --> 00:59:59,130
 Look.
 
 969
@@ -4199,7 +4199,7 @@ It's actually such an annoying debuff.
 Takes forever for it to go away, too.
 
 1051
-01:04:37,370 --> 01:04:37,370
+01:04:37,220 --> 01:04:37,520
 Nice.
 
 1052
@@ -4235,7 +4235,7 @@ Look at us.
 That is nasty.
 
 1060
-01:05:17,800 --> 01:05:17,800
+01:05:17,650 --> 01:05:17,950
 Okay.
 
 1061
@@ -4679,7 +4679,7 @@ Look at all this damn blood.
 Feels like I almost have verta, verta, verta on, but I don't.
 
 1171
-01:11:12,660 --> 01:11:12,660
+01:11:12,510 --> 01:11:12,800
 Okay.
 
 1172
@@ -4747,7 +4747,7 @@ Now, I want to do this.
 What's in here?
 
 1188
-01:12:17,930 --> 01:12:17,930
+01:12:17,780 --> 01:12:18,080
 Jesus!
 
 1189
@@ -5119,7 +5119,7 @@ Just like a baked potato in the microwave.
 How is this guy not dying?
 
 1281
-01:17:11,880 --> 01:17:11,880
+01:17:11,730 --> 01:17:12,030
 Hello?
 
 1282
@@ -5151,7 +5151,7 @@ I mean, it works.
 We can definitely kill people.
 
 1289
-01:17:42,010 --> 01:17:42,010
+01:17:42,010 --> 01:17:42,160
 Okay.
 
 1290
@@ -5843,7 +5843,7 @@ That's fine.
 Are you like that?
 
 1462
-01:26:14,430 --> 01:26:14,430
+01:26:14,280 --> 01:26:14,580
 Hey!
 
 1463
@@ -6519,7 +6519,7 @@ I don't like it.
 Oi!
 
 1631
-01:35:52,940 --> 01:35:52,940
+01:35:52,790 --> 01:35:53,090
 Wow.
 
 1632
@@ -6839,7 +6839,7 @@ Beautiful.
 Advanced strategy is coming out here.
 
 1711
-01:41:42,260 --> 01:41:42,260
+01:41:42,110 --> 01:41:42,410
 Hello.
 
 1712
@@ -7191,7 +7191,7 @@ Set this on fireplace.
 There we go.
 
 1799
-01:46:48,930 --> 01:46:48,930
+01:46:48,780 --> 01:46:49,080
 Hello.
 
 1800
@@ -7295,7 +7295,7 @@ This place is not a threat.
 That's also, I'm also immune to this, right?
 
 1825
-01:48:16,480 --> 01:48:16,480
+01:48:16,330 --> 01:48:16,630
 Yes.
 
 1826
@@ -7635,7 +7635,7 @@ Taking it.
 And that is blood potion.
 
 1910
-01:53:09,730 --> 01:53:09,730
+01:53:09,580 --> 01:53:09,880
 Okay.
 
 1911
@@ -8559,7 +8559,7 @@ All right, then.
 I guess I must have.
 
 2141
-02:05:33,000 --> 02:05:33,000
+02:05:32,850 --> 02:05:33,150
 Weird.
 
 2142
@@ -9179,7 +9179,7 @@ It's glowing.
 Oh, I did.
 
 2296
-02:13:24,280 --> 02:13:24,280
+02:13:24,130 --> 02:13:24,430
 Okay.
 
 2297
@@ -9231,7 +9231,7 @@ That's what I'm not sure about.
 I think it's the second option there, because uh, apparently steam is, uh, if steam, okay, if steam doesn't exist anymore, then I know it's the first.
 
 2309
-02:14:23,470 --> 02:14:23,470
+02:14:23,320 --> 02:14:23,620
 Right.
 
 2310
@@ -9423,7 +9423,7 @@ Am I squeezing the lemon right now too much?
 Should I be going through that portal?
 
 2357
-02:16:37,690 --> 02:16:37,690
+02:16:37,540 --> 02:16:37,840
 Uh-oh.
 
 2358
@@ -10075,7 +10075,7 @@ Yeah, well... How much mana cost?
 40.
 
 2520
-02:25:20,730 --> 02:25:20,730
+02:25:20,580 --> 02:25:20,880
 Ooh.
 
 2521
@@ -10519,7 +10519,7 @@ I have a laser pointer too, bitch.
 I must have hit him there.
 
 2631
-02:32:51,610 --> 02:32:51,610
+02:32:51,460 --> 02:32:51,760
 Sniper?
 
 2632
@@ -10595,7 +10595,7 @@ Okay.
 Spells per cast nine.
 
 2650
-02:34:02,180 --> 02:34:02,180
+02:34:02,030 --> 02:34:02,330
 Wow.
 
 2651
@@ -10647,7 +10647,7 @@ I didn't see he was aiming.
 That was bad.
 
 2663
-02:34:44,830 --> 02:34:44,830
+02:34:44,680 --> 02:34:44,980
 Ah!
 
 2664
@@ -10835,7 +10835,7 @@ Did it turn into snow?
 Packed snow?
 
 2710
-02:38:09,010 --> 02:38:09,010
+02:38:08,860 --> 02:38:09,160
 Frozen?
 
 2711
@@ -11451,7 +11451,7 @@ That works.
 What's that?
 
 2864
-02:48:12,940 --> 02:48:12,940
+02:48:12,790 --> 02:48:13,090
 Brass.
 
 2865
@@ -11535,7 +11535,7 @@ Hey, we got to try something here.
 This is how we do it.
 
 2885
-02:49:01,160 --> 02:49:01,160
+02:49:01,020 --> 02:49:01,310
 Look.
 
 2886
@@ -11879,7 +11879,7 @@ That's fine though.
 Oh, I'm here.
 
 2971
-02:54:54,480 --> 02:54:54,480
+02:54:54,330 --> 02:54:54,630
 Okay.
 
 2972
@@ -12159,7 +12159,7 @@ Okay.
 Nah, not too enticed by all that.
 
 3041
-02:59:33,730 --> 02:59:33,730
+02:59:33,580 --> 02:59:33,870
 Faster.
 
 3042
@@ -12175,7 +12175,7 @@ Faster wants.
 Critical hit plus.
 
 3045
-02:59:38,510 --> 02:59:38,510
+02:59:38,360 --> 02:59:38,660
 Hmm.
 
 3046
@@ -13191,7 +13191,7 @@ For my exp... That was close!
 That was pretty close.
 
 3299
-03:13:48,900 --> 03:13:48,900
+03:13:48,750 --> 03:13:49,050
 Up!
 
 3300
@@ -13379,7 +13379,7 @@ Well, I don't really need it.
 Not really.
 
 3346
-03:16:05,270 --> 03:16:05,270
+03:16:05,120 --> 03:16:05,420
 Ah.
 
 3347
@@ -13823,7 +13823,7 @@ Friendship ended with, uh, I don't even know.
 What do we got in here?
 
 3457
-03:21:51,230 --> 03:21:51,230
+03:21:51,080 --> 03:21:51,380
 Bombs.
 
 3458
@@ -13923,7 +13923,7 @@ That's a bit sketch.
 Oh, he died.
 
 3482
-03:24:00,810 --> 03:24:00,810
+03:24:00,660 --> 03:24:00,960
 Haha.
 
 3483
@@ -14235,7 +14235,7 @@ Not that I need one right now, but let's keep an eye out.
 Oh, I'm immune to these guys.
 
 3560
-03:28:28,360 --> 03:28:28,360
+03:28:28,210 --> 03:28:28,510
 Fantastic.
 
 3561
@@ -14387,7 +14387,7 @@ Everything is fucked.
 Holy... Oh, one time.
 
 3598
-03:30:30,970 --> 03:30:30,970
+03:30:30,820 --> 03:30:31,120
 Sweet.
 
 3599
@@ -14647,7 +14647,7 @@ Ow.
 I thought I missed that.
 
 3663
-03:33:53,270 --> 03:33:53,270
+03:33:53,120 --> 03:33:53,420
 Okay.
 
 3664
@@ -14687,7 +14687,7 @@ Ow.
 My guy has sick aim.
 
 3673
-03:34:54,040 --> 03:34:54,040
+03:34:53,890 --> 03:34:54,190
 Hello.
 
 3674
@@ -14843,7 +14843,7 @@ There's just no way.
 We need tinker with wands everywhere.
 
 3712
-03:36:58,240 --> 03:36:58,240
+03:36:58,090 --> 03:36:58,390
 Stat.
 
 3713
@@ -15411,7 +15411,7 @@ I mean, I feel like I'm out of options here.
 I just gotta go like... No, you know what?
 
 3854
-03:45:19,510 --> 03:45:19,510
+03:45:19,360 --> 03:45:19,660
 No.
 
 3855
@@ -15799,7 +15799,7 @@ Oh, I can't use it.
 Oh, of course.
 
 3951
-03:50:43,830 --> 03:50:43,830
+03:50:43,680 --> 03:50:43,980
 Shit.
 
 3952
@@ -16299,7 +16299,7 @@ I could do it.
 I could do it.
 
 4076
-03:56:09,920 --> 03:56:09,920
+03:56:09,770 --> 03:56:10,070
 Hmm.
 
 4077
@@ -17143,7 +17143,7 @@ That was a funny death.
 I'm gonna write 69 and then...
 
 4287
-04:05:34,850 --> 04:05:34,850
+04:05:34,850 --> 04:05:35,000
 Nice.
 
 4288
@@ -17439,7 +17439,7 @@ I may take it.
 Pheromone, though.
 
 4361
-04:09:25,450 --> 04:09:25,450
+04:09:25,300 --> 04:09:25,600
 Hmm.
 
 4362
@@ -17647,7 +17647,7 @@ Hmm.
 Uh, okay.
 
 4413
-04:12:32,390 --> 04:12:32,390
+04:12:32,240 --> 04:12:32,540
 Oil?
 
 4414
@@ -17859,7 +17859,7 @@ Contact damage.
 Extra item and hold...
 
 4466
-04:15:32,190 --> 04:15:32,190
+04:15:32,190 --> 04:15:32,340
 no.
 
 4467
@@ -18223,7 +18223,7 @@ Rock and roll time.
 We have water, we have...
 
 4557
-04:20:09,250 --> 04:20:09,250
+04:20:09,250 --> 04:20:09,400
 acceleration.
 
 4558

@@ -4042,13 +4042,9 @@ There's something here.
 00:58:43,200 --> 00:58:43,720
 Look at these stairs.
 
-1012
-00:58:43,720 --> 00:58:43,720
-There's something here.
-
 1013
 00:58:43,720 --> 00:58:43,740
-Look at these stairs.
+There's something here. Look at these stairs.
 
 1014
 00:58:45,240 --> 00:58:45,660
@@ -4067,7 +4063,7 @@ Cuckoo!
 Cuckoo!
 
 1018
-00:58:49,920 --> 00:58:49,920
+00:58:49,920 --> 00:58:50,070
 Ah!
 
 1019

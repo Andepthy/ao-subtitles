@@ -2043,7 +2043,7 @@ I can't move these unfortunately.
 Can I...
 
 512
-00:37:42,230 --> 00:37:42,230
+00:37:42,230 --> 00:37:42,380
 okay.
 
 513
@@ -3315,7 +3315,7 @@ We cannot lose now.
 This is incredible.
 
 830
-00:53:54,540 --> 00:53:54,540
+00:53:54,390 --> 00:53:54,690
 Ah!
 
 831
@@ -3379,7 +3379,7 @@ Oh, god.
 Oh, yeah, I can fly!
 
 846
-00:55:06,740 --> 00:55:06,740
+00:55:06,590 --> 00:55:06,890
 Haha!
 
 847
@@ -4287,7 +4287,7 @@ Holy damage.
 Beautiful.
 
 1073
-01:07:59,620 --> 01:07:59,620
+01:07:59,470 --> 01:07:59,770
 Convert!
 
 1074
@@ -5171,7 +5171,7 @@ Oh, this is a champion man!
 I think?
 
 1294
-01:21:03,480 --> 01:21:03,480
+01:21:03,330 --> 01:21:03,630
 Wait.
 
 1295
@@ -6631,7 +6631,7 @@ We're gonna do some stepping today.
 That was also a death, wasn't it?
 
 1659
-01:40:05,370 --> 01:40:05,370
+01:40:05,220 --> 01:40:05,520
 Yeah.
 
 1660
@@ -7559,7 +7559,7 @@ The first five enemies killed in each room will spawn a random friendly baby fam
 Familiar spawned by this effect are stationary and last only for the current room.
 
 1891
-01:53:45,960 --> 01:53:45,960
+01:53:45,810 --> 01:53:46,110
 Okay.
 
 1892
@@ -7591,7 +7591,7 @@ Let's see.
 Does that affect my...
 
 1899
-01:54:01,640 --> 01:54:01,640
+01:54:01,640 --> 01:54:01,790
 something?
 
 1900
@@ -7647,7 +7647,7 @@ This is gonna be a short affair, isn't it?
 Oh, god.
 
 1913
-01:54:37,670 --> 01:54:37,670
+01:54:37,520 --> 01:54:37,820
 Son!
 
 1914
@@ -8971,7 +8971,7 @@ I left behind a card, it seems.
 Oh, I can't get in there.
 
 2244
-02:15:22,820 --> 02:15:22,820
+02:15:22,670 --> 02:15:22,970
 Okay.
 
 2245
@@ -9135,7 +9135,7 @@ That's gonna be nice.
 Oh, that hit me.
 
 2285
-02:18:14,170 --> 02:18:14,170
+02:18:14,020 --> 02:18:14,320
 Wow.
 
 2286
@@ -12083,7 +12083,7 @@ So every time I get down to one, it stacks up.
 That would be crazy.
 
 3022
-03:07:27,190 --> 03:07:27,190
+03:07:27,040 --> 03:07:27,340
 Give
 
 3023
@@ -14591,7 +14591,7 @@ Give me the controller.
 Mom said it's my turn.
 
 3649
-03:48:24,400 --> 03:48:24,400
+03:48:24,250 --> 03:48:24,550
 No!
 
 3650

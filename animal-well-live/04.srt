@@ -14639,7 +14639,7 @@ Dude, I can change every pixel.
 Oh!
 
 3661
-03:25:17,780 --> 03:25:17,780
+03:25:17,780 --> 03:25:17,930
 Whoa!
 
 3662
@@ -19399,7 +19399,7 @@ Compared to all other games, it is very hard.
 But, you know.
 
 4851
-04:35:09,450 --> 04:35:09,450
+04:35:09,450 --> 04:35:09,600
 Oh.
 
 4852

@@ -355,7 +355,7 @@ Space item.
 Yeah, I know.
 
 90
-00:09:59,930 --> 00:09:59,930
+00:09:59,780 --> 00:10:00,070
 Why?
 
 91
@@ -719,7 +719,7 @@ It's like that fish, you know, that cleans the tank on its own using its mouth.
 I don't know the name of it, but...
 
 181
-00:14:08,410 --> 00:14:08,410
+00:14:08,410 --> 00:14:08,560
 Yo!
 
 182
@@ -863,7 +863,7 @@ Look at his face.
 Easy mode.
 
 217
-00:15:49,510 --> 00:15:49,510
+00:15:49,360 --> 00:15:49,660
 Easy.
 
 218
@@ -1199,7 +1199,7 @@ Why would you boil a baby?
 Following familiar that launches scattered bursts of shots at random intervals.
 
 301
-00:19:55,910 --> 00:19:55,910
+00:19:55,760 --> 00:19:56,060
 Okay.
 
 302
@@ -1523,7 +1523,7 @@ More bombs?
 That means we're gonna keep bombing.
 
 382
-00:23:34,250 --> 00:23:34,250
+00:23:34,100 --> 00:23:34,400
 Ah!
 
 383
@@ -1843,7 +1843,7 @@ Where's that little brimstone?
 Okay.
 
 462
-00:27:02,420 --> 00:27:02,420
+00:27:02,270 --> 00:27:02,570
 Oh.
 
 463
@@ -2355,7 +2355,7 @@ What is actually making me shoot like this?
 Nothing in my inventory is making me shoot like this.
 
 590
-00:33:31,180 --> 00:33:31,180
+00:33:31,030 --> 00:33:31,330
 Huh?
 
 591
@@ -2635,7 +2635,7 @@ And hope that it destroys something.
 It didn't.
 
 660
-00:37:15,490 --> 00:37:15,490
+00:37:15,340 --> 00:37:15,640
 Okay.
 
 661
@@ -2727,7 +2727,7 @@ No, thanks.
 I was about to say, Samson is also a briefcase brand.
 
 683
-00:38:26,390 --> 00:38:26,390
+00:38:26,240 --> 00:38:26,540
 No?
 
 684
@@ -2939,7 +2939,7 @@ That's what that icon reminds me of.
 It's the depths.
 
 736
-00:41:21,320 --> 00:41:21,320
+00:41:21,170 --> 00:41:21,470
 Okay.
 
 737
@@ -2959,7 +2959,7 @@ Ooh, that hurt.
 That hurt.
 
 741
-00:41:31,200 --> 00:41:31,200
+00:41:31,050 --> 00:41:31,350
 Okay.
 
 742
@@ -3167,7 +3167,7 @@ No.
 Yes!
 
 793
-00:44:34,850 --> 00:44:34,850
+00:44:34,700 --> 00:44:35,000
 Massive.
 
 794
@@ -3203,7 +3203,7 @@ Aha!
 There we go!
 
 802
-00:44:52,090 --> 00:44:52,090
+00:44:51,940 --> 00:44:52,240
 Convert!
 
 803
@@ -3219,7 +3219,7 @@ Kill him.
 Uh-oh.
 
 806
-00:45:08,200 --> 00:45:08,200
+00:45:08,050 --> 00:45:08,350
 Jim!
 
 807
@@ -3527,7 +3527,7 @@ Yet.
 We all float down here.
 
 883
-00:48:59,490 --> 00:48:59,490
+00:48:59,340 --> 00:48:59,640
 Huh?
 
 884
@@ -3619,7 +3619,7 @@ Okay, what do we got?
 We got not much.
 
 906
-00:49:54,940 --> 00:49:54,940
+00:49:54,790 --> 00:49:55,090
 Loki.
 
 907
@@ -3799,7 +3799,7 @@ We can just go.
 Yikes!
 
 951
-00:51:33,390 --> 00:51:33,390
+00:51:33,240 --> 00:51:33,540
 Convert!
 
 952
@@ -4223,7 +4223,7 @@ I saw it.
 Let me actually do this.
 
 1057
-00:56:27,640 --> 00:56:27,640
+00:56:27,490 --> 00:56:27,790
 Okay.
 
 1058
@@ -4347,7 +4347,7 @@ Oh, but I can fly.
 Oh, but I can't shoot while inside of here.
 
 1088
-00:57:54,750 --> 00:57:54,750
+00:57:54,600 --> 00:57:54,900
 Okay,
 
 1089
@@ -4667,7 +4667,7 @@ More shot speed and tears.
 Yeah, applies fear to enemies in close range of Isaac.
 
 1168
-01:02:33,240 --> 01:02:33,240
+01:02:33,090 --> 01:02:33,390
 Wow.
 
 1169
@@ -4771,7 +4771,7 @@ Wait, is that a wormhole?
 Oh, I can't fall in.
 
 1194
-01:03:48,890 --> 01:03:48,890
+01:03:48,740 --> 01:03:49,040
 Okay.
 
 1195
@@ -4803,7 +4803,7 @@ Still no idea what that does.
 I guess it's good.
 
 1202
-01:04:20,890 --> 01:04:20,890
+01:04:20,740 --> 01:04:21,040
 Convert.
 
 1203
@@ -4859,7 +4859,7 @@ There's not a guaranteed thing or... Maybe there's an internal cooldown on it.
 Get rid of that guy.
 
 1216
-01:05:25,200 --> 01:05:25,200
+01:05:25,050 --> 01:05:25,350
 Convert!
 
 1217
@@ -4939,7 +4939,7 @@ That's the boss.
 Not yet, though.
 
 1236
-01:06:29,220 --> 01:06:29,220
+01:06:29,070 --> 01:06:29,370
 Convert!
 
 1237
@@ -5063,7 +5063,7 @@ I know it was a little bit wasteful, but whatever.
 Get slowed.
 
 1267
-01:08:38,840 --> 01:08:38,840
+01:08:38,690 --> 01:08:38,990
 Convert!
 
 1268
@@ -5299,7 +5299,7 @@ experimental treatment has appeared fighting baby she'll curse of darkness oh go
 This is definitely hell.
 
 1326
-01:20:15,240 --> 01:20:15,240
+01:20:15,090 --> 01:20:15,390
 Thanks.
 
 1327
@@ -5535,7 +5535,7 @@ Every variation of these guys are the
 worst secret room, by the way.
 
 1385
-01:23:22,810 --> 01:23:22,810
+01:23:22,660 --> 01:23:22,960
 Massive.
 
 1386
@@ -5627,7 +5627,7 @@ This eye cannot be killed.
 Okay, but it can't be killed by the hand.
 
 1408
-01:24:18,770 --> 01:24:18,770
+01:24:18,620 --> 01:24:18,920
 Cool.
 
 1409
@@ -5923,7 +5923,7 @@ Pretty good.
 Bloodwrights has appeared.
 
 1482
-01:29:01,250 --> 01:29:01,250
+01:29:01,100 --> 01:29:01,400
 Okay.
 
 1483
@@ -6663,7 +6663,7 @@ How come I can't see?
 Oh, now they pop up.
 
 1667
-01:39:28,460 --> 01:39:28,460
+01:39:28,310 --> 01:39:28,610
 Okay.
 
 1668
@@ -6895,7 +6895,7 @@ Hold on.
 I see a bomb.
 
 1725
-01:42:11,570 --> 01:42:11,570
+01:42:11,420 --> 01:42:11,720
 Potential.
 
 1726
@@ -6983,7 +6983,7 @@ A chance to inflict burn on an enemy when entering a new room.
 Increases with luck.
 
 1747
-01:43:25,030 --> 01:43:25,030
+01:43:24,880 --> 01:43:25,180
 Alright.
 
 1748
@@ -8027,7 +8027,7 @@ Unfortunately, oh, wait a minute.
 Ah, no.
 
 2008
-01:57:57,820 --> 01:57:57,820
+01:57:57,670 --> 01:57:57,970
 Never mind.
 
 2009
@@ -9779,7 +9779,7 @@ A tragedy.
 Do I want to buy that?
 
 2446
-02:23:30,330 --> 02:23:30,330
+02:23:30,180 --> 02:23:30,480
 No.
 
 2447
@@ -9983,7 +9983,7 @@ That's what that does.
 It flipped them.
 
 2497
-02:25:52,280 --> 02:25:52,280
+02:25:52,130 --> 02:25:52,430
 Oh.
 
 2498
@@ -10047,7 +10047,7 @@ You're gonna blow yourself up?
 Oh, I guess you don't care about that.
 
 2513
-02:27:10,210 --> 02:27:10,210
+02:27:10,060 --> 02:27:10,360
 Ow!
 
 2514
@@ -10071,7 +10071,7 @@ You need some getting used to this for sure.
 Just more?
 
 2519
-02:27:49,600 --> 02:27:49,600
+02:27:49,450 --> 02:27:49,750
 Yeah.
 
 2520
@@ -10259,7 +10259,7 @@ No money, though.
 Maybe.
 
 2566
-02:30:23,970 --> 02:30:23,970
+02:30:23,820 --> 02:30:24,120
 No.
 
 2567
@@ -10983,7 +10983,7 @@ I'm going the wrong way again.
 All right, here we go.
 
 2747
-02:42:56,640 --> 02:42:56,640
+02:42:56,490 --> 02:42:56,790
 War?
 
 2748
@@ -11039,7 +11039,7 @@ Honestly, I hate all of this.
 There's enemies in here!
 
 2761
-02:43:40,760 --> 02:43:40,760
+02:43:40,610 --> 02:43:40,910
 Jesus.
 
 2762
@@ -11119,7 +11119,7 @@ Please don't shoot me.
 Fuck!
 
 2781
-02:44:57,790 --> 02:44:57,790
+02:44:57,640 --> 02:44:57,940
 Impossible!
 
 2782
@@ -11487,7 +11487,7 @@ Oh wait, there was something else that I unlocked.
 Let me see.
 
 2873
-02:50:18,510 --> 02:50:18,510
+02:50:18,360 --> 02:50:18,660
 Secrets.
 
 2874
@@ -11891,7 +11891,7 @@ Random bullshit, go!
 I gain damage.
 
 2974
-02:57:38,490 --> 02:57:38,490
+02:57:38,340 --> 02:57:38,640
 Ow.
 
 2975
@@ -12163,7 +12163,7 @@ Yes, we can.
 I can buy one key and one item here.
 
 3042
-03:02:42,460 --> 03:02:42,460
+03:02:42,460 --> 03:02:42,610
 Placenta is pretty good.
 
 3043
@@ -12279,7 +12279,7 @@ No way.
 Black powder on this one.
 
 3071
-03:04:20,250 --> 03:04:20,250
+03:04:20,100 --> 03:04:20,400
 Ooh.
 
 3072
@@ -12363,7 +12363,7 @@ Let me do it.
 Trust.
 
 3092
-03:05:17,770 --> 03:05:17,770
+03:05:17,620 --> 03:05:17,920
 Four.
 
 3093
@@ -12431,7 +12431,7 @@ Calus, your feet feel stronger?
 Grants immunity to damage from spikes and creep.
 
 3109
-03:06:22,740 --> 03:06:22,740
+03:06:22,590 --> 03:06:22,890
 Okay.
 
 3110
@@ -12555,7 +12555,7 @@ How is that gonna affect my beam?
 And then I question mark.
 
 3140
-03:08:46,590 --> 03:08:46,590
+03:08:46,440 --> 03:08:46,740
 Okay.
 
 3141
@@ -12715,7 +12715,7 @@ Dammit.
 I could have had one more extra HP right now.
 
 3180
-03:11:21,340 --> 03:11:21,340
+03:11:21,190 --> 03:11:21,490
 Damn.
 
 3181
@@ -12995,7 +12995,7 @@ it.
 Should we pill it up?
 
 3250
-03:14:56,810 --> 03:14:56,810
+03:14:56,660 --> 03:14:56,960
 Oh!
 
 3251
@@ -13107,7 +13107,7 @@ Maybe it's, you earn more money the faster you kill them.
 Where are you?
 
 3278
-03:16:37,370 --> 03:16:37,370
+03:16:37,220 --> 03:16:37,520
 Oh.
 
 3279
@@ -13423,7 +13423,7 @@ Oh, this one is also... Oh!
 Holy crap.
 
 3357
-03:21:58,990 --> 03:21:58,990
+03:21:58,840 --> 03:21:59,140
 Okay.
 
 3358
@@ -13451,7 +13451,7 @@ I'm going to try and get a key with the next money here.
 Where are you?
 
 3364
-03:22:31,010 --> 03:22:31,010
+03:22:30,860 --> 03:22:31,160
 Shit!
 
 3365
@@ -14451,7 +14451,7 @@ That could be huge as well.
 I need a key, though.
 
 3614
-03:38:08,090 --> 03:38:08,090
+03:38:07,940 --> 03:38:08,240
 Key.
 
 3615
@@ -14843,7 +14843,7 @@ Oh, my God.
 That is huge.
 
 3712
-03:43:20,270 --> 03:43:20,270
+03:43:20,120 --> 03:43:20,420
 Yes.
 
 3713
@@ -15055,7 +15055,7 @@ Binky.
 Soulheart size down.
 
 3765
-03:46:29,220 --> 03:46:29,220
+03:46:29,070 --> 03:46:29,370
 Good.
 
 3766
@@ -15275,7 +15275,7 @@ Wait, the shop?
 Oh, wait, right.
 
 3820
-03:49:12,010 --> 03:49:12,010
+03:49:11,860 --> 03:49:12,160
 Okay.
 
 3821

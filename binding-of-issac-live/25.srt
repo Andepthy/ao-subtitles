@@ -595,7 +595,7 @@ Secret room devil chance.
 Oh, attacking random enemy...
 
 150
-00:17:20,960 --> 00:17:20,960
+00:17:20,960 --> 00:17:21,110
 Yeah.
 
 151
@@ -1563,7 +1563,7 @@ Ranch damage and speed up went at half a red heart, okay.
 So let's find a...
 
 392
-00:33:43,530 --> 00:33:43,530
+00:33:43,530 --> 00:33:43,680
 machine.
 
 393
@@ -2055,7 +2055,7 @@ Yeah!
 Finally, it's this guy's turn to die.
 
 515
-00:41:50,730 --> 00:41:50,730
+00:41:50,580 --> 00:41:50,880
 Okay.
 
 516
@@ -2743,7 +2743,7 @@ It's so bad.
 Uh, doubles coins!
 
 687
-00:53:02,050 --> 00:53:02,050
+00:53:01,900 --> 00:53:02,200
 Sure.
 
 688
@@ -3575,7 +3575,7 @@ That's for you!
 Yeah.
 
 895
-01:07:58,370 --> 01:07:58,370
+01:07:58,220 --> 01:07:58,520
 Lemon!
 
 896
@@ -5603,7 +5603,7 @@ Things are just dying.
 Oh, that's a... oh, we're done.
 
 1402
-01:40:54,320 --> 01:40:54,320
+01:40:54,170 --> 01:40:54,470
 Okay.
 
 1403
@@ -6495,7 +6495,7 @@ I never find damage when I find this item.
 That gives me a lot of attack speed.
 
 1625
-01:54:12,060 --> 01:54:12,060
+01:54:11,910 --> 01:54:12,210
 Never.
 
 1626
@@ -8139,7 +8139,7 @@ I love this build.
 Here we go!
 
 2036
-02:18:41,580 --> 02:18:41,580
+02:18:41,430 --> 02:18:41,730
 Oh!
 
 2037
@@ -10023,7 +10023,7 @@ Uh, we also have this room.
 I don't really need anything, so I'm good.
 
 2507
-02:45:39,040 --> 02:45:39,040
+02:45:38,890 --> 02:45:39,190
 I
 
 2508
@@ -11259,7 +11259,7 @@ Somewhere, there's a full heart.
 Wait, what was that?
 
 2816
-03:05:49,740 --> 03:05:49,740
+03:05:49,590 --> 03:05:49,890
 Oh.
 
 2817
@@ -12403,7 +12403,7 @@ Isn't it just the one that makes random effects on my tears?
 Random tear effects that...
 
 3102
-03:21:01,140 --> 03:21:01,140
+03:21:01,140 --> 03:21:01,290
 yeah.
 
 3103
@@ -12531,7 +12531,7 @@ Mort?
 Yeah.
 
 3134
-03:23:11,550 --> 03:23:11,550
+03:23:11,400 --> 03:23:11,700
 Yep.
 
 3135

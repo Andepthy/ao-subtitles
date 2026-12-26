@@ -591,7 +591,7 @@ Oh, that was close.
 We have no bombs, no money, no key.
 
 149
-00:15:30,160 --> 00:15:30,160
+00:15:30,010 --> 00:15:30,310
 Okay.
 
 150
@@ -1095,7 +1095,7 @@ Oh, wait, that's a friend.
 Help me out, friend.
 
 275
-00:21:14,080 --> 00:21:14,080
+00:21:13,930 --> 00:21:14,230
 Damn.
 
 276
@@ -1203,7 +1203,7 @@ No bombs.
 He's invisible?
 
 302
-00:22:54,040 --> 00:22:54,040
+00:22:53,890 --> 00:22:54,190
 Beautiful.
 
 303
@@ -1351,7 +1351,7 @@ Does it get more obvious?
 Oh, wait, that's a friend.
 
 339
-00:24:39,650 --> 00:24:39,650
+00:24:39,500 --> 00:24:39,800
 Okay.
 
 340
@@ -1379,7 +1379,7 @@ Sweet, ain't it?
 Oh, he died in the creep.
 
 346
-00:24:59,200 --> 00:24:59,200
+00:24:59,050 --> 00:24:59,350
 Nice.
 
 347
@@ -1579,7 +1579,7 @@ I mean, we may as well just do the boss, I guess.
 Yeah, just do the boss.
 
 396
-00:27:33,030 --> 00:27:33,030
+00:27:32,880 --> 00:27:33,180
 Pin.
 
 397
@@ -3155,7 +3155,7 @@ Uh, torn photo.
 Oh, that's good!
 
 790
-00:48:20,010 --> 00:48:20,010
+00:48:19,860 --> 00:48:20,160
 No!
 
 791
@@ -3875,7 +3875,7 @@ We're not gonna risk it.
 Turns it blue!
 
 970
-00:57:51,460 --> 00:57:51,460
+00:57:51,310 --> 00:57:51,610
 Cool.
 
 971
@@ -5711,7 +5711,7 @@ Why isn't it showing?
 Oh, it is.
 
 1429
-01:24:53,760 --> 01:24:53,760
+01:24:53,610 --> 01:24:53,910
 Okay.
 
 1430
@@ -5947,7 +5947,7 @@ More tears, less damage.
 Dude, now I have no damage.
 
 1488
-01:28:15,440 --> 01:28:15,440
+01:28:15,290 --> 01:28:15,590
 Again.
 
 1489
@@ -6123,7 +6123,7 @@ At least we're gonna be able to collect items.
 Yeah, like this.
 
 1532
-01:30:29,580 --> 01:30:29,580
+01:30:29,430 --> 01:30:29,730
 Yeah.
 
 1533
@@ -9715,7 +9715,7 @@ There's a door here.
 Peace.
 
 2430
-02:23:01,450 --> 02:23:01,450
+02:23:01,300 --> 02:23:01,600
 Ah,
 
 2431
@@ -10255,7 +10255,7 @@ Oh, this is the abortion thingy, right?
 Wirecoat hanger, tears up.
 
 2565
-02:30:16,780 --> 02:30:16,780
+02:30:16,630 --> 02:30:16,930
 Okay.
 
 2566
@@ -11631,7 +11631,7 @@ I think I did it.
 Magic scab, luck, health and healing.
 
 2909
-02:50:01,070 --> 02:50:01,070
+02:50:00,920 --> 02:50:01,220
 Okay.
 
 2910
@@ -11695,7 +11695,7 @@ Decreases the likelihood of a room clear reward by 33%.
 Doubles the room clear reward when earned.
 
 2925
-02:50:53,540 --> 02:50:53,540
+02:50:53,390 --> 02:50:53,690
 Oh.
 
 2926
@@ -14615,7 +14615,7 @@ Blue overalls.
 PJs, you feel cozy.
 
 3655
-03:37:47,970 --> 03:37:47,970
+03:37:47,820 --> 03:37:48,120
 Oh!
 
 3656
@@ -14647,7 +14647,7 @@ We got a demon deal.
 My last red... wait!
 
 3663
-03:38:05,640 --> 03:38:05,640
+03:38:05,490 --> 03:38:05,790
 Ah!
 
 3664
@@ -14687,7 +14687,7 @@ I didn't even notice mom was in there.
 Oh, this is a frozen fly.
 
 3673
-03:38:33,750 --> 03:38:33,750
+03:38:33,600 --> 03:38:33,900
 Nice.
 
 3674
@@ -19659,7 +19659,7 @@ The text you were trying to read, what a horrible night to have a curse.
 That's what it says.
 
 4916
-04:53:22,890 --> 04:53:22,890
+04:53:22,740 --> 04:53:23,040
 Okay.
 
 4917
@@ -19723,7 +19723,7 @@ Oh yeah, you have to hold control for quite a long time to drop trinkets.
 Ah, okay, okay, thanks.
 
 4932
-04:54:15,680 --> 04:54:15,680
+04:54:15,530 --> 04:54:15,830
 Yeah.
 
 4933
@@ -19931,7 +19931,7 @@ The infinite laser, that's where it's at.
 Binding of Isaac compilation is just a full stream.
 
 4984
-04:57:14,570 --> 04:57:14,570
+04:57:14,420 --> 04:57:14,570
 Nah.
 
 4985

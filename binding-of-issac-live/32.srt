@@ -935,7 +935,7 @@ You know what I mean?
 Okay.
 
 235
-00:22:50,100 --> 00:22:50,100
+00:22:49,950 --> 00:22:50,250
 Easy.
 
 236
@@ -1507,7 +1507,7 @@ I think right here.
 Okay, maybe here.
 
 378
-00:30:16,790 --> 00:30:16,790
+00:30:16,640 --> 00:30:16,940
 Yes.
 
 379
@@ -1575,7 +1575,7 @@ Oh, I forgot to buy the buffer!
 Whoops.
 
 395
-00:31:06,190 --> 00:31:06,190
+00:31:06,040 --> 00:31:06,340
 Judgment.
 
 396
@@ -1867,7 +1867,7 @@ How about that?
 Wow.
 
 468
-00:35:53,750 --> 00:35:53,750
+00:35:53,600 --> 00:35:53,900
 Angels!
 
 469
@@ -2207,7 +2207,7 @@ No, I'll keep this.
 Why is my stuff like...
 
 553
-00:42:46,280 --> 00:42:46,280
+00:42:46,280 --> 00:42:46,430
 Oh.
 
 554
@@ -2551,7 +2551,7 @@ Sure.
 Wait, does that take me to... one out of three?
 
 639
-00:50:00,510 --> 00:50:00,510
+00:50:00,360 --> 00:50:00,660
 Okay.
 
 640
@@ -2723,7 +2723,7 @@ I mean, that's just straight up impossible to dodge.
 You need a buffer for that one.
 
 682
-00:53:01,340 --> 00:53:01,340
+00:53:01,190 --> 00:53:01,490
 Fuck.
 
 683
@@ -2755,7 +2755,7 @@ What?
 Blow this up.
 
 690
-00:53:27,470 --> 00:53:27,470
+00:53:27,320 --> 00:53:27,620
 What?
 
 691
@@ -3226,10 +3226,6 @@ I may die here.
 01:03:34,275 --> 01:03:34,955
 Oh, nice.
 
-808
-01:03:35,515 --> 01:03:35,515
-Nice.
-
 809
 01:03:41,515 --> 01:03:42,275
 Really difficult.
@@ -3351,7 +3347,7 @@ I can tell you.
 I'm gonna have to use some bombs here.
 
 839
-01:06:23,545 --> 01:06:23,545
+01:06:23,395 --> 01:06:23,695
 Fuck.
 
 840
@@ -3611,7 +3607,7 @@ I would love to take you, Spider-Mod, but yeah.
 There's no reason.
 
 904
-01:11:29,455 --> 01:11:29,455
+01:11:29,305 --> 01:11:29,605
 Fuck.
 
 905
@@ -3703,7 +3699,7 @@ Uh, this one also heals me.
 Let's not forget, strength heals me.
 
 927
-01:12:39,125 --> 01:12:39,125
+01:12:38,975 --> 01:12:39,275
 Damn.
 
 928
@@ -4051,7 +4047,7 @@ I'm not even sure what the challenge is here.
 B-rolls.
 
 1014
-01:18:46,455 --> 01:18:46,455
+01:18:46,305 --> 01:18:46,605
 Oh,
 
 1015
@@ -4639,7 +4635,7 @@ Imagine.
 Removes 30% health from the boss?
 
 1161
-01:28:13,615 --> 01:28:13,615
+01:28:13,465 --> 01:28:13,765
 Ooh!
 
 1162
@@ -6923,7 +6919,7 @@ Give me that.
 That's gonna give me extra DPS, but I'm only at one heart, and I can't see nothing.
 
 1732
-02:09:33,365 --> 02:09:33,365
+02:09:33,215 --> 02:09:33,515
 Fuck!
 
 1733
@@ -7079,7 +7075,7 @@ I am empty.
 The void of battery.
 
 1771
-02:17:11,275 --> 02:17:11,275
+02:17:11,125 --> 02:17:11,425
 Charge.
 
 1772
@@ -7139,7 +7135,7 @@ There we go.
 One of them down.
 
 1786
-02:18:13,035 --> 02:18:13,035
+02:18:12,885 --> 02:18:13,185
 Wow.
 
 1787
@@ -7207,7 +7203,7 @@ It doesn't count yet.
 More bombs, huh?
 
 1803
-02:19:20,995 --> 02:19:20,995
+02:19:20,845 --> 02:19:21,145
 Okay.
 
 1804
@@ -8219,7 +8215,7 @@ I just know it.
 Where's my... Oh, there it is.
 
 2056
-02:35:37,505 --> 02:35:37,505
+02:35:37,355 --> 02:35:37,655
 Okay.
 
 2057
@@ -8403,7 +8399,7 @@ I don't understand the movement of these things.
 I thought you were going in a predetermined pattern.
 
 2102
-02:39:14,125 --> 02:39:14,125
+02:39:13,975 --> 02:39:14,275
 Fuck.
 
 2103
@@ -8751,7 +8747,7 @@ Good enough.
 Shop, huge.
 
 2189
-02:45:25,475 --> 02:45:25,475
+02:45:25,325 --> 02:45:25,625
 PhD.
 
 2190
@@ -8759,7 +8755,7 @@ PhD.
 Better pills.
 
 2191
-02:45:31,115 --> 02:45:31,115
+02:45:30,965 --> 02:45:31,265
 Lock.
 
 2192
@@ -9431,7 +9427,7 @@ It's gonna be the electricity run.
 Oh no, am I really gonna try that again?
 
 2359
-02:57:37,500 --> 02:57:37,500
+02:57:37,350 --> 02:57:37,650
 Fuck!
 
 2360
@@ -9559,7 +9555,7 @@ Yeah, yeah, yeah.
 Oh, I can fly.
 
 2391
-02:59:24,660 --> 02:59:24,660
+02:59:24,510 --> 02:59:24,810
 Right.
 
 2392
@@ -9571,7 +9567,7 @@ Grab everything I can.
 Double check there's nothing I missed in here.
 
 2394
-02:59:30,980 --> 02:59:30,980
+02:59:30,830 --> 02:59:31,130
 Okay.
 
 2395
@@ -9663,7 +9659,7 @@ We did it, nice.
 Nice.
 
 2417
-03:01:16,540 --> 03:01:16,540
+03:01:16,390 --> 03:01:16,690
 Verb.
 
 2418
@@ -9671,7 +9667,7 @@ Verb.
 Show me what's good in the shop.
 
 2419
-03:01:23,250 --> 03:01:23,250
+03:01:23,100 --> 03:01:23,400
 Nothing.
 
 2420
@@ -9733,10 +9729,6 @@ I'm going to copy this.
 2434
 03:02:06,630 --> 03:02:09,050
 We're going to say hula.
-
-2435
-03:02:09,850 --> 03:02:09,850
-Hula.
 
 2436
 03:02:10,210 --> 03:02:10,330
@@ -10127,7 +10119,7 @@ I love when you do that.
 Sponsored large bomb.
 
 2533
-03:10:33,150 --> 03:10:33,150
+03:10:33,000 --> 03:10:33,300
 Okay.
 
 2534
@@ -10571,7 +10563,7 @@ Here we go.
 We got buffer.
 
 2644
-03:18:03,650 --> 03:18:03,650
+03:18:03,500 --> 03:18:03,800
 Yeah,
 
 2645
@@ -10595,7 +10587,7 @@ Caleb.
 Nice.
 
 2650
-03:18:43,990 --> 03:18:43,990
+03:18:43,840 --> 03:18:44,140
 Huge.
 
 2651
@@ -10647,7 +10639,7 @@ And also, I want to go into the mirror.
 Yeah, so that would be there, but no mirror detected, so probably here.
 
 2663
-03:19:18,500 --> 03:19:18,500
+03:19:18,350 --> 03:19:18,650
 Yep.
 
 2664
@@ -10795,7 +10787,7 @@ Oh, no, no, no, no, no, no, no, no, no, no.
 Come on.
 
 2700
-03:21:51,990 --> 03:21:51,990
+03:21:51,840 --> 03:21:52,140
 Yeah.
 
 2701
@@ -10823,7 +10815,7 @@ All right.
 Let's move on.
 
 2707
-03:22:25,100 --> 03:22:25,100
+03:22:24,950 --> 03:22:25,250
 Nice.
 
 2708
@@ -11043,7 +11035,7 @@ Yeah, okay, dude.
 You just suddenly go to fucking Mach 9 out of nowhere.
 
 2762
-03:26:05,010 --> 03:26:05,010
+03:26:04,860 --> 03:26:05,160
 Sure.
 
 2763
@@ -11555,7 +11547,7 @@ Whoa, conversion therapy.
 Pills.
 
 2890
-03:35:22,810 --> 03:35:22,810
+03:35:22,660 --> 03:35:22,960
 Yeah.
 
 2891
@@ -11571,7 +11563,7 @@ There's a battery.
 I'm getting the battery.
 
 2894
-03:35:43,680 --> 03:35:43,680
+03:35:43,530 --> 03:35:43,830
 Yes.
 
 2895
@@ -13459,7 +13451,7 @@ That's not gonna happen, though.
 I will become a Facecam streamer when I hit a million subscribers on YouTube.
 
 3366
-04:07:54,930 --> 04:07:54,930
+04:07:54,780 --> 04:07:55,080
 Yes.
 
 3367
@@ -13727,7 +13719,7 @@ I'm gonna have some food radio or something, you know?
 Favorite game?
 
 3433
-04:11:14,190 --> 04:11:14,190
+04:11:14,040 --> 04:11:14,340
 Easy.
 
 3434
@@ -14103,7 +14095,7 @@ Well, I've never played it, so maybe it's not good for me now.
 It's very easy.
 
 3527
-04:15:35,190 --> 04:15:35,190
+04:15:35,040 --> 04:15:35,340
 Okay.
 
 3528

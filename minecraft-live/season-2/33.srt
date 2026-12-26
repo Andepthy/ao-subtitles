@@ -17443,7 +17443,7 @@ Oh, you know what?
 This guy is probably being powered by this.
 
 4362
-04:16:23,310 --> 04:16:23,310
+04:16:23,160 --> 04:16:23,460
 Fuck.
 
 4363

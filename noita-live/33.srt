@@ -1255,7 +1255,7 @@ That's a bit scary.
 It looks cool.
 
 315
-00:35:06,190 --> 00:35:06,190
+00:35:06,040 --> 00:35:06,340
 It
 
 316
@@ -1551,7 +1551,7 @@ Okay, at least this place is a little bigger than I thought.
 Makes me happy.
 
 389
-00:39:59,130 --> 00:39:59,130
+00:39:58,980 --> 00:39:59,280
 Wait,
 
 390
@@ -1831,7 +1831,7 @@ Polymorphine, that's scary.
 Got some beer or whatever that is.
 
 459
-00:45:07,080 --> 00:45:07,080
+00:45:06,930 --> 00:45:07,230
 Spirits.
 
 460
@@ -1839,7 +1839,7 @@ Spirits.
 Kill this dude.
 
 461
-00:45:15,780 --> 00:45:15,780
+00:45:15,630 --> 00:45:15,930
 Oh!
 
 462
@@ -5027,7 +5027,7 @@ Oh, wait.
 No, it's red.
 
 1258
-01:48:43,880 --> 01:48:43,880
+01:48:43,730 --> 01:48:44,030
 Actually, hold
 
 1259
@@ -6499,7 +6499,7 @@ Look.
 It's definitely a question mark.
 
 1626
-02:10:39,140 --> 02:10:39,140
+02:10:38,990 --> 02:10:39,290
 Oops.
 
 1627
@@ -7459,7 +7459,7 @@ It's a clock.
 One, two, three, one, two, three, four, five, six... Yeah, it's almost a clock.
 
 1866
-02:28:01,400 --> 02:28:01,400
+02:28:01,250 --> 02:28:01,550
 Weird.
 
 1867
@@ -8355,7 +8355,7 @@ Oh, cool.
 That's right there.
 
 2090
-02:42:38,950 --> 02:42:38,950
+02:42:38,800 --> 02:42:39,100
 Okay.
 
 2091
@@ -8727,7 +8727,7 @@ You're not.
 But...
 
 2183
-02:48:41,710 --> 02:48:41,710
+02:48:41,710 --> 02:48:41,860
 Wait,
 
 2184
@@ -10583,7 +10583,7 @@ Oh no.
 There's no way I win.
 
 2647
-03:24:34,800 --> 03:24:34,800
+03:24:34,650 --> 03:24:34,950
 Go!
 
 2648
@@ -12099,7 +12099,7 @@ He's going to walk in there and he's going to have fun.
 How long does that last?
 
 3026
-03:49:45,610 --> 03:49:45,610
+03:49:45,460 --> 03:49:45,760
 Okay.
 
 3027
@@ -14935,7 +14935,7 @@ Didn't even see that.
 Oh, a better energy orb.
 
 3735
-04:42:31,750 --> 04:42:31,750
+04:42:31,600 --> 04:42:31,900
 Fantastic.
 
 3736
@@ -15455,7 +15455,7 @@ Well, I can, but not through metal is what I mean.
 Whoo!
 
 3865
-04:51:13,700 --> 04:51:13,700
+04:51:13,550 --> 04:51:13,850
 Sweet!
 
 3866
@@ -18207,7 +18207,7 @@ Swapper Mage.
 I guess it...
 
 4553
-05:43:29,870 --> 05:43:29,870
+05:43:29,870 --> 05:43:30,020
 yeah.
 
 4554

@@ -135,7 +135,7 @@ I need to do this, do that.
 Let me just check if all the technical stuff is working.
 
 35
-00:17:34,710 --> 00:17:34,710
+00:17:34,560 --> 00:17:34,860
 Test.
 
 36
@@ -315,7 +315,7 @@ Oh,
 man.
 
 80
-00:19:36,800 --> 00:19:36,800
+00:19:36,650 --> 00:19:36,950
 Right.
 
 81
@@ -1307,7 +1307,7 @@ Okay.
 I have not been over here.
 
 328
-00:34:00,890 --> 00:34:00,890
+00:34:00,740 --> 00:34:01,040
 Perfect.
 
 329
@@ -1343,7 +1343,7 @@ This is maybe a bit too dangerous.
 Maybe I reached the point where I need to go.
 
 337
-00:34:52,930 --> 00:34:52,930
+00:34:52,780 --> 00:34:53,080
 Yeah.
 
 338
@@ -1795,7 +1795,7 @@ Come on, please die, please die.
 Okay.
 
 450
-00:40:45,220 --> 00:40:45,220
+00:40:45,070 --> 00:40:45,370
 Yes!
 
 451
@@ -1831,7 +1831,7 @@ Ah, whatever.
 Fuck.
 
 459
-00:41:02,920 --> 00:41:02,920
+00:41:02,770 --> 00:41:03,070
 Okay.
 
 460
@@ -4087,7 +4087,7 @@ switch to this one.
 Uh, we are missing...
 
 1023
-01:16:27,260 --> 01:16:27,260
+01:16:27,260 --> 01:16:27,410
 We
 
 1024
@@ -6975,7 +6975,7 @@ Ah, fuck.
 Uh, I guess I can maybe go here.
 
 1745
-02:00:31,570 --> 02:00:31,570
+02:00:31,420 --> 02:00:31,720
 Yeah.
 
 1746
@@ -7187,7 +7187,7 @@ Feels bad, man.
 I really should start going back.
 
 1798
-02:05:06,120 --> 02:05:06,120
+02:05:05,970 --> 02:05:06,270
 Chest.
 
 1799
@@ -7199,7 +7199,7 @@ But how do I get in?
 Oh, a wand.
 
 1801
-02:05:14,400 --> 02:05:14,400
+02:05:14,250 --> 02:05:14,550
 Huh.
 
 1802
@@ -7691,7 +7691,7 @@ I wonder how many of these I can have up at the same time.
 Because they definitely stack.
 
 1924
-02:13:34,990 --> 02:13:34,990
+02:13:34,840 --> 02:13:35,140
 Look.
 
 1925
@@ -7767,7 +7767,7 @@ We don't have enough mana?
 That sucks.
 
 1943
-02:14:37,960 --> 02:14:37,960
+02:14:37,810 --> 02:14:38,110
 Okay.
 
 1944
@@ -7959,7 +7959,7 @@ Thanks.
 This is super effective against these guys.
 
 1991
-02:17:47,160 --> 02:17:47,160
+02:17:47,010 --> 02:17:47,310
 Wow.
 
 1992
@@ -9339,7 +9339,7 @@ Oh, he managed to hit me right in the face.
 Very unfortunate.
 
 2336
-02:41:24,290 --> 02:41:24,290
+02:41:24,140 --> 02:41:24,440
 No.
 
 2337
@@ -9451,7 +9451,7 @@ Come on.
 Be enough, please.
 
 2364
-02:43:19,040 --> 02:43:19,040
+02:43:18,890 --> 02:43:19,190
 Shit.
 
 2365
@@ -9491,7 +9491,7 @@ There's always oil everywhere.
 I see you down there.
 
 2374
-02:43:54,550 --> 02:43:54,550
+02:43:54,550 --> 02:43:54,700
 Uh,
 
 2375
@@ -9587,7 +9587,7 @@ Oh yeah, show me.
 What do we got?
 
 2398
-02:45:36,120 --> 02:45:36,120
+02:45:35,970 --> 02:45:36,270
 Diamond.
 
 2399
@@ -9739,7 +9739,7 @@ Let's see here.
 This is a shuffle wand.
 
 2436
-02:47:40,350 --> 02:47:40,350
+02:47:40,200 --> 02:47:40,350
 Boo!
 
 2437
@@ -13371,7 +13371,7 @@ So maybe splashing oil everywhere is probably not the best idea.
 Okay, look at all these slots!
 
 3344
-03:52:40,740 --> 03:52:40,740
+03:52:40,590 --> 03:52:40,890
 Wild.
 
 3345
@@ -14127,7 +14127,7 @@ Wait, how much?
 2000.
 
 3533
-04:04:10,840 --> 04:04:10,840
+04:04:10,690 --> 04:04:10,990
 Hmm.
 
 3534

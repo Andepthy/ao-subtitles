@@ -123,7 +123,7 @@ Absolutely nothing.
 Except that it's a roguelike, and it's very beloved, and people have thousands of hours in this game for some reason.
 
 32
-00:12:38,390 --> 00:12:38,390
+00:12:38,240 --> 00:12:38,540
 Yeah.
 
 33
@@ -307,7 +307,7 @@ A badge is maybe not working.
 I don't know.
 
 78
-00:14:36,720 --> 00:14:36,720
+00:14:36,570 --> 00:14:36,870
 Yeah.
 
 79
@@ -539,7 +539,7 @@ So that's all I thought about when I thought of Binding of Isaac for all this ti
 But now I know it's like a top-down 2D shooter, rogue-like type game.
 
 136
-00:17:30,670 --> 00:17:30,670
+00:17:30,520 --> 00:17:30,820
 Yeah.
 
 137
@@ -927,7 +927,7 @@ Magdalene, Kane, Judas, Eve, Samson, Esaisal, Lazarus.
 Oh, I thought I thought you were going to play as a treasure chest for a second, but it's locked.
 
 233
-00:23:15,780 --> 00:23:15,780
+00:23:15,630 --> 00:23:15,930
 Okay.
 
 234
@@ -1107,7 +1107,7 @@ Um, there's a bomb here.
 Wait, how was the bomb?
 
 278
-00:25:40,010 --> 00:25:40,010
+00:25:39,860 --> 00:25:40,160
 E.
 
 279
@@ -1119,7 +1119,7 @@ Why can't I place a bomb?
 Oh, I don't have any bombs.
 
 281
-00:25:46,070 --> 00:25:46,070
+00:25:45,920 --> 00:25:46,070
 Okay.
 
 282
@@ -2007,7 +2007,7 @@ Oh, I'm full on HP!
 Dude, I'm owning it.
 
 503
-00:36:20,010 --> 00:36:20,010
+00:36:19,860 --> 00:36:20,160
 Hello?
 
 504
@@ -2183,7 +2183,7 @@ Always gonna do that now, yeah.
 Let's just keep moving.
 
 547
-00:38:12,580 --> 00:38:12,580
+00:38:12,430 --> 00:38:12,730
 Beautiful.
 
 548
@@ -2203,7 +2203,7 @@ I had no time to read that.
 Glass eye, damage plus lock up.
 
 552
-00:38:25,320 --> 00:38:25,320
+00:38:25,170 --> 00:38:25,470
 Okay.
 
 553
@@ -2631,7 +2631,7 @@ Wait, there's also a room back here.
 This one I didn't explore yet.
 
 659
-00:44:00,180 --> 00:44:00,180
+00:44:00,030 --> 00:44:00,330
 You!
 
 660
@@ -2987,7 +2987,7 @@ There is no time to read it.
 Everything on?
 
 748
-00:48:06,880 --> 00:48:06,880
+00:48:06,730 --> 00:48:07,030
 Okay.
 
 749
@@ -3171,7 +3171,7 @@ Oh, okay.
 Hold on.
 
 794
-00:50:45,400 --> 00:50:45,400
+00:50:45,250 --> 00:50:45,550
 Tab?
 
 795
@@ -4187,7 +4187,7 @@ What is that?
 That's a vacuum cleaner.
 
 1048
-01:03:17,350 --> 01:03:17,350
+01:03:17,200 --> 01:03:17,500
 Technology.
 
 1049
@@ -4627,7 +4627,7 @@ What do you mean?
 I have infinite range.
 
 1158
-01:08:28,440 --> 01:08:28,440
+01:08:28,290 --> 01:08:28,590
 Hello.
 
 1159
@@ -4879,7 +4879,7 @@ Kill them all.
 Annihilated!
 
 1221
-01:11:18,690 --> 01:11:18,690
+01:11:18,540 --> 01:11:18,840
 Hello!
 
 1222
@@ -4959,7 +4959,7 @@ Okay, got it.
 Bombs!
 
 1241
-01:12:11,840 --> 01:12:11,840
+01:12:11,690 --> 01:12:11,990
 Sweet.
 
 1242
@@ -5239,7 +5239,7 @@ Oh, the map was open!
 I see.
 
 1311
-01:15:25,400 --> 01:15:25,400
+01:15:25,250 --> 01:15:25,550
 Oh.
 
 1312
@@ -5439,7 +5439,7 @@ A better heart.
 Box, it's stuff.
 
 1361
-01:17:45,890 --> 01:17:45,890
+01:17:45,740 --> 01:17:46,040
 Oh.
 
 1362
@@ -5895,7 +5895,7 @@ Wow.
 They came quite quick there.
 
 1475
-01:22:59,560 --> 01:22:59,560
+01:22:59,410 --> 01:22:59,710
 Oh.
 
 1476
@@ -5991,7 +5991,7 @@ Kill everything.
 Just stay at range.
 
 1499
-01:24:09,570 --> 01:24:09,570
+01:24:09,420 --> 01:24:09,720
 Judgment.
 
 1500
@@ -6121,10 +6121,6 @@ How does this, uh, thing... Also, if I press Q right now, I'm gonna...
 1531
 01:25:56,310 --> 01:25:56,870
 Wait, judgment.
-
-1532
-01:25:58,310 --> 01:25:58,310
-Judgment.
 
 1533
 01:26:00,050 --> 01:26:00,370
@@ -6371,7 +6367,7 @@ Oh wait, we also have characters.
 So none of these are unlocked.
 
 1594
-01:29:50,800 --> 01:29:50,800
+01:29:50,650 --> 01:29:50,950
 Random.
 
 1595
@@ -8103,7 +8099,7 @@ That sounds good.
 Hey, we got healed.
 
 2027
-01:50:20,020 --> 01:50:20,020
+01:50:19,870 --> 01:50:20,170
 Nice.
 
 2028
@@ -8307,7 +8303,7 @@ Oh, wow.
 The fist got him.
 
 2078
-01:53:08,920 --> 01:53:08,920
+01:53:08,770 --> 01:53:09,070
 Key!
 
 2079

@@ -51,7 +51,7 @@ What's up everybody?
 You got rid of the kids?
 
 14
-00:21:31,860 --> 00:21:31,860
+00:21:31,710 --> 00:21:32,010
 Definitely.
 
 15
@@ -151,7 +151,7 @@ That's why the title of this video or this stream is called Noice but in Slow Mo
 That's why the stream is titled that way so I will do my best.
 
 39
-00:23:05,200 --> 00:23:05,200
+00:23:05,050 --> 00:23:05,350
 Thanks.
 
 40
@@ -907,7 +907,7 @@ I didn't move it or cut it.
 I made a copy.
 
 228
-00:34:08,690 --> 00:34:08,690
+00:34:08,540 --> 00:34:08,840
 Yeah.
 
 229
@@ -1711,7 +1711,7 @@ A little bit of gold.
 Just get rid of the hazards and the hazard down there as well.
 
 429
-00:47:23,890 --> 00:47:23,890
+00:47:23,740 --> 00:47:24,040
 Yep.
 
 430
@@ -1807,7 +1807,7 @@ What's that one?
 Sea of water.
 
 453
-00:48:49,100 --> 00:48:49,100
+00:48:48,950 --> 00:48:49,250
 Hmm.
 
 454
@@ -1831,7 +1831,7 @@ Hell yeah.
 Very nice.
 
 459
-00:49:05,870 --> 00:49:05,870
+00:49:05,720 --> 00:49:06,020
 Okay.
 
 460
@@ -2799,7 +2799,7 @@ That place is a death trap.
 Anything down here?
 
 701
-01:04:59,930 --> 01:04:59,930
+01:04:59,780 --> 01:05:00,080
 Okay.
 
 702
@@ -3711,7 +3711,7 @@ Wait, is that not gold?
 No, it's a Kiva skeevie.
 
 929
-01:19:05,000 --> 01:19:05,000
+01:19:04,850 --> 01:19:05,150
 Okay.
 
 930
@@ -5391,7 +5391,7 @@ This is just the start of the run.
 It's like, whatever, right?
 
 1349
-01:41:52,470 --> 01:41:52,470
+01:41:52,320 --> 01:41:52,620
 Really.
 
 1350
@@ -5811,7 +5811,7 @@ Now we got to go to the frosty cave.
 The frozen... I forgot the name.
 
 1454
-01:48:48,030 --> 01:48:48,030
+01:48:47,880 --> 01:48:48,180
 Something.
 
 1455
@@ -5835,7 +5835,7 @@ Wait, did I not dig here just before?
 What's happening?
 
 1460
-01:49:09,230 --> 01:49:09,230
+01:49:09,080 --> 01:49:09,380
 Hello?
 
 1461
@@ -6155,7 +6155,7 @@ So basically this is useless right now, unfortunately.
 Yeah.
 
 1540
-01:53:16,410 --> 01:53:16,410
+01:53:16,260 --> 01:53:16,560
 Okay.
 
 1541
@@ -6631,7 +6631,7 @@ Next.
 No, not really.
 
 1659
-02:01:22,850 --> 02:01:22,850
+02:01:22,700 --> 02:01:23,000
 Hold
 
 1660
@@ -6823,7 +6823,7 @@ That's my general feeling on it.
 Not all the way up left, but close.
 
 1707
-02:05:02,510 --> 02:05:02,510
+02:05:02,360 --> 02:05:02,660
 What?
 
 1708
@@ -6919,7 +6919,7 @@ Oh my god, there's no more mushrooms.
 They're all gone.
 
 1731
-02:06:25,210 --> 02:06:25,210
+02:06:25,060 --> 02:06:25,360
 Look.
 
 1732
@@ -7035,11 +7035,11 @@ Hand over your gold.
 What the hell is this?
 
 1760
-02:08:09,640 --> 02:08:09,640
+02:08:09,490 --> 02:08:09,790
 Swamp.
 
 1761
-02:08:11,840 --> 02:08:11,840
+02:08:11,690 --> 02:08:11,990
 Okay.
 
 1762
@@ -7183,7 +7183,7 @@ Ah, it's over, I think.
 Fucking steward as always is here to ruin the day.
 
 1797
-02:11:00,800 --> 02:11:00,800
+02:11:00,650 --> 02:11:00,950
 Fuck.
 
 1798
@@ -11227,7 +11227,7 @@ Oh, that's alcohol.
 Water?
 
 2808
-03:18:08,540 --> 03:18:08,540
+03:18:08,390 --> 03:18:08,690
 Nice.
 
 2809
@@ -14167,7 +14167,7 @@ And maybe with all the chainsaws, we can actually make something crazy happen.
 How much do they cost?
 
 3543
-04:00:32,290 --> 04:00:32,290
+04:00:32,140 --> 04:00:32,440
 One.
 
 3544
@@ -14455,7 +14455,7 @@ It allows for fuck-ups, which I do a lot of.
 And that's the thing that's going to carry me to the end.
 
 3615
-04:04:25,200 --> 04:04:25,200
+04:04:25,050 --> 04:04:25,350
 Let
 
 3616

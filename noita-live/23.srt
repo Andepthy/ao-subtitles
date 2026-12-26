@@ -355,7 +355,7 @@ Yeah, you're right.
 You mean because I've lost so much, right?
 
 90
-00:24:25,770 --> 00:24:25,770
+00:24:25,620 --> 00:24:25,920
 Recently.
 
 91
@@ -1559,7 +1559,7 @@ I'm just happy that I have my energy sphere.
 You are dead.
 
 391
-00:39:38,440 --> 00:39:38,440
+00:39:38,290 --> 00:39:38,590
 Okay.
 
 392
@@ -2259,7 +2259,7 @@ Okay, that's nice, actually.
 Some of those and some...
 
 566
-00:49:16,020 --> 00:49:16,020
+00:49:16,020 --> 00:49:16,170
 okay.
 
 567
@@ -3235,7 +3235,7 @@ Actually not bad.
 I will replace this one, I think.
 
 810
-01:02:01,280 --> 01:02:01,280
+01:02:01,130 --> 01:02:01,430
 Dude.
 
 811
@@ -6471,7 +6471,7 @@ Question though.
 Oh wait, did he die?
 
 1619
-01:47:50,210 --> 01:47:50,210
+01:47:50,060 --> 01:47:50,360
 Fuck.
 
 1620
@@ -9235,7 +9235,7 @@ There's no use limit on it.
 It's not shovel, right?
 
 2310
-02:30:16,860 --> 02:30:16,860
+02:30:16,710 --> 02:30:17,010
 Okay.
 
 2311
@@ -11911,7 +11911,7 @@ Oh man, stop!
 I think he died from falling ice?
 
 2979
-03:13:22,600 --> 03:13:22,600
+03:13:22,450 --> 03:13:22,750
 Did
 
 2980
@@ -16507,7 +16507,7 @@ That's not bad.
 Oh, but it only has two slots.
 
 4128
-04:28:54,430 --> 04:28:54,430
+04:28:54,280 --> 04:28:54,580
 Fuck.
 
 4129
@@ -17195,7 +17195,7 @@ Actually...
 weakening curse explosives?
 
 4300
-04:38:42,980 --> 04:38:42,980
+04:38:42,830 --> 04:38:43,130
 No.
 
 4301
@@ -20571,7 +20571,7 @@ I don't need Admana.
 This is...
 
 5144
-05:34:07,110 --> 05:34:07,110
+05:34:07,110 --> 05:34:07,260
 wild.
 
 5145
@@ -21343,7 +21343,7 @@ What's happening here?
 Oh, it's the edge.
 
 5337
-05:49:04,510 --> 05:49:04,510
+05:49:04,360 --> 05:49:04,660
 Okay.
 
 5338

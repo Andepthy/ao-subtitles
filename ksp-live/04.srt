@@ -15179,7 +15179,7 @@ Turns out a bullet shape is pretty good at penetrating air without slowing down.
 Oh, man.
 
 3796
-03:06:00,480 --> 03:06:00,480
+03:06:00,480 --> 03:06:00,630
 Oh,
 
 3797
@@ -22891,7 +22891,7 @@ Maneuver editor.
 Maneuver editor.
 
 5724
-04:42:12,480 --> 04:42:12,480
+04:42:12,480 --> 04:42:12,630
 Oh!
 
 5725
