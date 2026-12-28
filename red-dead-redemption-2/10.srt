@@ -1,4 +1,4 @@
-1
+﻿1
 00:00:00,620 --> 00:00:01,600
 Howdy-doodie-doo!
 
@@ -428,7 +428,7 @@ Strauss.
 
 108
 00:04:44,060 --> 00:04:45,080
-What's the L4?
+What's the L for?
 
 109
 00:04:45,080 --> 00:04:45,900
@@ -971,5890 +971,5830 @@ They'll do.
 That looks pretty good.
 
 244
-00:10:15,560 --> 00:10:15,840
-That looks pretty good.
-
-245
 00:10:15,840 --> 00:10:16,220
 I like that.
 
-246
+245
 00:10:16,700 --> 00:10:17,440
 Maybe a different shirt.
 
-247
+246
 00:10:17,700 --> 00:10:18,720
 We can see what we have.
 
-248
+247
 00:10:21,280 --> 00:10:22,440
 That's kind of fancy.
 
-249
+248
 00:10:22,720 --> 00:10:23,300
 Isn't it?
 
-250
+249
 00:10:23,900 --> 00:10:24,400
 This one?
 
-251
+250
 00:10:25,400 --> 00:10:26,400
 Everyday over shirt.
 
-252
+251
 00:10:28,440 --> 00:10:29,220
 I like that.
 
-253
+252
 00:10:30,780 --> 00:10:32,040
 Hey, that looks kind of good.
 
-254
+253
 00:10:32,780 --> 00:10:33,840
 Let's check out the boots.
 
-255
+254
 00:10:37,260 --> 00:10:38,940
 Uh, let's not go bare feet.
 
-256
+255
 00:10:40,620 --> 00:10:41,060
 Huh.
 
-257
+256
 00:10:41,280 --> 00:10:42,680
 Deluxe relentless boots.
 
-258
+257
 00:10:44,720 --> 00:10:45,960
 I think I like those.
 
-259
+258
 00:10:46,520 --> 00:10:47,540
 Let me see how that looks though.
 
-260
+259
 00:10:51,920 --> 00:10:52,700
 Don't like that.
 
-261
+260
 00:10:52,880 --> 00:10:53,860
 Okay, put these back on.
 
-262
+261
 00:10:55,320 --> 00:10:56,200
 Maybe a different color.
 
-263
+262
 00:10:58,440 --> 00:10:58,920
 Dark ones.
 
-264
+263
 00:10:59,380 --> 00:10:59,860
 Uh...
 
-265
+264
 00:10:59,860 --> 00:11:00,520
 Dark ones.
 
-266
+265
 00:11:03,040 --> 00:11:03,520
 Dark ones?
 
-267
+266
 00:11:03,620 --> 00:11:04,000
 Yeah.
 
-268
+267
 00:11:04,240 --> 00:11:04,940
 That's pretty good.
 
-269
+268
 00:11:05,380 --> 00:11:05,640
 Hey.
 
-270
+269
 00:11:05,880 --> 00:11:07,040
 I look pretty damn good.
 
-271
+270
 00:11:09,280 --> 00:11:10,440
 Mary, I'm ready for you.
 
-272
+271
 00:11:11,540 --> 00:11:12,680
 Okay, so this is the plan.
 
-273
+272
 00:11:12,800 --> 00:11:13,580
 We're gonna go to Mary.
 
-274
+273
 00:11:14,740 --> 00:11:16,780
 Uh, first we get to the horse.
 
-275
+274
 00:11:17,300 --> 00:11:17,780
 Bodhi.
 
-276
+275
 00:11:20,000 --> 00:11:21,180
 And then we're gonna make money.
 
-277
+276
 00:11:23,040 --> 00:11:25,760
 We're gonna go recover that criminal out in...
 
-278
+277
 00:11:25,760 --> 00:11:26,960
 In the woods or whatever.
 
-279
+278
 00:11:27,560 --> 00:11:28,140
 Forgot her name.
 
-280
+279
 00:11:28,840 --> 00:11:32,140
 We're gonna try and figure out what's going on with the guy in Valentine.
 
-281
+280
 00:11:33,640 --> 00:11:34,840
 And then we'll take it from there.
 
-282
+281
 00:11:38,620 --> 00:11:39,220
 Hold on.
 
-283
+282
 00:11:41,820 --> 00:11:43,320
 Hi-yo, Bodhi!
 
-284
+283
 00:11:44,260 --> 00:11:45,080
 Off we go.
 
-285
+284
 00:11:46,620 --> 00:11:48,320
 Oh, and we gotta find rabbit pals.
 
-286
+285
 00:11:49,440 --> 00:11:50,340
 Actually, you know what?
 
-287
+286
 00:11:50,340 --> 00:11:51,900
 Fuck the rabbit pals for now.
 
-288
+287
 00:11:52,040 --> 00:11:53,520
 I'm gonna wait until I have a different weapon.
 
-289
+288
 00:11:53,920 --> 00:11:54,920
 Cause I've had...
 
-290
+289
 00:11:55,400 --> 00:11:56,780
 Exactly zero success.
 
-291
+290
 00:11:57,400 --> 00:11:58,860
 Killing hundreds of rabbits.
 
-292
+291
 00:11:59,640 --> 00:12:00,980
 Okay, maybe not hundreds, but...
 
-293
+292
 00:12:00,980 --> 00:12:02,380
 I've killed a lot, okay?
 
-294
+293
 00:12:03,040 --> 00:12:04,500
 And none of them have...
 
-295
+294
 00:12:04,500 --> 00:12:05,620
 Given me what I need.
 
-296
+295
 00:12:06,080 --> 00:12:06,520
 So...
 
-297
+296
 00:12:07,600 --> 00:12:09,280
 Okay, so it's at north of Valentine.
 
-298
+297
 00:12:09,660 --> 00:12:10,180
 In the letter.
 
-299
+298
 00:12:10,700 --> 00:12:11,920
 Oh, there's a rabbit right there!
 
-300
+299
 00:12:12,860 --> 00:12:13,300
 Don't...
 
-301
+300
 00:12:13,300 --> 00:12:14,340
 Tempt me like this!
 
-302
+301
 00:12:14,860 --> 00:12:16,060
 Okay, I'm gonna let you live.
 
-303
+302
 00:12:16,480 --> 00:12:17,340
 You though...
 
-304
+303
 00:12:19,140 --> 00:12:20,080
 What a shot!
 
-305
+304
 00:12:22,560 --> 00:12:23,540
 There we go.
 
-306
+305
 00:12:24,300 --> 00:12:24,740
 Beautiful.
 
-307
+306
 00:12:28,020 --> 00:12:29,980
 That was actually a work of art.
 
-308
+307
 00:12:30,920 --> 00:12:32,160
 This weapon is in poor condition.
 
-309
+308
 00:12:32,340 --> 00:12:32,720
 Oh yeah, right.
 
-310
+309
 00:12:32,840 --> 00:12:33,820
 Let's do that.
 
-311
+310
 00:12:34,880 --> 00:12:35,940
 Let's fix this weapon.
 
+311
+00:12:38,580 --> 00:12:39,120
+Okay.
+
 312
-00:12:38,580 --> 00:12:39,020
-Okay.
-
-313
-00:12:39,020 --> 00:12:39,120
-Okay.
-
-314
 00:12:40,300 --> 00:12:42,200
 Yeah, it's not looking good, is it?
 
-315
+313
 00:12:42,980 --> 00:12:43,580
 Nuh-uh.
 
-316
+314
 00:12:44,880 --> 00:12:45,700
 Let's clean it.
 
-317
+315
 00:12:49,220 --> 00:12:50,540
 Clean it and oil it.
 
-318
+316
 00:12:52,360 --> 00:12:56,140
 It's actually so satisfying looking at the bars going up on the left.
 
-319
+317
 00:12:59,900 --> 00:13:00,500
 Nice.
 
-320
+318
 00:13:03,080 --> 00:13:03,980
 Not bad.
 
-321
+319
 00:13:05,360 --> 00:13:05,960
 Okay.
 
-322
+320
 00:13:07,300 --> 00:13:08,100
 Good stuff.
 
-323
+321
 00:13:08,380 --> 00:13:10,040
 We may need to get some more oil.
 
-324
+322
 00:13:10,960 --> 00:13:12,220
 Aw, Bodicea!
 
-325
+323
 00:13:12,880 --> 00:13:14,640
 You just poop everywhere, don't you?
 
-326
+324
 00:13:15,860 --> 00:13:17,300
 Look at that poop right there.
 
-327
+325
 00:13:18,080 --> 00:13:19,540
 I wonder if I can collect it.
 
-328
+326
 00:13:20,320 --> 00:13:21,920
 Put it in a glass jar, maybe?
 
-329
+327
 00:13:23,100 --> 00:13:24,940
 And then throw it at people.
 
-330
+328
 00:13:25,300 --> 00:13:26,580
 Maybe the O'Driscoll's.
 
-331
+329
 00:13:28,300 --> 00:13:29,140
 That's disturbing.
 
-332
+330
 00:13:31,880 --> 00:13:32,600
 You know what?
 
-333
+331
 00:13:32,600 --> 00:13:34,500
 Let's not go too crazy.
 
-334
+332
 00:13:34,980 --> 00:13:35,800
 Ruin our clothes.
 
-335
+333
 00:13:36,080 --> 00:13:36,960
 We're going to see Mary.
 
-336
+334
 00:13:40,500 --> 00:13:42,140
 Imagine I get there and it's my sister.
 
-337
+335
 00:13:45,760 --> 00:13:46,840
 Misunderstanding of the century.
 
-338
+336
 00:13:48,260 --> 00:13:50,600
 I wonder if Arthur has any sisters.
 
-339
+337
 00:13:50,600 --> 00:13:52,160
 Or even any family right now.
 
-340
+338
 00:13:53,160 --> 00:13:54,240
 That's alive, I mean.
 
-341
+339
 00:13:54,780 --> 00:13:56,340
 Oh god, the body part is still there.
 
-342
+340
 00:13:57,740 --> 00:13:58,220
 Nasty.
 
-343
+341
 00:14:00,140 --> 00:14:01,680
 Yeah, we gotta stay clean here.
 
-344
+342
 00:14:04,080 --> 00:14:06,160
 So, Mary Linton was the name.
 
-345
+343
 00:14:06,960 --> 00:14:08,960
 So it's obviously not Mary...
 
-346
+344
 00:14:11,320 --> 00:14:12,580
 What's the last name of Arthur?
 
-347
+345
 00:14:12,680 --> 00:14:13,220
 I forget now.
 
-348
+346
 00:14:14,600 --> 00:14:15,000
 Arthur...
 
-349
+347
 00:14:15,000 --> 00:14:16,480
 Fuck, what's your last name, bro?
 
-350
+348
 00:14:17,500 --> 00:14:18,580
 Why am I forgetting this?
 
-351
+349
 00:14:18,880 --> 00:14:19,280
 Morgan!
 
-352
+350
 00:14:19,800 --> 00:14:21,180
 So I guess they're not married?
 
-353
+351
 00:14:21,220 --> 00:14:22,420
 Or maybe they were married?
 
-354
+352
 00:14:23,180 --> 00:14:23,980
 Got divorced?
 
-355
+353
 00:14:24,800 --> 00:14:32,280
 I mean, if they were together and this is my ex, obviously the whole gang situation is the reason why we broke up, right?
 
-356
+354
 00:14:33,080 --> 00:14:37,980
 The fact that I was in a gang and she probably wasn't or couldn't deal with the gang life.
 
-357
+355
 00:14:39,520 --> 00:14:40,820
 Basically, like, um...
 
-358
+356
 00:14:41,380 --> 00:14:41,840
 Like Allison.
 
-359
+357
 00:14:42,140 --> 00:14:42,780
 No, wait, what's her name?
 
-360
+358
 00:14:42,900 --> 00:14:43,300
 Ashley?
 
-361
+359
 00:14:43,900 --> 00:14:44,300
 Abigail.
 
-362
+360
 00:14:45,240 --> 00:14:45,940
 And John.
 
-363
+361
 00:14:46,180 --> 00:14:47,340
 Except, uh...
 
-364
+362
 00:14:47,760 --> 00:14:48,160
 Well...
 
-365
+363
 00:14:48,640 --> 00:14:49,940
 They could handle it, I guess.
 
-366
+364
 00:14:49,980 --> 00:14:50,340
 Or something.
 
-367
+365
 00:14:50,440 --> 00:14:50,800
 I don't know.
 
-368
+366
 00:14:52,720 --> 00:14:53,520
 Okay, so...
 
-369
+367
 00:14:53,520 --> 00:14:55,120
 Doesn't seem like it's that far away.
 
-370
+368
 00:14:56,140 --> 00:14:56,640
 Oh, look!
 
-371
+369
 00:14:56,680 --> 00:14:58,580
 There's a question mark on the doctor now.
 
-372
+370
 00:14:58,760 --> 00:14:59,540
 On the mini-map.
 
-373
+371
 00:15:01,040 --> 00:15:02,620
 Ooh, I can't wait to check that out.
 
-374
+372
 00:15:03,900 --> 00:15:04,940
 Somewhere over here.
 
-375
+373
 00:15:10,780 --> 00:15:11,980
 Bring out the lantern?
 
-376
+374
 00:15:12,180 --> 00:15:12,660
 It's getting dark.
 
-377
+375
 00:15:17,500 --> 00:15:18,580
 Is that it?
 
-378
+376
 00:15:21,240 --> 00:15:22,140
 Looks nice.
 
-379
+377
 00:15:24,540 --> 00:15:25,680
 I look nice.
 
-380
+378
 00:15:29,340 --> 00:15:29,980
 Chadwick Farm.
 
-381
+379
 00:15:30,820 --> 00:15:31,660
 That's the place.
 
-382
+380
 00:15:36,160 --> 00:15:37,300
 I'll park my horse here.
 
-383
+381
 00:15:45,040 --> 00:15:45,440
 Okay.
 
-384
+382
 00:15:47,440 --> 00:15:49,120
 Maybe we should take off her hat for this?
 
-385
+383
 00:15:49,220 --> 00:15:49,620
 I don't know.
 
-386
+384
 00:15:50,460 --> 00:15:52,420
 Man, this is actually a really nice spot.
 
-387
+385
 00:15:52,420 --> 00:15:52,920
 Look at that.
 
-388
+386
 00:15:54,800 --> 00:15:55,200
 Beautiful.
 
-389
+387
 00:15:58,620 --> 00:16:00,940
 Got some plants out here, too.
 
-390
+388
 00:16:01,940 --> 00:16:02,400
 Very nice.
 
-391
+389
 00:16:06,280 --> 00:16:07,360
 You'll just walk in?
 
-392
+390
 00:16:17,840 --> 00:16:18,460
 Yes?
 
-393
+391
 00:16:19,020 --> 00:16:19,980
 Oh, I'm sorry.
 
-394
+392
 00:16:19,980 --> 00:16:21,760
 I didn't mean to disturb you, ma'am.
 
-395
+393
 00:16:22,900 --> 00:16:25,040
 Is Mrs. Linton in?
 
-396
+394
 00:16:25,400 --> 00:16:26,440
 I'll go see.
 
-397
+395
 00:16:29,520 --> 00:16:30,660
 Oh, yeah.
 
-398
+396
 00:16:32,320 --> 00:16:33,300
 He loves her.
 
-399
+397
 00:16:34,200 --> 00:16:35,080
 It's clear.
 
-400
+398
 00:16:39,360 --> 00:16:40,200
 Wow.
 
-401
+399
 00:16:40,700 --> 00:16:41,620
 Hello, Arthur.
 
-402
+400
 00:16:45,140 --> 00:16:45,980
 Mary?
 
-403
+401
 00:16:48,640 --> 00:16:51,320
 I heard you and your friends was around.
 
-404
+402
 00:16:51,800 --> 00:16:52,540
 I...
 
-405
+403
 00:16:52,540 --> 00:16:53,140
 Okay.
 
-406
+404
 00:16:54,400 --> 00:16:56,080
 Where's, um...
 
-407
+405
 00:16:56,080 --> 00:16:57,400
 Where's what's his name?
 
-408
+406
 00:16:58,280 --> 00:16:58,940
 Died.
 
-409
+407
 00:16:59,820 --> 00:17:01,360
 Well, I'm sorry to hear that.
 
-410
+408
 00:17:01,360 --> 00:17:02,860
 Yeah, me too.
 
-411
+409
 00:17:03,620 --> 00:17:04,460
 Me too.
 
-412
+410
 00:17:05,640 --> 00:17:06,940
 Happened a while ago.
 
-413
+411
 00:17:08,340 --> 00:17:08,940
 Pneumonia.
 
-414
+412
 00:17:09,120 --> 00:17:09,740
 Bad business.
 
-415
+413
 00:17:10,180 --> 00:17:10,500
 Sure.
 
-416
+414
 00:17:13,200 --> 00:17:14,400
 So, uh...
 
-417
+415
 00:17:14,400 --> 00:17:15,540
 You've been...
 
-418
+416
 00:17:17,140 --> 00:17:20,860
 You've been made a widow and you come here looking for me, is that it?
 
-419
+417
 00:17:20,860 --> 00:17:21,280
 No.
 
-420
+418
 00:17:21,820 --> 00:17:23,160
 Ain't like that, Arthur.
 
-421
+419
 00:17:23,520 --> 00:17:23,760
 Oh.
 
-422
+420
 00:17:24,340 --> 00:17:24,740
 Okay.
 
-423
+421
 00:17:26,620 --> 00:17:28,360
 Listen, Arthur.
 
-424
+422
 00:17:29,240 --> 00:17:30,080
 I...
 
-425
+423
 00:17:30,860 --> 00:17:31,640
 I'm...
 
-426
+424
 00:17:32,700 --> 00:17:33,580
 My family.
 
-427
+425
 00:17:34,780 --> 00:17:36,000
 I need your help.
 
-428
+426
 00:17:36,000 --> 00:17:39,420
 You mean the family that always looked down on me?
 
-429
+427
 00:17:39,660 --> 00:17:40,920
 You want me to help?
 
-430
+428
 00:17:41,160 --> 00:17:42,800
 It's my little brother, Jamie.
 
-431
+429
 00:17:44,400 --> 00:17:46,280
 I always liked Jamie.
 
-432
+430
 00:17:46,680 --> 00:17:48,660
 At least compared to the rest of them.
 
-433
+431
 00:17:53,660 --> 00:17:55,380
 He's broken daddy's heart.
 
-434
+432
 00:17:55,860 --> 00:17:57,020
 Daddy has a heart.
 
-435
+433
 00:17:57,020 --> 00:17:58,500
 Don't make me beg you, Arthur.
 
-436
+434
 00:17:58,960 --> 00:18:00,460
 My money, my life.
 
-437
+435
 00:18:00,940 --> 00:18:01,360
 Me.
 
-438
+436
 00:18:01,800 --> 00:18:03,200
 I wasn't good enough.
 
-439
+437
 00:18:03,460 --> 00:18:04,300
 I'm sorry.
 
-440
+438
 00:18:04,840 --> 00:18:06,860
 We need your help real bad.
 
-441
+439
 00:18:07,620 --> 00:18:10,200
 Little Jamie's joined the Chelonians.
 
-442
+440
 00:18:10,520 --> 00:18:12,440
 That strange religious order.
 
-443
+441
 00:18:12,760 --> 00:18:13,500
 Good for him.
 
-444
+442
 00:18:13,660 --> 00:18:15,360
 They're quite mad, Arthur.
 
-445
+443
 00:18:15,640 --> 00:18:16,580
 They'll kill him.
 
-446
+444
 00:18:16,800 --> 00:18:18,940
 You're the only person he'd listen to.
 
-447
+445
 00:18:18,940 --> 00:18:23,740
 So, I'm too rough to marry into your family.
 
-448
+446
 00:18:23,920 --> 00:18:26,820
 But it's okay to ask me to help in saving your family.
 
-449
+447
 00:18:26,840 --> 00:18:27,480
 I'm sorry.
 
-450
+448
 00:18:28,080 --> 00:18:30,920
 I understand if you don't want to help me, but...
 
-451
+449
 00:18:30,920 --> 00:18:33,300
 But I think of you often.
 
-452
+450
 00:18:34,040 --> 00:18:35,360
 A long time ago now.
 
-453
+451
 00:18:36,000 --> 00:18:37,820
 I'm begging you, Arthur.
 
-454
+452
 00:18:38,120 --> 00:18:43,560
 I say let Jamie live Jamie's life, and not the nightmare that his daddy dreamed up for him.
 
-455
+453
 00:18:43,720 --> 00:18:45,820
 Jamie's so innocent, Arthur.
 
-456
+454
 00:18:47,640 --> 00:18:48,200
 Please.
 
-457
+455
 00:18:49,100 --> 00:18:49,660
 Arthur.
 
-458
+456
 00:18:52,440 --> 00:18:53,700
 Will you help me?
 
-459
+457
 00:18:55,940 --> 00:18:56,900
 Oh, man.
 
-460
+458
 00:18:57,760 --> 00:18:58,720
 Ah, yes.
 
-461
+459
 00:19:00,040 --> 00:19:00,940
 Where is it?
 
-462
+460
 00:19:02,060 --> 00:19:04,700
 Somewhere out near Carmody Dell, I think.
 
-463
+461
 00:19:04,920 --> 00:19:07,900
 The rancher there said he'd seen him around the Cumberland Forest.
 
-464
+462
 00:19:08,200 --> 00:19:10,600
 I just want him back, Arthur.
 
-465
+463
 00:19:11,160 --> 00:19:13,860
 If you find him, bring him to me at the station.
 
-466
+464
 00:19:13,860 --> 00:19:15,100
 I'll see what I can do.
 
-467
+465
 00:19:16,760 --> 00:19:18,260
 I'll owe you.
 
-468
+466
 00:19:19,840 --> 00:19:21,460
 You already owe me.
 
-469
+467
 00:19:23,420 --> 00:19:24,300
 Damn.
 
-470
+468
 00:19:25,460 --> 00:19:25,940
 Okay.
 
-471
+469
 00:19:27,620 --> 00:19:28,100
 Interesting.
 
-472
+470
 00:19:28,960 --> 00:19:29,500
 Wow.
 
-473
+471
 00:19:31,680 --> 00:19:32,160
 Okay.
 
-474
+472
 00:19:32,520 --> 00:19:33,120
 Mary.
 
-475
+473
 00:19:33,540 --> 00:19:34,780
 She's a hottie.
 
-476
+474
 00:19:35,400 --> 00:19:36,660
 Very nice job, Arthur.
 
-477
+475
 00:19:36,660 --> 00:19:37,400
 Arthur.
 
-478
+476
 00:19:37,400 --> 00:19:40,600
 So it seems like she's definitely, like, part of a fancy family.
 
-479
+477
 00:19:41,140 --> 00:19:42,060
 And, yeah.
 
-480
+478
 00:19:42,200 --> 00:19:44,980
 We were incompatible because of Arthur's lifestyle.
 
-481
+479
 00:19:46,880 --> 00:19:48,180
 Ah, that's rough, man.
 
-482
+480
 00:19:48,300 --> 00:19:52,080
 You can tell he clearly has, you know, feelings for her still.
 
-483
+481
 00:19:54,500 --> 00:19:56,440
 So now she's calling on me, huh?
 
-484
+482
 00:19:56,960 --> 00:19:58,500
 When she needs my help.
 
-485
+483
 00:19:59,540 --> 00:20:01,560
 I mean, obviously I'm gonna help.
 
-486
+484
 00:20:01,680 --> 00:20:03,120
 I'm curious to see what this is all about.
 
-487
+485
 00:20:04,080 --> 00:20:04,740
 And, yeah.
 
-488
+486
 00:20:04,900 --> 00:20:06,580
 I mean, look at that right there.
 
-489
+487
 00:20:06,820 --> 00:20:07,120
 What.
 
-490
+488
 00:20:07,540 --> 00:20:07,980
 A.
 
-491
+489
 00:20:08,380 --> 00:20:08,820
 View.
 
-492
+490
 00:20:10,260 --> 00:20:11,140
 Hot damn!
 
-493
+491
 00:20:11,440 --> 00:20:12,920
 Makes me wanna tap dance!
 
-494
+492
 00:20:15,660 --> 00:20:16,540
 Oh, man.
 
-495
+493
 00:20:16,700 --> 00:20:17,020
 I...
 
-496
+494
 00:20:17,020 --> 00:20:17,860
 I love this game.
 
-497
+495
 00:20:17,980 --> 00:20:18,800
 This is just so good.
 
-498
+496
 00:20:18,900 --> 00:20:20,520
 Everything is just fantastic, you know?
 
-499
-00:20:21,700 --> 00:20:22,920
+497
+00:20:21,700 --> 00:20:23,060
 So emotional.
 
-500
-00:20:22,920 --> 00:20:23,060
-So emotional.
-
-501
+498
 00:20:23,900 --> 00:20:25,780
 In many different ways, too.
 
-502
+499
 00:20:27,080 --> 00:20:28,180
 Very nice writing.
 
-503
+500
 00:20:28,460 --> 00:20:29,320
 So far.
 
-504
+501
 00:20:33,920 --> 00:20:34,620
 Okay.
 
-505
+502
 00:20:35,420 --> 00:20:37,180
 So, where is this guy, huh?
 
-506
+503
 00:20:39,000 --> 00:20:40,700
 Up near something Dell?
 
-507
+504
 00:20:41,200 --> 00:20:42,620
 The computer manufacturer.
 
-508
+505
 00:20:45,350 --> 00:20:45,700
 ML.
 
-509
+506
 00:20:46,100 --> 00:20:46,860
 Mary Linton.
 
-510
+507
 00:20:47,160 --> 00:20:48,000
 Okay, up there, huh?
 
-511
+508
 00:20:49,420 --> 00:20:52,080
 Uh, I guess we gotta go do that now, or do we?
 
-512
+509
 00:20:52,560 --> 00:20:56,060
 Are we, like, uh, still technically on the mission?
 
-513
+510
 00:20:57,180 --> 00:20:58,500
 I don't think we are.
 
-514
+511
 00:20:58,640 --> 00:20:58,760
 Oh.
 
-515
+512
 00:21:00,880 --> 00:21:01,800
 Hosea Matthews.
 
-516
+513
 00:21:01,940 --> 00:21:02,220
 Right.
 
-517
+514
 00:21:02,680 --> 00:21:03,660
 He was over there.
 
-518
+515
 00:21:04,920 --> 00:21:06,000
 He wanted to...
 
-519
+516
 00:21:07,100 --> 00:21:09,100
 Well, he wanted our help with something, I believe.
 
-520
+517
 00:21:09,580 --> 00:21:11,180
 Someone in camp told us about that.
 
-521
+518
 00:21:13,240 --> 00:21:14,900
 Let's go through Cumberland Forest.
 
-522
+519
 00:21:15,440 --> 00:21:18,440
 And over towards Mary Linton's objective there.
 
-523
+520
 00:21:19,740 --> 00:21:20,740
 Help out her brother.
 
-524
+521
 00:21:22,120 --> 00:21:23,820
 I'm really curious to see where this will go.
 
-525
+522
 00:21:24,000 --> 00:21:25,180
 What if I had said no just now?
 
-526
+523
 00:21:26,400 --> 00:21:27,480
 Would that have been it?
 
-527
+524
 00:21:27,660 --> 00:21:28,200
 I wonder.
 
-528
+525
 00:21:30,380 --> 00:21:30,820
 Okay.
 
-529
+526
 00:21:32,720 --> 00:21:35,040
 Yeah, let's just, uh, also...
 
-530
+527
 00:21:35,040 --> 00:21:35,540
 Index.
 
-531
+528
 00:21:36,400 --> 00:21:38,060
 Probably a good way to navigate anyway.
 
-532
+529
 00:21:40,280 --> 00:21:41,300
 Javier Escuela...
 
-533
+530
 00:21:41,820 --> 00:21:43,260
 Is also down there.
 
-534
+531
 00:21:45,080 --> 00:21:46,740
 Mikey Bell is locked up.
 
-535
+532
 00:21:51,360 --> 00:21:53,100
 Five Finger Filet Lenny.
 
-536
+533
 00:21:53,440 --> 00:21:53,960
 Right.
 
-537
+534
 00:21:54,860 --> 00:21:57,020
 And Five Finger Filet without Lenny.
 
-538
+535
 00:21:58,760 --> 00:22:00,020
 Okay, let's just go.
 
-539
+536
 00:22:00,520 --> 00:22:01,480
 It was east of here.
 
-540
+537
 00:22:03,440 --> 00:22:05,140
 It's getting a little chilly out, isn't it?
 
-541
+538
 00:22:06,580 --> 00:22:08,220
 Good thing I brought some spare clothes.
 
-542
+539
 00:22:10,780 --> 00:22:12,900
 Let's put on some...
 
-543
+540
 00:22:13,760 --> 00:22:14,540
 There we go.
 
-544
+541
 00:22:14,880 --> 00:22:15,940
 Something a little warmer.
 
-545
+542
 00:22:16,800 --> 00:22:18,100
 The Winter Gunslinger.
 
-546
+543
 00:22:21,060 --> 00:22:22,200
 Let's ride through the night.
 
-547
+544
 00:22:22,360 --> 00:22:23,800
 Because obviously we love Mary.
 
-548
+545
 00:22:24,460 --> 00:22:26,180
 And we would do anything for her.
 
-549
+546
 00:22:27,220 --> 00:22:28,480
 Or maybe not everything.
 
-550
+547
 00:22:28,480 --> 00:22:29,500
 Maybe, uh...
 
-551
+548
 00:22:29,500 --> 00:22:31,900
 Maybe Arthur was pretending a little when he hesitated, you know?
 
-552
+549
 00:22:34,420 --> 00:22:36,360
 In his heart, he really wanted to help.
 
-553
+550
 00:22:36,740 --> 00:22:39,180
 If there was even the slightest chance...
 
-554
+551
 00:22:39,180 --> 00:22:40,820
 Of getting back into her pants.
 
-555
+552
 00:22:40,960 --> 00:22:41,480
 I mean, uh...
 
-556
+553
 00:22:41,480 --> 00:22:41,820
 Family.
 
-557
+554
 00:22:43,960 --> 00:22:44,440
 So...
 
-558
+555
 00:22:44,440 --> 00:22:45,740
 We're obviously gonna do that.
 
-559
+556
 00:22:48,900 --> 00:22:51,040
 I look quite nice in this outfit here.
 
-560
+557
 00:22:52,840 --> 00:22:53,640
 Very nice.
 
-561
+558
 00:23:01,020 --> 00:23:02,980
 Maybe on the way there we can kill something.
 
-562
+559
 00:23:03,520 --> 00:23:04,280
 Like a buck.
 
-563
+560
 00:23:04,700 --> 00:23:05,480
 Or a deer.
 
-564
+561
 00:23:06,120 --> 00:23:08,600
 Just to take home to Valentine and sell it.
 
-565
+562
 00:23:08,720 --> 00:23:09,500
 Because we do need money.
 
-566
+563
 00:23:11,660 --> 00:23:12,480
 What's going on here?
 
-567
+564
 00:23:15,160 --> 00:23:17,280
 Oh, fancy people are traveling in that.
 
-568
+565
 00:23:23,180 --> 00:23:24,160
 Jump to Wagon.
 
-569
+566
 00:23:24,300 --> 00:23:25,560
 I'm really curious about that.
 
-570
+567
 00:23:25,680 --> 00:23:26,580
 But I'm not gonna do it.
 
-571
+568
 00:23:28,480 --> 00:23:30,220
 But I would love to try it at some point.
 
-572
+569
 00:23:36,880 --> 00:23:37,600
 What's happening here?
 
-573
+570
 00:23:48,960 --> 00:23:49,280
 Uh...
 
-574
+571
 00:23:49,280 --> 00:23:49,940
 Yeah, hold on.
 
-575
+572
 00:23:50,060 --> 00:23:50,860
 There's a cart coming.
 
-576
+573
 00:23:51,400 --> 00:23:52,000
 Get over here.
 
-577
+574
 00:23:53,920 --> 00:23:54,660
 Okay, they're turning.
 
-578
+575
 00:23:54,900 --> 00:23:55,180
 Uh, yeah.
 
-579
+576
 00:23:55,400 --> 00:23:56,380
 Yeah, sure.
 
-580
+577
 00:23:56,760 --> 00:23:57,320
 Hop on.
 
-581
+578
 00:23:57,520 --> 00:23:58,680
 Oh, thank you, sir.
 
-582
+579
 00:23:58,840 --> 00:23:59,500
 Thank you.
 
-583
+580
 00:24:00,280 --> 00:24:01,500
 You better not fuck me.
 
-584
+581
 00:24:02,480 --> 00:24:04,260
 You know Emerald Ranch?
 
-585
+582
 00:24:04,620 --> 00:24:06,020
 Mind taking me there?
 
-586
+583
 00:24:06,980 --> 00:24:07,500
 Uh...
 
-587
+584
 00:24:07,500 --> 00:24:09,320
 Actually, I'm going there anyway, sort of.
 
-588
+585
 00:24:09,420 --> 00:24:09,660
 Sure.
 
-589
+586
 00:24:10,460 --> 00:24:12,100
 Glad I ran into you.
 
-590
+587
 00:24:12,400 --> 00:24:12,720
 Huh.
 
-591
+588
 00:24:13,040 --> 00:24:14,780
 I raised that horse, you know.
 
-592
+589
 00:24:15,120 --> 00:24:16,940
 Raised it since it was just a foal.
 
-593
+590
 00:24:17,740 --> 00:24:19,960
 Oh, losing a horse is hard.
 
-594
+591
 00:24:20,240 --> 00:24:21,080
 It's hard to hear that.
 
-595
+592
 00:24:21,940 --> 00:24:22,200
 Yeah.
 
-596
+593
 00:24:22,660 --> 00:24:24,480
 That horse did right by me.
 
-597
+594
 00:24:25,080 --> 00:24:27,220
 Better than my husband, truth be told.
 
-598
+595
 00:24:27,840 --> 00:24:28,560
 That fool.
 
-599
+596
 00:24:28,760 --> 00:24:29,780
 Always complaining.
 
-600
+597
 00:24:30,080 --> 00:24:31,720
 But does he do something about it?
 
-601
+598
 00:24:32,420 --> 00:24:35,260
 Man barely lifts his hand to wave the flies away.
 
-602
+599
 00:24:35,500 --> 00:24:37,480
 Aside from to lift a drink, of course.
 
-603
+600
 00:24:37,480 --> 00:24:40,960
 Marriage for me has been nothing but trouble.
 
-604
+601
 00:24:41,660 --> 00:24:42,640
 But Biscuit?
 
-605
+602
 00:24:43,280 --> 00:24:44,840
 He was a fine animal.
 
-606
+603
 00:24:45,280 --> 00:24:45,960
 Loyal.
 
-607
+604
 00:24:46,360 --> 00:24:46,940
 Smart.
 
-608
+605
 00:24:47,720 --> 00:24:48,180
 Brave.
 
-609
+606
 00:24:49,260 --> 00:24:50,320
 Didn't take no guff.
 
-610
+607
 00:24:50,440 --> 00:24:51,400
 Not from no one.
 
-611
+608
 00:24:52,380 --> 00:24:55,100
 Had one of them mountain boys pull a gun on me once.
 
-612
+609
 00:24:55,100 --> 00:24:59,640
 I was riding up near the Dakota and had stopped by a nice warm patch.
 
-613
+610
 00:25:00,100 --> 00:25:01,380
 Must have dozed off.
 
-614
+611
 00:25:01,560 --> 00:25:06,800
 But I wake up and find some nasty piece of work pointing a rusty shotgun straight at me.
 
-615
+612
 00:25:07,400 --> 00:25:10,660
 Well, he gets wheezing on and I must have made some sort of noise.
 
-616
+613
 00:25:10,840 --> 00:25:15,400
 Because the next thing I know, Biscuit had nipped his ear clean off.
 
-617
+614
 00:25:15,880 --> 00:25:18,460
 Kicked his hide, too, as he was hollering away.
 
-618
+615
 00:25:19,200 --> 00:25:21,160
 Didn't think a man could run so fast.
 
-619
+616
 00:25:22,440 --> 00:25:23,260
 Oh, yeah?
 
-620
+617
 00:25:24,140 --> 00:25:26,560
 Yeah, had a good laugh on that one.
 
-621
+618
 00:25:27,640 --> 00:25:29,820
 I tell the husband, what does he do?
 
-622
+619
 00:25:30,260 --> 00:25:32,840
 Should have never gone over there, honey, he says.
 
-623
+620
 00:25:33,460 --> 00:25:34,200
 Gee, thanks.
 
-624
+621
 00:25:38,220 --> 00:25:40,580
 So, you live at Emerald Ranch, then?
 
-625
+622
 00:25:41,320 --> 00:25:42,700
 For the time being.
 
-626
+623
 00:25:43,280 --> 00:25:44,780
 I was looking for work.
 
-627
+624
 00:25:45,060 --> 00:25:47,020
 They was looking for some help with the gardens.
 
-628
+625
 00:25:47,020 --> 00:25:52,300
 If I waited any longer for my husband to put food on the table, I'd have died of starvation.
 
-629
+626
 00:25:53,260 --> 00:25:55,100
 I'll be moving on soon, though.
 
-630
+627
 00:25:56,040 --> 00:25:57,020
 Emerald Ranch...
 
-631
+628
 00:25:57,020 --> 00:25:59,280
 Well, it's a strange place.
 
-632
+629
 00:26:00,160 --> 00:26:01,020
 How so?
 
-633
+630
 00:26:01,520 --> 00:26:03,400
 The owner's a mean bastard.
 
-634
+631
 00:26:03,940 --> 00:26:05,060
 Strange, too.
 
-635
+632
 00:26:05,520 --> 00:26:07,080
 Delights in bullying folk.
 
-636
+633
 00:26:07,680 --> 00:26:10,440
 There's a daughter, but she never leaves the house.
 
-637
+634
 00:26:10,800 --> 00:26:13,160
 You can see her in the window sometimes.
 
-638
+635
 00:26:14,080 --> 00:26:17,040
 When I asked about her, everybody told me to leave it alone.
 
-639
+636
 00:26:17,860 --> 00:26:19,320
 Found an old saloon there.
 
-640
+637
 00:26:19,560 --> 00:26:20,840
 All shut down now.
 
-641
+638
 00:26:20,980 --> 00:26:25,560
 But I went in to have a look, and there's bullet holes, old blood stains.
 
-642
+639
 00:26:25,560 --> 00:26:28,680
 Something definitely happened there, but I couldn't figure it.
 
-643
+640
 00:26:29,200 --> 00:26:31,600
 Just an uncomfortable feeling to the place.
 
-644
+641
 00:26:32,480 --> 00:26:34,320
 Either way, it's time I left.
 
-645
+642
 00:26:34,520 --> 00:26:36,720
 Especially now I lost that poor horse.
 
-646
+643
 00:26:37,140 --> 00:26:39,740
 I'll collect my belongings and be on my way.
 
-647
+644
 00:26:40,480 --> 00:26:41,240
 Back home?
 
-648
+645
 00:26:41,660 --> 00:26:42,460
 I guess.
 
-649
+646
 00:26:43,100 --> 00:26:45,500
 I'll bet my husband's right where I left him.
 
-650
+647
 00:26:45,860 --> 00:26:47,060
 Bottle in hand.
 
-651
+648
 00:26:49,780 --> 00:26:51,020
 Dude, what?
 
-652
+649
 00:26:52,000 --> 00:26:54,160
 What the hell is she talking about?
 
-653
+650
 00:26:55,300 --> 00:26:57,760
 I knew that place was off, man.
 
-654
+651
 00:26:57,860 --> 00:26:59,720
 The way everyone was acting like assholes.
 
-655
+652
 00:27:00,640 --> 00:27:01,380
 Careful there.
 
-656
+653
 00:27:02,740 --> 00:27:04,620
 Like, what is going on there?
 
-657
+654
 00:27:04,740 --> 00:27:07,420
 You can see her sometimes in the window, or whatever she said?
 
-658
+655
 00:27:08,600 --> 00:27:10,260
 We have to investigate that.
 
-659
+656
 00:27:10,620 --> 00:27:11,460
 Are you kidding me?
 
-660
+657
 00:27:12,320 --> 00:27:13,660
 This sounds like a mystery.
 
-661
+658
 00:27:15,000 --> 00:27:16,520
 That I would like to solve.
 
-662
+659
 00:27:28,900 --> 00:27:30,080
 Love the night sky.
 
-663
+660
 00:27:34,860 --> 00:27:35,720
 Cacheopeia up there.
 
-664
+661
 00:27:37,560 --> 00:27:40,220
 We ain't hardly going nowhere at this speed.
 
-665
+662
 00:27:40,700 --> 00:27:41,760
 I'm sorry, ma'am.
 
-666
+663
 00:27:41,960 --> 00:27:43,220
 I was admiring the sky.
 
-667
+664
 00:27:43,840 --> 00:27:44,800
 We should try it sometime.
 
-668
+665
 00:27:45,940 --> 00:27:47,800
 Makes you feel insignificant, it does.
 
-669
+666
 00:27:48,820 --> 00:27:51,380
 We're all just creatures on a rock, you know, and...
 
-670
+667
 00:27:51,380 --> 00:27:51,760
 Oh, wait a minute.
 
-671
+668
 00:27:54,080 --> 00:27:55,720
 I was distracted by the cosmos.
 
-672
+669
 00:27:57,300 --> 00:27:59,580
 I think you might have got twisted around.
 
-673
+670
 00:28:00,120 --> 00:28:01,480
 I know, I know.
 
-674
+671
 00:28:05,120 --> 00:28:06,880
 I'm not from these parts, you know?
 
-675
+672
 00:28:09,260 --> 00:28:10,640
 I'm doing my best, ma'am.
 
-676
+673
 00:28:14,980 --> 00:28:16,020
 Wait a minute, is she hot?
 
-677
+674
 00:28:17,760 --> 00:28:18,660
 I can't tell.
 
-678
+675
 00:28:20,800 --> 00:28:21,700
 It's too dark.
 
-679
+676
 00:28:25,380 --> 00:28:26,260
 Emerald Ranch.
 
-680
+677
 00:28:28,720 --> 00:28:32,000
 So, something creepy is going on at Emerald Ranch, huh?
 
-681
+678
 00:28:32,720 --> 00:28:33,760
 Did she say the leader?
 
-682
+679
 00:28:35,020 --> 00:28:38,860
 I think she said the leader was the one who was acting strange or something.
 
-683
+680
 00:28:40,040 --> 00:28:41,720
 I'm actually gonna re-watch the recording.
 
-684
+681
 00:28:41,840 --> 00:28:43,320
 I wanna see what exactly she said.
 
-685
+682
 00:28:44,100 --> 00:28:45,260
 Maybe even write it down.
 
-686
+683
 00:28:50,220 --> 00:28:51,340
 You mean up there, maybe?
 
-687
+684
 00:28:52,880 --> 00:28:54,360
 Ooh, hold up.
 
-688
+685
 00:28:54,500 --> 00:28:55,540
 We gotta deliver her first.
 
-689
+686
 00:28:57,440 --> 00:28:58,240
 Here we go.
 
-690
+687
 00:28:58,440 --> 00:28:59,200
 This is great.
 
-691
+688
 00:29:00,700 --> 00:29:02,200
 This was kind of you, mister.
 
-692
+689
 00:29:03,060 --> 00:29:05,480
 Please, take this as my way of thanking you.
 
-693
+690
 00:29:07,560 --> 00:29:08,000
 Thanks.
 
-694
+691
 00:29:10,680 --> 00:29:11,580
 Appreciate it.
 
-695
+692
 00:29:12,580 --> 00:29:14,160
 What a lousy day.
 
-696
+693
 00:29:16,300 --> 00:29:19,220
 Man, she is walking like she has...
 
-697
+694
 00:29:19,220 --> 00:29:21,860
 Well, been riding a horse for a while.
 
-698
+695
 00:29:22,340 --> 00:29:22,820
 Bodhi!
 
-699
+696
 00:29:24,420 --> 00:29:26,340
 Dude, a horse is really pooping that often?
 
-700
+697
 00:29:26,500 --> 00:29:28,140
 That's a lot of poop coming out of you.
 
-701
+698
 00:29:29,640 --> 00:29:32,660
 Like, just physically, is it even possible with the amount I'm feeding you?
 
-702
+699
 00:29:33,960 --> 00:29:35,140
 Here, have some blackberries.
 
-703
+700
 00:29:35,880 --> 00:29:36,880
 Alright, girl.
 
-704
+701
 00:29:38,380 --> 00:29:39,000
 There you go.
 
-705
+702
 00:29:39,860 --> 00:29:40,620
 Eat those.
 
-706
+703
 00:29:45,380 --> 00:29:46,040
 Okay, guys.
 
-707
+704
 00:29:46,120 --> 00:29:47,060
 We gotta check this out.
 
-708
+705
 00:29:47,200 --> 00:29:49,780
 This mystery right here is something else.
 
-709
+706
 00:29:50,460 --> 00:29:51,720
 Bodhi, I need you to stay right here.
 
-710
+707
 00:29:53,720 --> 00:29:54,800
 Be a good girl now.
 
-711
+708
 00:29:59,280 --> 00:30:00,280
 Hey, mister.
 
-712
+709
 00:30:01,980 --> 00:30:03,100
 Witless asshole.
 
-713
+710
 00:30:03,900 --> 00:30:04,980
 See what I'm talking about?
 
-714
+711
 00:30:05,980 --> 00:30:07,560
 Bunch of assholes living here.
 
-715
+712
 00:30:16,920 --> 00:30:18,440
 They're having a disco in there.
 
-716
+713
 00:30:27,740 --> 00:30:28,520
 Someone's sitting there?
 
-717
+714
 00:30:31,280 --> 00:30:31,980
 Oh, wait.
 
-718
+715
 00:30:32,060 --> 00:30:32,700
 Is that you, ma'am?
 
-719
+716
 00:30:36,760 --> 00:30:38,900
 That sure looks like her, doesn't it?
 
-720
+717
 00:30:39,280 --> 00:30:40,060
 I could be wrong.
 
-721
+718
 00:30:42,220 --> 00:30:43,700
 Someone is sitting on the porch.
 
-722
+719
 00:30:45,800 --> 00:30:47,800
 Is someone being held against their will in here?
 
-723
+720
 00:30:48,460 --> 00:30:53,120
 She also mentioned that the saloon was boarded up and gunfights were heard or something?
 
-724
+721
 00:30:57,680 --> 00:30:58,160
 Hey!
 
-725
+722
 00:30:58,380 --> 00:30:59,160
 You okay, boy?
 
-726
+723
 00:31:02,080 --> 00:31:02,720
 Come here, you.
 
-727
+724
 00:31:06,180 --> 00:31:08,620
 Is someone keeping someone prisoner in there, huh, boy?
 
-728
+725
 00:31:10,260 --> 00:31:11,560
 Lights turned off upstairs.
 
-729
-00:31:14,240 --> 00:31:14,720
+726
+00:31:14,240 --> 00:31:14,800
 Hmm.
 
-730
-00:31:14,720 --> 00:31:14,800
-Hmm.
-
-731
+727
 00:31:16,700 --> 00:31:17,660
 This is intriguing.
 
-732
+728
 00:31:21,140 --> 00:31:22,400
 This may not even be the house.
 
-733
+729
 00:31:22,500 --> 00:31:23,740
 I'm just suspecting random people.
 
-734
+730
 00:31:25,200 --> 00:31:25,640
 Mister?
 
-735
+731
 00:31:27,780 --> 00:31:28,660
 Goddamn jackass.
 
-736
+732
 00:31:29,180 --> 00:31:30,060
 Calm down.
 
-737
+733
 00:31:32,040 --> 00:31:33,520
 Okay, he's not gonna give me anything.
 
-738
+734
 00:31:34,640 --> 00:31:36,000
 We may have to come back here.
 
-739
+735
 00:31:36,920 --> 00:31:37,800
 Don't worry about me.
 
-740
+736
 00:31:40,140 --> 00:31:42,620
 Also, my indicator is saying that my horse needs brushing.
 
-741
+737
 00:31:45,780 --> 00:31:46,800
 In a second, though.
 
-742
+738
 00:31:47,580 --> 00:31:49,060
 The saloon is over here, I'm pretty sure.
 
-743
+739
 00:31:49,900 --> 00:31:50,960
 Yeah, it says saloon.
 
-744
+740
 00:31:52,640 --> 00:31:53,970
 In fact, this is where, uh...
 
-745
+741
 00:31:54,720 --> 00:31:55,660
 Lily Millet was.
 
-746
+742
 00:32:03,360 --> 00:32:04,880
 Oh my god, they're so cute.
 
-747
+743
 00:32:07,680 --> 00:32:08,600
 Another cat.
 
-748
+744
 00:32:09,220 --> 00:32:10,260
 Hey, kitty.
 
-749
+745
 00:32:11,380 --> 00:32:12,980
 I'm getting cowboy points for this.
 
-750
+746
 00:32:13,680 --> 00:32:14,960
 Very cowboy of me.
 
-751
+747
 00:32:18,440 --> 00:32:19,080
 Hmm.
 
-752
+748
 00:32:20,840 --> 00:32:21,760
 Can't enter, huh?
 
-753
+749
 00:32:22,900 --> 00:32:25,400
 Maybe from another entrance, maybe?
 
-754
+750
 00:32:27,440 --> 00:32:27,840
 Ooh.
 
-755
+751
 00:32:29,560 --> 00:32:31,100
 Also, it said examine just now.
 
-756
+752
 00:32:33,320 --> 00:32:34,380
 Secret card!
 
-757
+753
 00:32:36,760 --> 00:32:37,560
 Nice!
 
-758
+754
 00:32:37,960 --> 00:32:38,680
 Red rocket!
 
-759
+755
 00:32:39,620 --> 00:32:40,720
 Theobard Getzen.
 
-760
+756
 00:32:41,920 --> 00:32:42,940
 A strongman?
 
-761
+757
 00:32:43,820 --> 00:32:45,320
 The world's champions.
 
-762
+758
 00:32:45,700 --> 00:32:46,720
 Packed by red rocket.
 
-763
+759
 00:32:47,340 --> 00:32:48,980
 Or packed in red rocket.
 
-764
+760
 00:32:49,890 --> 00:32:50,280
 Cool!
 
-765
+761
 00:32:50,900 --> 00:32:51,860
 Love that.
 
-766
+762
 00:32:54,040 --> 00:32:55,900
 Let's see what's going on in here, huh?
 
-767
+763
 00:32:58,730 --> 00:33:00,000
 Definitely looks abandoned.
 
-768
+764
 00:33:01,640 --> 00:33:02,980
 Get some light going.
 
-769
+765
 00:33:13,560 --> 00:33:14,340
 Anything?
 
-770
+766
 00:33:24,840 --> 00:33:26,520
 Any drawers I can open, maybe?
 
-771
+767
 00:33:27,520 --> 00:33:29,320
 Wait a minute, there's lights on in here!
 
-772
+768
 00:33:30,340 --> 00:33:30,980
 See that?
 
-773
+769
 00:33:32,660 --> 00:33:35,140
 This may not be as abandoned as you think.
 
-774
+770
 00:33:39,240 --> 00:33:39,680
 Interesting.
 
-775
+771
 00:33:41,760 --> 00:33:43,380
 I have to rewatch the recording.
 
-776
+772
 00:33:43,380 --> 00:33:44,780
 I need to hear what she said again.
 
-777
+773
 00:33:45,500 --> 00:33:46,300
 That's for sure.
 
-778
+774
 00:33:47,500 --> 00:33:48,740
 And we can loot this thing.
 
-779
+775
 00:33:49,340 --> 00:33:51,080
 It didn't say so in my...
 
-780
+776
 00:33:51,800 --> 00:33:53,320
 In my special view there.
 
-781
+777
 00:33:53,820 --> 00:33:54,060
 Okay.
 
-782
+778
 00:33:56,800 --> 00:33:58,440
 Where's that other door I tried to enter?
 
-783
+779
 00:33:59,760 --> 00:34:00,400
 Oh, wait.
 
-784
+780
 00:34:00,460 --> 00:34:01,380
 Is that another room then?
 
-785
+781
 00:34:04,660 --> 00:34:06,460
 I wonder if you can shoot the lock.
 
-786
+782
 00:34:11,460 --> 00:34:12,140
 Wait a minute.
 
-787
+783
 00:34:12,420 --> 00:34:14,980
 If I do this, people are probably gonna be upset.
 
-788
+784
 00:34:16,780 --> 00:34:18,960
 Let's wait with that until we're about to leave.
 
-789
+785
 00:34:23,820 --> 00:34:25,840
 Yeah, there's definitely a room in there.
 
-790
+786
 00:34:30,520 --> 00:34:31,500
 And a chimney.
 
-791
+787
 00:34:34,280 --> 00:34:35,800
 No other door, it seems.
 
-792
+788
 00:34:38,600 --> 00:34:39,720
 No other door, it seems.
 
-793
+789
 00:34:41,140 --> 00:34:42,340
 Okay, so here's the plan.
 
-794
+790
 00:34:42,900 --> 00:34:44,520
 Someone is feeding these cats, right?
 
-795
+791
 00:34:46,800 --> 00:34:48,060
 So someone is in there.
 
-796
+792
 00:34:48,360 --> 00:34:48,960
 For sure.
 
-797
+793
 00:34:49,900 --> 00:34:50,380
 Okay.
 
-798
+794
 00:34:50,760 --> 00:34:51,620
 Let's get in there.
 
-799
+795
 00:34:53,920 --> 00:34:55,160
 Maybe even use dynamite.
 
-800
+796
 00:34:57,000 --> 00:34:58,000
 Maybe even use dynamite.
 
-801
+797
 00:35:00,340 --> 00:35:03,040
 Why did I shoot the door handle and not the actual...
 
-802
+798
 00:35:03,500 --> 00:35:03,900
 keyhole?
 
-803
+799
 00:35:05,360 --> 00:35:07,300
 Actually, none of this what I'm doing makes sense.
 
-804
+800
 00:35:07,880 --> 00:35:09,300
 It would shoot off the hinges or something.
 
-805
+801
 00:35:11,840 --> 00:35:12,240
 Open.
 
-806
+802
 00:35:15,140 --> 00:35:15,880
 Gosh dang.
 
-807
+803
 00:35:16,100 --> 00:35:17,400
 I think I have one dynamite left.
 
-808
+804
 00:35:17,500 --> 00:35:18,600
 I don't want to waste it on this.
 
-809
+805
 00:35:20,560 --> 00:35:22,480
 I think I'm gonna come back during the night.
 
-810
+806
 00:35:23,220 --> 00:35:26,040
 And have another look at that other house with the lights on...
 
-811
+807
 00:35:26,640 --> 00:35:27,680
 at the top floor.
 
-812
+808
 00:35:27,860 --> 00:35:29,460
 Because that is very interesting.
 
-813
+809
 00:35:31,000 --> 00:35:31,940
 Okay, Bodhi!
 
-814
+810
 00:35:33,820 --> 00:35:35,820
 Let's go deal with Mary's brother.
 
-815
+811
 00:35:37,640 --> 00:35:38,160
 Careful.
 
-816
+812
 00:35:41,800 --> 00:35:42,580
 Oh, look!
 
-817
+813
 00:35:43,020 --> 00:35:44,120
 A friendly guy.
 
-818
+814
 00:35:44,920 --> 00:35:46,140
 An emerald ranch?
 
-819
+815
 00:35:46,140 --> 00:35:46,940
 That's unheard of.
 
-820
+816
 00:35:48,020 --> 00:35:50,400
 Now, I do know that Hosea is here, but...
 
-821
+817
 00:35:50,400 --> 00:35:51,920
 I have other business right now.
 
-822
+818
 00:35:53,960 --> 00:35:56,140
 Okay, so where am I exactly right now?
 
-823
+819
 00:35:56,380 --> 00:35:57,780
 Compared to...
 
-824
+820
 00:35:57,780 --> 00:35:58,920
 Let's get rid of this.
 
-825
+821
 00:36:00,020 --> 00:36:00,640
 Let's see.
 
-826
+822
 00:36:00,740 --> 00:36:01,760
 Okay, so we're south of it.
 
-827
+823
 00:36:04,120 --> 00:36:07,780
 All we gotta do is follow the road north to Moonstone Pond.
 
-828
+824
 00:36:08,840 --> 00:36:10,780
 Isn't that where we were with Hosea?
 
-829
+825
 00:36:12,980 --> 00:36:16,480
 So we get up towards Okrae's run and turn left and just follow the road.
 
-830
+826
 00:36:19,960 --> 00:36:20,660
 Sounds good.
 
-831
+827
 00:36:21,080 --> 00:36:22,920
 We're gonna cross some...
 
-832
+828
 00:36:22,920 --> 00:36:24,580
 Are those train tracks?
 
-833
+829
 00:36:24,880 --> 00:36:26,040
 No, those are just borders.
 
-834
+830
 00:36:27,040 --> 00:36:29,280
 So, if this is...
 
-835
+831
 00:36:29,280 --> 00:36:30,420
 New Hanover...
 
-836
+832
 00:36:30,920 --> 00:36:32,080
 What is this?
 
-837
+833
 00:36:34,000 --> 00:36:35,060
 Am...
 
-838
+834
 00:36:35,060 --> 00:36:35,640
 Something.
 
-839
+835
 00:36:39,740 --> 00:36:40,720
 Let's try it.
 
-840
+836
 00:36:47,100 --> 00:36:48,880
 Also fitting that we're going to the mountains.
 
-841
+837
 00:36:49,400 --> 00:36:51,160
 When we have the winter clothing on.
 
-842
+838
 00:36:54,620 --> 00:36:55,000
 Oh!
 
-843
+839
 00:36:55,780 --> 00:36:56,960
 Boaty, you need stamina, huh?
 
-844
+840
 00:36:58,200 --> 00:36:59,240
 Hold on, I got you.
 
-845
+841
 00:37:00,960 --> 00:37:02,080
 Let's see what we got for you.
 
-846
+842
 00:37:03,320 --> 00:37:04,540
 A wild carrot.
 
-847
+843
 00:37:05,160 --> 00:37:05,660
 A wild carrot.
 
-848
+844
 00:37:06,900 --> 00:37:08,780
 Oh, the bonding is at maximum.
 
-849
+845
 00:37:09,820 --> 00:37:10,340
 Hell yeah.
 
-850
+846
 00:37:11,440 --> 00:37:13,820
 You've unlocked the ability to drift with this horse.
 
-851
+847
 00:37:15,200 --> 00:37:15,760
 Uh...
 
-852
+848
 00:37:15,760 --> 00:37:16,620
 Hold...
 
-853
+849
 00:37:16,620 --> 00:37:17,660
 Space and you...
 
-854
+850
 00:37:17,660 --> 00:37:18,040
 Wait, what?
 
-855
+851
 00:37:21,560 --> 00:37:21,920
 Whoa!
 
-856
+852
 00:37:22,240 --> 00:37:22,700
 Look at this!
 
-857
+853
 00:37:23,800 --> 00:37:25,040
 Oh my god, Boaty, you're so skilled!
 
-858
+854
 00:37:26,000 --> 00:37:26,720
 That's beautiful!
 
-859
+855
 00:37:28,740 --> 00:37:29,100
 Okay.
 
-860
+856
 00:37:30,320 --> 00:37:30,960
 Actually, hold on.
 
-861
+857
 00:37:31,020 --> 00:37:31,880
 You're so skilled, Boaty.
 
-862
+858
 00:37:31,940 --> 00:37:32,300
 I need to...
 
-863
+859
 00:37:32,300 --> 00:37:33,460
 I need to reward you even more.
 
-864
+860
 00:37:33,880 --> 00:37:34,120
 Here.
 
-865
+861
 00:37:35,480 --> 00:37:36,500
 Have another oat cake.
 
-866
+862
 00:37:37,540 --> 00:37:39,500
 I know you're gonna poop it out immediately, but that's alright.
 
-867
+863
 00:37:39,800 --> 00:37:40,080
 Oh!
 
-868
+864
 00:37:40,180 --> 00:37:40,820
 We gave her time!
 
-869
+865
 00:37:41,860 --> 00:37:43,080
 Alright, let's brush you too.
 
-870
+866
 00:37:43,740 --> 00:37:44,740
 You need some brushing.
 
-871
+867
 00:37:47,320 --> 00:37:48,780
 Nice morning, ain't it, mister?
 
-872
+868
 00:37:49,180 --> 00:37:49,880
 Sure is.
 
-873
+869
 00:37:52,700 --> 00:37:55,700
 Can we get those bars on the left filled here?
 
-874
+870
 00:38:00,200 --> 00:38:01,020
 Keep brushing.
 
-875
+871
 00:38:07,080 --> 00:38:08,480
 I wonder how I'd do that.
 
-876
+872
 00:38:10,780 --> 00:38:12,000
 Oh, maybe it's I...
 
-877
+873
 00:38:12,000 --> 00:38:14,500
 Maybe it's because I need to upgrade the course.
 
-878
+874
 00:38:15,640 --> 00:38:16,400
 Even more.
 
-879
+875
 00:38:18,760 --> 00:38:19,580
 I'm not sure.
 
-880
+876
 00:38:21,780 --> 00:38:24,320
 For a second I thought it was like cleaning my gun, you know?
 
-881
+877
 00:38:25,000 --> 00:38:28,300
 Where the more you clean it, the more the bars get full.
 
-882
+878
 00:38:30,640 --> 00:38:32,880
 Okay, so I guess we can just follow the train tracks here.
 
-883
+879
 00:38:33,480 --> 00:38:33,880
 Yep.
 
-884
+880
 00:38:42,960 --> 00:38:44,600
 So I think we can take this path here.
 
-885
+881
 00:38:44,880 --> 00:38:45,900
 Let's just have another last look.
 
-886
+882
 00:38:49,040 --> 00:38:49,840
 Hanny's Bethel?
 
-887
+883
 00:38:51,520 --> 00:38:52,720
 Okay, that's not where I'm going.
 
-888
+884
 00:38:53,000 --> 00:38:54,560
 I need to turn right and use that road instead.
 
-889
+885
 00:38:58,180 --> 00:38:58,780
 This one.
 
-890
+886
 00:39:05,800 --> 00:39:08,000
 It'll be good to go through the mountains like this, you know?
 
-891
+887
 00:39:08,600 --> 00:39:10,280
 Get some scenic views going.
 
-892
+888
 00:39:12,140 --> 00:39:13,900
 Bit of a therapy session.
 
-893
+889
 00:39:14,240 --> 00:39:16,920
 Especially after all that debt collecting.
 
-894
+890
 00:39:17,540 --> 00:39:18,940
 I think I heard a snake.
 
-895
+891
 00:39:19,760 --> 00:39:21,540
 You done good, girl.
 
-896
+892
 00:39:21,680 --> 00:39:22,120
 It's okay.
 
-897
+893
 00:39:23,320 --> 00:39:24,140
 Calm down.
 
-898
+894
 00:39:24,360 --> 00:39:24,740
 Calm down.
 
-899
+895
 00:39:26,800 --> 00:39:27,680
 Good girl.
 
-900
+896
 00:39:28,740 --> 00:39:29,360
 Okay, where are we?
 
-901
+897
 00:39:31,900 --> 00:39:35,080
 Keep going north until we reach a...
 
-902
+898
 00:39:35,080 --> 00:39:38,100
 I don't even know what this is called in English, but...
 
-903
+899
 00:39:38,100 --> 00:39:39,240
 A three-way point.
 
-904
+900
 00:39:40,180 --> 00:39:41,120
 That makes sense.
 
-905
+901
 00:39:47,880 --> 00:39:49,040
 You good, girl?
 
-906
+902
 00:39:52,860 --> 00:39:53,900
 Let's go faster.
 
-907
+903
 00:39:55,220 --> 00:39:56,840
 As fast as you can, Bodhi.
 
-908
+904
 00:39:58,440 --> 00:40:00,140
 You're apparently a racehorse, right?
 
-909
+905
 00:40:01,160 --> 00:40:01,980
 Let's see it.
 
-910
+906
 00:40:07,640 --> 00:40:09,980
 We're gonna do a drift maneuver at the end here.
 
-911
+907
 00:40:11,120 --> 00:40:12,360
 Let's go faster.
 
-912
+908
 00:40:15,120 --> 00:40:17,720
 Let's go faster.
 
-913
+909
 00:40:17,760 --> 00:40:18,440
 Let's go faster.
 
-914
+910
 00:40:20,100 --> 00:40:20,780
 Sick.
 
-915
+911
 00:40:21,880 --> 00:40:22,380
 Very nice.
 
-916
+912
 00:40:23,640 --> 00:40:24,280
 Yeah.
 
-917
+913
 00:40:24,840 --> 00:40:26,080
 That's my girl.
 
-918
+914
 00:40:28,080 --> 00:40:31,780
 How many voice lines did they record of him saying, Yeah, that's a good girl.
 
-919
+915
 00:40:32,400 --> 00:40:32,660
 Oh, yes.
 
-920
+916
 00:40:33,240 --> 00:40:35,320
 I didn't teach you already.
 
-921
+917
 00:40:38,760 --> 00:40:39,440
 Bodhi?
 
-922
+918
 00:40:39,440 --> 00:40:40,200
 Stay there.
 
-923
+919
 00:40:41,940 --> 00:40:42,960
 We may have some issues.
 
-924
+920
 00:40:44,140 --> 00:40:45,020
 You know what, actually, Bodhi?
 
-925
+921
 00:40:45,080 --> 00:40:45,500
 Let me, um...
 
-926
+922
 00:40:46,880 --> 00:40:48,080
 Let me just grab something here.
 
-927
+923
 00:40:52,460 --> 00:40:53,820
 There we go.
 
-928
+924
 00:41:01,820 --> 00:41:02,680
 Yep.
 
-929
+925
 00:41:03,320 --> 00:41:05,200
 She's laying a good trail.
 
-930
+926
 00:41:07,920 --> 00:41:09,480
 Are you hunting humans?
 
-931
+927
 00:41:10,820 --> 00:41:12,240
 Are you a cannibal?
 
-932
+928
 00:41:32,080 --> 00:41:33,100
 Oh, my bad.
 
-933
+929
 00:41:33,740 --> 00:41:35,900
 I totally got the wrong impression here.
 
-934
+930
 00:41:36,100 --> 00:41:36,780
 I apologize.
 
-935
+931
 00:41:38,160 --> 00:41:39,060
 Mind if I join you?
 
-936
+932
 00:41:39,580 --> 00:41:40,840
 Okay, sure.
 
-937
+933
 00:41:41,380 --> 00:41:42,000
 Good luck.
 
-938
+934
 00:41:46,360 --> 00:41:47,340
 I hear a bear.
 
-939
+935
 00:41:50,960 --> 00:41:51,820
 I was you.
 
-940
+936
 00:41:51,960 --> 00:41:52,660
 I'd go home.
 
-941
+937
 00:41:52,840 --> 00:41:54,640
 You're wasting the poor animals time.
 
-942
+938
 00:42:00,080 --> 00:42:01,420
 Let's see if we find something.
 
-943
+939
 00:42:15,180 --> 00:42:15,780
 Oh!
 
-944
-00:42:16,260 --> 00:42:16,300
-Oh!
-
-945
+940
 00:42:16,300 --> 00:42:18,500
 I thought I saw you over there.
 
-946
+941
 00:42:30,200 --> 00:42:30,920
 I got him.
 
-947
-00:42:31,000 --> 00:42:31,220
-I got him.
-
-948
+942
 00:42:31,460 --> 00:42:32,180
 I got him.
 
-949
+943
 00:42:33,640 --> 00:42:34,400
 Oh, fuck!
 
-950
+944
 00:42:35,300 --> 00:42:36,040
 Not again!
 
-951
+945
 00:42:36,500 --> 00:42:37,000
 No!
 
-952
+946
 00:42:41,160 --> 00:42:41,780
 Get him over me!
 
-953
+947
 00:42:42,300 --> 00:42:42,760
 What do I do?
 
-954
+948
 00:42:42,860 --> 00:42:43,220
 What do I click?
 
-955
+949
 00:42:45,480 --> 00:42:46,040
 What do I click?
 
-956
+950
 00:42:47,580 --> 00:42:47,960
 Break free!
 
-957
+951
 00:42:48,640 --> 00:42:48,980
 Get him!
 
-958
+952
 00:42:49,100 --> 00:42:49,260
 Get him!
 
-959
+953
 00:42:49,920 --> 00:42:50,360
 Oh my God!
 
-960
-00:42:50,480 --> 00:42:50,620
-Oh my God!
-
-961
-00:42:50,700 --> 00:42:50,860
-Oh my God!
-
-962
+954
 00:42:51,620 --> 00:42:51,860
 Fuck!
 
-963
+955
 00:42:51,960 --> 00:42:52,320
 Get the shotgun!
 
-964
+956
 00:42:53,400 --> 00:42:54,720
 Oh, shoot him!
 
-965
+957
 00:42:56,560 --> 00:42:57,140
 Fuck!
 
-966
+958
 00:42:59,860 --> 00:43:00,700
 Fuck you!
 
-967
+959
 00:43:01,640 --> 00:43:02,200
 Ah!
 
-968
+960
 00:43:05,300 --> 00:43:05,880
 Jesus!
 
-969
+961
 00:43:07,520 --> 00:43:13,040
 Oh, dude, oh my god, look at the... Man, Arthur!
 
-970
+962
 00:43:15,240 --> 00:43:18,360
 Oh, Christ almighty, where did that other guy go?
 
-971
+963
 00:43:18,400 --> 00:43:19,280
 He just ran, huh?
 
-972
+964
 00:43:20,440 --> 00:43:22,180
 I barely survived that.
 
-973
+965
 00:43:23,660 --> 00:43:24,640
 I need some gin.
 
-974
+966
 00:43:25,480 --> 00:43:26,320
 Oh, fuck.
 
-975
+967
 00:43:28,660 --> 00:43:29,700
 Ah, damn.
 
-976
+968
 00:43:31,580 --> 00:43:32,100
 Rum.
 
-977
+969
 00:43:35,020 --> 00:43:35,720
 Oh, yeah.
 
-978
+970
 00:43:38,440 --> 00:43:39,320
 And some food.
 
-979
+971
 00:43:41,740 --> 00:43:43,180
 I got no more playing game.
 
-980
+972
 00:43:43,740 --> 00:43:44,760
 Ah, that's a bummer.
 
-981
+973
 00:43:45,180 --> 00:43:45,440
 Fine.
 
-982
+974
 00:43:45,800 --> 00:43:48,200
 We can eat some baked beans.
 
-983
+975
 00:43:50,900 --> 00:43:51,820
 More.
 
-984
+976
 00:43:52,220 --> 00:43:52,400
 More.
 
-985
+977
 00:43:54,980 --> 00:43:55,900
 Okay.
 
-986
+978
 00:43:56,320 --> 00:43:56,840
 Better.
 
-987
+979
 00:43:58,460 --> 00:43:59,180
 Damn.
 
-988
+980
 00:44:00,120 --> 00:44:02,320
 Can I actually skin this bastard?
 
-989
+981
 00:44:02,740 --> 00:44:03,680
 I can!
 
-990
+982
 00:44:04,160 --> 00:44:05,080
 Oh, damn.
 
-991
+983
 00:44:05,660 --> 00:44:07,260
 What is that gonna look like?
 
-992
+984
 00:44:08,520 --> 00:44:10,240
 Oh, wow.
 
-993
+985
 00:44:13,220 --> 00:44:13,900
 Wow.
 
-994
+986
 00:44:13,900 --> 00:44:15,860
 Dude, the animations are crazy.
 
-995
+987
 00:44:17,000 --> 00:44:18,400
 Would you look at that?
 
-996
+988
 00:44:20,100 --> 00:44:21,120
 That's nuts.
 
-997
+989
 00:44:26,140 --> 00:44:32,520
 If I could, I would have taken him on my shoulder and brought him to the, you know, the horse.
 
-998
+990
 00:44:34,180 --> 00:44:35,700
 So that was just a grizzly bear.
 
-999
+991
 00:44:36,620 --> 00:44:36,980
 Just.
 
-1000
+992
 00:44:37,460 --> 00:44:39,200
 It was very dangerous and scary.
 
-1001
+993
 00:44:40,320 --> 00:44:42,520
 Grizzly bears are endemic to grizzlies east.
 
-1002
+994
 00:44:42,740 --> 00:44:47,540
 As an omnivore, its diet ranges from berries, roots, and grasses to deer, elk, fish, and carrion.
 
-1003
+995
 00:44:47,780 --> 00:44:48,680
 Pretty much everything.
 
-1004
+996
 00:44:49,000 --> 00:44:55,120
 The easiest way to take down an animal of this size is with a rifle with either high-velocity or express bullets.
 
-1005
+997
 00:44:55,340 --> 00:44:56,400
 What the hell are those?
 
-1006
+998
 00:44:57,040 --> 00:45:00,940
 Bear meat, fat, and claws can be used for food or materials to craft with.
 
-1007
+999
 00:45:01,340 --> 00:45:02,040
 Okay, well.
 
-1008
+1000
 00:45:03,240 --> 00:45:04,400
 I've got those now.
 
-1009
+1001
 00:45:07,480 --> 00:45:10,080
 You can even see the paw in the back there and in the front.
 
-1010
+1002
 00:45:10,160 --> 00:45:10,440
 Look at that.
 
-1011
+1003
 00:45:11,560 --> 00:45:13,120
 Uh, let's get the hat here.
 
-1012
+1004
 00:45:13,880 --> 00:45:15,060
 If I can grab it.
 
-1013
+1005
 00:45:15,220 --> 00:45:15,480
 Hold on.
 
-1014
+1006
 00:45:15,840 --> 00:45:16,360
 Drop this.
 
-1015
+1007
 00:45:16,560 --> 00:45:17,060
 We need the hat.
 
-1016
+1008
 00:45:17,200 --> 00:45:17,760
 It's very important.
 
-1017
+1009
 00:45:18,060 --> 00:45:19,560
 I can't be a cowboy without my hat.
 
-1018
+1010
 00:45:23,100 --> 00:45:24,120
 Holy cannoli, man.
 
-1019
+1011
 00:45:24,120 --> 00:45:24,700
 That was something.
 
-1020
+1012
 00:45:27,140 --> 00:45:28,800
 I'm glad Bodhi wasn't here to see it.
 
-1021
+1013
 00:45:32,040 --> 00:45:32,680
 Come on, girl.
 
-1022
+1014
 00:45:35,620 --> 00:45:37,540
 I've got something a little heavy here.
 
-1023
+1015
 00:45:37,580 --> 00:45:38,180
 I hope you don't mind.
 
-1024
+1016
 00:45:40,120 --> 00:45:41,560
 I killed myself a bear.
 
-1025
+1017
 00:45:41,900 --> 00:45:42,880
 I didn't track it, though.
 
-1026
+1018
 00:45:43,880 --> 00:45:45,760
 I pretty much just stole someone else's kill.
 
-1027
+1019
 00:45:49,040 --> 00:45:49,660
 That's alright.
 
-1028
+1020
 00:45:49,980 --> 00:45:51,260
 I like that he just ran from me.
 
-1029
+1021
 00:45:53,700 --> 00:45:57,680
 Dude, the claw marks on Arthur's body are brutal.
 
-1030
+1022
 00:45:59,300 --> 00:46:00,460
 I mean, look at that.
 
-1031
+1023
 00:46:02,040 --> 00:46:02,800
 Jesus.
 
-1032
+1024
 00:46:06,880 --> 00:46:08,080
 Hey, what's that?
 
-1033
+1025
 00:46:11,760 --> 00:46:13,020
 Let me investigate.
 
-1034
+1026
 00:46:17,700 --> 00:46:19,560
 A little quaint hut?
 
-1035
+1027
 00:46:19,820 --> 00:46:20,480
 Out here.
 
-1036
+1028
 00:46:21,640 --> 00:46:22,300
 Easy.
 
-1037
+1029
 00:46:23,280 --> 00:46:25,080
 Oh, a tree fell on it.
 
-1038
+1030
 00:46:26,460 --> 00:46:27,260
 Dang.
 
-1039
+1031
 00:46:30,660 --> 00:46:31,680
 Someone's squatting in there.
 
-1040
+1032
 00:46:36,860 --> 00:46:37,260
 Really?
 
-1041
+1033
 00:46:37,320 --> 00:46:38,140
 I can't open that?
 
-1042
+1034
 00:46:38,340 --> 00:46:38,800
 No way.
 
-1043
+1035
 00:46:40,400 --> 00:46:41,420
 Bodhi, cover your ears.
 
-1044
+1036
 00:46:43,680 --> 00:46:44,280
 No way!
 
-1045
+1037
 00:46:46,600 --> 00:46:47,620
 You can shoot a hole in it.
 
-1046
+1038
 00:46:53,840 --> 00:46:54,580
 Wait, for real?
 
-1047
+1039
 00:46:57,900 --> 00:46:59,300
 Oh, this is one tough door.
 
-1048
+1040
 00:47:03,660 --> 00:47:05,140
 Looks like I need more ammunition.
 
-1049
+1041
 00:47:05,760 --> 00:47:06,360
 Oh, shit.
 
-1050
+1042
 00:47:06,420 --> 00:47:06,920
 I ran out?
 
-1051
+1043
 00:47:09,720 --> 00:47:12,500
 Oh, I ran out of ammo on this one, too.
 
-1052
+1044
 00:47:14,200 --> 00:47:15,100
 Dang, Bodhi.
 
-1053
+1045
 00:47:16,180 --> 00:47:17,660
 We gotta go buy some more.
 
-1054
+1046
 00:47:19,640 --> 00:47:20,520
 Can't believe it.
 
-1055
+1047
 00:47:24,440 --> 00:47:25,520
 Let me check the back.
 
-1056
+1048
 00:47:29,960 --> 00:47:30,980
 Did you just fart?
 
-1057
+1049
 00:47:31,960 --> 00:47:33,600
 Was that a fart that I just heard?
 
-1058
+1050
 00:47:41,100 --> 00:47:42,180
 Anything back here?
 
-1059
+1051
 00:47:47,180 --> 00:47:48,640
 Uh, it doesn't look like it.
 
-1060
+1052
 00:47:49,500 --> 00:47:50,480
 Hey, what was that just here?
 
-1061
+1053
 00:47:53,220 --> 00:47:54,100
 What is that?
 
-1062
+1054
 00:47:55,700 --> 00:47:56,940
 Something red here.
 
-1063
+1055
 00:47:57,180 --> 00:47:57,620
 You see that?
 
-1064
+1056
 00:48:01,020 --> 00:48:02,440
 Something in there smells.
 
-1065
+1057
 00:48:04,920 --> 00:48:05,940
 I think I see a ladder.
 
-1066
+1058
 00:48:06,060 --> 00:48:06,360
 Hold on.
 
-1067
+1059
 00:48:10,300 --> 00:48:11,460
 Can I get in via here?
 
-1068
+1060
 00:48:11,880 --> 00:48:12,540
 Or maybe...
 
-1069
+1061
 00:48:12,540 --> 00:48:13,260
 Oh, hold on.
 
-1070
+1062
 00:48:14,500 --> 00:48:15,640
 Use the tree to get in.
 
-1071
+1063
 00:48:18,200 --> 00:48:18,860
 Ha-ha!
 
-1072
+1064
 00:48:21,620 --> 00:48:24,400
 This is either gonna be super elegant or very awkward.
 
-1073
+1065
 00:48:31,760 --> 00:48:32,340
 Jump in.
 
-1074
+1066
 00:48:33,600 --> 00:48:34,520
 Maybe down here.
 
-1075
+1067
 00:48:35,240 --> 00:48:36,580
 Oh, careful, careful.
 
-1076
+1068
 00:48:37,240 --> 00:48:38,200
 There we go.
 
-1077
+1069
 00:48:38,580 --> 00:48:39,560
 We made it in.
 
-1078
+1070
 00:48:40,100 --> 00:48:42,080
 Oh, a barrel was blocking the door.
 
-1079
+1071
 00:48:42,900 --> 00:48:44,080
 That explains it.
 
-1080
+1072
 00:48:44,980 --> 00:48:45,560
 Lockbox!
 
-1081
+1073
 00:48:48,000 --> 00:48:49,740
 Homing tomahawk pamphlet.
 
-1082
+1074
 00:48:50,140 --> 00:48:50,720
 A homing?
 
-1083
+1075
 00:48:50,760 --> 00:48:51,240
 What do you mean?
 
-1084
+1076
 00:48:52,560 --> 00:48:53,820
 What are you talking about?
 
-1085
+1077
 00:48:57,720 --> 00:48:58,900
 Owls are silent.
 
-1086
-00:48:59,180 --> 00:48:59,300
-Owls are silent.
-
-1087
+1078
 00:48:59,300 --> 00:49:01,240
 Deadly hunters who locate their prey in darkness.
 
-1088
+1079
 00:49:01,600 --> 00:49:05,580
 Their feathers have long been seen as a symbol of power by Indian tribes.
 
-1089
+1080
 00:49:06,080 --> 00:49:10,480
 The Greeks considered the owl as a symbol of protecting armies going to war.
 
-1090
+1081
 00:49:10,960 --> 00:49:13,640
 This tomahawk modification improves accuracy.
 
-1091
+1082
 00:49:13,640 --> 00:49:14,560
 Okay.
 
-1092
+1083
 00:49:15,280 --> 00:49:16,680
 Firmly hold tomahawk.
 
-1093
+1084
 00:49:16,940 --> 00:49:18,460
 Secure feather around shaft.
 
-1094
+1085
 00:49:19,300 --> 00:49:21,040
 Stow tomahawk for use.
 
-1095
+1086
 00:49:21,580 --> 00:49:22,160
 Camping tip.
 
-1096
+1087
 00:49:22,460 --> 00:49:29,860
 When building a shelter in hot climates, cover the walls with a mix of blood and cow dung to create a clean permanent plaster.
 
-1097
+1088
 00:49:30,620 --> 00:49:31,300
 Clean?
 
-1098
+1089
 00:49:32,440 --> 00:49:33,980
 I don't know about that.
 
-1099
+1090
 00:49:36,180 --> 00:49:37,320
 But this is pretty cool.
 
-1100
+1091
 00:49:37,580 --> 00:49:39,000
 Gotta find some tomahawks first, though.
 
-1101
+1092
 00:49:40,400 --> 00:49:41,040
 That's neat.
 
-1102
+1093
 00:49:44,860 --> 00:49:46,640
 I guess an Indian lift here or something.
 
-1103
+1094
 00:49:46,820 --> 00:49:48,700
 Or someone who had knowledge of the Indians.
 
-1104
+1095
 00:49:50,060 --> 00:49:51,200
 Some canned salmon.
 
-1105
+1096
 00:49:51,380 --> 00:49:51,700
 You know what?
 
-1106
+1097
 00:49:51,760 --> 00:49:52,900
 I'm actually starving for that.
 
-1107
+1098
 00:49:53,720 --> 00:49:55,020
 I can eat that right now.
 
-1108
+1099
 00:49:55,240 --> 00:49:55,960
 No problem.
 
-1109
+1100
 00:50:00,540 --> 00:50:00,980
 Delicious.
 
-1110
+1101
 00:50:05,400 --> 00:50:06,260
 What is that?
 
-1111
+1102
 00:50:09,040 --> 00:50:09,960
 Is that a bird?
 
-1112
+1103
 00:50:10,840 --> 00:50:11,700
 A bat!
 
-1113
+1104
 00:50:11,860 --> 00:50:12,340
 No way.
 
-1114
+1105
 00:50:13,520 --> 00:50:14,560
 I picked it up.
 
-1115
+1106
 00:50:16,360 --> 00:50:17,440
 Little brown bat.
 
-1116
+1107
 00:50:19,060 --> 00:50:19,540
 Okay.
 
-1117
+1108
 00:50:19,780 --> 00:50:20,320
 Let's have a look.
 
-1118
+1109
 00:50:21,780 --> 00:50:24,360
 The little brown bat is found across most of America.
 
-1119
+1110
 00:50:24,640 --> 00:50:25,880
 They're insectivores.
 
-1120
+1111
 00:50:26,100 --> 00:50:28,800
 Feeding on mosquitoes, wasps, beetles, and midges.
 
-1121
+1112
 00:50:29,260 --> 00:50:30,600
 Not sure what a midge is.
 
-1122
+1113
 00:50:30,840 --> 00:50:34,540
 Due to the size of this species of bat, they can be killed with less impact.
 
-1123
+1114
 00:50:34,840 --> 00:50:37,760
 A bow with small game arrows can be used to successfully...
 
-1124
+1115
 00:50:37,760 --> 00:50:39,640
 or can be used successfully for hunting.
 
-1125
+1116
 00:50:40,080 --> 00:50:42,900
 Its meat is stringy but edible, and its wings can be used to craft with.
 
-1126
+1117
 00:50:43,360 --> 00:50:45,520
 Man, I need to make some of these small game arrows.
 
-1127
+1118
 00:50:47,640 --> 00:50:48,700
 That's what I need to do.
 
-1128
+1119
 00:50:49,960 --> 00:50:52,000
 Also, I think I may have killed that bat...
 
-1129
+1120
 00:50:52,900 --> 00:50:53,840
 with my shotgun.
 
-1130
+1121
 00:50:53,840 --> 00:50:56,460
 When I shot through the door, I accidentally just killed the bat.
 
-1131
+1122
 00:50:57,740 --> 00:50:59,660
 I think that makes so much sense, actually.
 
-1132
+1123
 00:51:01,220 --> 00:51:01,800
 Uh, Bodhi!
 
-1133
+1124
 00:51:02,720 --> 00:51:04,300
 Oh, did you get scared by a snake?
 
-1134
+1125
 00:51:06,000 --> 00:51:06,580
 Oh, wait.
 
-1135
+1126
 00:51:06,580 --> 00:51:07,460
 I have no, uh...
 
-1136
+1127
 00:51:08,520 --> 00:51:09,180
 ammo left.
 
-1137
+1128
 00:51:09,300 --> 00:51:09,860
 I see you there.
 
-1138
+1129
 00:51:13,020 --> 00:51:14,100
 I ain't going nowhere.
 
-1139
+1130
 00:51:17,460 --> 00:51:17,860
 Rattlesnake!
 
-1140
+1131
 00:51:18,300 --> 00:51:19,100
 Pick it up?
 
-1141
+1132
 00:51:23,820 --> 00:51:24,660
 Diamondback rattlesnake.
 
-1142
+1133
 00:51:25,700 --> 00:51:26,900
 Slings it over his shoulder?
 
-1143
+1134
 00:51:27,580 --> 00:51:28,280
 What a G.
 
-1144
+1135
 00:51:30,400 --> 00:51:31,500
 Don't be afraid, Bodhi.
 
-1145
+1136
 00:51:31,700 --> 00:51:32,720
 I killed the snake.
 
-1146
+1137
 00:51:32,720 --> 00:51:32,960
 See?
 
-1147
+1138
 00:51:33,280 --> 00:51:33,840
 It's dead.
 
-1148
+1139
 00:51:34,860 --> 00:51:35,880
 See how I protect you?
 
-1149
+1140
 00:51:37,540 --> 00:51:39,060
 I'm just going to hang it on you, if you don't mind.
 
-1150
+1141
 00:51:44,700 --> 00:51:45,120
 Sweet.
 
-1151
+1142
 00:51:47,020 --> 00:51:47,980
 Okay, that was nice.
 
-1152
+1143
 00:51:51,680 --> 00:51:52,940
 Let's head around the lake here.
 
-1153
+1144
 00:51:53,260 --> 00:51:54,580
 Or the pond, I should say.
 
-1154
+1145
 00:52:00,640 --> 00:52:01,340
 There we go.
 
-1155
+1146
 00:52:01,480 --> 00:52:01,700
 Let's go.
 
-1156
+1147
 00:52:01,920 --> 00:52:03,480
 Yeah, there's a girl.
 
-1157
+1148
 00:52:07,260 --> 00:52:13,580
 So, I guess I have to, uh, give this carcass here, or the skin, to piercing.
 
-1158
+1149
 00:52:13,580 --> 00:52:15,180
 so we can start crafting things.
 
-1159
+1150
 00:52:17,500 --> 00:52:18,780
 You're in the way, excuse me.
 
-1160
+1151
 00:52:34,420 --> 00:52:35,560
 Where are we right now?
 
-1161
+1152
 00:52:36,580 --> 00:52:37,920
 Oh, we're very close.
 
-1162
+1153
 00:52:38,220 --> 00:52:38,620
 Okay.
 
-1163
+1154
 00:52:42,760 --> 00:52:44,340
 What a road trip this has been, huh?
 
-1164
+1155
 00:52:46,120 --> 00:52:47,040
 I just remembered.
 
-1165
+1156
 00:52:47,040 --> 00:52:48,320
 I also got to go find berries.
 
-1166
+1157
 00:52:51,020 --> 00:52:52,440
 Keep forgetting to look for them.
 
-1167
+1158
 00:52:57,160 --> 00:52:59,140
 See, this is the life I'm all about, you know?
 
-1168
+1159
 00:52:59,240 --> 00:53:01,160
 Just riding around in the wilderness.
 
-1169
+1160
 00:53:01,860 --> 00:53:04,320
 Not having to go and be mean to debtors.
 
-1170
+1161
 00:53:06,800 --> 00:53:08,440
 Ain't nobody wants to do that job.
 
-1171
+1162
 00:53:09,120 --> 00:53:11,160
 I just want to be out here in the wild.
 
-1172
+1163
 00:53:11,740 --> 00:53:12,960
 Be one with nature.
 
-1173
+1164
 00:53:13,840 --> 00:53:14,240
 You know?
 
-1174
+1165
 00:53:14,320 --> 00:53:21,540
 Dance with bats, and have meals with cows, and have, I don't know, fights to the death with bears.
 
-1175
+1166
 00:53:21,660 --> 00:53:22,540
 I guess I've had that.
 
-1176
+1167
 00:53:22,780 --> 00:53:24,080
 Hey, it's 1-1 so far.
 
-1177
+1168
 00:53:24,600 --> 00:53:26,780
 A bear killed me once, but I also killed a bear.
 
-1178
+1169
 00:53:27,260 --> 00:53:30,380
 I will say, though, the bear that killed me was like the king of bears.
 
-1179
+1170
 00:53:31,280 --> 00:53:32,680
 So, I don't know if that should count.
 
-1180
+1171
 00:53:33,020 --> 00:53:33,500
 You know?
 
-1181
+1172
 00:53:33,680 --> 00:53:34,600
 That guy's a little crazy.
 
-1182
+1173
 00:53:43,680 --> 00:53:44,880
 What the fuck?
 
-1183
+1174
 00:53:53,160 --> 00:53:54,740
 Yeah, that's a cold, alright.
 
-1184
+1175
 00:53:57,520 --> 00:53:57,920
 Okay.
 
-1185
+1176
 00:54:01,700 --> 00:54:02,440
 Uh, wait a minute.
 
-1186
+1177
 00:54:02,860 --> 00:54:07,580
 If I have to bring this guy back with me, can I even be on this horse?
 
-1187
+1178
 00:54:10,120 --> 00:54:11,420
 We may have to take this off.
 
-1188
+1179
 00:54:13,660 --> 00:54:14,020
 Hmm.
 
-1189
+1180
 00:54:17,540 --> 00:54:18,220
 I don't know.
 
-1190
+1181
 00:54:19,680 --> 00:54:20,740
 Let's remove it for now.
 
-1191
+1182
 00:54:23,220 --> 00:54:24,720
 I'm not sure what's gonna happen here.
 
-1192
+1183
 00:54:28,400 --> 00:54:29,220
 Ah, you know what?
 
-1193
+1184
 00:54:30,520 --> 00:54:31,340
 Ah, leave it here.
 
-1194
+1185
 00:54:31,640 --> 00:54:33,100
 I'm gonna stow it next to this wagon.
 
-1195
+1186
 00:54:38,200 --> 00:54:38,840
 There you go.
 
-1196
+1187
 00:54:40,220 --> 00:54:40,580
 Okay.
 
-1197
+1188
 00:54:41,360 --> 00:54:42,880
 Let's go check out this...
 
-1198
+1189
 00:54:42,880 --> 00:54:44,340
 whatever the hell this is.
 
-1199
+1190
 00:55:00,440 --> 00:55:01,840
 What?
 
-1200
+1191
 00:55:05,620 --> 00:55:06,320
 Uh...
 
-1201
+1192
 00:55:06,320 --> 00:55:06,920
 Guys?
 
-1202
+1193
 00:55:18,000 --> 00:55:20,520
 The boy has chosen a path, sir.
 
-1203
+1194
 00:55:21,660 --> 00:55:22,940
 The path to truth.
 
-1204
+1195
 00:55:25,940 --> 00:55:28,560
 His sister just wants to speak with him.
 
-1205
+1196
 00:55:29,380 --> 00:55:29,660
 Arthur?
 
-1206
+1197
 00:55:30,740 --> 00:55:32,180
 I've chosen a path.
 
-1207
+1198
 00:55:33,400 --> 00:55:36,080
 The boy has chosen a path.
 
-1208
+1199
 00:55:36,640 --> 00:55:38,320
 He's chosen safety.
 
-1209
+1200
 00:55:39,100 --> 00:55:41,840
 What path have you chosen, sir?
 
-1210
+1201
 00:55:46,020 --> 00:55:46,980
 Uh...
 
-1211
+1202
 00:55:49,120 --> 00:55:52,260
 I'm still searching, I guess.
 
-1212
+1203
 00:55:53,360 --> 00:55:55,900
 We are all searching.
 
-1213
+1204
 00:55:56,580 --> 00:55:59,320
-Chilonianism is about searching.
+Chelonianism is about searching.
 
-1214
+1205
 00:55:59,880 --> 00:56:02,540
 What do we search for, do you think?
 
-1215
+1206
 00:56:03,160 --> 00:56:05,400
 They have turtles on their shirts.
 
-1216
+1207
 00:56:09,440 --> 00:56:10,420
 Um...
 
-1217
+1208
 00:56:11,030 --> 00:56:11,980
 I don't know.
 
-1218
+1209
 00:56:12,400 --> 00:56:13,380
 Safety?
 
-1219
+1210
 00:56:14,720 --> 00:56:16,840
 Safety and meaning?
 
-1220
+1211
 00:56:23,740 --> 00:56:25,320
 Jamie knows the truth.
 
-1221
+1212
 00:56:26,200 --> 00:56:29,180
 But, of course, you may speak with him.
 
-1222
+1213
 00:56:29,580 --> 00:56:30,060
 Exactly.
 
-1223
+1214
 00:56:30,760 --> 00:56:33,640
 If your teachings are so great, what harm can I do?
 
-1224
+1215
 00:56:35,200 --> 00:56:35,720
 I'm...
 
-1225
+1216
 00:56:36,960 --> 00:56:37,680
 Oh, no.
 
-1226
+1217
 00:56:37,880 --> 00:56:38,440
 I'm not...
 
-1227
+1218
 00:56:39,860 --> 00:56:41,460
 I'm not coming with you, Arthur!
 
-1228
+1219
 00:56:41,640 --> 00:56:45,700
 Just come and speak with Mary, then make up your mind!
 
-1229
+1220
 00:56:45,860 --> 00:56:46,680
 Thank God!
 
-1230
+1221
 00:56:46,880 --> 00:56:47,980
 Leave me alone, Arthur!
 
-1231
+1222
 00:56:48,260 --> 00:56:49,600
 I didn't ask for your help!
 
-1232
+1223
 00:56:50,640 --> 00:56:51,780
 Shit, my pelt!
 
-1233
+1224
 00:56:51,780 --> 00:56:52,180
 My pelt!
 
-1234
+1225
 00:56:52,480 --> 00:56:53,520
 Ah, shit!
 
-1235
+1226
 00:56:53,700 --> 00:56:53,860
 Go!
 
-1236
+1227
 00:56:55,640 --> 00:56:56,360
 I'll come back!
 
-1237
+1228
 00:56:58,080 --> 00:56:59,500
 I was not expecting this.
 
-1238
+1229
 00:57:00,520 --> 00:57:02,460
 I thought he was gonna jump for a second there.
 
-1239
+1230
 00:57:02,520 --> 00:57:03,220
 I got so scared.
 
-1240
+1231
 00:57:06,200 --> 00:57:07,000
 Ah, goddammit!
 
-1241
+1232
 00:57:10,040 --> 00:57:13,360
 He got a head start on me there, because I was undecided with the pelt.
 
-1242
+1233
 00:57:18,880 --> 00:57:19,520
 Uh, this way.
 
-1243
+1234
 00:57:22,300 --> 00:57:24,160
 I may have to use my lasso on him.
 
-1244
+1235
 00:57:26,340 --> 00:57:26,960
 What's up, fellas?
 
-1245
+1236
 00:57:27,220 --> 00:57:27,960
 Oh, god, where'd he go?
 
-1246
+1237
 00:57:32,840 --> 00:57:33,180
 Oh,
 
-1247
+1238
 00:57:37,460 --> 00:57:39,440
 please don't have an accident or something on the train.
 
-1248
+1239
 00:57:40,300 --> 00:57:41,260
 Or near the tracks.
 
-1249
+1240
 00:57:42,740 --> 00:57:47,060
 The last thing I want to do is go back to Mary and tell her that her brother died.
 
-1250
+1241
 00:57:47,720 --> 00:57:48,980
 Because he tried to run.
 
-1251
+1242
 00:57:49,280 --> 00:57:50,700
 Why did he start running?
 
-1252
+1243
 00:57:51,880 --> 00:57:54,120
 Was I not super friendly and accommodating?
 
-1253
+1244
 00:57:55,640 --> 00:57:56,740
 Come on!
 
-1254
+1245
 00:57:57,040 --> 00:57:57,980
 You ain't stupid!
 
-1255
+1246
 00:57:58,240 --> 00:57:59,980
 You can see this is crazy!
 
-1256
+1247
 00:58:00,460 --> 00:58:01,740
 You're the crazy one!
 
-1257
+1248
 00:58:02,620 --> 00:58:05,320
 I mean, I guess he's right.
 
-1258
+1249
 00:58:05,740 --> 00:58:07,320
 I am in this crazy gang.
 
-1259
+1250
 00:58:08,140 --> 00:58:11,520
 And, you know, he's in a rich family, I believe.
 
-1260
+1251
 00:58:11,520 --> 00:58:16,400
 Come on, Jamie, your sister's worried about you!
 
-1261
+1252
 00:58:16,760 --> 00:58:18,540
 What are you gonna do, Jamie?
 
-1262
+1253
 00:58:19,020 --> 00:58:22,280
 Live the rest of your life in the mountains with those people?
 
-1263
+1254
 00:58:23,000 --> 00:58:24,400
 They're my friends!
 
-1264
+1255
 00:58:25,180 --> 00:58:25,660
 Yeah.
 
-1265
+1256
 00:58:26,400 --> 00:58:28,200
 If you don't leave me alone, I'll shoot you!
 
-1266
+1257
 00:58:28,320 --> 00:58:29,120
 I swear it!
 
-1267
+1258
 00:58:29,520 --> 00:58:31,080
 What are you talking about?
 
-1268
+1259
 00:58:31,460 --> 00:58:32,560
 You ain't no killer!
 
-1269
+1260
 00:58:32,620 --> 00:58:34,060
 The fuck he's shooting in the air?
 
-1270
+1261
 00:58:34,920 --> 00:58:35,400
 Boom!
 
-1271
+1262
 00:58:35,900 --> 00:58:36,220
 Boom!
 
-1272
+1263
 00:58:38,120 --> 00:58:38,980
 Oh my god!
 
-1273
+1264
 00:58:39,820 --> 00:58:40,780
 Get out the way!
 
-1274
+1265
 00:58:43,860 --> 00:58:44,780
 Uh-oh!
 
-1275
+1266
 00:58:44,940 --> 00:58:45,720
 Just a little more!
 
-1276
+1267
 00:58:50,420 --> 00:58:51,680
 Please, Arthur!
 
-1277
+1268
 00:58:51,980 --> 00:58:53,180
 I'm a man now!
 
-1278
+1269
 00:58:53,500 --> 00:58:54,960
 I've found something!
 
-1279
+1270
 00:58:55,380 --> 00:58:56,240
 A calling!
 
-1280
+1271
 00:58:56,680 --> 00:58:58,060
 You're just a kid!
 
-1281
+1272
 00:58:58,340 --> 00:58:59,780
 You're making a big mistake!
 
-1282
+1273
 00:59:00,600 --> 00:59:02,260
 I'm not taking advice from you!
 
-1283
+1274
 00:59:02,940 --> 00:59:04,180
 You're an outlaw!
 
-1284
+1275
 00:59:04,720 --> 00:59:05,980
 You leave me alone!
 
-1285
+1276
 00:59:06,500 --> 00:59:07,740
 They're good people!
 
-1286
+1277
 00:59:08,040 --> 00:59:09,720
 I'm warning you, Arthur Morgan!
 
-1287
+1278
 00:59:13,220 --> 00:59:14,320
 Leave me alone!
 
-1288
+1279
 00:59:15,820 --> 00:59:16,240
 Leave me alone!
 
-1289
+1280
 00:59:16,240 --> 00:59:16,820
 Please, kid.
 
-1290
+1281
 00:59:18,240 --> 00:59:19,600
 Put that gun down.
 
-1291
+1282
 00:59:21,320 --> 00:59:22,600
 I warned you, Arthur!
 
-1292
+1283
 00:59:22,680 --> 00:59:23,000
 Oh no.
 
-1293
+1284
 00:59:23,220 --> 00:59:23,620
 I'm...
 
-1294
+1285
 00:59:23,620 --> 00:59:25,180
 I'm gonna...
 
-1295
+1286
 00:59:25,720 --> 00:59:27,320
 I don't wanna live anymore!
 
-1296
+1287
 00:59:27,520 --> 00:59:29,520
 Kid, just calm down!
 
-1297
+1288
 00:59:29,540 --> 00:59:31,240
 Leave me alone!
 
-1298
+1289
 00:59:32,960 --> 00:59:33,700
 Oh, come on!
 
-1299
+1290
 00:59:33,760 --> 00:59:34,540
 Shoot the gun out of his hand!
 
-1300
+1291
 00:59:36,080 --> 00:59:36,920
 Uh...
 
-1301
+1292
 00:59:38,080 --> 00:59:38,920
 What?
 
-1302
-00:59:39,100 --> 00:59:39,180
+1293
+00:59:39,740 --> 00:59:39,880
 What?
 
-1303
-00:59:39,340 --> 00:59:39,400
-What?
-
-1304
-00:59:39,740 --> 00:59:39,860
-What?
-
-1305
-00:59:39,860 --> 00:59:39,880
-What?
-
-1306
+1294
 00:59:43,440 --> 00:59:43,860
 Yes!
 
-1307
+1295
 00:59:44,940 --> 00:59:46,520
 Now calm down!
 
-1308
+1296
 00:59:48,400 --> 00:59:49,220
 Thank God!
 
-1309
+1297
 00:59:50,180 --> 00:59:51,580
 Let's go see your sister!
 
-1310
+1298
 00:59:53,560 --> 00:59:54,120
 Okay!
 
-1311
+1299
 00:59:56,700 --> 00:59:57,260
 Okay!
 
-1312
+1300
 01:00:01,080 --> 01:00:02,200
 It's okay, kid.
 
-1313
+1301
 01:00:04,240 --> 01:00:06,420
 Have I been a terrible fool, Arthur?
 
-1314
+1302
 01:00:08,320 --> 01:00:09,260
 I don't know.
 
-1315
+1303
 01:00:09,960 --> 01:00:11,720
 I don't know enough about it.
 
-1316
+1304
 01:00:13,500 --> 01:00:14,940
 Well, one thing I do know.
 
-1317
+1305
 01:00:16,460 --> 01:00:18,640
-There ain't no shaman looking for a better world.
+There ain't no shame in looking for a better world.
 
-1318
+1306
 01:00:19,420 --> 01:00:20,600
 I missed ya, Arthur.
 
-1319
+1307
 01:00:21,080 --> 01:00:23,220
 Are you and Mary sweet on one another again?
 
-1320
+1308
 01:00:23,620 --> 01:00:24,260
 Oh no.
 
-1321
+1309
 01:00:26,060 --> 01:00:26,760
 I wish.
 
-1322
+1310
 01:00:26,980 --> 01:00:28,840
 That's all a long time ago, son.
 
-1323
+1311
 01:00:30,400 --> 01:00:32,060
 Why did he give the gun back, man?
 
-1324
+1312
 01:00:32,060 --> 01:00:33,580
 I wouldn't trust him with that gun.
 
-1325
+1313
 01:00:34,160 --> 01:00:34,720
 Well...
 
-1326
+1314
 01:00:34,720 --> 01:00:36,640
 This wasn't how I thought today would turn out.
 
-1327
+1315
 01:00:37,020 --> 01:00:39,720
 It's been a long time, Jamie Gillis.
 
-1328
+1316
 01:00:40,260 --> 01:00:42,540
 You were a kid last time I saw you.
 
-1329
+1317
 01:00:42,660 --> 01:00:44,940
 You didn't try to kill yourself.
 
-1330
+1318
 01:00:45,180 --> 01:00:46,200
 You know...
 
-1331
+1319
 01:00:46,200 --> 01:00:48,560
 You taught me how to ride a horse.
 
-1332
+1320
 01:00:49,160 --> 01:00:50,400
 Too well, apparently.
 
-1333
+1321
 01:00:51,840 --> 01:00:52,800
 Chelonia, though?
 
-1334
+1322
 01:00:53,200 --> 01:00:53,760
 Really?
 
-1335
+1323
 01:00:54,280 --> 01:00:55,540
 You'd fall for that?
 
-1336
+1324
 01:00:55,760 --> 01:00:57,780
 They were very nice to me.
 
-1337
+1325
 01:00:58,520 --> 01:00:59,460
 They're decent.
 
-1338
+1326
 01:00:59,940 --> 01:01:00,740
 I'm sure.
 
-1339
+1327
 01:01:01,340 --> 01:01:03,840
 Please tell me you didn't give them any money.
 
-1340
+1328
 01:01:04,220 --> 01:01:05,200
 Of course I did.
 
-1341
+1329
 01:01:05,860 --> 01:01:07,860
 They rely on charitable donations.
 
-1342
+1330
 01:01:08,900 --> 01:01:10,840
 Jesus, Jamie, come on.
 
-1343
+1331
 01:01:11,380 --> 01:01:15,060
 I just wanted to believe that there might be something good coming my way one day.
 
-1344
+1332
 01:01:15,620 --> 01:01:17,160
 Guess that's dead in the water.
 
-1345
+1333
 01:01:17,720 --> 01:01:18,700
 With the turtle.
 
-1346
+1334
 01:01:19,180 --> 01:01:19,920
 Shut up.
 
-1347
+1335
 01:01:21,040 --> 01:01:24,360
 All father kept telling me was, You won't amount to anything.
 
-1348
+1336
 01:01:24,820 --> 01:01:26,200
 You're not enough of a man.
 
-1349
+1337
 01:01:26,420 --> 01:01:27,460
 I had to get away.
 
-1350
+1338
 01:01:27,960 --> 01:01:29,420
 I couldn't take it anymore.
 
-1351
+1339
 01:01:30,000 --> 01:01:33,820
 Forgive me, but your father's a bully and a coward.
 
-1352
+1340
 01:01:34,060 --> 01:01:35,000
 Don't listen to him.
 
-1353
+1341
 01:01:35,540 --> 01:01:36,940
 Hey, don't talk about him like that.
 
-1354
+1342
 01:01:37,480 --> 01:01:39,280
 What do you want me to say, Jamie?
 
-1355
+1343
 01:01:39,600 --> 01:01:40,960
 He's a good father.
 
-1356
+1344
 01:01:41,360 --> 01:01:42,340
 Nice man.
 
-1357
+1345
 01:01:42,840 --> 01:01:44,480
 He won't be happy I saw you.
 
-1358
+1346
 01:01:45,140 --> 01:01:47,600
 Please send him my worst regards.
 
-1359
+1347
 01:01:48,480 --> 01:01:50,380
 The thing is, he's right.
 
-1360
+1348
 01:01:50,380 --> 01:01:52,500
 I'm not good at anything.
 
-1361
+1349
 01:01:53,140 --> 01:01:54,900
 Come on, that ain't true.
 
-1362
+1350
 01:01:55,200 --> 01:01:56,620
 Tell me something you like.
 
-1363
+1351
 01:01:56,880 --> 01:02:01,100
 Um, well, um, don't think too hard.
 
-1364
+1352
 01:02:01,620 --> 01:02:02,760
 Apples, I guess.
 
-1365
+1353
 01:02:03,260 --> 01:02:03,840
 Apples?
 
-1366
+1354
 01:02:04,340 --> 01:02:05,780
 Yeah, I love apples.
 
-1367
+1355
 01:02:06,560 --> 01:02:07,060
 Okay.
 
-1368
+1356
 01:02:07,060 --> 01:02:12,300
 I was thinking more along the lines of carpentry or horses or something.
 
-1369
+1357
 01:02:12,560 --> 01:02:15,160
 But, alright, go work in an orchard then.
 
-1370
+1358
 01:02:15,720 --> 01:02:18,780
 By that token, you must really like shooting and robbing people.
 
-1371
+1359
 01:02:19,440 --> 01:02:24,020
 I only like shooting young idiots who run away from me when I'm trying to help them.
 
-1372
+1360
 01:02:24,500 --> 01:02:25,860
 Father told me what you do.
 
-1373
+1361
 01:02:26,320 --> 01:02:27,960
 I'm sure he did.
 
-1374
+1362
 01:02:27,960 --> 01:02:32,180
 Are you still with Dutch and, what was his name, Hester?
 
-1375
+1363
 01:02:32,780 --> 01:02:33,460
 Hosea.
 
-1376
+1364
 01:02:33,660 --> 01:02:34,200
 Hester?
 
-1377
+1365
 01:02:35,820 --> 01:02:37,760
 And Annabelle and Bessie?
 
-1378
+1366
 01:02:38,280 --> 01:02:39,920
 I'm afraid they're dead.
 
-1379
+1367
 01:02:40,780 --> 01:02:40,980
 Shit.
 
-1380
+1368
 01:02:41,840 --> 01:02:44,180
 Maybe Mary did make the right choice.
 
-1381
+1369
 01:02:45,020 --> 01:02:45,800
 No doubt.
 
-1382
+1370
 01:02:46,840 --> 01:02:51,160
 But none of it is anything like the nonsense you read in the newspapers.
 
-1383
+1371
 01:02:52,100 --> 01:02:54,300
 So, are you two getting back together?
 
-1384
+1372
 01:02:54,640 --> 01:02:56,140
 I told you, no.
 
-1385
+1373
 01:02:56,140 --> 01:02:58,860
-You just asked me for a favor.
+She just asked me for a favor.
 
-1386
+1374
 01:02:59,460 --> 01:03:00,940
 You know Barry Linton's dead?
 
-1387
+1375
 01:03:02,200 --> 01:03:02,700
 Pneumonia.
 
-1388
+1376
 01:03:03,040 --> 01:03:04,100
 She told me.
 
-1389
+1377
 01:03:04,520 --> 01:03:06,700
 So the door's open, so to speak.
 
-1390
+1378
 01:03:07,240 --> 01:03:09,080
 That's all in the past.
 
-1391
+1379
 01:03:09,580 --> 01:03:10,940
 We're different people now.
 
-1392
+1380
 01:03:11,600 --> 01:03:12,280
 She's not.
 
-1393
+1381
 01:03:12,600 --> 01:03:14,240
 And you seem just the same.
 
-1394
+1382
 01:03:14,780 --> 01:03:17,080
 Well, maybe that right there is a problem.
 
-1395
+1383
 01:03:17,640 --> 01:03:19,660
 She was always too good for me.
 
-1396
+1384
 01:03:20,180 --> 01:03:22,060
 Now, let's just get you back to your sister.
 
-1397
+1385
 01:03:22,220 --> 01:03:23,940
 She's waiting at the station for us.
 
-1398
+1386
 01:03:24,820 --> 01:03:25,800
 Here we are.
 
-1399
+1387
 01:03:26,140 --> 01:03:27,620
 She must be waiting inside.
 
-1400
+1388
 01:03:28,420 --> 01:03:29,460
 Wait a minute, wait a minute.
 
-1401
+1389
 01:03:29,760 --> 01:03:30,660
 I get it now.
 
-1402
+1390
 01:03:32,920 --> 01:03:37,000
 Her original name is Gillis, and she married this guy called Linton.
 
-1403
+1391
 01:03:37,600 --> 01:03:39,680
 And that's why she's called Mary Linton.
 
-1404
+1392
 01:03:39,800 --> 01:03:40,680
 It all makes sense now.
 
-1405
+1393
 01:03:42,080 --> 01:03:43,740
 I was confused by that for a second.
 
-1406
+1394
 01:03:43,740 --> 01:03:45,200
 I think I might run off again.
 
-1407
+1395
 01:03:45,880 --> 01:03:46,720
 Yeah, and you know what?
 
-1408
+1396
 01:03:46,800 --> 01:03:49,180
 Maybe I'll take that gun off you before I drop you off here.
 
-1409
+1397
 01:03:49,260 --> 01:03:49,700
 How about that?
 
-1410
+1398
 01:03:51,020 --> 01:03:52,920
 Should we park the horse over here first, maybe?
 
-1411
+1399
 01:03:54,320 --> 01:03:55,320
 Probably a smart idea.
 
-1412
+1400
 01:03:55,320 --> 01:03:55,420
 Yep.
 
-1413
+1401
 01:04:00,040 --> 01:04:01,340
 I like your bag you got, though.
 
-1414
+1402
 01:04:04,040 --> 01:04:04,860
 Yeah, let's go.
 
-1415
+1403
 01:04:06,220 --> 01:04:07,220
 Give me that gun, though.
 
-1416
+1404
 01:04:07,540 --> 01:04:07,800
 Come on.
 
-1417
+1405
 01:04:09,660 --> 01:04:10,380
 Jamie Gillis.
 
-1418
+1406
 01:04:12,160 --> 01:04:14,520
 Oh, the bag even has the turtle icon on it.
 
-1419
+1407
 01:04:16,380 --> 01:04:16,780
 What?
 
-1420
+1408
 01:04:16,780 --> 01:04:17,440
 What's with the turtles?
 
-1421
+1409
 01:04:18,980 --> 01:04:20,900
 You're nervous about seeing her, aren't you?
 
-1422
+1410
 01:04:23,940 --> 01:04:24,340
 Well...
 
-1423
+1411
 01:04:25,440 --> 01:04:25,840
 Nah.
 
-1424
+1412
 01:04:26,480 --> 01:04:28,980
 I mean, I'm hoping for maybe a little kiss.
 
-1425
+1413
 01:04:30,160 --> 01:04:31,300
 Because of what I just did.
 
-1426
+1414
 01:04:31,440 --> 01:04:33,280
 But you know, other than that, I have no expectations.
 
-1427
+1415
 01:04:38,480 --> 01:04:39,320
 Jamie!
 
-1428
+1416
 01:04:40,040 --> 01:04:40,880
 Jamie!
 
-1429
+1417
 01:04:42,100 --> 01:04:43,380
 Come home.
 
-1430
+1418
 01:04:43,800 --> 01:04:45,340
 Please, you've...
 
-1431
+1419
 01:04:46,000 --> 01:04:47,800
 Father's been very sad.
 
-1432
+1420
 01:04:48,180 --> 01:04:50,420
 Father wouldn't know sadness if it died in his bed.
 
-1433
+1421
 01:04:51,600 --> 01:04:54,020
 But I'll come home for you.
 
-1434
+1422
 01:04:54,160 --> 01:04:54,760
 My boy.
 
-1435
+1423
 01:04:55,220 --> 01:04:56,740
 My sweet boy.
 
-1436
+1424
 01:04:57,700 --> 01:04:58,320
 Come on.
 
-1437
+1425
 01:04:59,860 --> 01:05:01,180
 Oh, Arthur.
 
-1438
+1426
 01:05:02,180 --> 01:05:03,300
 Thank you.
 
-1439
+1427
 01:05:03,800 --> 01:05:04,980
 Thank you.
 
-1440
-01:05:05,700 --> 01:05:05,760
-Thank you.
-
-1441
+1428
 01:05:05,900 --> 01:05:07,580
 It's good to see you, Mary.
 
-1442
+1429
 01:05:08,000 --> 01:05:09,060
 And you, Arthur.
 
-1443
+1430
 01:05:09,890 --> 01:05:10,620
 And you.
 
-1444
+1431
 01:05:29,320 --> 01:05:30,060
 I've...
 
-1445
+1432
 01:05:30,960 --> 01:05:31,560
 You're...
 
-1446
+1433
 01:05:32,360 --> 01:05:34,180
 Oh, you'll never change.
 
-1447
+1434
 01:05:34,880 --> 01:05:36,080
 I know that.
 
-1448
+1435
 01:05:40,220 --> 01:05:41,100
 Probably right.
 
-1449
+1436
 01:05:47,000 --> 01:05:47,840
 Wait a minute.
 
-1450
+1437
 01:05:48,400 --> 01:05:49,780
 That's what this game is about.
 
-1451
+1438
 01:05:50,740 --> 01:05:52,600
 It's not a redemption arc, of course.
 
-1452
+1439
 01:05:53,400 --> 01:05:55,220
 We're gonna become a really good guy.
 
-1453
+1440
 01:05:55,380 --> 01:05:56,860
 And we're actually gonna drop the gang.
 
-1454
+1441
 01:05:57,160 --> 01:05:59,800
 And we're gonna go live with Mary.
 
-1455
+1442
 01:06:00,500 --> 01:06:01,320
 I feel like...
 
-1456
+1443
 01:06:01,320 --> 01:06:03,940
 The luckiest man alive and...
 
-1457
+1444
 01:06:04,600 --> 01:06:05,900
 I feel like a fool.
 
-1458
+1445
 01:06:06,800 --> 01:06:12,400
 That woman confuses me and plays me for a fiddle like no one else alive.
 
-1459
+1446
 01:06:13,320 --> 01:06:17,860
 I trust I will not make a god-awful fool of myself once more, but...
 
-1460
+1447
 01:06:19,160 --> 01:06:21,780
 Somehow, I imagine I shall.
 
-1461
+1448
 01:06:21,780 --> 01:06:21,820
 No.
 
-1462
+1449
 01:06:26,660 --> 01:06:27,840
 Man, the...
 
-1463
+1450
 01:06:27,840 --> 01:06:28,460
 Oh, man.
 
-1464
+1451
 01:06:30,040 --> 01:06:30,680
-Hey, Parker.
+Hey, partner.
 
-1465
+1452
 01:06:31,200 --> 01:06:31,760
 Hey.
 
-1466
+1453
 01:06:32,060 --> 01:06:35,240
 In some ways, like, this game is...
 
-1467
+1454
 01:06:36,020 --> 01:06:38,420
 Like, better than a lot of movies.
 
-1468
+1455
 01:06:38,980 --> 01:06:41,500
 In terms of writing and...
 
-1469
+1456
 01:06:41,500 --> 01:06:43,960
 Just the shots in the game, you know.
 
-1470
+1457
 01:06:44,100 --> 01:06:45,980
 And the music that goes along with it.
 
-1471
+1458
 01:06:46,040 --> 01:06:47,520
 It's just incredible, really.
 
-1472
+1459
 01:06:48,660 --> 01:06:50,060
 It really is something else.
 
-1473
+1460
 01:06:53,340 --> 01:06:53,940
 Come here.
 
-1474
+1461
 01:06:55,040 --> 01:06:55,920
 We gotta go.
 
-1475
+1462
 01:06:56,520 --> 01:06:56,920
 Bodhi.
 
-1476
+1463
 01:06:58,800 --> 01:07:01,780
 Man, I'm so sad she actually just rode off in that train.
 
-1477
+1464
 01:07:02,260 --> 01:07:04,280
 I thought for sure she was gonna stay longer.
 
-1478
+1465
 01:07:06,100 --> 01:07:07,180
 God damn, what was that?
 
-1479
+1466
 01:07:08,680 --> 01:07:09,520
 Someone was yelling.
 
-1480
+1467
 01:07:11,600 --> 01:07:13,900
 Anyway, obviously, we have the doctor here that we gotta do.
 
-1481
+1468
 01:07:14,260 --> 01:07:15,120
 But, uh...
 
-1482
+1469
 01:07:15,120 --> 01:07:19,140
 I wanna go back up into those mountains and grab that bear pelt I left behind.
 
-1483
+1470
 01:07:21,900 --> 01:07:23,180
 I can't believe I did that.
 
-1484
+1471
 01:07:25,080 --> 01:07:29,720
 But I guess, in the end, I had to, you know, have him on the back of the horse anyway, so...
 
-1485
+1472
 01:07:30,520 --> 01:07:31,460
 I guess it's alright.
 
-1486
+1473
 01:07:32,440 --> 01:07:34,260
 Also, where exactly were these people?
 
-1487
+1474
 01:07:39,120 --> 01:07:40,660
 I'll see it when I see it.
 
-1488
+1475
 01:07:40,860 --> 01:07:41,500
 Oh, right here.
 
-1489
+1476
 01:07:43,900 --> 01:07:45,000
 Oh, that's a long path.
 
-1490
+1477
 01:07:45,160 --> 01:07:46,460
 So we just follow this road, pretty much.
 
-1491
+1478
 01:07:46,520 --> 01:07:47,680
 We get to this triangle thing.
 
-1492
+1479
 01:07:47,900 --> 01:07:48,340
 Turn right.
 
-1493
+1480
 01:07:49,160 --> 01:07:50,200
 Keep going straight.
 
-1494
+1481
 01:07:52,360 --> 01:07:56,340
 Keep going straight through all the triangles until we get to the triangle that is perpendicular.
 
-1495
+1482
 01:07:56,720 --> 01:07:56,860
 Okay.
 
-1496
+1483
 01:07:57,780 --> 01:07:58,520
 Perpendicular triangle.
 
-1497
+1484
 01:07:59,240 --> 01:07:59,760
 Got it.
 
-1498
+1485
 01:07:59,760 --> 01:08:00,800
 You have no idea what I'm talking about.
 
-1499
+1486
 01:08:01,940 --> 01:08:03,000
 It's all in my head, of course.
 
-1500
+1487
 01:08:04,680 --> 01:08:05,300
 Well, that's alright.
 
-1501
+1488
 01:08:07,980 --> 01:08:09,000
 Maximum speed now, Bodhi.
 
-1502
+1489
 01:08:10,880 --> 01:08:13,380
 I wanna get this pelt before sundown.
 
-1503
+1490
 01:08:13,740 --> 01:08:14,160
 You hear me?
 
-1504
+1491
 01:08:15,420 --> 01:08:16,780
 Maybe get some rabbits on the way.
 
-1505
+1492
 01:08:20,240 --> 01:08:20,880
 Any rabbits?
 
-1506
+1493
 01:08:24,520 --> 01:08:26,800
 I just feel cool bringing out the gun, you know?
 
-1507
+1494
 01:08:28,720 --> 01:08:33,320
 I'm actually gonna unequip this because I don't have any ammo for that anyway.
 
-1508
+1495
 01:08:35,380 --> 01:08:35,980
 There we go.
 
-1509
+1496
 01:08:36,500 --> 01:08:37,060
 Now I'm ready.
 
-1510
+1497
 01:08:38,200 --> 01:08:39,740
 If a rabbit shows itself...
 
-1511
+1498
 01:08:39,740 --> 01:08:40,680
 Oh, that's a fox.
 
-1512
+1499
 01:08:41,280 --> 01:08:41,680
 Yeah.
 
-1513
-01:08:43,620 --> 01:08:44,020
+1500
+01:08:43,620 --> 01:08:44,040
 Yeah.
 
-1514
-01:08:44,020 --> 01:08:44,040
-Yeah.
-
-1515
+1501
 01:08:44,040 --> 01:08:45,100
 Okay, this is the first triangle here.
 
-1516
+1502
 01:08:54,200 --> 01:08:55,960
 Wait, isn't this where I found those letters?
 
-1517
+1503
 01:08:58,040 --> 01:08:59,120
 Somewhere around here.
 
-1518
+1504
 01:09:02,560 --> 01:09:05,280
 Speaking of, maybe we can return those at the post office.
 
-1519
+1505
 01:09:05,740 --> 01:09:06,720
 I gotta try.
 
-1520
+1506
 01:09:07,280 --> 01:09:09,100
 Maybe next time I become wanted...
 
-1521
+1507
 01:09:09,960 --> 01:09:11,480
 I'll see if I can actually do that.
 
-1522
+1508
 01:09:14,660 --> 01:09:18,420
 Isn't it funny how sunsets and sunrises always...
 
-1523
+1509
 01:09:18,420 --> 01:09:23,000
 are so beautiful, like, in any game, in real life?
 
-1524
+1510
 01:09:23,000 --> 01:09:26,940
 Like, what is it about it that makes it so pleasing to us humans?
 
-1525
+1511
 01:09:32,480 --> 01:09:33,360
 Private affair!
 
-1526
+1512
 01:09:39,560 --> 01:09:41,120
 Yeah, yeah, come here.
 
-1527
+1513
 01:09:42,240 --> 01:09:43,140
 Come here, you.
 
-1528
+1514
 01:09:43,800 --> 01:09:44,700
 Come here, you.
 
-1529
+1515
 01:09:48,520 --> 01:09:49,460
 I know, I know.
 
-1530
+1516
 01:09:50,200 --> 01:09:50,640
 Wow!
 
-1531
+1517
 01:09:51,180 --> 01:09:51,800
 Try to shoot me.
 
-1532
+1518
 01:09:53,320 --> 01:09:55,600
 But wait a minute, maybe he was justified.
 
-1533
+1519
 01:09:55,600 --> 01:09:57,260
 I don't know, I need to know the full story here.
 
-1534
+1520
 01:09:59,400 --> 01:09:59,920
 I'm coming.
 
-1535
+1521
 01:10:03,040 --> 01:10:04,660
 I want to hear your side of the story, though.
 
-1536
+1522
 01:10:10,260 --> 01:10:11,160
 Okay, come on, then.
 
-1537
+1523
 01:10:17,760 --> 01:10:18,620
 Don't throw her!
 
-1538
+1524
 01:10:19,100 --> 01:10:21,940
 Are you really gonna leave me tied up like this?
 
-1539
+1525
 01:10:22,080 --> 01:10:22,580
 No, no, no.
 
-1540
+1526
 01:10:22,640 --> 01:10:22,940
 Here we go.
 
-1541
+1527
 01:10:24,600 --> 01:10:25,240
 You're free.
 
-1542
+1528
 01:10:25,760 --> 01:10:27,620
 I'm giving you the benefit of the doubt here.
 
-1543
+1529
 01:10:27,880 --> 01:10:28,700
 Don't fuck me.
 
-1544
+1530
 01:10:31,540 --> 01:10:33,720
 Thank the lord you showed up when you did.
 
-1545
+1531
 01:10:33,980 --> 01:10:35,960
 All the things he said he'd do to me.
 
-1546
+1532
 01:10:37,120 --> 01:10:38,460
 It's all right, ma'am.
 
-1547
+1533
 01:10:38,540 --> 01:10:39,260
 It's over now.
 
-1548
+1534
 01:10:39,680 --> 01:10:40,360
 Thank you.
 
-1549
+1535
 01:10:40,780 --> 01:10:41,260
 Again.
 
-1550
+1536
 01:10:42,560 --> 01:10:43,040
 Okay.
 
-1551
+1537
 01:10:43,320 --> 01:10:44,840
 Well, I believe you, then.
 
-1552
+1538
 01:10:45,240 --> 01:10:46,140
 I've heard enough!
 
-1553
+1539
 01:10:46,520 --> 01:10:47,380
 Bring out the gun.
 
-1554
+1540
 01:10:48,120 --> 01:10:49,660
 Nice folks around here.
 
-1555
+1541
 01:10:50,560 --> 01:10:51,080
 Oh, wait.
 
-1556
+1542
 01:10:51,140 --> 01:10:52,460
 Maybe we wait until this guy is gone.
 
-1557
+1543
 01:10:53,980 --> 01:10:54,740
 Act natural.
 
-1558
+1544
 01:11:00,720 --> 01:11:02,000
 Just grabbing some herbs.
 
-1559
+1545
 01:11:03,040 --> 01:11:03,940
 Another day on the moon.
 
-1560
+1546
 01:11:04,000 --> 01:11:04,640
 Hey there, partner.
 
-1561
+1547
 01:11:06,280 --> 01:11:07,880
 Don't worry about the guy on the ground.
 
-1562
+1548
 01:11:09,060 --> 01:11:10,660
 He was like that when I found him.
 
-1563
+1549
 01:11:15,540 --> 01:11:17,460
 Right off into that mist, will ya?
 
-1564
+1550
 01:11:19,420 --> 01:11:20,720
 There we go.
 
-1565
+1551
 01:11:22,640 --> 01:11:23,400
 Now you.
 
-1566
+1552
 01:11:30,160 --> 01:11:31,840
 Can't have you kidnapping women.
 
-1567
+1553
 01:11:32,080 --> 01:11:34,180
 And doing unspeakable things to them.
 
-1568
+1554
 01:11:34,740 --> 01:11:36,480
 That's just not how we roll around here.
 
-1569
+1555
 01:11:38,680 --> 01:11:39,480
 Okay, let me see here.
 
-1570
+1556
 01:11:40,680 --> 01:11:41,600
 Okay, we're almost there.
 
-1571
+1557
 01:11:44,500 --> 01:11:45,800
 Oh, this is so atmospheric, though.
 
-1572
+1558
 01:11:45,880 --> 01:11:46,460
 Look at this!
 
-1573
+1559
 01:11:48,360 --> 01:11:49,960
 With the mist and the moon.
 
-1574
+1560
 01:11:50,140 --> 01:11:50,400
 Ooh!
 
-1575
+1561
 01:11:52,260 --> 01:11:52,620
 Spooky.
 
-1576
+1562
 01:11:56,080 --> 01:11:57,560
 Bring out the lantern, of course.
 
-1577
+1563
 01:12:03,400 --> 01:12:04,560
 Back his bridge.
 
-1578
+1564
 01:12:04,900 --> 01:12:05,720
 To the left.
 
-1579
+1565
 01:12:17,080 --> 01:12:18,400
 Man, I can't see shit.
 
-1580
+1566
 01:12:19,100 --> 01:12:19,940
 Put that away.
 
-1581
+1567
 01:12:20,580 --> 01:12:21,740
 It's blinding me.
 
-1582
+1568
 01:12:21,920 --> 01:12:22,560
 It's so bright.
 
-1583
+1569
 01:12:27,880 --> 01:12:29,300
 I wonder if they're still up there.
 
-1584
+1570
 01:12:29,620 --> 01:12:30,660
-The Chillonians.
+The Chelonians.
 
-1585
+1571
 01:12:32,400 --> 01:12:34,140
 Hey, this is actually a good test anyway.
 
-1586
+1572
 01:12:34,580 --> 01:12:36,200
 To see how...
 
-1587
+1573
 01:12:36,760 --> 01:12:37,380
 I don't know.
 
-1588
+1574
 01:12:37,480 --> 01:12:39,100
 How consistent the game is, I guess?
 
-1589
+1575
 01:12:41,060 --> 01:12:41,460
 Like...
 
-1590
+1576
 01:12:41,460 --> 01:12:43,800
 Did they expect people to go up here, you know?
 
-1591
+1577
 01:12:45,280 --> 01:12:46,320
 Again, after that.
 
-1592
+1578
 01:12:48,220 --> 01:12:49,620
 I think that's it here, isn't it?
 
-1593
+1579
 01:12:50,300 --> 01:12:51,140
 They were up there.
 
-1594
+1580
 01:12:52,000 --> 01:12:52,880
 I hope I...
 
-1595
+1581
 01:12:52,880 --> 01:12:54,300
 And is my pelt still there?
 
-1596
+1582
 01:12:54,600 --> 01:12:55,480
 More importantly.
 
-1597
+1583
 01:12:56,640 --> 01:12:57,640
 I hope it is.
 
-1598
+1584
 01:13:04,520 --> 01:13:05,000
 Let's...
 
-1599
+1585
 01:13:05,000 --> 01:13:05,380
 Actually, hold on.
 
-1600
+1586
 01:13:05,460 --> 01:13:06,420
 Bring out the lantern again.
 
-1601
+1587
 01:13:07,500 --> 01:13:08,120
 This one.
 
-1602
+1588
 01:13:10,160 --> 01:13:11,420
 For a second there, it was like...
 
-1603
+1589
 01:13:11,420 --> 01:13:13,580
 Wait, what keybind is it to open the wheel?
 
-1604
+1590
 01:13:17,520 --> 01:13:18,440
 There we go.
 
-1605
+1591
 01:13:18,680 --> 01:13:19,860
 My pelt is gone!
 
-1606
+1592
 01:13:21,100 --> 01:13:22,560
 Nah, man!
 
-1607
+1593
 01:13:23,540 --> 01:13:25,180
-Maybe the Chillonians stole it.
+Maybe the Chelonians stole it.
 
-1608
+1594
 01:13:27,600 --> 01:13:30,000
 Well, it seems like they may still be here.
 
-1609
+1595
 01:13:35,440 --> 01:13:37,100
 It's the time to rob them, maybe?
 
-1610
+1596
 01:13:37,380 --> 01:13:38,720
 I mean, I am a robber.
 
-1611
+1597
 01:13:40,160 --> 01:13:41,280
 I see items.
 
-1612
+1598
 01:13:42,520 --> 01:13:43,800
 They're probably asleep, huh?
 
-1613
+1599
 01:13:48,100 --> 01:13:49,260
 They up and left.
 
-1614
+1600
 01:13:50,460 --> 01:13:51,700
 Well, how about that?
 
-1615
+1601
 01:13:54,280 --> 01:13:54,880
 Wait.
 
-1616
+1602
 01:13:56,740 --> 01:13:58,640
 Oh, I just got a dark thought.
 
-1617
+1603
 01:14:02,100 --> 01:14:03,440
 Were they gonna...
 
-1618
+1604
 01:14:04,320 --> 01:14:06,800
 force Jamie to kill himself by jumping...
 
-1619
+1605
 01:14:10,180 --> 01:14:13,060
 Why are there two torches here near this cliff edge, you know?
 
-1620
+1606
 01:14:15,040 --> 01:14:16,980
 Oh, that's actually kind of dark.
 
-1621
+1607
 01:14:19,480 --> 01:14:21,100
 I wonder if that's what they were doing.
 
-1622
+1608
 01:14:23,020 --> 01:14:23,460
 Moonshine.
 
-1623
+1609
 01:14:23,600 --> 01:14:24,020
 Grab that.
 
-1624
+1610
 01:14:24,580 --> 01:14:25,080
 Oh my god.
 
-1625
+1611
 01:14:25,140 --> 01:14:26,140
 They were drinking as well?
 
-1626
+1612
 01:14:28,460 --> 01:14:29,880
 I'm glad I got them out of here.
 
-1627
+1613
 01:14:30,800 --> 01:14:32,620
 Some cheese and vegetables.
 
-1628
+1614
 01:14:32,620 --> 01:14:33,340
 Grab them all.
 
-1629
+1615
 01:14:35,460 --> 01:14:37,100
 Let's see what they got hiding in here.
 
-1630
+1616
 01:14:41,680 --> 01:14:42,360
 What's that?
 
-1631
+1617
 01:14:46,040 --> 01:14:47,420
 Salted meat, I think I saw.
 
-1632
+1618
 01:14:49,240 --> 01:14:54,740
 What if they all jumped over here...
 
-1633
+1619
 01:14:54,740 --> 01:14:55,480
 and died?
 
-1634
+1620
 01:14:59,420 --> 01:15:00,200
 Bread roll.
 
-1635
+1621
 01:15:04,500 --> 01:15:06,040
 I mean, I don't mind eating that.
 
-1636
+1622
 01:15:06,760 --> 01:15:07,740
 Let's have a bread roll.
 
-1637
+1623
 01:15:15,020 --> 01:15:15,720
 Oh man.
 
-1638
+1624
 01:15:15,940 --> 01:15:17,200
 If only it wasn't so dark.
 
-1639
+1625
 01:15:17,200 --> 01:15:18,300
 I would love to see...
 
-1640
+1626
 01:15:18,300 --> 01:15:20,260
 if there's a bunch of corpses here.
 
-1641
+1627
 01:15:20,780 --> 01:15:22,160
 At the bottom of this cliff.
 
-1642
+1628
 01:15:30,340 --> 01:15:31,400
 Oh, that's hard to see.
 
-1643
+1629
 01:15:32,240 --> 01:15:33,440
 Tried to shoot a...
 
-1644
+1630
 01:15:33,440 --> 01:15:33,860
 bird.
 
-1645
+1631
 01:15:34,500 --> 01:15:35,420
 Okay, let's get out of here.
 
-1646
+1632
 01:15:38,980 --> 01:15:41,240
 I think they took my pelt and jumped off with it.
 
-1647
+1633
 01:15:41,320 --> 01:15:42,340
 That's what happened in my head.
 
-1648
+1634
 01:15:43,700 --> 01:15:44,800
 That's the explanation here.
 
-1649
+1635
 01:15:46,620 --> 01:15:47,380
 So sad.
 
-1650
+1636
 01:15:49,180 --> 01:15:50,300
 No pelt for me.
 
-1651
+1637
 01:15:56,360 --> 01:15:58,420
 In fact, maybe we should set up camp here.
 
-1652
+1638
 01:15:58,640 --> 01:15:58,880
 Somewhere.
 
-1653
+1639
 01:16:00,120 --> 01:16:00,820
 This rain.
 
-1654
+1640
 01:16:01,780 --> 01:16:02,900
 Middle of the night, you know.
 
-1655
+1641
 01:16:04,060 --> 01:16:05,540
 Let's find a nice spot for it.
 
-1656
+1642
 01:16:12,660 --> 01:16:14,300
 Let's see if I can set up camp here somewhere.
 
-1657
+1643
 01:16:14,700 --> 01:16:15,140
 Okay.
 
-1658
+1644
 01:16:18,160 --> 01:16:18,940
 Okay, Bodhi.
 
-1659
+1645
 01:16:19,900 --> 01:16:20,840
 Let me do this.
 
-1660
+1646
 01:16:22,580 --> 01:16:23,760
 Uh, there we go.
 
-1661
+1647
 01:16:30,260 --> 01:16:31,920
 Oh, a nice tent as well.
 
-1662
+1648
 01:16:32,140 --> 01:16:33,120
 Oh, that's beautiful.
 
-1663
+1649
 01:16:35,220 --> 01:16:35,640
 Bodhi.
 
-1664
+1650
 01:16:38,960 --> 01:16:41,960
 While resting at a campfire, you can access firecrafting.
 
-1665
+1651
 01:16:42,420 --> 01:16:44,300
 Firecrafting allows you to cook meat and make tonics.
 
-1666
+1652
 01:16:44,680 --> 01:16:46,100
 Okay, let's see what we can make.
 
-1667
+1653
 01:16:48,500 --> 01:16:49,700
 With what we have right now.
 
-1668
+1654
 01:16:49,860 --> 01:16:51,460
 Oh, some coffee would be stellar.
 
-1669
+1655
 01:16:52,640 --> 01:16:53,400
 Let's make that.
 
-1670
+1656
 01:16:59,980 --> 01:17:00,700
 Let's pour it.
 
-1671
+1657
 01:17:06,740 --> 01:17:07,820
 It stopped raining, too.
 
-1672
+1658
 01:17:14,400 --> 01:17:15,460
 Oh, that hit the spot.
 
-1673
+1659
 01:17:16,020 --> 01:17:19,800
 Maybe not a good idea right before going to bed, but, you know, it is what it is.
 
-1674
+1660
 01:17:22,400 --> 01:17:24,780
 Um, we can also make some oregano game.
 
-1675
+1661
 01:17:26,920 --> 01:17:28,260
 Let's make some oregano game.
 
-1676
+1662
 01:17:29,040 --> 01:17:30,060
 That sounds delicious.
 
-1677
+1663
 01:17:31,520 --> 01:17:32,860
-And time game as well.
+And thyme game as well.
 
-1678
+1664
 01:17:34,120 --> 01:17:35,620
 Oh, he puts it on the grill!
 
-1679
+1665
 01:17:40,240 --> 01:17:40,680
 Sweet!
 
-1680
+1666
 01:17:43,360 --> 01:17:46,160
 I mean, we didn't need to eat that, but I wanted to, you know?
 
-1681
+1667
 01:17:47,000 --> 01:17:49,000
 That's pretty much the story of how I eat in real life.
 
-1682
+1668
 01:17:50,700 --> 01:17:52,420
 I'm gonna make this and store it for later.
 
-1683
+1669
 01:17:53,260 --> 01:17:53,660
 Oh!
 
-1684
+1670
 01:17:53,820 --> 01:17:55,140
 I'm cooking the batwing?
 
-1685
+1671
 01:17:55,780 --> 01:17:56,180
 No!
 
-1686
+1672
 01:17:57,680 --> 01:17:58,480
 That's nasty.
 
-1687
+1673
 01:17:59,640 --> 01:18:01,500
 Makes me think of, uh, the movie Waiting.
 
-1688
+1674
 01:18:02,640 --> 01:18:04,480
 Where they're showing each other the batwing.
 
-1689
+1675
 01:18:05,660 --> 01:18:06,740
 If you know, you know.
 
-1690
+1676
 01:18:09,620 --> 01:18:11,900
 Okay, what about some ammo?
 
-1691
+1677
 01:18:14,840 --> 01:18:15,720
 Uh, weapons...
 
-1692
+1678
 01:18:15,720 --> 01:18:16,360
 Fire bottle?
 
-1693
+1679
 01:18:17,640 --> 01:18:18,980
 Gin and animal fat.
 
-1694
+1680
 01:18:19,140 --> 01:18:19,880
 Let's make some of that.
 
-1695
+1681
 01:18:21,260 --> 01:18:22,520
 Can I make more at once?
 
-1696
+1682
 01:18:25,800 --> 01:18:27,420
 I guess this is not the game for that.
 
-1697
+1683
 01:18:30,360 --> 01:18:31,760
 Maybe I could only make one.
 
-1698
+1684
 01:18:34,980 --> 01:18:39,640
 A glass bottle filled with flammable spirits and topped with a cloth fuse.
 
-1699
+1685
 01:18:39,860 --> 01:18:47,740
 This explosive projectile would cause a large fireball on impact, useful for setting fire to stagecoaches or forcing people and animals to retreat.
 
-1700
+1686
 01:18:48,060 --> 01:18:55,320
 This weapon can be crafted by combining any type of alcoholic spirit with animal fat or purchased from some less-than-reputable sellers.
 
-1701
+1687
 01:18:55,980 --> 01:18:57,360
 I mean, it's a Molotov cocktail.
 
-1702
+1688
 01:18:59,660 --> 01:19:01,540
 People didn't know it at the time, but it was.
 
-1703
+1689
 01:19:04,760 --> 01:19:07,440
 Hunting, horse care...
 
-1704
+1690
 01:19:09,180 --> 01:19:09,960
 Yeah, okay.
 
-1705
+1691
 01:19:10,780 --> 01:19:12,020
 I guess that's good for now.
 
-1706
+1692
 01:19:12,600 --> 01:19:13,440
 Let's go to bed.
 
-1707
+1693
 01:19:15,360 --> 01:19:16,200
 Four hours.
 
-1708
+1694
 01:19:16,580 --> 01:19:17,340
 Until morning.
 
-1709
+1695
 01:19:26,200 --> 01:19:28,400
 And I think that's a good place to cut it anyway.
 
-1710
+1696
 01:19:29,100 --> 01:19:30,100
 Thank you for watching, guys.
 
-1711
+1697
 01:19:31,160 --> 01:19:33,880
 I will see you in the next episode.
 
-1712
+1698
 01:19:34,280 --> 01:19:35,100
 Have a good one.
 
-1713
+1699
 01:19:35,540 --> 01:19:36,120
 Signing out.
 
-1714
+1700
 01:19:37,580 --> 01:19:38,160
-Ciao, bello.
-
-1715
-01:19:38,500 --> 01:19:38,940
 Ciao, bello.
 
